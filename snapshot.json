@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-29T09:09-05:00",
+ "updated": "2026-11-29T11:57-05:00",
  "businesses": {
   "curiosity": {
    "start": 1000.0,
    "goal": 10000.0,
    "updated": "2026-11-27T12:39-05:00",
-   "age_days": 1.9,
+   "age_days": 2.0,
    "pool_now": 1985.17,
    "pool_start": 2000.0,
    "pool_ret": -0.74,
@@ -344,7 +344,7 @@
     "denied": 0,
     "last_denied": null
    },
-   "efficiency": 76,
+   "efficiency": 75,
    "profitability": 76,
    "automation": "Full: GitHub Actions trade, plan and recap on schedule",
    "stage": "Testing",
@@ -353,7 +353,7 @@
   "nfl": {
    "updated": "2026-11-27",
    "through_week": 12,
-   "age_days": 2.4,
+   "age_days": 2.5,
    "stake": 50.01,
    "payout": 1437.88,
    "slips": [
@@ -671,7 +671,7 @@
      "health": 75
     }
    ],
-   "efficiency": 64,
+   "efficiency": 63,
    "profitability": 44,
    "automation": "Partial: weekly stats entered by hand, site publishes from data.json",
    "stage": "Live bets",
@@ -680,7 +680,7 @@
   "ingenuity": {
    "generated": "2026-10-25T14:57:58Z",
    "data_through": "2026-09-27",
-   "age_days": 35.0,
+   "age_days": 35.1,
    "datasets": [
     {
      "label": "Batters \u00b7 season",
@@ -730,7 +730,7 @@
    "stage_note": "Feeds the day job search"
   },
   "perseverance": {
-   "updated": "2026-11-29T14:00:30Z",
+   "updated": "2026-11-29T16:45:29Z",
    "age_days": 0.0,
    "start": 100.0,
    "goal": 1000.0,
@@ -790,7 +790,7 @@
     "matchup_under": 0.3
    },
    "strategist_on": false,
-   "credits": 9369,
+   "credits": 9365,
    "credits_monthly": 20000,
    "per_scan": 0,
    "open_bets": [
@@ -931,42 +931,37 @@
    ],
    "journal": [
     {
-     "ts": "2026-11-29T03:46:00Z",
-     "kind": "error",
-     "text": "Self-check failed: Slate date (players.json is for 2026-11-29, today is 2026-11-28); Sims for every game (missing: MIA@CLE, LAL@MEM, BOS@SA, PHX@UTAH, ORL@DET, ATL@NY, DEN@TOR, NO@POR, LAC@GS, MIN@SAC); Best bets (5 props, 5 game lines; ruled out or low minute"
-    },
-    {
-     "ts": "2026-11-29T03:54:10Z",
-     "kind": "scan",
-     "text": "No scan this run (allowance 0 credits, 9524 left this cycle)."
-    },
-    {
-     "ts": "2026-11-29T05:00:29Z",
-     "kind": "research",
-     "text": "Self-checks pass again: Best bets, Sims for every game, Slate date recovered."
-    },
-    {
-     "ts": "2026-11-29T07:16:27Z",
-     "kind": "research",
-     "text": "Research refresh for Sun Nov 29: 10 games, 228 players projected, lineups for 5 games."
-    },
-    {
-     "ts": "2026-11-29T09:24:06Z",
+     "ts": "2026-11-29T14:15:34Z",
      "kind": "research",
      "text": "Research refresh for Sun Nov 29: 10 games, 221 players projected, lineups for 10 games."
     },
     {
-     "ts": "2026-11-29T13:30:39Z",
+     "ts": "2026-11-29T14:45:37Z",
      "kind": "research",
      "text": "Research refresh for Sun Nov 29: 10 games, 221 players projected, lineups for 10 games."
+    },
+    {
+     "ts": "2026-11-29T15:00:45Z",
+     "kind": "props",
+     "text": "NBA matchups: 10 games, strongest spots: Aaron Wiggins ast -14% vs NY; Luguentz Dort ra -14% vs NY; James Harden ast +15% vs MIA. No credits to price props this run (allowance 2). "
+    },
+    {
+     "ts": "2026-11-29T15:30:40Z",
+     "kind": "research",
+     "text": "Research refresh for Sun Nov 29: 10 games, 221 players projected, lineups for 10 games."
+    },
+    {
+     "ts": "2026-11-29T16:00:43Z",
+     "kind": "research",
+     "text": "Research refresh for Sun Nov 29: 10 games, 221 players projected, lineups for 10 games."
+    },
+    {
+     "ts": "2026-11-29T16:30:41Z",
+     "kind": "research",
+     "text": "Research refresh for Sun Nov 29: 10 games, 219 players projected, lineups for 10 games."
     }
    ],
    "curve": [
-    {
-     "ts": "2026-11-26T00:01:30Z",
-     "agent": 90.0,
-     "you": 125.1
-    },
     {
      "ts": "2026-11-26T00:30:43Z",
      "agent": 90.0,
@@ -1161,6 +1156,11 @@
      "ts": "2026-11-29T03:54:10Z",
      "agent": 65.83,
      "you": 125.1
+    },
+    {
+     "ts": "2026-11-29T15:00:45Z",
+     "agent": 65.83,
+     "you": 125.1
     }
    ],
    "runs": [
@@ -1226,7 +1226,7 @@
     "Premium package contents",
     "Burn Heart Cake price"
    ],
-   "age_days": 100.4,
+   "age_days": 100.5,
    "efficiency": 35,
    "profitability": 35,
    "automation": "Netlify forms take orders; site handed off for self-editing",
@@ -1236,7 +1236,7 @@
    "as_of": "2026-07-18",
    "stage": "Parked",
    "blocker": "Polygon.io key needs MacBook",
-   "age_days": 134.4,
+   "age_days": 134.5,
    "efficiency": 15,
    "profitability": 20,
    "automation": "None: never deployed",
@@ -1249,11 +1249,11 @@
   "low": 2
  },
  "health": {
-  "checked": "2026-11-29T09:09-05:00",
+  "checked": "2026-11-29T11:57-05:00",
   "mode": "action",
   "shipping": {
    "last": "2026-11-29T09:40-05:00",
-   "age_hours": -0.5,
+   "age_hours": 2.3,
    "ok": true,
    "summary": "Shipping run: 6 approved items shipped across Curiosity (Snapback loss cap; Black Swan root cause and fill guard), Fantasy-Tracker (need beside matchup, games t"
   },
@@ -1335,20 +1335,20 @@
    {
     "repo": "Creation",
     "business": "jobs",
+    "name": "HQ data",
+    "ok": true,
+    "conclusion": "success",
+    "at": "2026-11-29T14:09:43Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/46271259442"
+   },
+   {
+    "repo": "Creation",
+    "business": "jobs",
     "name": "Feed dry run",
     "ok": true,
     "conclusion": "success",
     "at": "2026-11-29T14:09:03Z",
     "url": "https://github.com/TeamComeback/Creation/actions/runs/46271204619"
-   },
-   {
-    "repo": "Creation",
-    "business": "jobs",
-    "name": "HQ data",
-    "ok": true,
-    "conclusion": "success",
-    "at": "2026-11-29T12:42:06Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/46263586056"
    },
    {
     "repo": "Creation",
@@ -1365,8 +1365,8 @@
     "name": "Agent",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-11-29T14:01:07Z",
-    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/46270414640"
+    "at": "2026-11-29T16:45:53Z",
+    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/46285761427"
    }
   ],
   "ok": true
