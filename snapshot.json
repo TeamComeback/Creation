@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-29T11:57-05:00",
+ "updated": "2026-11-29T14:32-05:00",
  "businesses": {
   "curiosity": {
    "start": 1000.0,
    "goal": 10000.0,
    "updated": "2026-11-27T12:39-05:00",
-   "age_days": 2.0,
+   "age_days": 2.1,
    "pool_now": 1985.17,
    "pool_start": 2000.0,
    "pool_ret": -0.74,
@@ -344,7 +344,7 @@
     "denied": 0,
     "last_denied": null
    },
-   "efficiency": 75,
+   "efficiency": 74,
    "profitability": 76,
    "automation": "Full: GitHub Actions trade, plan and recap on schedule",
    "stage": "Testing",
@@ -353,7 +353,7 @@
   "nfl": {
    "updated": "2026-11-27",
    "through_week": 12,
-   "age_days": 2.5,
+   "age_days": 2.6,
    "stake": 50.01,
    "payout": 1437.88,
    "slips": [
@@ -671,7 +671,7 @@
      "health": 75
     }
    ],
-   "efficiency": 63,
+   "efficiency": 62,
    "profitability": 44,
    "automation": "Partial: weekly stats entered by hand, site publishes from data.json",
    "stage": "Live bets",
@@ -680,7 +680,7 @@
   "ingenuity": {
    "generated": "2026-10-25T14:57:58Z",
    "data_through": "2026-09-27",
-   "age_days": 35.1,
+   "age_days": 35.2,
    "datasets": [
     {
      "label": "Batters \u00b7 season",
@@ -730,7 +730,7 @@
    "stage_note": "Feeds the day job search"
   },
   "perseverance": {
-   "updated": "2026-11-29T16:45:29Z",
+   "updated": "2026-11-29T19:15:23Z",
    "age_days": 0.0,
    "start": 100.0,
    "goal": 1000.0,
@@ -742,7 +742,7 @@
     "lost": 74,
     "push": 2,
     "roi": -0.2978,
-    "clv": 0.0016,
+    "clv": 0.001,
     "open": 5,
     "profit": -190.16,
     "staked": 638.54
@@ -790,7 +790,7 @@
     "matchup_under": 0.3
    },
    "strategist_on": false,
-   "credits": 9365,
+   "credits": 8231,
    "credits_monthly": 20000,
    "per_scan": 0,
    "open_bets": [
@@ -931,47 +931,37 @@
    ],
    "journal": [
     {
-     "ts": "2026-11-29T14:15:34Z",
-     "kind": "research",
-     "text": "Research refresh for Sun Nov 29: 10 games, 221 players projected, lineups for 10 games."
+     "ts": "2026-11-29T17:48:54Z",
+     "kind": "focus",
+     "text": "Prop prices start from the market; the model moves them in no stat yet (walk-forward test, 11,557 graded props)."
     },
     {
-     "ts": "2026-11-29T14:45:37Z",
-     "kind": "research",
-     "text": "Research refresh for Sun Nov 29: 10 games, 221 players projected, lineups for 10 games."
+     "ts": "2026-11-29T17:48:55Z",
+     "kind": "adapt",
+     "text": "Learning loop: AST raw projections ran +3.4% vs actual over 3610 player-games: level x0.972 (was x0.969); RA raw projections ran +2.9% vs actual over 3610 player-games: level x0.976 (was x0.980); conviction factor 'vegas' helped by +3.0 pts of hit rate over 51"
     },
     {
-     "ts": "2026-11-29T15:00:45Z",
+     "ts": "2026-11-29T17:48:55Z",
+     "kind": "daily",
+     "text": "Day close \u2014 equity $65.83 (run #3), 35-74-2, ROI -29.8%, CLV +0.1%."
+    },
+    {
+     "ts": "2026-11-29T18:00:46Z",
      "kind": "props",
-     "text": "NBA matchups: 10 games, strongest spots: Aaron Wiggins ast -14% vs NY; Luguentz Dort ra -14% vs NY; James Harden ast +15% vs MIA. No credits to price props this run (allowance 2). "
+     "text": "NBA matchups: 10 games, strongest spots: Aaron Wiggins ast -14% vs NY; Luguentz Dort ra -14% vs NY; James Harden ast +15% vs MIA. No credits to price props this run (allowance 0). "
     },
     {
-     "ts": "2026-11-29T15:30:40Z",
+     "ts": "2026-11-29T18:30:43Z",
      "kind": "research",
-     "text": "Research refresh for Sun Nov 29: 10 games, 221 players projected, lineups for 10 games."
+     "text": "Research refresh for Sun Nov 29: 10 games, 218 players projected, lineups for 10 games."
     },
     {
-     "ts": "2026-11-29T16:00:43Z",
-     "kind": "research",
-     "text": "Research refresh for Sun Nov 29: 10 games, 221 players projected, lineups for 10 games."
-    },
-    {
-     "ts": "2026-11-29T16:30:41Z",
+     "ts": "2026-11-29T19:00:48Z",
      "kind": "research",
      "text": "Research refresh for Sun Nov 29: 10 games, 219 players projected, lineups for 10 games."
     }
    ],
    "curve": [
-    {
-     "ts": "2026-11-26T00:30:43Z",
-     "agent": 90.0,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-11-26T02:00:55Z",
-     "agent": 90.46,
-     "you": 125.1
-    },
     {
      "ts": "2026-11-26T02:04:21Z",
      "agent": 90.46,
@@ -1161,6 +1151,16 @@
      "ts": "2026-11-29T15:00:45Z",
      "agent": 65.83,
      "you": 125.1
+    },
+    {
+     "ts": "2026-11-29T17:48:55Z",
+     "agent": 65.83,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-11-29T18:00:46Z",
+     "agent": 65.83,
+     "you": 125.1
     }
    ],
    "runs": [
@@ -1226,7 +1226,7 @@
     "Premium package contents",
     "Burn Heart Cake price"
    ],
-   "age_days": 100.5,
+   "age_days": 100.6,
    "efficiency": 35,
    "profitability": 35,
    "automation": "Netlify forms take orders; site handed off for self-editing",
@@ -1236,7 +1236,7 @@
    "as_of": "2026-07-18",
    "stage": "Parked",
    "blocker": "Polygon.io key needs MacBook",
-   "age_days": 134.5,
+   "age_days": 134.6,
    "efficiency": 15,
    "profitability": 20,
    "automation": "None: never deployed",
@@ -1245,15 +1245,15 @@
  },
  "counts": {
   "high": 2,
-  "med": 3,
+  "med": 4,
   "low": 2
  },
  "health": {
-  "checked": "2026-11-29T11:57-05:00",
+  "checked": "2026-11-29T14:32-05:00",
   "mode": "action",
   "shipping": {
    "last": "2026-11-29T09:40-05:00",
-   "age_hours": 2.3,
+   "age_hours": 4.9,
    "ok": true,
    "summary": "Shipping run: 6 approved items shipped across Curiosity (Snapback loss cap; Black Swan root cause and fill guard), Fantasy-Tracker (need beside matchup, games t"
   },
@@ -1329,8 +1329,8 @@
     "name": "Refresh stats",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-11-28T18:57:21Z",
-    "url": "https://github.com/TeamComeback/Ingenuity/actions/runs/46178590580"
+    "at": "2026-11-29T19:14:04Z",
+    "url": "https://github.com/TeamComeback/Ingenuity/actions/runs/46299721127"
    },
    {
     "repo": "Creation",
@@ -1338,8 +1338,8 @@
     "name": "HQ data",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-11-29T14:09:43Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/46271259442"
+    "at": "2026-11-29T16:57:36Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/46286827056"
    },
    {
     "repo": "Creation",
@@ -1365,8 +1365,8 @@
     "name": "Agent",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-11-29T16:45:53Z",
-    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/46285761427"
+    "at": "2026-11-29T19:32:14Z",
+    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/46301241679"
    }
   ],
   "ok": true

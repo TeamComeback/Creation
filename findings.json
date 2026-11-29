@@ -36,6 +36,15 @@
   "action": "Check practice reports before the weekend."
  },
  {
+  "id": "ungraded-perseverance",
+  "agent": "settlement",
+  "business": "perseverance",
+  "severity": "med",
+  "title": "1 paper bet should be graded by now",
+  "detail": "Games started more than 2 days ago but the bets are still open: KooKoo.",
+  "action": "Check the overnight grading run; bets void automatically after 4 days with no final score."
+ },
+ {
   "id": "bdl-issue1",
   "agent": "deadline",
   "business": "balldontlie",
@@ -58,7 +67,7 @@
   "agent": "memory",
   "business": "screener",
   "severity": "low",
-  "title": "Stock screener has sat undeployed for 134 days",
+  "title": "Stock screener has sat undeployed for 135 days",
   "detail": "Curiosity's agents now scan a 7,000-symbol universe on their own, which covers most of what the screener was for.",
   "action": "Decide: deploy it, fold its charts into Curiosity, or archive it."
  }
