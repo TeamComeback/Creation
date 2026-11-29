@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T18:41-05:00",
+ "updated": "2026-11-28T20:05-05:00",
  "businesses": {
   "curiosity": {
    "start": 1000.0,
@@ -730,22 +730,22 @@
    "stage_note": "Feeds the day job search"
   },
   "perseverance": {
-   "updated": "2026-11-28T23:30:50Z",
+   "updated": "2026-11-29T01:00:31Z",
    "age_days": 0.0,
    "start": 100.0,
    "goal": 1000.0,
    "run": 3,
    "agent": {
-    "equity": 85.83,
-    "bets": 107,
+    "equity": 70.83,
+    "bets": 110,
     "won": 35,
-    "lost": 70,
+    "lost": 73,
     "push": 2,
-    "roi": -0.2751,
+    "roi": -0.2923,
     "clv": 0.0017,
-    "open": 7,
-    "profit": -170.16,
-    "staked": 618.54
+    "open": 4,
+    "profit": -185.16,
+    "staked": 633.54
    },
    "you": {
     "equity": 125.1,
@@ -781,7 +781,7 @@
     "matchup_under"
    ],
    "weights": {
-    "value_fav": 0.77,
+    "value_fav": 0.676,
     "value_dog": 0.396,
     "longshot": 0.3,
     "arb": 1.115,
@@ -790,9 +790,9 @@
     "matchup_under": 0.3
    },
    "strategist_on": false,
-   "credits": 9643,
+   "credits": 9580,
    "credits_monthly": 20000,
-   "per_scan": 7,
+   "per_scan": 0,
    "open_bets": [
     {
      "what": "KooKoo",
@@ -805,30 +805,6 @@
      "playbook": "value_fav",
      "ev": 0.0319,
      "start": "2026-11-27T16:30:00Z"
-    },
-    {
-     "what": "Coastal Carolina Chanticleers",
-     "odds": 685,
-     "book": "kalshi",
-     "game": "Coastal Carolina Chanticleers @ James Madison Dukes",
-     "stake": 5.0,
-     "profit": null,
-     "status": "open",
-     "playbook": "longshot",
-     "ev": 0.0707,
-     "start": "2026-11-28T19:00:00Z"
-    },
-    {
-     "what": "Over 141.5",
-     "odds": 105,
-     "book": "kalshi",
-     "game": "Fordham Rams @ Harvard Crimson",
-     "stake": 5.0,
-     "profit": null,
-     "status": "open",
-     "playbook": "value_fav",
-     "ev": 0.0269,
-     "start": "2026-11-28T19:00:00Z"
     },
     {
      "what": "FC Zwolle",
@@ -865,21 +841,45 @@
      "playbook": "longshot",
      "ev": 0.0349,
      "start": "2026-11-28T21:30:00Z"
-    },
+    }
+   ],
+   "recent": [
     {
      "what": "UT Rio Grande Valley Vaqueros",
      "odds": 475,
      "book": "betmgm",
      "game": "UT Rio Grande Valley Vaqueros @ UNLV Rebels",
      "stake": 5.0,
-     "profit": null,
-     "status": "open",
+     "profit": -5.0,
+     "status": "lost",
      "playbook": "longshot",
      "ev": 0.034,
      "start": "2026-11-28T20:00:00Z"
-    }
-   ],
-   "recent": [
+    },
+    {
+     "what": "Over 141.5",
+     "odds": 105,
+     "book": "kalshi",
+     "game": "Fordham Rams @ Harvard Crimson",
+     "stake": 5.0,
+     "profit": -5.0,
+     "status": "lost",
+     "playbook": "value_fav",
+     "ev": 0.0269,
+     "start": "2026-11-28T19:00:00Z"
+    },
+    {
+     "what": "Coastal Carolina Chanticleers",
+     "odds": 685,
+     "book": "kalshi",
+     "game": "Coastal Carolina Chanticleers @ James Madison Dukes",
+     "stake": 5.0,
+     "profit": -5.0,
+     "status": "lost",
+     "playbook": "longshot",
+     "ev": 0.0707,
+     "start": "2026-11-28T19:00:00Z"
+    },
     {
      "what": "Jalen Brunson Over 6.5",
      "odds": 111,
@@ -915,92 +915,41 @@
      "playbook": "value_fav",
      "ev": 0.0315,
      "start": "2026-11-27T18:00:00Z"
-    },
-    {
-     "what": "New Jersey Devils",
-     "odds": -233,
-     "book": "fanatics",
-     "game": "Calgary Flames @ New Jersey Devils",
-     "stake": 13.38,
-     "profit": 5.75,
-     "status": "won",
-     "playbook": "arb",
-     "ev": 0.0066,
-     "start": "2026-11-27T18:00:00Z"
-    },
-    {
-     "what": "Calgary Flames",
-     "odds": 240,
-     "book": "betrivers",
-     "game": "Calgary Flames @ New Jersey Devils",
-     "stake": 5.63,
-     "profit": -5.63,
-     "status": "lost",
-     "playbook": "arb",
-     "ev": 0.0066,
-     "start": "2026-11-27T18:00:00Z"
-    },
-    {
-     "what": "Under 2.5",
-     "odds": 102,
-     "book": "betrivers",
-     "game": "Guadalajara @ Pachuca",
-     "stake": 5.0,
-     "profit": -5.0,
-     "status": "lost",
-     "playbook": "value_fav",
-     "ev": 0.0302,
-     "start": "2026-11-27T01:00:00Z"
     }
    ],
    "journal": [
     {
-     "ts": "2026-11-28T21:45:34Z",
-     "kind": "research",
-     "text": "Research refresh for Sat Nov 28: 5 games, 121 players projected, lineups for 5 games."
+     "ts": "2026-11-29T00:00:39Z",
+     "kind": "result",
+     "text": "LOST -$5.00: Over 141.5 @ +105 (Kalshi) \u2014 LOST: Total 123 vs Over 141.5 [lost-closing-line]"
     },
     {
-     "ts": "2026-11-28T22:00:43Z",
+     "ts": "2026-11-29T00:00:39Z",
+     "kind": "result",
+     "text": "LOST -$5.00: UT Rio Grande Valley Vaqueros @ +475 (BetMGM) \u2014 LOST: UT Rio Grande Valley Vaqueros lost by 23 [beat-closing-line, blowout, underdog-lost]"
+    },
+    {
+     "ts": "2026-11-29T00:00:48Z",
      "kind": "props",
-     "text": "NBA matchups: 4 games, strongest spots: Noah Clowney ra -13% vs CHA; Danny Wolf ra -12% vs CHA; Danny Wolf ast -12% vs CHA. Bought prop odds for BKN@CHA (ra, ast, pra, team totals), IND@CHI (ast, ra, pra, team totals), PHI@HOU (ra, pra, ast, team totals), OKC@"
+     "text": "NBA matchups: 3 games, strongest spots: Andrew Nembhard ast +13% vs CHI; Kentavious Caldwell-Pope ra -11% vs HOU; Nic Claxton ra +12% vs IND. Bought prop odds for PHI@HOU (ra, pra, ast, team totals), IND@CHI (ast, ra, pra, team totals), OKC@MIL (pra, ra, ast, "
     },
     {
-     "ts": "2026-11-28T22:06:28Z",
-     "kind": "scan",
-     "text": "No scan this run (allowance 0 credits, 9664 left this cycle)."
+     "ts": "2026-11-29T00:14:57Z",
+     "kind": "props",
+     "text": "NBA matchups: 3 games, strongest spots: Andrew Nembhard ast +13% vs CHI; Kentavious Caldwell-Pope ra -11% vs HOU; Nic Claxton ra +12% vs IND. Bought prop odds for PHI@HOU (ra, pra, ast, team totals), IND@CHI (ast, ra, pra, team totals), OKC@MIL (pra, ra, ast, "
     },
     {
-     "ts": "2026-11-28T22:30:42Z",
+     "ts": "2026-11-29T00:15:53Z",
      "kind": "research",
-     "text": "Research refresh for Sat Nov 28: 5 games, 121 players projected, lineups for 5 games."
+     "text": "Research refresh for Sat Nov 28: 5 games, 120 players projected, lineups for 5 games."
     },
     {
-     "ts": "2026-11-28T23:00:39Z",
-     "kind": "research",
-     "text": "Research refresh for Sat Nov 28: 5 games, 121 players projected, lineups for 5 games."
-    },
-    {
-     "ts": "2026-11-28T23:15:40Z",
-     "kind": "research",
-     "text": "Research refresh for Sat Nov 28: 5 games, 121 players projected, lineups for 5 games."
+     "ts": "2026-11-29T00:30:42Z",
+     "kind": "props",
+     "text": "NBA matchups: 3 games, strongest spots: Andrew Nembhard ast +13% vs CHI; Kentavious Caldwell-Pope ra -11% vs HOU; Nic Claxton ra +12% vs IND. Bought prop odds for PHI@HOU (ra, pra, ast, team totals), IND@CHI (ast, ra, pra, team totals), OKC@MIL (pra, ra, ast, "
     }
    ],
    "curve": [
-    {
-     "ts": "2026-11-25T19:18:22Z",
-     "agent": 95.0,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-11-25T21:01:11Z",
-     "agent": 95.0,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-11-25T22:01:59Z",
-     "agent": 95.0,
-     "you": 125.1
-    },
     {
      "ts": "2026-11-25T23:00:52Z",
      "agent": 95.0,
@@ -1185,6 +1134,21 @@
      "ts": "2026-11-28T22:06:28Z",
      "agent": 85.83,
      "you": 125.1
+    },
+    {
+     "ts": "2026-11-29T00:00:48Z",
+     "agent": 70.83,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-11-29T00:14:57Z",
+     "agent": 70.83,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-11-29T00:30:42Z",
+     "agent": 70.83,
+     "you": 125.1
     }
    ],
    "runs": [
@@ -1250,7 +1214,7 @@
     "Premium package contents",
     "Burn Heart Cake price"
    ],
-   "age_days": 99.8,
+   "age_days": 99.9,
    "efficiency": 35,
    "profitability": 35,
    "automation": "Netlify forms take orders; site handed off for self-editing",
@@ -1260,7 +1224,7 @@
    "as_of": "2026-07-18",
    "stage": "Parked",
    "blocker": "Polygon.io key needs MacBook",
-   "age_days": 133.8,
+   "age_days": 133.9,
    "efficiency": 15,
    "profitability": 20,
    "automation": "None: never deployed",
@@ -1273,13 +1237,13 @@
   "low": 2
  },
  "health": {
-  "checked": "2026-11-28T18:41-05:00",
+  "checked": "2026-11-28T20:05-05:00",
   "mode": "action",
   "shipping": {
-   "last": "2026-11-28T09:07-05:00",
-   "age_hours": 9.6,
+   "last": "2026-11-28T20:07-05:00",
+   "age_hours": -0.0,
    "ok": true,
-   "summary": "Shipping run: nothing approved. The last upkeep run (8:45 AM) was on fresh data. fix-empty-jobs still waits on the CRON_TOKEN secret. Next shipping runs are sch"
+   "summary": "Shipping run: nothing approved. The last upkeep run (7:35 PM) was on fresh data. fix-empty-jobs still waits on the CRON_TOKEN secret. Next shipping runs are sch"
   },
   "feeds": [
    {
@@ -1359,6 +1323,15 @@
    {
     "repo": "Creation",
     "business": "jobs",
+    "name": "HQ data",
+    "ok": true,
+    "conclusion": "success",
+    "at": "2026-11-28T23:42:17Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/46202817245"
+   },
+   {
+    "repo": "Creation",
+    "business": "jobs",
     "name": "Job snapshot",
     "ok": true,
     "conclusion": "success",
@@ -1366,22 +1339,13 @@
     "url": "https://github.com/TeamComeback/Creation/actions/runs/46193779347"
    },
    {
-    "repo": "Creation",
-    "business": "jobs",
-    "name": "HQ data",
-    "ok": true,
-    "conclusion": "success",
-    "at": "2026-11-28T21:26:19Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/46191522777"
-   },
-   {
     "repo": "Perseverance",
     "business": "perseverance",
     "name": "Agent",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-11-28T23:31:11Z",
-    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/46201898784"
+    "at": "2026-11-29T01:00:53Z",
+    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/46209096613"
    }
   ],
   "ok": true
