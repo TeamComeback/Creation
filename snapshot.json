@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T15:23-05:00",
+ "updated": "2026-11-29T15:49-05:00",
  "businesses": {
   "curiosity": {
    "start": 1000.0,
@@ -353,7 +353,7 @@
   "nfl": {
    "updated": "2026-11-27",
    "through_week": 12,
-   "age_days": 2.6,
+   "age_days": 2.7,
    "stake": 50.01,
    "payout": 1437.88,
    "slips": [
@@ -730,7 +730,7 @@
    "stage_note": "Feeds the day job search"
   },
   "perseverance": {
-   "updated": "2026-11-29T20:15:26Z",
+   "updated": "2026-11-29T20:46:44Z",
    "age_days": 0.0,
    "start": 100.0,
    "goal": 1000.0,
@@ -907,16 +907,6 @@
    ],
    "journal": [
     {
-     "ts": "2026-11-29T19:00:48Z",
-     "kind": "research",
-     "text": "Research refresh for Sun Nov 29: 10 games, 219 players projected, lineups for 10 games."
-    },
-    {
-     "ts": "2026-11-29T19:30:36Z",
-     "kind": "result",
-     "text": "LOST -$5.00: FC Zwolle @ +475 (BetRivers) \u2014 LOST: FC Zwolle tied by 0 [lost-closing-line]"
-    },
-    {
      "ts": "2026-11-29T19:30:36Z",
      "kind": "result",
      "text": "LOST -$5.00: Draw @ +685 (Kalshi) \u2014 LOST: No draw [beat-closing-line, blowout, near-miss]"
@@ -935,6 +925,16 @@
      "ts": "2026-11-29T20:00:52Z",
      "kind": "props",
      "text": "NBA matchups: 10 games, strongest spots: Aaron Wiggins ast -14% vs NY; Luguentz Dort ra -14% vs NY; James Harden ast +15% vs MIA. No credits to price props this run (allowance 0). "
+    },
+    {
+     "ts": "2026-11-29T20:30:39Z",
+     "kind": "research",
+     "text": "Research refresh for Sun Nov 29: 10 games, 226 players projected, lineups for 10 games."
+    },
+    {
+     "ts": "2026-11-29T20:45:42Z",
+     "kind": "research",
+     "text": "Research refresh for Sun Nov 29: 10 games, 226 players projected, lineups for 10 games."
     }
    ],
    "curve": [
@@ -1225,11 +1225,11 @@
   "low": 2
  },
  "health": {
-  "checked": "2026-11-29T15:23-05:00",
+  "checked": "2026-11-29T15:49-05:00",
   "mode": "action",
   "shipping": {
    "last": "2026-11-29T09:40-05:00",
-   "age_hours": 5.7,
+   "age_hours": 6.2,
    "ok": true,
    "summary": "Shipping run: 6 approved items shipped across Curiosity (Snapback loss cap; Black Swan root cause and fill guard), Fantasy-Tracker (need beside matchup, games t"
   },
@@ -1314,8 +1314,8 @@
     "name": "HQ data",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-11-29T19:32:38Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/46301402665"
+    "at": "2026-11-29T20:23:59Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/46306218166"
    },
    {
     "repo": "Creation",
@@ -1341,8 +1341,8 @@
     "name": "Agent",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-11-29T20:15:51Z",
-    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/46305439310"
+    "at": "2026-11-29T20:47:23Z",
+    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/46308262253"
    }
   ],
   "ok": true
