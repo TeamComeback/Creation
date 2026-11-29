@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-29T15:49-05:00",
+ "updated": "2026-11-29T16:28-05:00",
  "businesses": {
   "curiosity": {
    "start": 1000.0,
    "goal": 10000.0,
    "updated": "2026-11-27T12:39-05:00",
-   "age_days": 2.1,
+   "age_days": 2.2,
    "pool_now": 1985.17,
    "pool_start": 2000.0,
    "pool_ret": -0.74,
@@ -459,7 +459,7 @@
        "rem": 7,
        "rate": 0.5,
        "need": 0.36,
-       "inj": "Q",
+       "inj": "",
        "state": "ahead",
        "settled": null
       },
@@ -680,7 +680,7 @@
   "ingenuity": {
    "generated": "2026-10-25T14:57:58Z",
    "data_through": "2026-09-27",
-   "age_days": 35.2,
+   "age_days": 35.3,
    "datasets": [
     {
      "label": "Batters \u00b7 season",
@@ -730,7 +730,7 @@
    "stage_note": "Feeds the day job search"
   },
   "perseverance": {
-   "updated": "2026-11-29T20:46:44Z",
+   "updated": "2026-11-29T21:15:28Z",
    "age_days": 0.0,
    "start": 100.0,
    "goal": 1000.0,
@@ -790,7 +790,7 @@
     "matchup_under": 0.3
    },
    "strategist_on": false,
-   "credits": 8219,
+   "credits": 8215,
    "credits_monthly": 20000,
    "per_scan": 0,
    "open_bets": [
@@ -907,21 +907,6 @@
    ],
    "journal": [
     {
-     "ts": "2026-11-29T19:30:36Z",
-     "kind": "result",
-     "text": "LOST -$5.00: Draw @ +685 (Kalshi) \u2014 LOST: No draw [beat-closing-line, blowout, near-miss]"
-    },
-    {
-     "ts": "2026-11-29T19:30:46Z",
-     "kind": "props",
-     "text": "NBA matchups: 10 games, strongest spots: Aaron Wiggins ast -14% vs NY; Luguentz Dort ra -14% vs NY; James Harden ast +15% vs MIA. No credits to price props this run (allowance 0). "
-    },
-    {
-     "ts": "2026-11-29T19:45:40Z",
-     "kind": "research",
-     "text": "Research refresh for Sun Nov 29: 10 games, 226 players projected, lineups for 10 games."
-    },
-    {
      "ts": "2026-11-29T20:00:52Z",
      "kind": "props",
      "text": "NBA matchups: 10 games, strongest spots: Aaron Wiggins ast -14% vs NY; Luguentz Dort ra -14% vs NY; James Harden ast +15% vs MIA. No credits to price props this run (allowance 0). "
@@ -935,14 +920,24 @@
      "ts": "2026-11-29T20:45:42Z",
      "kind": "research",
      "text": "Research refresh for Sun Nov 29: 10 games, 226 players projected, lineups for 10 games."
+    },
+    {
+     "ts": "2026-11-29T21:00:50Z",
+     "kind": "research",
+     "text": "Research refresh for Sun Nov 29: 10 games, 230 players projected, lineups for 10 games."
+    },
+    {
+     "ts": "2026-11-29T21:01:55Z",
+     "kind": "props",
+     "text": "NBA matchups: 7 games, strongest spots: Aaron Wiggins ast -14% vs NY; Luguentz Dort ra -14% vs NY; Karl-Anthony Towns ra +13% vs ATL. No credits to price props this run (allowance 0). "
+    },
+    {
+     "ts": "2026-11-29T21:02:39Z",
+     "kind": "research",
+     "text": "Self-checks pass again: Team minutes \u2248 240 recovered."
     }
    ],
    "curve": [
-    {
-     "ts": "2026-11-26T05:25:11Z",
-     "agent": 85.81,
-     "you": 125.1
-    },
     {
      "ts": "2026-11-26T06:00:28Z",
      "agent": 85.81,
@@ -1137,6 +1132,11 @@
      "ts": "2026-11-29T20:00:52Z",
      "agent": 55.83,
      "you": 125.1
+    },
+    {
+     "ts": "2026-11-29T21:01:55Z",
+     "agent": 55.83,
+     "you": 125.1
     }
    ],
    "runs": [
@@ -1225,11 +1225,11 @@
   "low": 2
  },
  "health": {
-  "checked": "2026-11-29T15:49-05:00",
+  "checked": "2026-11-29T16:28-05:00",
   "mode": "action",
   "shipping": {
    "last": "2026-11-29T09:40-05:00",
-   "age_hours": 6.2,
+   "age_hours": 6.8,
    "ok": true,
    "summary": "Shipping run: 6 approved items shipped across Curiosity (Snapback loss cap; Black Swan root cause and fill guard), Fantasy-Tracker (need beside matchup, games t"
   },
@@ -1287,8 +1287,8 @@
     "name": "Refresh injury tags",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-11-28T03:31:31Z",
-    "url": "https://github.com/TeamComeback/Fantasy-Tracker/actions/runs/46103253299"
+    "at": "2026-11-29T21:26:27Z",
+    "url": "https://github.com/TeamComeback/Fantasy-Tracker/actions/runs/46312132557"
    },
    {
     "repo": "Fantasy-Tracker",
@@ -1314,8 +1314,8 @@
     "name": "HQ data",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-11-29T20:23:59Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/46306218166"
+    "at": "2026-11-29T20:50:07Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/46308664645"
    },
    {
     "repo": "Creation",
@@ -1341,8 +1341,8 @@
     "name": "Agent",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-11-29T20:47:23Z",
-    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/46308262253"
+    "at": "2026-11-29T21:28:40Z",
+    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/46312239634"
    }
   ],
   "ok": true
