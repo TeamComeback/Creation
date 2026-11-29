@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-29T07:41-05:00",
+ "updated": "2026-11-29T09:09-05:00",
  "businesses": {
   "curiosity": {
    "start": 1000.0,
    "goal": 10000.0,
    "updated": "2026-11-27T12:39-05:00",
-   "age_days": 1.8,
+   "age_days": 1.9,
    "pool_now": 1985.17,
    "pool_start": 2000.0,
    "pool_ret": -0.74,
@@ -344,7 +344,7 @@
     "denied": 0,
     "last_denied": null
    },
-   "efficiency": 77,
+   "efficiency": 76,
    "profitability": 76,
    "automation": "Full: GitHub Actions trade, plan and recap on schedule",
    "stage": "Testing",
@@ -353,7 +353,7 @@
   "nfl": {
    "updated": "2026-11-27",
    "through_week": 12,
-   "age_days": 2.3,
+   "age_days": 2.4,
    "stake": 50.01,
    "payout": 1437.88,
    "slips": [
@@ -680,7 +680,7 @@
   "ingenuity": {
    "generated": "2026-10-25T14:57:58Z",
    "data_through": "2026-09-27",
-   "age_days": 34.9,
+   "age_days": 35.0,
    "datasets": [
     {
      "label": "Batters \u00b7 season",
@@ -730,7 +730,7 @@
    "stage_note": "Feeds the day job search"
   },
   "perseverance": {
-   "updated": "2026-11-29T12:30:23Z",
+   "updated": "2026-11-29T14:00:30Z",
    "age_days": 0.0,
    "start": 100.0,
    "goal": 1000.0,
@@ -931,11 +931,6 @@
    ],
    "journal": [
     {
-     "ts": "2026-11-29T03:45:23Z",
-     "kind": "research",
-     "text": "Research refresh for Sun Nov 29: 10 games, 229 players projected, lineups for 5 games."
-    },
-    {
      "ts": "2026-11-29T03:46:00Z",
      "kind": "error",
      "text": "Self-check failed: Slate date (players.json is for 2026-11-29, today is 2026-11-28); Sims for every game (missing: MIA@CLE, LAL@MEM, BOS@SA, PHX@UTAH, ORL@DET, ATL@NY, DEN@TOR, NO@POR, LAC@GS, MIN@SAC); Best bets (5 props, 5 game lines; ruled out or low minute"
@@ -957,6 +952,11 @@
     },
     {
      "ts": "2026-11-29T09:24:06Z",
+     "kind": "research",
+     "text": "Research refresh for Sun Nov 29: 10 games, 221 players projected, lineups for 10 games."
+    },
+    {
+     "ts": "2026-11-29T13:30:39Z",
      "kind": "research",
      "text": "Research refresh for Sun Nov 29: 10 games, 221 players projected, lineups for 10 games."
     }
@@ -1249,13 +1249,13 @@
   "low": 2
  },
  "health": {
-  "checked": "2026-11-29T07:41-05:00",
+  "checked": "2026-11-29T09:09-05:00",
   "mode": "action",
   "shipping": {
-   "last": "2026-11-28T20:07-05:00",
-   "age_hours": 11.6,
+   "last": "2026-11-29T09:40-05:00",
+   "age_hours": -0.5,
    "ok": true,
-   "summary": "Shipping run: nothing approved. The last upkeep run (7:35 PM) was on fresh data. fix-empty-jobs still waits on the CRON_TOKEN secret. Next shipping runs are sch"
+   "summary": "Shipping run: 6 approved items shipped across Curiosity (Snapback loss cap; Black Swan root cause and fill guard), Fantasy-Tracker (need beside matchup, games t"
   },
   "feeds": [
    {
@@ -1335,11 +1335,20 @@
    {
     "repo": "Creation",
     "business": "jobs",
+    "name": "Feed dry run",
+    "ok": true,
+    "conclusion": "success",
+    "at": "2026-11-29T14:09:03Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/46271204619"
+   },
+   {
+    "repo": "Creation",
+    "business": "jobs",
     "name": "HQ data",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-11-29T07:29:18Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/46238166809"
+    "at": "2026-11-29T12:42:06Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/46263586056"
    },
    {
     "repo": "Creation",
@@ -1356,8 +1365,8 @@
     "name": "Agent",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-11-29T12:30:40Z",
-    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/46262601391"
+    "at": "2026-11-29T14:01:07Z",
+    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/46270414640"
    }
   ],
   "ok": true

@@ -499,6 +499,66 @@
    "note": "Muse dry run workflow disabled and renamed (retired); source_muse.ENABLED = False (code kept) and the scan skips it quietly, not as an error. Adzuna and JSearch untouched. A by-hand Job snapshot run at the 10 AM scan slot still fails only on the missing CRON_TOKEN (the known blocker); the non-scan 12:55 UTC snapshot run succeeded.",
    "owner_action": "None.",
    "at": "2026-11-24T09:15-05:00"
+  },
+  {
+   "id": "p20261124curiosity",
+   "status": "shipped",
+   "repo": "TeamComeback/Curiosity",
+   "link": "https://github.com/TeamComeback/curiosity/pull/16",
+   "commit": "9eec139",
+   "note": "Snapback now skips an entry whose stop is wider than 1.5x its own average win (2.5% on 19 wins, a 3.8% cap, active once it has 8 winners; MEANREV_LOSS_CAP in config, mult None turns it off). Skips only, never moves the stop. Retro check on its 33 closed trades: 14 losses averaged -4.5%; the 7 over 3.8% (mostly stops and time stops) drive that, the other 7 average -1.7%. The ledger has no stop distance, so it is a proxy and wins from skipped entries are not counted.",
+   "owner_action": "None.",
+   "at": "2026-11-29T09:40-05:00"
+  },
+  {
+   "id": "p20261125curiosity",
+   "status": "shipped",
+   "repo": "TeamComeback/Curiosity",
+   "link": "https://github.com/TeamComeback/curiosity/pull/16",
+   "commit": "9eec139",
+   "note": "Root cause: Black Swan's ALNY bear put spread on Nov 9 was approved for $54 (2 contracts at ~0.27) but the broker reported a 4.15 fill on a ~0.3 limit, so $850 was booked against $267 of cash and cash went to -$411. A limit order can't fill above its limit, so a reported fill above it is now booked at the limit and journaled as a reconcile. Eliminated firms already can't trade, and Black Swan is exhibition so the race pool excludes it. Its two open spreads (marks near 0.02) and history are untouched.",
+   "owner_action": "None.",
+   "at": "2026-11-29T09:40-05:00"
+  },
+  {
+   "id": "p20261124nfl",
+   "status": "shipped",
+   "repo": "TeamComeback/Fantasy-Tracker",
+   "link": "https://github.com/TeamComeback/Fantasy-Tracker/pull/8",
+   "commit": "7d8c788",
+   "note": "Each live over leg now reads 'needs X/g' next to the next opponent and what that defense allows at the leg's stat (this builds on PR #6's allowed block). Checked at 400px, no horizontal scroll.",
+   "owner_action": "None.",
+   "at": "2026-11-29T09:40-05:00"
+  },
+  {
+   "id": "p20261125nfl",
+   "status": "shipped",
+   "repo": "TeamComeback/Fantasy-Tracker",
+   "link": "https://github.com/TeamComeback/Fantasy-Tracker/pull/8",
+   "commit": "7d8c788",
+   "note": "Legs that are still ahead of their own pace show 'can miss N of M games and still clear' at his 2026 per-game rate, or 'needs every remaining game'; hidden for settled legs, lost slips, under legs and legs behind their own rate. Bowers shows can miss 1 of 6 on the live numbers.",
+   "owner_action": "None.",
+   "at": "2026-11-29T09:40-05:00"
+  },
+  {
+   "id": "p20261119jobs",
+   "status": "shipped",
+   "repo": "TeamComeback/Creation",
+   "link": "https://github.com/TeamComeback/Creation/pull/25",
+   "commit": "6daa07c",
+   "note": "Saved resume/cash-application.md: leads with Sysco payment application and check processing, then Regions and Wells Fargo, targets the AR search terms. The repo holds no resume text, so it is built only from facts already in the profile; dates, numbers and contact details are [brackets] to fill in, nothing invented. The README links it; the job board does not, because the board is public.",
+   "owner_action": "Fill in the [brackets] (dates, one result per job, contact details) before using it.",
+   "at": "2026-11-29T09:40-05:00"
+  },
+  {
+   "id": "p20261124jobs",
+   "status": "shipped",
+   "repo": "TeamComeback/Creation",
+   "link": "https://github.com/TeamComeback/Creation/pull/26",
+   "commit": "d688fb5",
+   "note": "Added Remotive (remote jobs, no key) as source_remotive.py, off by default, one request per scan to respect its terms (4 fetches a day, 24 hour delay, link back, no passing jobs on). Dry run from Actions: HTTP 200, 16 postings in the finance category, 15 US-eligible, 0 match a target title, so it stays off. It lists remote roles only, never Tampa Bay or Jacksonville on-site jobs. USAJobs needs a key and Arbeitnow is Europe-focused, so neither was added.",
+   "owner_action": "Optional: say if remote roles are worth searching, or if you'd rather add a paid job-search key.",
+   "at": "2026-11-29T09:40-05:00"
   }
  ],
  "runs": [
@@ -1069,6 +1129,18 @@
    "tokens": 10000,
    "by_company": {
     "hq": 10000
+   }
+  },
+  {
+   "id": "r20261129T1405ship",
+   "time": "2026-11-29T09:40-05:00",
+   "summary": "Shipping run: 6 approved items shipped across Curiosity (Snapback loss cap; Black Swan root cause and fill guard), Fantasy-Tracker (need beside matchup, games to spare) and Creation (resume variant draft; Remotive feed added off after a dry run with 0 matches). fix-empty-jobs still waits on CRON_TOKEN.",
+   "tokens": 160000,
+   "by_company": {
+    "curiosity": 40000,
+    "nfl": 30000,
+    "jobs": 70000,
+    "hq": 20000
    }
   }
  ]
