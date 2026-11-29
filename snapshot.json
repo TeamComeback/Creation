@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T14:32-05:00",
+ "updated": "2026-11-29T15:23-05:00",
  "businesses": {
   "curiosity": {
    "start": 1000.0,
@@ -730,22 +730,22 @@
    "stage_note": "Feeds the day job search"
   },
   "perseverance": {
-   "updated": "2026-11-29T19:15:23Z",
+   "updated": "2026-11-29T20:15:26Z",
    "age_days": 0.0,
    "start": 100.0,
    "goal": 1000.0,
    "run": 3,
    "agent": {
-    "equity": 65.83,
-    "bets": 111,
+    "equity": 55.83,
+    "bets": 113,
     "won": 35,
-    "lost": 74,
+    "lost": 76,
     "push": 2,
-    "roi": -0.2978,
+    "roi": -0.3086,
     "clv": 0.001,
-    "open": 5,
-    "profit": -190.16,
-    "staked": 638.54
+    "open": 3,
+    "profit": -200.16,
+    "staked": 648.54
    },
    "you": {
     "equity": 125.1,
@@ -790,7 +790,7 @@
     "matchup_under": 0.3
    },
    "strategist_on": false,
-   "credits": 8231,
+   "credits": 8219,
    "credits_monthly": 20000,
    "per_scan": 0,
    "open_bets": [
@@ -805,30 +805,6 @@
      "playbook": "value_fav",
      "ev": 0.0319,
      "start": "2026-11-27T16:30:00Z"
-    },
-    {
-     "what": "FC Zwolle",
-     "odds": 475,
-     "book": "betrivers",
-     "game": "AZ Alkmaar @ FC Zwolle",
-     "stake": 5.0,
-     "profit": null,
-     "status": "open",
-     "playbook": "longshot",
-     "ev": 0.0595,
-     "start": "2026-11-29T15:45:00Z"
-    },
-    {
-     "what": "Draw",
-     "odds": 685,
-     "book": "kalshi",
-     "game": "Barcelona @ Deportivo La Coru\u00f1a",
-     "stake": 5.0,
-     "profit": null,
-     "status": "open",
-     "playbook": "longshot",
-     "ev": 0.0394,
-     "start": "2026-11-29T15:15:00Z"
     },
     {
      "what": "Jassiel Amador",
@@ -881,6 +857,30 @@
      "start": "2026-11-28T21:30:00Z"
     },
     {
+     "what": "Draw",
+     "odds": 685,
+     "book": "kalshi",
+     "game": "Barcelona @ Deportivo La Coru\u00f1a",
+     "stake": 5.0,
+     "profit": -5.0,
+     "status": "lost",
+     "playbook": "longshot",
+     "ev": 0.0394,
+     "start": "2026-11-29T15:15:00Z"
+    },
+    {
+     "what": "FC Zwolle",
+     "odds": 475,
+     "book": "betrivers",
+     "game": "AZ Alkmaar @ FC Zwolle",
+     "stake": 5.0,
+     "profit": -5.0,
+     "status": "lost",
+     "playbook": "longshot",
+     "ev": 0.0595,
+     "start": "2026-11-29T15:45:00Z"
+    },
+    {
      "what": "Over 141.5",
      "odds": 105,
      "book": "kalshi",
@@ -903,75 +903,41 @@
      "playbook": "longshot",
      "ev": 0.0707,
      "start": "2026-11-28T19:00:00Z"
-    },
-    {
-     "what": "Jalen Brunson Over 6.5",
-     "odds": 111,
-     "book": "draftkings",
-     "game": "Miami Heat @ New York Knicks",
-     "stake": 5.0,
-     "profit": 5.55,
-     "status": "won",
-     "playbook": "matchup_over",
-     "ev": 0.0315,
-     "start": "2026-11-28T00:10:00Z"
-    },
-    {
-     "what": "Over 128.5",
-     "odds": -115,
-     "book": "espnbet",
-     "game": "Vermont Catamounts @ Merrimack Warriors",
-     "stake": 5.0,
-     "profit": 4.35,
-     "status": "won",
-     "playbook": "value_fav",
-     "ev": 0.0419,
-     "start": "2026-11-27T18:00:00Z"
     }
    ],
    "journal": [
     {
-     "ts": "2026-11-29T17:48:54Z",
-     "kind": "focus",
-     "text": "Prop prices start from the market; the model moves them in no stat yet (walk-forward test, 11,557 graded props)."
+     "ts": "2026-11-29T19:00:48Z",
+     "kind": "research",
+     "text": "Research refresh for Sun Nov 29: 10 games, 219 players projected, lineups for 10 games."
     },
     {
-     "ts": "2026-11-29T17:48:55Z",
-     "kind": "adapt",
-     "text": "Learning loop: AST raw projections ran +3.4% vs actual over 3610 player-games: level x0.972 (was x0.969); RA raw projections ran +2.9% vs actual over 3610 player-games: level x0.976 (was x0.980); conviction factor 'vegas' helped by +3.0 pts of hit rate over 51"
+     "ts": "2026-11-29T19:30:36Z",
+     "kind": "result",
+     "text": "LOST -$5.00: FC Zwolle @ +475 (BetRivers) \u2014 LOST: FC Zwolle tied by 0 [lost-closing-line]"
     },
     {
-     "ts": "2026-11-29T17:48:55Z",
-     "kind": "daily",
-     "text": "Day close \u2014 equity $65.83 (run #3), 35-74-2, ROI -29.8%, CLV +0.1%."
+     "ts": "2026-11-29T19:30:36Z",
+     "kind": "result",
+     "text": "LOST -$5.00: Draw @ +685 (Kalshi) \u2014 LOST: No draw [beat-closing-line, blowout, near-miss]"
     },
     {
-     "ts": "2026-11-29T18:00:46Z",
+     "ts": "2026-11-29T19:30:46Z",
      "kind": "props",
      "text": "NBA matchups: 10 games, strongest spots: Aaron Wiggins ast -14% vs NY; Luguentz Dort ra -14% vs NY; James Harden ast +15% vs MIA. No credits to price props this run (allowance 0). "
     },
     {
-     "ts": "2026-11-29T18:30:43Z",
+     "ts": "2026-11-29T19:45:40Z",
      "kind": "research",
-     "text": "Research refresh for Sun Nov 29: 10 games, 218 players projected, lineups for 10 games."
+     "text": "Research refresh for Sun Nov 29: 10 games, 226 players projected, lineups for 10 games."
     },
     {
-     "ts": "2026-11-29T19:00:48Z",
-     "kind": "research",
-     "text": "Research refresh for Sun Nov 29: 10 games, 219 players projected, lineups for 10 games."
+     "ts": "2026-11-29T20:00:52Z",
+     "kind": "props",
+     "text": "NBA matchups: 10 games, strongest spots: Aaron Wiggins ast -14% vs NY; Luguentz Dort ra -14% vs NY; James Harden ast +15% vs MIA. No credits to price props this run (allowance 0). "
     }
    ],
    "curve": [
-    {
-     "ts": "2026-11-26T02:04:21Z",
-     "agent": 90.46,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-11-26T02:44:29Z",
-     "agent": 90.46,
-     "you": 125.1
-    },
     {
      "ts": "2026-11-26T05:25:11Z",
      "agent": 85.81,
@@ -1161,6 +1127,16 @@
      "ts": "2026-11-29T18:00:46Z",
      "agent": 65.83,
      "you": 125.1
+    },
+    {
+     "ts": "2026-11-29T19:30:46Z",
+     "agent": 55.83,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-11-29T20:00:52Z",
+     "agent": 55.83,
+     "you": 125.1
     }
    ],
    "runs": [
@@ -1226,7 +1202,7 @@
     "Premium package contents",
     "Burn Heart Cake price"
    ],
-   "age_days": 100.6,
+   "age_days": 100.7,
    "efficiency": 35,
    "profitability": 35,
    "automation": "Netlify forms take orders; site handed off for self-editing",
@@ -1236,7 +1212,7 @@
    "as_of": "2026-07-18",
    "stage": "Parked",
    "blocker": "Polygon.io key needs MacBook",
-   "age_days": 134.6,
+   "age_days": 134.7,
    "efficiency": 15,
    "profitability": 20,
    "automation": "None: never deployed",
@@ -1249,11 +1225,11 @@
   "low": 2
  },
  "health": {
-  "checked": "2026-11-29T14:32-05:00",
+  "checked": "2026-11-29T15:23-05:00",
   "mode": "action",
   "shipping": {
    "last": "2026-11-29T09:40-05:00",
-   "age_hours": 4.9,
+   "age_hours": 5.7,
    "ok": true,
    "summary": "Shipping run: 6 approved items shipped across Curiosity (Snapback loss cap; Black Swan root cause and fill guard), Fantasy-Tracker (need beside matchup, games t"
   },
@@ -1338,8 +1314,8 @@
     "name": "HQ data",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-11-29T16:57:36Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/46286827056"
+    "at": "2026-11-29T19:32:38Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/46301402665"
    },
    {
     "repo": "Creation",
@@ -1365,8 +1341,8 @@
     "name": "Agent",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-11-29T19:32:14Z",
-    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/46301241679"
+    "at": "2026-11-29T20:15:51Z",
+    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/46305439310"
    }
   ],
   "ok": true
