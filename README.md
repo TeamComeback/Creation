@@ -132,3 +132,7 @@ over three weeks −8. A posting whose source didn't report a date is neutral.
   tracks or metros lengthens the cycle; it never raises the bill.
 - **Render's free web tier sleeps.** First load after idle takes ~30 seconds. The
   cron still fires regardless.
+
+## Resume variants
+
+`resume/cash-application.md`: a cash-application / AR / payment-posting version of the resume (draft with `[brackets]` to fill in). It is kept in the repo and deliberately not linked from the job board, because the board's page and API are public.
