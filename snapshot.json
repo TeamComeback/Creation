@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T09:12-05:00",
+ "updated": "2026-11-30T09:34-05:00",
  "businesses": {
   "curiosity": {
    "start": 1000.0,
@@ -730,7 +730,7 @@
    "stage_note": "Feeds the day job search"
   },
   "perseverance": {
-   "updated": "2026-11-30T14:01:25Z",
+   "updated": "2026-11-30T14:30:40Z",
    "age_days": 0.0,
    "start": 100.0,
    "goal": 1000.0,
@@ -1237,11 +1237,11 @@
   "low": 2
  },
  "health": {
-  "checked": "2026-11-30T09:12-05:00",
+  "checked": "2026-11-30T09:34-05:00",
   "mode": "action",
   "shipping": {
    "last": "2026-11-30T09:20-05:00",
-   "age_hours": -0.1,
+   "age_hours": 0.2,
    "ok": true,
    "summary": "Shipping run: ran the Perseverance score check. Liiga and boxing have no completed-game scores from the Odds API, so those bets cannot be graded and will void. "
   },
@@ -1326,8 +1326,8 @@
     "name": "HQ data",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-11-30T11:37:18Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/46410883005"
+    "at": "2026-11-30T14:12:54Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/46436308554"
    },
    {
     "repo": "Creation",
@@ -1353,8 +1353,8 @@
     "name": "Agent",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-11-30T14:09:29Z",
-    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/46435718723"
+    "at": "2026-11-30T14:31:16Z",
+    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/46439675242"
    }
   ],
   "ok": true
