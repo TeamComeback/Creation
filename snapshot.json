@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-29T23:28-05:00",
+ "updated": "2026-11-30T06:36-05:00",
  "businesses": {
   "curiosity": {
    "start": 1000.0,
    "goal": 10000.0,
    "updated": "2026-11-27T12:39-05:00",
-   "age_days": 2.5,
+   "age_days": 2.7,
    "pool_now": 1985.17,
    "pool_start": 2000.0,
    "pool_ret": -0.74,
@@ -344,7 +344,7 @@
     "denied": 0,
     "last_denied": null
    },
-   "efficiency": 71,
+   "efficiency": 70,
    "profitability": 76,
    "automation": "Full: GitHub Actions trade, plan and recap on schedule",
    "stage": "Testing",
@@ -353,7 +353,7 @@
   "nfl": {
    "updated": "2026-11-27",
    "through_week": 12,
-   "age_days": 3.0,
+   "age_days": 3.3,
    "stake": 50.01,
    "payout": 1437.88,
    "slips": [
@@ -671,7 +671,7 @@
      "health": 75
     }
    ],
-   "efficiency": 60,
+   "efficiency": 59,
    "profitability": 44,
    "automation": "Partial: weekly stats entered by hand, site publishes from data.json",
    "stage": "Live bets",
@@ -680,7 +680,7 @@
   "ingenuity": {
    "generated": "2026-10-25T14:57:58Z",
    "data_through": "2026-09-27",
-   "age_days": 35.6,
+   "age_days": 35.9,
    "datasets": [
     {
      "label": "Batters \u00b7 season",
@@ -730,7 +730,7 @@
    "stage_note": "Feeds the day job search"
   },
   "perseverance": {
-   "updated": "2026-11-30T04:28:02Z",
+   "updated": "2026-11-30T11:30:33Z",
    "age_days": 0.0,
    "start": 100.0,
    "goal": 1000.0,
@@ -742,8 +742,8 @@
     "lost": 77,
     "push": 2,
     "roi": -0.3139,
-    "clv": 0.001,
-    "open": 2,
+    "clv": 0.0021,
+    "open": 4,
     "profit": -205.16,
     "staked": 653.54
    },
@@ -790,7 +790,7 @@
     "matchup_under": 0.3
    },
    "strategist_on": false,
-   "credits": 8185,
+   "credits": 8106,
    "credits_monthly": 20000,
    "per_scan": 0,
    "open_bets": [
@@ -817,6 +817,30 @@
      "playbook": "longshot",
      "ev": 0.0637,
      "start": "2026-11-29T10:00:00Z"
+    },
+    {
+     "what": "Washington St Cougars",
+     "odds": 500,
+     "book": "draftkings",
+     "game": "Washington St Cougars @ Murray St Racers",
+     "stake": 5.0,
+     "profit": null,
+     "status": "open",
+     "playbook": "longshot",
+     "ev": 0.0731,
+     "start": "2026-12-01T01:00:00Z"
+    },
+    {
+     "what": "Milwaukee Bucks",
+     "odds": 550,
+     "book": "fanatics",
+     "game": "San Antonio Spurs @ Milwaukee Bucks",
+     "stake": 5.0,
+     "profit": null,
+     "status": "open",
+     "playbook": "longshot",
+     "ev": 0.0406,
+     "start": "2026-12-01T01:10:00Z"
     }
    ],
    "recent": [
@@ -895,26 +919,6 @@
    ],
    "journal": [
     {
-     "ts": "2026-11-30T01:09:39Z",
-     "kind": "props",
-     "text": "NBA matchups: 2 games, strongest spots: Brandon Ingram ast +10% vs GS; Rudy Gobert ast -8% vs SAC; De'Andre Hunter tpm -7% vs MIN. No credits to price props this run (allowance 0). "
-    },
-    {
-     "ts": "2026-11-30T01:53:43Z",
-     "kind": "scan",
-     "text": "No scan this run (allowance 0 credits, 8189 left this cycle)."
-    },
-    {
-     "ts": "2026-11-30T02:00:45Z",
-     "kind": "research",
-     "text": "Research refresh for Sun Nov 29: 10 games, 229 players projected, lineups for 10 games."
-    },
-    {
-     "ts": "2026-11-30T02:15:07Z",
-     "kind": "research",
-     "text": "Research refresh for Sun Nov 29: 10 games, 229 players projected, lineups for 10 games."
-    },
-    {
      "ts": "2026-11-30T04:14:15Z",
      "kind": "research",
      "text": "Research refresh for Sun Nov 29: 10 games, 225 players projected, lineups for 10 games."
@@ -923,14 +927,29 @@
      "ts": "2026-11-30T04:28:02Z",
      "kind": "scan",
      "text": "No scan this run (allowance 0 credits, 8185 left this cycle)."
+    },
+    {
+     "ts": "2026-11-30T05:00:29Z",
+     "kind": "scan",
+     "text": "Scout: icehockey_nhl (6), basketball_ncaab (10), americanfootball_nfl (1), basketball_nba (6), soccer_italy_serie_a (2), soccer_spain_la_liga (1), soccer_denmark_superliga (1), soccer_germany_dfb_pokal (2) for 20 credits. Placed 2: Washington St Cougars @ +500"
+    },
+    {
+     "ts": "2026-11-30T05:01:35Z",
+     "kind": "research",
+     "text": "Research refresh for Mon Nov 30: 7 games, 159 players projected, lineups for 10 games."
+    },
+    {
+     "ts": "2026-11-30T09:16:30Z",
+     "kind": "research",
+     "text": "Research refresh for Mon Nov 30: 7 games, 154 players projected, lineups for 7 games."
+    },
+    {
+     "ts": "2026-11-30T10:33:51Z",
+     "kind": "research",
+     "text": "Research refresh for Mon Nov 30: 7 games, 154 players projected, lineups for 7 games."
     }
    ],
    "curve": [
-    {
-     "ts": "2026-11-27T15:00:49Z",
-     "agent": 80.81,
-     "you": 125.1
-    },
     {
      "ts": "2026-11-27T18:00:44Z",
      "agent": 80.81,
@@ -1125,6 +1144,11 @@
      "ts": "2026-11-30T04:28:02Z",
      "agent": 50.83,
      "you": 125.1
+    },
+    {
+     "ts": "2026-11-30T05:00:29Z",
+     "agent": 50.83,
+     "you": 125.1
     }
    ],
    "runs": [
@@ -1190,7 +1214,7 @@
     "Premium package contents",
     "Burn Heart Cake price"
    ],
-   "age_days": 101.0,
+   "age_days": 101.3,
    "efficiency": 35,
    "profitability": 35,
    "automation": "Netlify forms take orders; site handed off for self-editing",
@@ -1200,7 +1224,7 @@
    "as_of": "2026-07-18",
    "stage": "Parked",
    "blocker": "Polygon.io key needs MacBook",
-   "age_days": 135.0,
+   "age_days": 135.3,
    "efficiency": 15,
    "profitability": 20,
    "automation": "None: never deployed",
@@ -1213,11 +1237,11 @@
   "low": 2
  },
  "health": {
-  "checked": "2026-11-29T23:28-05:00",
+  "checked": "2026-11-30T06:36-05:00",
   "mode": "action",
   "shipping": {
    "last": "2026-11-29T20:07-05:00",
-   "age_hours": 3.4,
+   "age_hours": 10.5,
    "ok": true,
    "summary": "Shipping run: nothing approved. The last upkeep run (7:35 PM) was on fresh data. fix-empty-jobs still waits on the CRON_TOKEN secret. Next shipping runs are sch"
   },
@@ -1266,8 +1290,8 @@
     "name": "Trading agent race",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-11-30T04:17:56Z",
-    "url": "https://github.com/TeamComeback/Curiosity/actions/runs/46352322252"
+    "at": "2026-11-30T08:28:48Z",
+    "url": "https://github.com/TeamComeback/Curiosity/actions/runs/46382010569"
    },
    {
     "repo": "Fantasy-Tracker",
@@ -1299,20 +1323,20 @@
    {
     "repo": "Creation",
     "business": "jobs",
-    "name": "HQ data",
+    "name": "Job snapshot",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-11-30T02:59:29Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/46344150559"
+    "at": "2026-11-30T04:30:09Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/46353628269"
    },
    {
     "repo": "Creation",
     "business": "jobs",
-    "name": "Job snapshot",
+    "name": "HQ data",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-11-29T21:56:12Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/46314859356"
+    "at": "2026-11-30T04:29:12Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/46353486754"
    },
    {
     "repo": "Creation",
@@ -1329,8 +1353,8 @@
     "name": "Agent",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-11-30T04:28:21Z",
-    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/46353400568"
+    "at": "2026-11-30T11:31:03Z",
+    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/46409923200"
    }
   ],
   "ok": true
