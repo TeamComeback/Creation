@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-29T16:28-05:00",
+ "updated": "2026-11-29T19:17-05:00",
  "businesses": {
   "curiosity": {
    "start": 1000.0,
    "goal": 10000.0,
    "updated": "2026-11-27T12:39-05:00",
-   "age_days": 2.2,
+   "age_days": 2.3,
    "pool_now": 1985.17,
    "pool_start": 2000.0,
    "pool_ret": -0.74,
@@ -344,7 +344,7 @@
     "denied": 0,
     "last_denied": null
    },
-   "efficiency": 74,
+   "efficiency": 72,
    "profitability": 76,
    "automation": "Full: GitHub Actions trade, plan and recap on schedule",
    "stage": "Testing",
@@ -353,7 +353,7 @@
   "nfl": {
    "updated": "2026-11-27",
    "through_week": 12,
-   "age_days": 2.7,
+   "age_days": 2.8,
    "stake": 50.01,
    "payout": 1437.88,
    "slips": [
@@ -680,7 +680,7 @@
   "ingenuity": {
    "generated": "2026-10-25T14:57:58Z",
    "data_through": "2026-09-27",
-   "age_days": 35.3,
+   "age_days": 35.4,
    "datasets": [
     {
      "label": "Batters \u00b7 season",
@@ -730,22 +730,22 @@
    "stage_note": "Feeds the day job search"
   },
   "perseverance": {
-   "updated": "2026-11-29T21:15:28Z",
+   "updated": "2026-11-30T00:15:29Z",
    "age_days": 0.0,
    "start": 100.0,
    "goal": 1000.0,
    "run": 3,
    "agent": {
-    "equity": 55.83,
-    "bets": 113,
+    "equity": 50.83,
+    "bets": 114,
     "won": 35,
-    "lost": 76,
+    "lost": 77,
     "push": 2,
-    "roi": -0.3086,
+    "roi": -0.3139,
     "clv": 0.001,
-    "open": 3,
-    "profit": -200.16,
-    "staked": 648.54
+    "open": 2,
+    "profit": -205.16,
+    "staked": 653.54
    },
    "you": {
     "equity": 125.1,
@@ -790,7 +790,7 @@
     "matchup_under": 0.3
    },
    "strategist_on": false,
-   "credits": 8215,
+   "credits": 8205,
    "credits_monthly": 20000,
    "per_scan": 0,
    "open_bets": [
@@ -817,21 +817,21 @@
      "playbook": "longshot",
      "ev": 0.0637,
      "start": "2026-11-29T10:00:00Z"
-    },
+    }
+   ],
+   "recent": [
     {
      "what": "New Orleans Saints",
      "odds": 456,
      "book": "kalshi",
      "game": "New Orleans Saints @ Cincinnati Bengals",
      "stake": 5.0,
-     "profit": null,
-     "status": "open",
+     "profit": -5.0,
+     "status": "lost",
      "playbook": "longshot",
      "ev": 0.0138,
      "start": "2026-11-29T18:00:00Z"
-    }
-   ],
-   "recent": [
+    },
     {
      "what": "UT Rio Grande Valley Vaqueros",
      "odds": 475,
@@ -891,63 +891,41 @@
      "playbook": "value_fav",
      "ev": 0.0269,
      "start": "2026-11-28T19:00:00Z"
-    },
-    {
-     "what": "Coastal Carolina Chanticleers",
-     "odds": 685,
-     "book": "kalshi",
-     "game": "Coastal Carolina Chanticleers @ James Madison Dukes",
-     "stake": 5.0,
-     "profit": -5.0,
-     "status": "lost",
-     "playbook": "longshot",
-     "ev": 0.0707,
-     "start": "2026-11-28T19:00:00Z"
     }
    ],
    "journal": [
     {
-     "ts": "2026-11-29T20:00:52Z",
+     "ts": "2026-11-29T22:01:39Z",
      "kind": "props",
-     "text": "NBA matchups: 10 games, strongest spots: Aaron Wiggins ast -14% vs NY; Luguentz Dort ra -14% vs NY; James Harden ast +15% vs MIA. No credits to price props this run (allowance 0). "
+     "text": "NBA matchups: 6 games, strongest spots: Aaron Wiggins ast -14% vs NY; Luguentz Dort ra -14% vs NY; Karl-Anthony Towns ra +13% vs ATL. No credits to price props this run (allowance 0). "
     },
     {
-     "ts": "2026-11-29T20:30:39Z",
+     "ts": "2026-11-29T22:07:21Z",
+     "kind": "scan",
+     "text": "No scan this run (allowance 0 credits, 8205 left this cycle)."
+    },
+    {
+     "ts": "2026-11-29T22:15:30Z",
      "kind": "research",
-     "text": "Research refresh for Sun Nov 29: 10 games, 226 players projected, lineups for 10 games."
+     "text": "Research refresh for Sun Nov 29: 10 games, 229 players projected, lineups for 10 games."
     },
     {
-     "ts": "2026-11-29T20:45:42Z",
+     "ts": "2026-11-29T23:00:49Z",
      "kind": "research",
-     "text": "Research refresh for Sun Nov 29: 10 games, 226 players projected, lineups for 10 games."
+     "text": "Research refresh for Sun Nov 29: 10 games, 229 players projected, lineups for 10 games."
     },
     {
-     "ts": "2026-11-29T21:00:50Z",
+     "ts": "2026-11-29T23:30:59Z",
      "kind": "research",
-     "text": "Research refresh for Sun Nov 29: 10 games, 230 players projected, lineups for 10 games."
+     "text": "Research refresh for Sun Nov 29: 10 games, 225 players projected, lineups for 10 games."
     },
     {
-     "ts": "2026-11-29T21:01:55Z",
-     "kind": "props",
-     "text": "NBA matchups: 7 games, strongest spots: Aaron Wiggins ast -14% vs NY; Luguentz Dort ra -14% vs NY; Karl-Anthony Towns ra +13% vs ATL. No credits to price props this run (allowance 0). "
-    },
-    {
-     "ts": "2026-11-29T21:02:39Z",
+     "ts": "2026-11-30T00:00:53Z",
      "kind": "research",
-     "text": "Self-checks pass again: Team minutes \u2248 240 recovered."
+     "text": "Research refresh for Sun Nov 29: 10 games, 225 players projected, lineups for 10 games."
     }
    ],
    "curve": [
-    {
-     "ts": "2026-11-26T06:00:28Z",
-     "agent": 85.81,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-11-26T07:30:28Z",
-     "agent": 85.81,
-     "you": 125.1
-    },
     {
      "ts": "2026-11-26T19:01:30Z",
      "agent": 85.81,
@@ -1137,6 +1115,16 @@
      "ts": "2026-11-29T21:01:55Z",
      "agent": 55.83,
      "you": 125.1
+    },
+    {
+     "ts": "2026-11-29T22:01:39Z",
+     "agent": 50.83,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-11-29T22:07:21Z",
+     "agent": 50.83,
+     "you": 125.1
     }
    ],
    "runs": [
@@ -1202,7 +1190,7 @@
     "Premium package contents",
     "Burn Heart Cake price"
    ],
-   "age_days": 100.7,
+   "age_days": 100.8,
    "efficiency": 35,
    "profitability": 35,
    "automation": "Netlify forms take orders; site handed off for self-editing",
@@ -1212,7 +1200,7 @@
    "as_of": "2026-07-18",
    "stage": "Parked",
    "blocker": "Polygon.io key needs MacBook",
-   "age_days": 134.7,
+   "age_days": 134.8,
    "efficiency": 15,
    "profitability": 20,
    "automation": "None: never deployed",
@@ -1225,11 +1213,11 @@
   "low": 2
  },
  "health": {
-  "checked": "2026-11-29T16:28-05:00",
+  "checked": "2026-11-29T19:17-05:00",
   "mode": "action",
   "shipping": {
    "last": "2026-11-29T09:40-05:00",
-   "age_hours": 6.8,
+   "age_hours": 9.6,
    "ok": true,
    "summary": "Shipping run: 6 approved items shipped across Curiosity (Snapback loss cap; Black Swan root cause and fill guard), Fantasy-Tracker (need beside matchup, games t"
   },
@@ -1311,11 +1299,20 @@
    {
     "repo": "Creation",
     "business": "jobs",
+    "name": "Job snapshot",
+    "ok": true,
+    "conclusion": "success",
+    "at": "2026-11-29T21:56:12Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/46314859356"
+   },
+   {
+    "repo": "Creation",
+    "business": "jobs",
     "name": "HQ data",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-11-29T20:50:07Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/46308664645"
+    "at": "2026-11-29T21:29:06Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/46312326367"
    },
    {
     "repo": "Creation",
@@ -1327,22 +1324,13 @@
     "url": "https://github.com/TeamComeback/Creation/actions/runs/46271204619"
    },
    {
-    "repo": "Creation",
-    "business": "jobs",
-    "name": "Job snapshot",
-    "ok": true,
-    "conclusion": "success",
-    "at": "2026-11-29T03:55:41Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/46222512525"
-   },
-   {
     "repo": "Perseverance",
     "business": "perseverance",
     "name": "Agent",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-11-29T21:28:40Z",
-    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/46312239634"
+    "at": "2026-11-30T00:15:49Z",
+    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/46327772053"
    }
   ],
   "ok": true
