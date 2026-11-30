@@ -1,1156 +1,1175 @@
 {
- "_about": "Written by the Team Comeback HQ shipping run; the HQ autopilot applies these entries to the HQ backlog and run log. Commits to this file use [skip render].",
- "items": [
-  {
-   "id": "p20261027nfl",
-   "status": "shipped",
-   "repo": "TeamComeback/Fantasy-Tracker",
-   "link": "https://github.com/TeamComeback/Fantasy-Tracker/pull/2",
-   "commit": "9571601",
-   "note": "A GitHub Action fills each new week from nflverse's free stats every Tue and Wed at 7:15 AM. Matched every hand-logged week exactly and backfilled Week 7 for 11 legs.",
-   "owner_action": "",
-   "at": "2026-10-28T09:45-04:00"
-  },
-  {
-   "id": "p20261027perseverance",
-   "status": "shipped",
-   "repo": "TeamComeback/Perseverance",
-   "link": "https://github.com/TeamComeback/Perseverance/pull/1",
-   "commit": "156cc67",
-   "note": "Closing odds were already captured on each scan; each leg now also records when its close was taken, and the dashboard shows CLV with leg count, minutes before start, and legs with no close.",
-   "owner_action": "",
-   "at": "2026-10-28T09:45-04:00"
-  },
-  {
-   "id": "p20261027curiosity",
-   "status": "shipped",
-   "repo": "TeamComeback/Curiosity",
-   "link": "https://github.com/TeamComeback/Curiosity/pull/6",
-   "commit": "23db39c",
-   "note": "Firms that trail SPY on all of the last 20 sessions get a 'Thesis review due' badge on the dashboard; it clears itself when they catch up. First possible flag mid-November (11 sessions so far).",
-   "owner_action": "",
-   "at": "2026-10-28T09:45-04:00"
-  },
-  {
-   "id": "p20261028jobs",
-   "status": "shipped",
-   "repo": "TeamComeback/Creation",
-   "link": "https://github.com/TeamComeback/Creation/pull/8",
-   "commit": "61c229c",
-   "note": "3 of 62 Florida jobs now score 70+ (Ally fraud analyst, Fortegra claims analyst, Siemens shipping/receiving), up from 0. IT/cyber/drafting 'operations analyst' roles and 7+ year asks now drop below 40. Skipped the plan's SQL/Python/Tableau keywords since they aren't on the resume.",
-   "owner_action": "",
-   "at": "2026-10-28T20:20-04:00"
-  },
-  {
-   "id": "p20261028perseverance",
-   "status": "shipped",
-   "repo": "TeamComeback/Perseverance",
-   "link": "https://github.com/TeamComeback/Perseverance/pull/2",
-   "commit": "f769ad9",
-   "note": "Month-end mode: in the last 4 days of a month each scan may spend about twice as much (about 31 credits now) and minor sports are always considered, so credits don't expire unused. The 25-credit floor still holds.",
-   "owner_action": "",
-   "at": "2026-10-28T20:20-04:00"
-  },
-  {
-   "id": "p20261028curiosity",
-   "status": "shipped",
-   "repo": "TeamComeback/Curiosity",
-   "link": "https://github.com/TeamComeback/Curiosity/pull/7",
-   "commit": "77ac064",
-   "note": "Black Swan is now exhibition: out of the racing pool, open positions run to their stops, no new entries, and its card says why. Bringing it back is a config change after a passed thesis review.",
-   "owner_action": "Tell the HQ when Black Swan should rejoin the race after its thesis review.",
-   "at": "2026-10-28T20:20-04:00"
-  },
-  {
-   "id": "p20261028nfl",
-   "status": "shipped",
-   "repo": "TeamComeback/Fantasy-Tracker",
-   "link": "https://github.com/TeamComeback/Fantasy-Tracker/pull/3",
-   "commit": "8449ae4",
-   "note": "Each slip card shows its chance to cash and each slip page shows the weakest leg and expected value. Today: Goat Whale and New Systems under 0.1%, Fun 0.6%; weakest leg DJ Moore at about 1%. Computed live, so it updates with each weekly auto-fill.",
-   "owner_action": "",
-   "at": "2026-10-29T09:55-04:00"
-  },
-  {
-   "id": "p20261025curiosity",
-   "status": "shipped",
-   "repo": "TeamComeback/Curiosity",
-   "link": "https://github.com/TeamComeback/Curiosity/pull/8",
-   "commit": "80206a6",
-   "note": "Full Throttle is retired (no new trades, no AI playbook call, history kept); Rapid Fire races on its own rules. Kept Rapid Fire's settings because the two results were within noise and Full Throttle's 3x ETFs would add risk.",
-   "owner_action": "",
-   "at": "2026-10-29T09:55-04:00"
-  },
-  {
-   "id": "fix-offseason-ingenuity",
-   "status": "blocked",
-   "repo": "TeamComeback/Ingenuity",
-   "link": "",
-   "commit": "",
-   "note": "The 212 graded games live only in the app's storage on your phone, not in the repo, so there's nothing to freeze or backtest yet.",
-   "owner_action": "In Ingenuity, open Backup and save a backup file, then attach it in the HQ setup chat. The agent will freeze it and run the backtest.",
-   "at": "2026-10-29T09:55-04:00"
-  },
-  {
-   "id": "p20261029curiosity",
-   "status": "shipped",
-   "repo": "TeamComeback/Curiosity",
-   "link": "https://github.com/TeamComeback/Curiosity/pull/10",
-   "commit": "5bcc541",
-   "note": "Trend Co. takes no new entries at 6+ open positions; governor refuses a 7th order; current 9 left to close naturally.",
-   "owner_action": "",
-   "at": "2026-11-04T20:15-05:00"
-  },
-  {
-   "id": "p20261031curiosity",
-   "status": "shipped",
-   "repo": "TeamComeback/Curiosity",
-   "link": "https://github.com/TeamComeback/Curiosity/pull/11",
-   "commit": "183f950",
-   "note": "VWAP pullbacks now require >=1.5x relative volume; skipped signals journaled.",
-   "owner_action": "",
-   "at": "2026-11-04T20:15-05:00"
-  },
-  {
-   "id": "fix-offseason-ingenuity",
-   "status": "shipped",
-   "repo": "TeamComeback/Ingenuity",
-   "link": "https://github.com/TeamComeback/Ingenuity/pull/3",
-   "commit": "318c98c",
-   "note": "Froze 701 graded 2026 games (489 on v2.7). Calibration change rejected: fixes the +0.23 bias but MAE 3.41->3.42 and O/U 52.4%->52.3%; bias within noise; 0 closing lines. v2.7 unchanged.",
-   "owner_action": "",
-   "at": "2026-11-09T07:55-05:00"
-  },
-  {
-   "id": "fix-dd-trend",
-   "status": "shipped",
-   "repo": "TeamComeback/Curiosity",
-   "link": "https://github.com/TeamComeback/Curiosity/pull/12",
-   "commit": "7f3d1f3",
-   "note": "Trend Co. now trades half size until its win rate tops 30% (4 of 23 today), and no single entry can use more than 20% of the firm. The journal logs each resize. The thesis-review journal entry was skipped because the trading job owns that file.",
-   "owner_action": "",
-   "at": "2026-11-13T20:40-05:00"
-  },
-  {
-   "id": "p20261109curiosity",
-   "status": "shipped",
-   "repo": "TeamComeback/Curiosity",
-   "link": "https://github.com/TeamComeback/Curiosity/pull/12",
-   "commit": "7f3d1f3",
-   "note": "Shipped together with fix-dd-trend: half size until the win rate tops 30%.",
-   "owner_action": "",
-   "at": "2026-11-13T20:40-05:00"
-  },
-  {
-   "id": "p20261106curiosity",
-   "status": "shipped",
-   "repo": "TeamComeback/Curiosity",
-   "link": "https://github.com/TeamComeback/Curiosity/pull/12",
-   "commit": "7f3d1f3",
-   "note": "Trend Co. and Snapback Partners cap any one entry at 20% of the firm, so settled cash stays for the next setup.",
-   "owner_action": "",
-   "at": "2026-11-13T20:40-05:00"
-  },
-  {
-   "id": "p20261031perseverance",
-   "status": "shipped",
-   "repo": "TeamComeback/Perseverance",
-   "link": "https://github.com/TeamComeback/Perseverance/pull/5",
-   "commit": "db2049f",
-   "note": "value_dog (CLV -4.1% over 10 legs) is benched until its CLV turns positive over 5+ legs. It still places the odd exploratory bet, so it can return on its own. The $5 minimum bet is unchanged.",
-   "owner_action": "",
-   "at": "2026-11-13T20:40-05:00"
-  },
-  {
-   "id": "p20261027jobs",
-   "status": "shipped",
-   "repo": "TeamComeback/Creation",
-   "link": "https://creation-lc6a.onrender.com/",
-   "commit": "",
-   "note": "This was already on the board: every job carries its metro, and the board has Tampa Bay, Jacksonville, Orlando and Tallahassee filter chips. The board is empty because no scan has run; see the repair.",
-   "owner_action": "",
-   "at": "2026-11-13T20:40-05:00"
-  },
-  {
-   "id": "p20261029jobs",
-   "status": "shipped",
-   "repo": "TeamComeback/Creation",
-   "link": "https://creation-lc6a.onrender.com/",
-   "commit": "",
-   "note": "This was already on the board: each job has Applied and Dismiss buttons, the New view hides jobs you've handled, and marks survive restarts through the snapshot.",
-   "owner_action": "",
-   "at": "2026-11-13T20:40-05:00"
-  },
-  {
-   "id": "fix-empty-jobs",
-   "status": "blocked",
-   "repo": "TeamComeback/Creation",
-   "link": "https://github.com/TeamComeback/Creation/pull/11",
-   "commit": "e29a7a8",
-   "note": "Repair shipped. No scan has run since Oct 26 because the outside scheduler stopped calling the board, so all 62 matches aged out on Nov 9. The GitHub snapshot job can now run the scan every morning at 10:45 AM, but it needs the board's scan password.",
-   "owner_action": "At a computer: in Render (creation-lc6a, Environment) copy CRON_TOKEN; in GitHub (TeamComeback/Creation, Settings, Secrets and variables, Actions) add a secret named CRON_TOKEN with that value. Scans start the next morning.",
-   "at": "2026-11-13T20:40-05:00"
-  },
-  {
-   "id": "p20261029nfl",
-   "status": "shipped",
-   "repo": "TeamComeback/Fantasy-Tracker",
-   "link": "https://github.com/TeamComeback/Fantasy-Tracker/pull/4",
-   "commit": "5ffaa0f",
-   "note": "Injury tags now refresh from ESPN's injury report Wed-Fri 4:40 PM, Sun 8:40 AM and Mon 5:40 PM. A first dry run found Evans now Out (Achilles), Herbert cleared, and Nacua on IR.",
-   "owner_action": "",
-   "at": "2026-11-13T20:40-05:00"
-  },
-  {
-   "id": "p20261031nfl",
-   "status": "shipped",
-   "repo": "TeamComeback/Fantasy-Tracker",
-   "link": "https://github.com/TeamComeback/Fantasy-Tracker/pull/4",
-   "commit": "5ffaa0f",
-   "note": "Over legs that need more than double their 2026 per-game rate now show a pace alert, and each slip card shows its count. Example: Herbert needs 2.22 TD/g, 3.0x his 0.75/g.",
-   "owner_action": "",
-   "at": "2026-11-13T20:40-05:00"
-  },
-  {
-   "id": "p20261023justbaked",
-   "status": "shipped",
-   "repo": "",
-   "link": "https://claude.ai/artifact/KW293JCWBggDaXxfsAnPud",
-   "commit": "",
-   "note": "Built a phone checklist page for the four launch items. Her answers save as she goes and you can see them on the page. It changes nothing in Square.",
-   "owner_action": "Share the page with Alyiza from its Share menu (edit access, so she can save). Until then only you can open it.",
-   "at": "2026-11-13T20:40-05:00"
-  },
-  {
-   "id": "seed5",
-   "status": "shipped",
-   "repo": "",
-   "link": "https://claude.ai/artifact/KW293JCWBggDaXxfsAnPud",
-   "commit": "",
-   "note": "Folded into the checklist page: each item has an example format. The agent did not guess charity names, social links or the cake price, since only Alyiza knows them.",
-   "owner_action": "",
-   "at": "2026-11-13T20:40-05:00"
-  },
-  {
-   "id": "p20261113justbaked",
-   "status": "shipped",
-   "repo": "",
-   "link": "",
-   "commit": "",
-   "note": "Research written up; read it on the card.",
-   "owner_action": "Optional, at a computer in the Square Dashboard: turn on order-ahead and pickup scheduling, and confirm that new-order alerts reach Alyiza's phone.",
-   "deliverable": "What Square can already do, free: Square Online's free plan takes pickup and local-delivery orders, lets customers order ahead for a set date and time, and pulls items and prices from the same Square catalog as the register, so updating an item once updates the site. It charges 2.9% + 30c per online sale; customer accounts, a custom domain and product reviews need a paid plan.\n\nWhat the HQ could add: Square's developer API (free) can read orders and sales with a read-only access token, so the HQ could post a weekly JustBaked sales recap and flag big orders. Zapier also connects to Square (New Order, New Payment, New Customer triggers) to text or email each new order, but it is a separate account with its own limits.\n\nWhat only you or Alyiza can do, at a computer, about 15 minutes: in the Square Dashboard, turn on pickup scheduling and order-ahead, confirm order alerts go to her phone in the Square app, and, if you want the weekly recap, create a read-only personal access token in Square's Developer Dashboard and give it to the HQ as a secret.\n\nRecommendation: start free. Turn on order-ahead and phone alerts in Square, then decide on the HQ recap after a month of orders.\n\nSources: squareup.com/us/en/online-store/plans, business.org Square Online review, help.zapier.com Square guide, developer.squareup.com Orders and Reporting docs.",
-   "at": "2026-11-13T20:40-05:00"
-  },
-  {
-   "id": "fix-empty-jobs",
-   "status": "blocked",
-   "repo": "TeamComeback/Creation",
-   "link": "https://github.com/TeamComeback/Creation/pull/12",
-   "commit": "7fd986f",
-   "note": "Plan steps 2-4 shipped (PRs #11 and #12): the snapshot job runs the scan at 10:45 AM and fails loudly when the secret is missing or a scan keeps 0 jobs; cron-job.org references removed. Step 5 waits on the secret.",
-   "owner_action": "At a computer: copy CRON_TOKEN from Render (creation-lc6a, Environment) into GitHub: TeamComeback/Creation, Settings, Secrets and variables, Actions, New secret named CRON_TOKEN.",
-   "at": "2026-11-14T09:15-05:00"
-  },
-  {
-   "id": "fix-hq-data-stall",
-   "status": "shipped",
-   "repo": "TeamComeback/Creation",
-   "link": "https://github.com/TeamComeback/Creation/pull/14",
-   "commit": "2d545f3",
-   "note": "Cause: GitHub's scheduler fired only 3 of the HQ data job's scheduled runs since Nov 13, and none after Sat 1:31 PM. Fix: the job now runs every 2 hours, shipping runs start it by hand, and a fresh refresh was started this morning.",
-   "owner_action": "",
-   "at": "2026-11-15T09:20-05:00"
-  },
-  {
-   "id": "fix-hq-data-lag",
-   "title": "Find out why the HQ data refresh missed its overnight slots",
-   "repo": "TeamComeback/Creation",
-   "pr": "https://github.com/TeamComeback/Creation/pull/15",
-   "commit": "9eceb72",
-   "time": "2026-11-16T09:10-05:00",
-   "summary": "Cause: every run that started succeeded; GitHub simply never started several scheduled slots (none between 1:30 AM and 9:08 AM ET). Added a second cron line at :47 on the odd hours so a dropped slot is covered an hour later; shipping runs still start the job by hand. The collector is unchanged."
-  },
-  {
-   "id": "fix-hq-data-lag",
-   "title": "Find out why the HQ data refresh missed its overnight slots",
-   "repo": "TeamComeback/Creation",
-   "pr": "https://github.com/TeamComeback/Creation/pull/15",
-   "commit": "9eceb72",
-   "time": "2026-11-16T20:05-05:00",
-   "summary": "Check after PR #15: of about 10 scheduled slots between 9:10 AM and 8 PM ET only 2 started (1:33 PM and 6:51 PM); every run that started succeeded, so the cause is GitHub not starting scheduled runs, not a failure in the job. More cron lines did not raise the rate, so I'm leaving the two-line schedule as is. What keeps the data fresh is the by-hand start from each shipping run (9:05 AM, 8:05 PM) and the upkeep run's own fallback, which is written but not yet published. Closing the repair as done; the publish of that fallback is the open step."
-  },
-  {
-   "id": "p20261115perseverance",
-   "status": "shipped",
-   "repo": "TeamComeback/Perseverance",
-   "link": "https://github.com/TeamComeback/Perseverance/pull/6",
-   "commit": "59a4616",
-   "note": "Props now need an 8% edge (was 4%). The live value sits in docs/data/state.json, so that is what changed, with a journal note to revert to 4% once CLV is positive over 30+ bets. The $5 minimum bet, game-bet edge and credit floor are unchanged. Tests pass; no live agent run was possible from here.",
-   "owner_action": "",
-   "at": "2026-11-17T20:11-05:00"
-  },
-  {
-   "id": "p20261114curiosity",
-   "status": "shipped",
-   "repo": "TeamComeback/Curiosity",
-   "link": "https://github.com/TeamComeback/Curiosity/pull/13",
-   "commit": "5397e2f",
-   "note": "Premium House is now an exhibition firm: it keeps trading on paper but is out of the race pool, leaderboard and SPY comparison until its thesis review passes. Tests pass; no live agent run was possible from here.",
-   "owner_action": "",
-   "at": "2026-11-17T20:11-05:00"
-  },
-  {
-   "id": "p20261115curiosity",
-   "status": "shipped",
-   "repo": "TeamComeback/Curiosity",
-   "link": "https://github.com/TeamComeback/Curiosity/pull/13",
-   "commit": "5397e2f",
-   "note": "Snapback's minimum reward-to-risk is now 0.8:1. The 1:1 floor was the agent's own rule, so the change is in its decision prompt, and each thesis must state the ratio so the change can be judged later. Other firms and all size caps are unchanged.",
-   "owner_action": "",
-   "at": "2026-11-17T20:11-05:00"
-  },
-  {
-   "id": "p20261114ingenuity",
-   "status": "shipped",
-   "repo": "TeamComeback/Ingenuity",
-   "link": "https://github.com/TeamComeback/Ingenuity/pull/4",
-   "commit": "352843c",
-   "note": "The Refresh stats workflow has an offseason guard: scheduled runs do nothing until 2027-03-01, then run every morning; manual runs always fetch. It was switched off by hand on Oct 25, so I switched it back on (the guard makes that safe); the first scheduled run tomorrow should show a clean skip. The v2.7 engine is untouched.",
-   "owner_action": "",
-   "at": "2026-11-17T20:11-05:00"
-  },
-  {
-   "id": "p20261115ingenuity",
-   "status": "shipped",
-   "repo": "TeamComeback/Ingenuity",
-   "link": "https://github.com/TeamComeback/Ingenuity/pull/5",
-   "commit": "bd5a065",
-   "note": "Backtest says a narrower band isn't needed: v2.7's 80% band covers 80.2% of its 489 games with a recorded band (target 80%); the 82% in the proposal did not reproduce. Tool, data and result are in the repo (PRs #5 and #6); v2.7 stays the published model.",
-   "owner_action": "",
-   "at": "2026-11-17T20:11-05:00"
-  },
-  {
-   "id": "p20261114jobs",
-   "status": "shipped",
-   "repo": "TeamComeback/Creation",
-   "link": "https://github.com/TeamComeback/Creation/pull/16",
-   "commit": "d0e33ef",
-   "note": "Four receivable search terms added (ar specialist, payment posting specialist, collections specialist, cash applications analyst) and payment-posting and collections titles score higher. Florida only, Tampa Bay first. Real scans still wait on the CRON_TOKEN secret (fix-empty-jobs).",
-   "owner_action": "Add the CRON_TOKEN secret (see fix-empty-jobs).",
-   "at": "2026-11-17T20:11-05:00"
-  },
-  {
-   "id": "p20261115jobs",
-   "status": "shipped",
-   "repo": "TeamComeback/Creation",
-   "link": "https://github.com/TeamComeback/Creation/pull/16",
-   "commit": "d0e33ef",
-   "note": "A second free job source (The Muse, no key) now runs inside the scan beside Adzuna and JSearch, and a failure there never stops the others. Tested with sample data only: this workspace could not reach the feed, so the first real scan is the live check, and step 5 (run the snapshot job and confirm the board count) waits on the CRON_TOKEN secret.",
-   "owner_action": "Add the CRON_TOKEN secret (see fix-empty-jobs).",
-   "at": "2026-11-17T20:11-05:00"
-  },
-  {
-   "id": "p20261114nfl",
-   "status": "shipped",
-   "repo": "TeamComeback/Fantasy-Tracker",
-   "link": "https://github.com/TeamComeback/Fantasy-Tracker/pull/5",
-   "commit": "3b7264d",
-   "note": "Lost slips are greyed out with no pace alerts or injury flags (New Systems and Fun are lost; Goat Whale is the only live slip and still shows its Herbert alert). The HQ collector (Creation PR #16) skips flags on lost slips too.",
-   "owner_action": "",
-   "at": "2026-11-17T20:11-05:00"
-  },
-  {
-   "id": "p20261115nfl",
-   "status": "shipped",
-   "repo": "TeamComeback/Fantasy-Tracker",
-   "link": "https://github.com/TeamComeback/Fantasy-Tracker/pull/5",
-   "commit": "3b7264d",
-   "note": "The stats auto-fill now runs Tuesday, Wednesday, Thursday and Friday mornings (Friday added so the Thursday-night game lands). It only adds missing weeks, never overwriting settled legs or notes. Not run by hand: nothing new to fetch before Thursday's game.",
-   "owner_action": "",
-   "at": "2026-11-17T20:11-05:00"
-  },
-  {
-   "id": "fix-stale-nfl",
-   "status": "shipped",
-   "repo": "TeamComeback/Fantasy-Tracker",
-   "link": "https://github.com/TeamComeback/Fantasy-Tracker/pull/5",
-   "commit": "3b7264d",
-   "note": "Week 10 stat lines were already filled (data through Week 10, updated Nov 17), and Lamar Jackson and McLaurin are settled as losses, so New Systems and Fun show as lost. The remaining steps shipped in the two Fantasy-Tracker items above.",
-   "owner_action": "",
-   "at": "2026-11-17T20:11-05:00"
-  },
-  {
-   "id": "fix-hq-data-late",
-   "status": "shipped",
-   "repo": "TeamComeback/Creation",
-   "link": "https://github.com/TeamComeback/Creation/pull/17",
-   "commit": "6a90617",
-   "note": "Scheduled vs actual since Nov 20: every run that started succeeded, but GitHub started only about six a day, often 20 to 60 minutes late, and none in the hours before upkeep on several days (Nov 22: nothing between 4:51 AM and the 8:33 AM run). Added three schedule lines at 12:37, 17:37 and 23:37 UTC, about 55 minutes before each upkeep run (move them one hour earlier after the March 8 2027 clock change). A hand-started run at 9:06 AM published a fresh snapshot (updated 9:06 AM). The new lines raise the odds, they cannot guarantee GitHub starts them; the dependable fix is the upkeep run starting the refresh itself when data is stale.",
-   "owner_action": "",
-   "at": "2026-11-22T09:10-05:00"
-  },
-  {
-   "id": "fix-hq-data-morning",
-   "status": "shipped",
-   "repo": "TeamComeback/Creation",
-   "link": "https://github.com/TeamComeback/Creation/pull/18",
-   "commit": "4743a15",
-   "note": "Listed the HQ data runs: 12:37 UTC slot (7:37 AM ET) was never started by GitHub; only the 2:39 AM run ran before upkeep. Added an extra 7:07 AM ET (12:07 UTC) cron line. Other times unchanged.",
-   "owner_action": "None.",
-   "at": "2026-11-23T09:15-05:00"
-  },
-  {
-   "id": "fix-value-dog-leak",
-   "status": "shipped",
-   "repo": "TeamComeback/Perseverance",
-   "link": "https://github.com/TeamComeback/Creation/pull/18",
-   "commit": "",
-   "note": "No code change: the Tenn-Martin value_dog bet (placed Nov 22 02:00 ET, run 2) is the designed exploratory bet. Benched playbooks still place a bet 15% of the time so closing-line value keeps updating (config.py CLV_GATED, owner-approved Nov 13). value_dog is 11 bets, avg CLV -0.33, so it stays benched. Closed as no change; left the open bet and all parameters alone.",
-   "owner_action": "None.",
-   "at": "2026-11-23T09:15-05:00"
-  },
-  {
-   "id": "p20261118curiosity",
-   "status": "shipped",
-   "repo": "TeamComeback/Curiosity",
-   "link": "https://github.com/TeamComeback/curiosity/pull/14",
-   "commit": "5655023",
-   "note": "Trend Co. is now an exhibition firm (trades on paper, out of the race pool and SPY comparison). Rejoin rule is a config value, rejoin_win_rate 0.30 (min 10 closed trades), checked every run; the reason and rejoin condition show on its dashboard card. Open positions run to their stops as before.",
-   "owner_action": "None.",
-   "at": "2026-11-23T20:30-05:00"
-  },
-  {
-   "id": "p20261119curiosity",
-   "status": "shipped",
-   "repo": "TeamComeback/Curiosity",
-   "link": "https://github.com/TeamComeback/curiosity/pull/14",
-   "commit": "5655023",
-   "note": "Firm cards show average win, average loss (dollars and percent) and the win/loss size ratio from fully closed trades; a dash when a firm has no wins or no losses. Check: Snapback Partners averages +$3.50 (+2.5%) on 17 wins and -$6.91 (-5.3%) on 11 losses in the ledger, a 0.51:1 size ratio, so its exits (losses twice the size of wins), not its entries, are the leak.",
-   "owner_action": "None.",
-   "at": "2026-11-23T20:30-05:00"
-  },
-  {
-   "id": "p20261118nfl",
-   "status": "shipped",
-   "repo": "TeamComeback/Fantasy-Tracker",
-   "link": "https://github.com/TeamComeback/Fantasy-Tracker/pull/6",
-   "commit": "8f49d82",
-   "note": "Over legs needing more than 3x their current per-game rate now read 'Out of reach' (OUT_OF_REACH_MULT, never settles a leg) on the leg and on the slip card. Goat Whale shows Herbert as out of reach (needs 2.50 TD/g, 3.8x his 0.67). The HQ collector (Creation PR #19) reads the same 3x rule as a state, so the pace finding follows.",
-   "owner_action": "None.",
-   "at": "2026-11-23T20:30-05:00"
-  },
-  {
-   "id": "p20261119nfl",
-   "status": "shipped",
-   "repo": "TeamComeback/Fantasy-Tracker",
-   "link": "https://github.com/TeamComeback/Fantasy-Tracker/pull/6",
-   "commit": "8f49d82",
-   "note": "Each live leg shows 'Next: <opponent> allows x/g to <position>s, rank n of 32', from a new allowed block autofill.py writes to data.json (nflverse, position-level, refreshed in the Tue-Fri auto-fill). Examples: Bowers at DEN allows 70 yds/g to TEs (rank 4); Moore vs MIA allows 128 yds/g to WRs (rank 28).",
-   "owner_action": "None.",
-   "at": "2026-11-23T20:30-05:00"
-  },
-  {
-   "id": "p20261118jobs",
-   "status": "shipped",
-   "repo": "TeamComeback/Creation",
-   "link": "https://github.com/TeamComeback/Creation/pull/22",
-   "commit": "211697c",
-   "note": "Dry run added (Muse dry run workflow, saves nothing) and run from GitHub: The Muse returns 0 postings. Cause: 403 to the default python client, then 404 on every request shape (even no filters), so its public jobs endpoint has moved or been shut down. Added browser headers and 'Tampa, FL' form (PRs #20-#21), neither helps. No parser fix possible. The scan stays failure-safe (a dead source is skipped). Next step needs a new source or the Muse's current API address.",
-   "owner_action": "Optional: tell me whether to look for another free job source.",
-   "at": "2026-11-23T20:30-05:00"
-  },
-  {
-   "id": "p20261119perseverance",
-   "status": "shipped",
-   "repo": "TeamComeback/Perseverance",
-   "link": "https://github.com/TeamComeback/Perseverance/pull/11",
-   "commit": "ab06b49",
-   "note": "Agent tab has a Playbook scorecard (bets, record, staked, profit, ROI, average CLV, paused flag), current run first with an all-runs toggle; written to state.scorecard every run.",
-   "owner_action": "None.",
-   "at": "2026-11-23T20:30-05:00"
-  },
-  {
-   "id": "t20261123run3",
-   "status": "shipped",
-   "repo": "TeamComeback/Perseverance",
-   "link": "https://github.com/TeamComeback/Perseverance/pull/11",
-   "commit": "ab06b49",
-   "note": "Owner's q10 answer: end run #2, start run #3 at $100. config.END_RUNS puts run #2 in wind-down: no new bets, the 3 open $5 bets settle, then the run is archived with record, ROI, CLV and final equity and run #3 starts at $100. Waiting for the open bets keeps run #2's stakes out of run #3's bankroll. The $5 minimum and credit floor are unchanged.",
-   "owner_action": "None.",
-   "at": "2026-11-23T20:30-05:00"
-  },
-  {
-   "id": "fix-hq-data-morning-recheck",
-   "status": "shipped",
-   "repo": "TeamComeback/Creation",
-   "link": "https://github.com/TeamComeback/Creation/pull/23",
-   "commit": "767e8e4",
-   "note": "Checked: GitHub started no HQ data run between 04:49 and 14:07 UTC on Nov 24, so the 11:49 PM-era snapshot stood in for the 8:33 AM upkeep; the 12:07 and 12:37 slots and every :17/:47 slot were skipped, nothing failed. Added one more early slot (11:37 UTC, 6:37 AM ET). Dropped slots are GitHub's, so the shipping run's manual dispatch remains the backstop.",
-   "owner_action": "None.",
-   "at": "2026-11-24T09:15-05:00"
-  },
-  {
-   "id": "fix-wf-creation-muse-dry-run",
-   "status": "shipped",
-   "repo": "TeamComeback/Creation",
-   "link": "https://github.com/TeamComeback/Creation/pull/23",
-   "commit": "767e8e4",
-   "note": "Muse dry run workflow disabled and renamed (retired); source_muse.ENABLED = False (code kept) and the scan skips it quietly, not as an error. Adzuna and JSearch untouched. A by-hand Job snapshot run at the 10 AM scan slot still fails only on the missing CRON_TOKEN (the known blocker); the non-scan 12:55 UTC snapshot run succeeded.",
-   "owner_action": "None.",
-   "at": "2026-11-24T09:15-05:00"
-  },
-  {
-   "id": "p20261124curiosity",
-   "status": "shipped",
-   "repo": "TeamComeback/Curiosity",
-   "link": "https://github.com/TeamComeback/curiosity/pull/16",
-   "commit": "9eec139",
-   "note": "Snapback now skips an entry whose stop is wider than 1.5x its own average win (2.5% on 19 wins, a 3.8% cap, active once it has 8 winners; MEANREV_LOSS_CAP in config, mult None turns it off). Skips only, never moves the stop. Retro check on its 33 closed trades: 14 losses averaged -4.5%; the 7 over 3.8% (mostly stops and time stops) drive that, the other 7 average -1.7%. The ledger has no stop distance, so it is a proxy and wins from skipped entries are not counted.",
-   "owner_action": "None.",
-   "at": "2026-11-29T09:40-05:00"
-  },
-  {
-   "id": "p20261125curiosity",
-   "status": "shipped",
-   "repo": "TeamComeback/Curiosity",
-   "link": "https://github.com/TeamComeback/curiosity/pull/16",
-   "commit": "9eec139",
-   "note": "Root cause: Black Swan's ALNY bear put spread on Nov 9 was approved for $54 (2 contracts at ~0.27) but the broker reported a 4.15 fill on a ~0.3 limit, so $850 was booked against $267 of cash and cash went to -$411. A limit order can't fill above its limit, so a reported fill above it is now booked at the limit and journaled as a reconcile. Eliminated firms already can't trade, and Black Swan is exhibition so the race pool excludes it. Its two open spreads (marks near 0.02) and history are untouched.",
-   "owner_action": "None.",
-   "at": "2026-11-29T09:40-05:00"
-  },
-  {
-   "id": "p20261124nfl",
-   "status": "shipped",
-   "repo": "TeamComeback/Fantasy-Tracker",
-   "link": "https://github.com/TeamComeback/Fantasy-Tracker/pull/8",
-   "commit": "7d8c788",
-   "note": "Each live over leg now reads 'needs X/g' next to the next opponent and what that defense allows at the leg's stat (this builds on PR #6's allowed block). Checked at 400px, no horizontal scroll.",
-   "owner_action": "None.",
-   "at": "2026-11-29T09:40-05:00"
-  },
-  {
-   "id": "p20261125nfl",
-   "status": "shipped",
-   "repo": "TeamComeback/Fantasy-Tracker",
-   "link": "https://github.com/TeamComeback/Fantasy-Tracker/pull/8",
-   "commit": "7d8c788",
-   "note": "Legs that are still ahead of their own pace show 'can miss N of M games and still clear' at his 2026 per-game rate, or 'needs every remaining game'; hidden for settled legs, lost slips, under legs and legs behind their own rate. Bowers shows can miss 1 of 6 on the live numbers.",
-   "owner_action": "None.",
-   "at": "2026-11-29T09:40-05:00"
-  },
-  {
-   "id": "p20261119jobs",
-   "status": "shipped",
-   "repo": "TeamComeback/Creation",
-   "link": "https://github.com/TeamComeback/Creation/pull/25",
-   "commit": "6daa07c",
-   "note": "Saved resume/cash-application.md: leads with Sysco payment application and check processing, then Regions and Wells Fargo, targets the AR search terms. The repo holds no resume text, so it is built only from facts already in the profile; dates, numbers and contact details are [brackets] to fill in, nothing invented. The README links it; the job board does not, because the board is public.",
-   "owner_action": "Fill in the [brackets] (dates, one result per job, contact details) before using it.",
-   "at": "2026-11-29T09:40-05:00"
-  },
-  {
-   "id": "p20261124jobs",
-   "status": "shipped",
-   "repo": "TeamComeback/Creation",
-   "link": "https://github.com/TeamComeback/Creation/pull/26",
-   "commit": "d688fb5",
-   "note": "Added Remotive (remote jobs, no key) as source_remotive.py, off by default, one request per scan to respect its terms (4 fetches a day, 24 hour delay, link back, no passing jobs on). Dry run from Actions: HTTP 200, 16 postings in the finance category, 15 US-eligible, 0 match a target title, so it stays off. It lists remote roles only, never Tampa Bay or Jacksonville on-site jobs. USAJobs needs a key and Arbeitnow is Europe-focused, so neither was added.",
-   "owner_action": "Optional: say if remote roles are worth searching, or if you'd rather add a paid job-search key.",
-   "at": "2026-11-29T09:40-05:00"
-  }
- ],
- "runs": [
-  {
-   "id": "r20261028T0700ship",
-   "time": "2026-10-28T07:00-04:00",
-   "summary": "Shipping run: fixed Trend Co.'s failing plan sessions (Curiosity #5: tolerant JSON parsing, bigger retry); set up this shipping log so shipped work reaches the HQ.",
-   "tokens": 60000,
-   "by_company": {
-    "hq": 30000,
-    "curiosity": 30000
-   }
-  },
-  {
-   "id": "r20261028T0945ship",
-   "time": "2026-10-28T09:45-04:00",
-   "summary": "Shipping run: 3 shipped (Fantasy-Tracker #2 weekly stats auto-fill, Perseverance #1 closing-line timing, Curiosity #6 SPY thesis-review flag). Rapid Fire/Full Throttle merge and Ingenuity backtest next.",
-   "tokens": 110000,
-   "by_company": {
-    "hq": 10000,
-    "nfl": 45000,
-    "perseverance": 30000,
-    "curiosity": 25000
-   }
-  },
-  {
-   "id": "r20261029T0020ship",
-   "time": "2026-10-28T20:20-04:00",
-   "summary": "Shipping run: 3 shipped (Creation #8 fit-score retune, Perseverance #2 month-end credit mode, Curiosity #7 Black Swan to exhibition). Still queued: Rapid Fire/Full Throttle merge, Ingenuity backtest, NFL slip hit chance.",
-   "tokens": 120000,
-   "by_company": {
-    "hq": 10000,
-    "jobs": 50000,
-    "perseverance": 30000,
-    "curiosity": 30000
-   }
-  },
-  {
-   "id": "r20261029T0955ship",
-   "time": "2026-10-29T09:55-04:00",
-   "summary": "Shipping run: 2 shipped (Fantasy-Tracker #3 slip hit chances, Curiosity #8 Full Throttle retired into Rapid Fire); Ingenuity backtest blocked until a Backup export of the graded games is shared. Backlog now clear.",
-   "tokens": 90000,
-   "by_company": {
-    "hq": 8000,
-    "nfl": 45000,
-    "curiosity": 25000,
-    "ingenuity": 12000
-   }
-  },
-  {
-   "id": "r20261030T0006ship",
-   "time": "2026-10-29T20:06-04:00",
-   "summary": "Shipping run: nothing approved to ship; Ingenuity backtest still waiting on a Backup export.",
-   "tokens": 5000,
-   "by_company": {
-    "hq": 5000
-   }
-  },
-  {
-   "id": "r20261030T1309ship",
-   "time": "2026-10-30T09:09-04:00",
-   "summary": "Shipping run: nothing approved to ship; Ingenuity backtest still waiting on a Backup export.",
-   "tokens": 5000,
-   "by_company": {
-    "hq": 5000
-   }
-  },
-  {
-   "id": "r20261031T0006ship",
-   "time": "2026-10-30T20:06-04:00",
-   "summary": "Shipping run: nothing approved to ship; Ingenuity backtest still waiting on a Backup export.",
-   "tokens": 5000,
-   "by_company": {
-    "hq": 5000
-   }
-  },
-  {
-   "id": "r20261031T1306ship",
-   "time": "2026-10-31T09:06-04:00",
-   "summary": "Shipping run: nothing approved to ship; Ingenuity backtest still waiting on a Backup export.",
-   "tokens": 5000,
-   "by_company": {
-    "hq": 5000
-   }
-  },
-  {
-   "id": "r20261101T0106ship",
-   "time": "2026-10-31T21:06-04:00",
-   "summary": "Shipping run: nothing approved to ship; Ingenuity backtest still waiting on a Backup export.",
-   "tokens": 5000,
-   "by_company": {
-    "hq": 5000
-   }
-  },
-  {
-   "id": "r20261101T1409ship",
-   "time": "2026-11-01T09:09-05:00",
-   "summary": "Shipping run: nothing approved to ship; Ingenuity backtest still waiting on a Backup export.",
-   "tokens": 5000,
-   "by_company": {
-    "hq": 5000
-   }
-  },
-  {
-   "id": "r20261102T0105ship",
-   "time": "2026-11-01T20:05-05:00",
-   "summary": "Shipping run: nothing approved to ship; Ingenuity backtest still waiting on a Backup export.",
-   "tokens": 5000,
-   "by_company": {
-    "hq": 5000
-   }
-  },
-  {
-   "id": "r20261102T1459ship",
-   "time": "2026-11-02T09:59-05:00",
-   "summary": "Shipping run: nothing approved to ship; Ingenuity backtest still waiting on a Backup export.",
-   "tokens": 5000,
-   "by_company": {
-    "hq": 5000
-   }
-  },
-  {
-   "id": "r20261103T0105ship",
-   "time": "2026-11-02T20:05-05:00",
-   "summary": "Shipping run: nothing approved to ship; Ingenuity backtest still waiting on a Backup export.",
-   "tokens": 5000,
-   "by_company": {
-    "hq": 5000
-   }
-  },
-  {
-   "id": "r20261103T1408ship",
-   "time": "2026-11-03T09:08-05:00",
-   "summary": "Shipping run: nothing approved to ship; Ingenuity backtest still waiting on a Backup export.",
-   "tokens": 5000,
-   "by_company": {
-    "hq": 5000
-   }
-  },
-  {
-   "id": "r20261104T0105ship",
-   "time": "2026-11-03T20:05-05:00",
-   "summary": "Shipping run: nothing approved to ship; Ingenuity backtest still waiting on a Backup export.",
-   "tokens": 5000,
-   "by_company": {
-    "hq": 5000
-   }
-  },
-  {
-   "id": "r20261104T1408ship",
-   "time": "2026-11-04T09:08-05:00",
-   "summary": "Shipping run: nothing approved to ship; Ingenuity backtest still waiting on a Backup export.",
-   "tokens": 5000,
-   "by_company": {
-    "hq": 5000
-   }
-  },
-  {
-   "id": "r20261104T1950ship",
-   "time": "2026-11-04T14:50-05:00",
-   "summary": "Shipping run (owner-reported bug): fixed Curiosity crash loop on Trend Co.'s XLE exit (Curiosity #9: partial fills now booked, insufficient-qty sells reconcile).",
-   "tokens": 40000,
-   "by_company": {
-    "curiosity": 40000
-   }
-  },
-  {
-   "id": "r20261105T0105ship",
-   "time": "2026-11-04T20:15-05:00",
-   "summary": "Shipping run: shipped Trend Co. 6-position cap (Curiosity PR #10) and Rapid Fire volume gate (Curiosity PR #11); Ingenuity backtest still waiting on a Backup export.",
-   "tokens": 30000,
-   "by_company": {
-    "hq": 5000,
-    "curiosity": 25000
-   }
-  },
-  {
-   "id": "r20261105T1405ship",
-   "time": "2026-11-05T09:05-05:00",
-   "summary": "Shipping run: nothing new to ship (Curiosity PR #10 and #11 already shipped, awaiting HQ sync); Ingenuity backtest still waiting on a Backup export.",
-   "tokens": 5000,
-   "by_company": {
-    "hq": 5000
-   }
-  },
-  {
-   "id": "r20261106T0105ship",
-   "time": "2026-11-05T20:05-05:00",
-   "summary": "Shipping run: nothing approved to ship; Ingenuity backtest still waiting on a Backup export.",
-   "tokens": 4000,
-   "by_company": {
-    "hq": 4000
-   }
-  },
-  {
-   "id": "r20261106T1405ship",
-   "time": "2026-11-06T09:05-05:00",
-   "summary": "Shipping run: nothing approved to ship; Ingenuity backtest still waiting on a Backup export.",
-   "tokens": 4000,
-   "by_company": {
-    "hq": 4000
-   }
-  },
-  {
-   "id": "r20261107T0105ship",
-   "time": "2026-11-06T20:05-05:00",
-   "summary": "Shipping run: nothing approved to ship; Ingenuity backtest still waiting on a Backup export.",
-   "tokens": 4000,
-   "by_company": {
-    "hq": 4000
-   }
-  },
-  {
-   "id": "r20261107T1405ship",
-   "time": "2026-11-07T09:05-05:00",
-   "summary": "Shipping run: nothing approved to ship; Ingenuity backtest still waiting on a Backup export.",
-   "tokens": 4000,
-   "by_company": {
-    "hq": 4000
-   }
-  },
-  {
-   "id": "r20261108T0105ship",
-   "time": "2026-11-07T20:05-05:00",
-   "summary": "Shipping run: nothing approved to ship; Ingenuity backtest still waiting on a Backup export.",
-   "tokens": 4000,
-   "by_company": {
-    "hq": 4000
-   }
-  },
-  {
-   "id": "r20261108T1405ship",
-   "time": "2026-11-08T09:05-05:00",
-   "summary": "Shipping run: nothing approved to ship; Ingenuity backtest still waiting on a Backup export.",
-   "tokens": 4000,
-   "by_company": {
-    "hq": 4000
-   }
-  },
-  {
-   "id": "r20261109T0105ship",
-   "time": "2026-11-08T20:05-05:00",
-   "summary": "Shipping run: nothing approved to ship; Ingenuity backtest still waiting on a Backup export.",
-   "tokens": 4000,
-   "by_company": {
-    "hq": 4000
-   }
-  },
-  {
-   "id": "r20261109T1255ship",
-   "time": "2026-11-09T07:55-05:00",
-   "summary": "Shipped Ingenuity offseason backtest (PR #3): calibration change rejected, v2.7 stays live.",
-   "tokens": 40000,
-   "by_company": {
-    "hq": 5000,
-    "ingenuity": 35000
-   }
-  },
-  {
-   "id": "r20261109T1405ship",
-   "time": "2026-11-09T09:05-05:00",
-   "summary": "Shipping run: nothing approved to ship; backlog is clear.",
-   "tokens": 3000,
-   "by_company": {
-    "hq": 3000
-   }
-  },
-  {
-   "id": "r20261113T1718ship",
-   "time": "2026-11-13T12:18-05:00",
-   "summary": "Shipping run (delayed: the Nov 9 8:05 PM run was delivered 3.5 days late, so no runs happened Nov 10-13): nothing approved to ship; backlog is clear.",
-   "tokens": 5000,
-   "by_company": {
-    "hq": 5000
-   }
-  },
-  {
-   "id": "r20261114T0105ship",
-   "time": "2026-11-13T20:05-05:00",
-   "summary": "Shipped 10 approved items across 4 apps (Curiosity #12, Perseverance #5, Fantasy-Tracker #4, Creation #11) plus the JustBaked checklist page and Square research; repaired the job-board scan, which still needs one owner step (CRON_TOKEN secret).",
-   "tokens": 260000,
-   "by_company": {
-    "hq": 20000,
-    "curiosity": 45000,
-    "perseverance": 35000,
-    "jobs": 45000,
-    "nfl": 50000,
-    "justbaked": 65000
-   }
-  },
-  {
-   "id": "r20261114T1405ship",
-   "time": "2026-11-14T09:15-05:00",
-   "summary": "Shipped the job-scan guardrails (Creation PR #12); the board stays empty until the CRON_TOKEN secret is added. Nothing else approved; last night's 10 items are already in the log.",
-   "tokens": 30000,
-   "by_company": {
-    "hq": 8000,
-    "jobs": 22000
-   }
-  },
-  {
-   "id": "r20261115T0105ship",
-   "time": "2026-11-14T20:05-05:00",
-   "summary": "Shipping run cut short: it moved the HQ data refresh earlier (Creation PR #13) but stopped at an approval prompt before logging or scheduling the next run, which broke the chain until this morning.",
-   "tokens": 40000,
-   "by_company": {
-    "hq": 40000
-   }
-  },
-  {
-   "id": "r20261115T1405ship",
-   "time": "2026-11-15T09:20-05:00",
-   "summary": "Repaired the HQ data refresh (Creation PR #14: every 2 hours, plus manual starts from shipping runs) and restored the shipping schedule, which had lapsed after last night's interrupted run.",
-   "tokens": 45000,
-   "by_company": {
-    "hq": 45000
-   }
-  },
-  {
-   "id": "r20261116T0105ship",
-   "time": "2026-11-15T20:05-05:00",
-   "summary": "Shipping run: nothing approved; the HQ data repair is working (fresh data at 2:47 PM and 6:59 PM, last upkeep run ok). The upkeep instructions' stale-data fallback is written but not yet published; it needs an approval in the setup chat.",
-   "tokens": 15000,
-   "by_company": {
-    "hq": 15000
-   }
-  },
-  {
-   "id": "r20261116T1405ship",
-   "time": "2026-11-16T09:10-05:00",
-   "summary": "Shipped the HQ data lag repair (Creation PR #15, second refresh schedule). fix-empty-jobs is still waiting on the CRON_TOKEN secret. Next shipping runs are scheduled.",
-   "tokens": 20000,
-   "by_company": {
-    "hq": 20000
-   }
-  },
-  {
-   "id": "r20261117T0105ship",
-   "time": "2026-11-16T20:05-05:00",
-   "summary": "Shipping run: nothing new approved. Checked the data repair: GitHub started only 2 of about 10 scheduled slots since 9:10 AM, so the schedule alone can't be relied on; data refreshes come from the by-hand starts. fix-empty-jobs still waits on CRON_TOKEN. Next shipping runs are scheduled.",
-   "tokens": 18000,
-   "by_company": {
-    "hq": 18000
-   }
-  },
-  {
-   "id": "r20261117T1405ship",
-   "time": "2026-11-17T09:10-05:00",
-   "summary": "Shipping run: nothing approved. fix-empty-jobs still waits on the CRON_TOKEN secret. Last upkeep run (8:36 AM) was ok. Next shipping runs are scheduled.",
-   "tokens": 12000,
-   "by_company": {
-    "hq": 12000
-   }
-  },
-  {
-   "id": "r20261118T0105ship",
-   "time": "2026-11-17T20:11-05:00",
-   "summary": "Shipped all 10 items you approved Monday: Perseverance prop edge 8%, Curiosity Premium House exhibition and Snapback 0.8:1, Ingenuity March-1 restart guard (workflow switched back on) and the interval backtest (not needed), Creation receivable terms and second job source, Fantasy-Tracker lost-slip greying and the Thursday/Friday stats fill. Open: the second job source is untested live and the job board still waits on CRON_TOKEN.",
-   "tokens": 150000,
-   "by_company": {
-    "hq": 20000,
-    "perseverance": 15000,
-    "curiosity": 20000,
-    "ingenuity": 35000,
-    "jobs": 35000,
-    "nfl": 25000
-   }
-  },
-  {
-   "id": "r20261118T1405ship",
-   "time": "2026-11-18T09:10-05:00",
-   "summary": "Shipping run: nothing approved. fix-empty-jobs still waits on the CRON_TOKEN secret. Last upkeep run (8:50 AM) was ok. Next shipping runs are scheduled.",
-   "tokens": 10000,
-   "by_company": {
-    "hq": 10000
-   }
-  },
-  {
-   "id": "r20261119T0105ship",
-   "time": "2026-11-18T20:05-05:00",
-   "summary": "Shipping run: nothing approved. fix-empty-jobs still waits on the CRON_TOKEN secret. Last upkeep run (7:23 PM) was ok. Next shipping runs are scheduled.",
-   "tokens": 10000,
-   "by_company": {
-    "hq": 10000
-   }
-  },
-  {
-   "id": "r20261119T1405ship",
-   "time": "2026-11-19T09:10-05:00",
-   "summary": "Shipping run: nothing approved. fix-empty-jobs still waits on the CRON_TOKEN secret. Last upkeep run (7:13 AM) was ok. Next shipping runs are scheduled.",
-   "tokens": 10000,
-   "by_company": {
-    "hq": 10000
-   }
-  },
-  {
-   "id": "r20261120T0105ship",
-   "time": "2026-11-19T20:05-05:00",
-   "summary": "Shipping run: nothing approved. fix-empty-jobs still waits on the CRON_TOKEN secret. Last upkeep run (4:51 PM) was ok. Next shipping runs are scheduled.",
-   "tokens": 10000,
-   "by_company": {
-    "hq": 10000
-   }
-  },
-  {
-   "id": "r20261120T1405ship",
-   "time": "2026-11-20T09:10-05:00",
-   "summary": "Shipping run: nothing approved. fix-empty-jobs still waits on the CRON_TOKEN secret. Last upkeep run (7:54 AM) was ok. Next shipping runs are scheduled.",
-   "tokens": 10000,
-   "by_company": {
-    "hq": 10000
-   }
-  },
-  {
-   "id": "r20261121T0105ship",
-   "time": "2026-11-20T20:05-05:00",
-   "summary": "Shipping run: nothing approved. fix-empty-jobs still waits on the CRON_TOKEN secret. Last upkeep run (5:23 PM) was ok. Next shipping runs are scheduled.",
-   "tokens": 10000,
-   "by_company": {
-    "hq": 10000
-   }
-  },
-  {
-   "id": "r20261121T1405ship",
-   "time": "2026-11-21T09:10-05:00",
-   "summary": "Shipping run: nothing approved. fix-empty-jobs still waits on the CRON_TOKEN secret. Last upkeep run (7:40 AM) was ok. Next shipping runs are scheduled.",
-   "tokens": 10000,
-   "by_company": {
-    "hq": 10000
-   }
-  },
-  {
-   "id": "r20261122T0105ship",
-   "time": "2026-11-21T20:05-05:00",
-   "summary": "Shipping run: nothing approved. fix-empty-jobs still waits on the CRON_TOKEN secret. Last upkeep run (7:35 PM) was ok to run; two of the last three flagged stale data. Next shipping runs are scheduled.",
-   "tokens": 10000,
-   "by_company": {
-    "hq": 10000
-   }
-  },
-  {
-   "id": "r20261122T1405ship",
-   "time": "2026-11-22T09:10-05:00",
-   "summary": "Shipped fix-hq-data-late (Creation PR #17: three refresh slots before each upkeep run) and confirmed a hand-started refresh publishes. The last three upkeep runs all flagged stale data (ok false). fix-empty-jobs still waits on the CRON_TOKEN secret. Next shipping runs are scheduled.",
-   "tokens": 25000,
-   "by_company": {
-    "hq": 25000
-   }
-  },
-  {
-   "id": "r20261123T0105ship",
-   "time": "2026-11-22T20:05-05:00",
-   "summary": "Shipping run: nothing approved. fix-empty-jobs still waits on the CRON_TOKEN secret. The last two upkeep runs (1:35 PM and 7:36 PM) ran on fresh data, so the PR #17 refresh slots are working. Next shipping runs are scheduled.",
-   "tokens": 10000,
-   "by_company": {
-    "hq": 10000
-   }
-  },
-  {
-   "id": "r20261123T1405ship",
-   "time": "2026-11-23T09:15-05:00",
-   "summary": "Shipping run: fix-hq-data-morning shipped (extra 7:07 AM ET refresh line); fix-value-dog-leak closed as no change (benched playbooks place exploratory bets by design). fix-empty-jobs still waits on CRON_TOKEN.",
-   "tokens": 30000,
-   "by_company": {
-    "hq": 20000,
-    "perseverance": 10000
-   }
-  },
-  {
-   "id": "r20261124T0105ship",
-   "time": "2026-11-23T20:30-05:00",
-   "summary": "Shipping run: 7 approved items shipped across Curiosity, Fantasy-Tracker, Creation and Perseverance. The Muse feed is gone (404 on every shape), so that dry run proved the source can't work. Run #2 winds down, then run #3 starts at $100. fix-empty-jobs still waits on CRON_TOKEN.",
-   "tokens": 150000,
-   "by_company": {
-    "curiosity": 30000,
-    "nfl": 30000,
-    "jobs": 30000,
-    "perseverance": 30000,
-    "hq": 30000
-   }
-  },
-  {
-   "id": "r20261124T1405ship",
-   "time": "2026-11-24T09:15-05:00",
-   "summary": "Shipping run: 2 repairs shipped (Creation PR #23): Muse source and dry run retired, extra 6:37 AM HQ data slot after GitHub skipped every morning slot. Upkeep check fine (last run 8:41 AM). fix-empty-jobs still waits on CRON_TOKEN.",
-   "tokens": 40000,
-   "by_company": {
-    "hq": 20000,
-    "jobs": 20000
-   }
-  },
-  {
-   "id": "r20261125T0105ship",
-   "time": "2026-11-24T20:06-05:00",
-   "summary": "Shipping run: nothing approved. The last upkeep run (7:36 PM) was on fresh data. fix-empty-jobs still waits on the CRON_TOKEN secret. Next shipping runs are scheduled.",
-   "tokens": 10000,
-   "by_company": {
-    "hq": 10000
-   }
-  },
-  {
-   "id": "r20261125T1405ship",
-   "time": "2026-11-25T09:08-05:00",
-   "summary": "Shipping run: nothing approved. The last upkeep run (8:36 AM) was on slightly stale data but ran. fix-empty-jobs still waits on the CRON_TOKEN secret. Next shipping runs are scheduled.",
-   "tokens": 10000,
-   "by_company": {
-    "hq": 10000
-   }
-  },
-  {
-   "id": "r20261126T0105ship",
-   "time": "2026-11-25T20:06-05:00",
-   "summary": "Shipping run: nothing approved. The last upkeep run (7:38 PM) was on fresh data. fix-empty-jobs still waits on the CRON_TOKEN secret. Next shipping runs are scheduled.",
-   "tokens": 10000,
-   "by_company": {
-    "hq": 10000
-   }
-  },
-  {
-   "id": "r20261126T1405ship",
-   "time": "2026-11-26T09:08-05:00",
-   "summary": "Shipping run: nothing approved. The last upkeep run (8:37 AM) was on fresh data. fix-empty-jobs still waits on the CRON_TOKEN secret. Next shipping runs are scheduled.",
-   "tokens": 10000,
-   "by_company": {
-    "hq": 10000
-   }
-  },
-  {
-   "id": "r20261127T0105ship",
-   "time": "2026-11-26T20:07-05:00",
-   "summary": "Shipping run: nothing approved. The last upkeep run (7:36 PM) was on fresh data. fix-empty-jobs still waits on the CRON_TOKEN secret. Next shipping runs are scheduled.",
-   "tokens": 10000,
-   "by_company": {
-    "hq": 10000
-   }
-  },
-  {
-   "id": "r20261127T1405ship",
-   "time": "2026-11-27T09:07-05:00",
-   "summary": "Shipping run: nothing approved. The last upkeep run (8:40 AM) ran on slightly stale data. fix-empty-jobs still waits on the CRON_TOKEN secret. Next shipping runs are scheduled.",
-   "tokens": 10000,
-   "by_company": {
-    "hq": 10000
-   }
-  },
-  {
-   "id": "r20261128T0105ship",
-   "time": "2026-11-27T20:07-05:00",
-   "summary": "Shipping run: nothing approved. The last upkeep run (7:35 PM) was on fresh data. fix-empty-jobs still waits on the CRON_TOKEN secret. Next shipping runs are scheduled.",
-   "tokens": 10000,
-   "by_company": {
-    "hq": 10000
-   }
-  },
-  {
-   "id": "r20261128T1405ship",
-   "time": "2026-11-28T09:07-05:00",
-   "summary": "Shipping run: nothing approved. The last upkeep run (8:45 AM) was on fresh data. fix-empty-jobs still waits on the CRON_TOKEN secret. Next shipping runs are scheduled.",
-   "tokens": 10000,
-   "by_company": {
-    "hq": 10000
-   }
-  },
-  {
-   "id": "r20261129T0105ship",
-   "time": "2026-11-28T20:07-05:00",
-   "summary": "Shipping run: nothing approved. The last upkeep run (7:35 PM) was on fresh data. fix-empty-jobs still waits on the CRON_TOKEN secret. Next shipping runs are scheduled.",
-   "tokens": 10000,
-   "by_company": {
-    "hq": 10000
-   }
-  },
-  {
-   "id": "r20261129T1405ship",
-   "time": "2026-11-29T09:40-05:00",
-   "summary": "Shipping run: 6 approved items shipped across Curiosity (Snapback loss cap; Black Swan root cause and fill guard), Fantasy-Tracker (need beside matchup, games to spare) and Creation (resume variant draft; Remotive feed added off after a dry run with 0 matches). fix-empty-jobs still waits on CRON_TOKEN.",
-   "tokens": 160000,
-   "by_company": {
-    "curiosity": 40000,
-    "nfl": 30000,
-    "jobs": 70000,
-    "hq": 20000
-   }
-  },
-  {
-   "id": "r20261130T0105ship",
-   "time": "2026-11-29T20:07-05:00",
-   "summary": "Shipping run: nothing approved. The last upkeep run (7:35 PM) was on fresh data. fix-empty-jobs still waits on the CRON_TOKEN secret. Next shipping runs are scheduled.",
-   "tokens": 10000,
-   "by_company": {
-    "hq": 10000
-   }
-  }
- ]
+  "_about": "Written by the Team Comeback HQ shipping run; the HQ autopilot applies these entries to the HQ backlog and run log. Commits to this file use [skip render].",
+  "items": [
+    {
+      "id": "p20261027nfl",
+      "status": "shipped",
+      "repo": "TeamComeback/Fantasy-Tracker",
+      "link": "https://github.com/TeamComeback/Fantasy-Tracker/pull/2",
+      "commit": "9571601",
+      "note": "A GitHub Action fills each new week from nflverse's free stats every Tue and Wed at 7:15 AM. Matched every hand-logged week exactly and backfilled Week 7 for 11 legs.",
+      "owner_action": "",
+      "at": "2026-10-28T09:45-04:00"
+    },
+    {
+      "id": "p20261027perseverance",
+      "status": "shipped",
+      "repo": "TeamComeback/Perseverance",
+      "link": "https://github.com/TeamComeback/Perseverance/pull/1",
+      "commit": "156cc67",
+      "note": "Closing odds were already captured on each scan; each leg now also records when its close was taken, and the dashboard shows CLV with leg count, minutes before start, and legs with no close.",
+      "owner_action": "",
+      "at": "2026-10-28T09:45-04:00"
+    },
+    {
+      "id": "p20261027curiosity",
+      "status": "shipped",
+      "repo": "TeamComeback/Curiosity",
+      "link": "https://github.com/TeamComeback/Curiosity/pull/6",
+      "commit": "23db39c",
+      "note": "Firms that trail SPY on all of the last 20 sessions get a 'Thesis review due' badge on the dashboard; it clears itself when they catch up. First possible flag mid-November (11 sessions so far).",
+      "owner_action": "",
+      "at": "2026-10-28T09:45-04:00"
+    },
+    {
+      "id": "p20261028jobs",
+      "status": "shipped",
+      "repo": "TeamComeback/Creation",
+      "link": "https://github.com/TeamComeback/Creation/pull/8",
+      "commit": "61c229c",
+      "note": "3 of 62 Florida jobs now score 70+ (Ally fraud analyst, Fortegra claims analyst, Siemens shipping/receiving), up from 0. IT/cyber/drafting 'operations analyst' roles and 7+ year asks now drop below 40. Skipped the plan's SQL/Python/Tableau keywords since they aren't on the resume.",
+      "owner_action": "",
+      "at": "2026-10-28T20:20-04:00"
+    },
+    {
+      "id": "p20261028perseverance",
+      "status": "shipped",
+      "repo": "TeamComeback/Perseverance",
+      "link": "https://github.com/TeamComeback/Perseverance/pull/2",
+      "commit": "f769ad9",
+      "note": "Month-end mode: in the last 4 days of a month each scan may spend about twice as much (about 31 credits now) and minor sports are always considered, so credits don't expire unused. The 25-credit floor still holds.",
+      "owner_action": "",
+      "at": "2026-10-28T20:20-04:00"
+    },
+    {
+      "id": "p20261028curiosity",
+      "status": "shipped",
+      "repo": "TeamComeback/Curiosity",
+      "link": "https://github.com/TeamComeback/Curiosity/pull/7",
+      "commit": "77ac064",
+      "note": "Black Swan is now exhibition: out of the racing pool, open positions run to their stops, no new entries, and its card says why. Bringing it back is a config change after a passed thesis review.",
+      "owner_action": "Tell the HQ when Black Swan should rejoin the race after its thesis review.",
+      "at": "2026-10-28T20:20-04:00"
+    },
+    {
+      "id": "p20261028nfl",
+      "status": "shipped",
+      "repo": "TeamComeback/Fantasy-Tracker",
+      "link": "https://github.com/TeamComeback/Fantasy-Tracker/pull/3",
+      "commit": "8449ae4",
+      "note": "Each slip card shows its chance to cash and each slip page shows the weakest leg and expected value. Today: Goat Whale and New Systems under 0.1%, Fun 0.6%; weakest leg DJ Moore at about 1%. Computed live, so it updates with each weekly auto-fill.",
+      "owner_action": "",
+      "at": "2026-10-29T09:55-04:00"
+    },
+    {
+      "id": "p20261025curiosity",
+      "status": "shipped",
+      "repo": "TeamComeback/Curiosity",
+      "link": "https://github.com/TeamComeback/Curiosity/pull/8",
+      "commit": "80206a6",
+      "note": "Full Throttle is retired (no new trades, no AI playbook call, history kept); Rapid Fire races on its own rules. Kept Rapid Fire's settings because the two results were within noise and Full Throttle's 3x ETFs would add risk.",
+      "owner_action": "",
+      "at": "2026-10-29T09:55-04:00"
+    },
+    {
+      "id": "fix-offseason-ingenuity",
+      "status": "blocked",
+      "repo": "TeamComeback/Ingenuity",
+      "link": "",
+      "commit": "",
+      "note": "The 212 graded games live only in the app's storage on your phone, not in the repo, so there's nothing to freeze or backtest yet.",
+      "owner_action": "In Ingenuity, open Backup and save a backup file, then attach it in the HQ setup chat. The agent will freeze it and run the backtest.",
+      "at": "2026-10-29T09:55-04:00"
+    },
+    {
+      "id": "p20261029curiosity",
+      "status": "shipped",
+      "repo": "TeamComeback/Curiosity",
+      "link": "https://github.com/TeamComeback/Curiosity/pull/10",
+      "commit": "5bcc541",
+      "note": "Trend Co. takes no new entries at 6+ open positions; governor refuses a 7th order; current 9 left to close naturally.",
+      "owner_action": "",
+      "at": "2026-11-04T20:15-05:00"
+    },
+    {
+      "id": "p20261031curiosity",
+      "status": "shipped",
+      "repo": "TeamComeback/Curiosity",
+      "link": "https://github.com/TeamComeback/Curiosity/pull/11",
+      "commit": "183f950",
+      "note": "VWAP pullbacks now require >=1.5x relative volume; skipped signals journaled.",
+      "owner_action": "",
+      "at": "2026-11-04T20:15-05:00"
+    },
+    {
+      "id": "fix-offseason-ingenuity",
+      "status": "shipped",
+      "repo": "TeamComeback/Ingenuity",
+      "link": "https://github.com/TeamComeback/Ingenuity/pull/3",
+      "commit": "318c98c",
+      "note": "Froze 701 graded 2026 games (489 on v2.7). Calibration change rejected: fixes the +0.23 bias but MAE 3.41->3.42 and O/U 52.4%->52.3%; bias within noise; 0 closing lines. v2.7 unchanged.",
+      "owner_action": "",
+      "at": "2026-11-09T07:55-05:00"
+    },
+    {
+      "id": "fix-dd-trend",
+      "status": "shipped",
+      "repo": "TeamComeback/Curiosity",
+      "link": "https://github.com/TeamComeback/Curiosity/pull/12",
+      "commit": "7f3d1f3",
+      "note": "Trend Co. now trades half size until its win rate tops 30% (4 of 23 today), and no single entry can use more than 20% of the firm. The journal logs each resize. The thesis-review journal entry was skipped because the trading job owns that file.",
+      "owner_action": "",
+      "at": "2026-11-13T20:40-05:00"
+    },
+    {
+      "id": "p20261109curiosity",
+      "status": "shipped",
+      "repo": "TeamComeback/Curiosity",
+      "link": "https://github.com/TeamComeback/Curiosity/pull/12",
+      "commit": "7f3d1f3",
+      "note": "Shipped together with fix-dd-trend: half size until the win rate tops 30%.",
+      "owner_action": "",
+      "at": "2026-11-13T20:40-05:00"
+    },
+    {
+      "id": "p20261106curiosity",
+      "status": "shipped",
+      "repo": "TeamComeback/Curiosity",
+      "link": "https://github.com/TeamComeback/Curiosity/pull/12",
+      "commit": "7f3d1f3",
+      "note": "Trend Co. and Snapback Partners cap any one entry at 20% of the firm, so settled cash stays for the next setup.",
+      "owner_action": "",
+      "at": "2026-11-13T20:40-05:00"
+    },
+    {
+      "id": "p20261031perseverance",
+      "status": "shipped",
+      "repo": "TeamComeback/Perseverance",
+      "link": "https://github.com/TeamComeback/Perseverance/pull/5",
+      "commit": "db2049f",
+      "note": "value_dog (CLV -4.1% over 10 legs) is benched until its CLV turns positive over 5+ legs. It still places the odd exploratory bet, so it can return on its own. The $5 minimum bet is unchanged.",
+      "owner_action": "",
+      "at": "2026-11-13T20:40-05:00"
+    },
+    {
+      "id": "p20261027jobs",
+      "status": "shipped",
+      "repo": "TeamComeback/Creation",
+      "link": "https://creation-lc6a.onrender.com/",
+      "commit": "",
+      "note": "This was already on the board: every job carries its metro, and the board has Tampa Bay, Jacksonville, Orlando and Tallahassee filter chips. The board is empty because no scan has run; see the repair.",
+      "owner_action": "",
+      "at": "2026-11-13T20:40-05:00"
+    },
+    {
+      "id": "p20261029jobs",
+      "status": "shipped",
+      "repo": "TeamComeback/Creation",
+      "link": "https://creation-lc6a.onrender.com/",
+      "commit": "",
+      "note": "This was already on the board: each job has Applied and Dismiss buttons, the New view hides jobs you've handled, and marks survive restarts through the snapshot.",
+      "owner_action": "",
+      "at": "2026-11-13T20:40-05:00"
+    },
+    {
+      "id": "fix-empty-jobs",
+      "status": "blocked",
+      "repo": "TeamComeback/Creation",
+      "link": "https://github.com/TeamComeback/Creation/pull/11",
+      "commit": "e29a7a8",
+      "note": "Repair shipped. No scan has run since Oct 26 because the outside scheduler stopped calling the board, so all 62 matches aged out on Nov 9. The GitHub snapshot job can now run the scan every morning at 10:45 AM, but it needs the board's scan password.",
+      "owner_action": "At a computer: in Render (creation-lc6a, Environment) copy CRON_TOKEN; in GitHub (TeamComeback/Creation, Settings, Secrets and variables, Actions) add a secret named CRON_TOKEN with that value. Scans start the next morning.",
+      "at": "2026-11-13T20:40-05:00"
+    },
+    {
+      "id": "p20261029nfl",
+      "status": "shipped",
+      "repo": "TeamComeback/Fantasy-Tracker",
+      "link": "https://github.com/TeamComeback/Fantasy-Tracker/pull/4",
+      "commit": "5ffaa0f",
+      "note": "Injury tags now refresh from ESPN's injury report Wed-Fri 4:40 PM, Sun 8:40 AM and Mon 5:40 PM. A first dry run found Evans now Out (Achilles), Herbert cleared, and Nacua on IR.",
+      "owner_action": "",
+      "at": "2026-11-13T20:40-05:00"
+    },
+    {
+      "id": "p20261031nfl",
+      "status": "shipped",
+      "repo": "TeamComeback/Fantasy-Tracker",
+      "link": "https://github.com/TeamComeback/Fantasy-Tracker/pull/4",
+      "commit": "5ffaa0f",
+      "note": "Over legs that need more than double their 2026 per-game rate now show a pace alert, and each slip card shows its count. Example: Herbert needs 2.22 TD/g, 3.0x his 0.75/g.",
+      "owner_action": "",
+      "at": "2026-11-13T20:40-05:00"
+    },
+    {
+      "id": "p20261023justbaked",
+      "status": "shipped",
+      "repo": "",
+      "link": "https://claude.ai/artifact/KW293JCWBggDaXxfsAnPud",
+      "commit": "",
+      "note": "Built a phone checklist page for the four launch items. Her answers save as she goes and you can see them on the page. It changes nothing in Square.",
+      "owner_action": "Share the page with Alyiza from its Share menu (edit access, so she can save). Until then only you can open it.",
+      "at": "2026-11-13T20:40-05:00"
+    },
+    {
+      "id": "seed5",
+      "status": "shipped",
+      "repo": "",
+      "link": "https://claude.ai/artifact/KW293JCWBggDaXxfsAnPud",
+      "commit": "",
+      "note": "Folded into the checklist page: each item has an example format. The agent did not guess charity names, social links or the cake price, since only Alyiza knows them.",
+      "owner_action": "",
+      "at": "2026-11-13T20:40-05:00"
+    },
+    {
+      "id": "p20261113justbaked",
+      "status": "shipped",
+      "repo": "",
+      "link": "",
+      "commit": "",
+      "note": "Research written up; read it on the card.",
+      "owner_action": "Optional, at a computer in the Square Dashboard: turn on order-ahead and pickup scheduling, and confirm that new-order alerts reach Alyiza's phone.",
+      "deliverable": "What Square can already do, free: Square Online's free plan takes pickup and local-delivery orders, lets customers order ahead for a set date and time, and pulls items and prices from the same Square catalog as the register, so updating an item once updates the site. It charges 2.9% + 30c per online sale; customer accounts, a custom domain and product reviews need a paid plan.\n\nWhat the HQ could add: Square's developer API (free) can read orders and sales with a read-only access token, so the HQ could post a weekly JustBaked sales recap and flag big orders. Zapier also connects to Square (New Order, New Payment, New Customer triggers) to text or email each new order, but it is a separate account with its own limits.\n\nWhat only you or Alyiza can do, at a computer, about 15 minutes: in the Square Dashboard, turn on pickup scheduling and order-ahead, confirm order alerts go to her phone in the Square app, and, if you want the weekly recap, create a read-only personal access token in Square's Developer Dashboard and give it to the HQ as a secret.\n\nRecommendation: start free. Turn on order-ahead and phone alerts in Square, then decide on the HQ recap after a month of orders.\n\nSources: squareup.com/us/en/online-store/plans, business.org Square Online review, help.zapier.com Square guide, developer.squareup.com Orders and Reporting docs.",
+      "at": "2026-11-13T20:40-05:00"
+    },
+    {
+      "id": "fix-empty-jobs",
+      "status": "blocked",
+      "repo": "TeamComeback/Creation",
+      "link": "https://github.com/TeamComeback/Creation/pull/12",
+      "commit": "7fd986f",
+      "note": "Plan steps 2-4 shipped (PRs #11 and #12): the snapshot job runs the scan at 10:45 AM and fails loudly when the secret is missing or a scan keeps 0 jobs; cron-job.org references removed. Step 5 waits on the secret.",
+      "owner_action": "At a computer: copy CRON_TOKEN from Render (creation-lc6a, Environment) into GitHub: TeamComeback/Creation, Settings, Secrets and variables, Actions, New secret named CRON_TOKEN.",
+      "at": "2026-11-14T09:15-05:00"
+    },
+    {
+      "id": "fix-hq-data-stall",
+      "status": "shipped",
+      "repo": "TeamComeback/Creation",
+      "link": "https://github.com/TeamComeback/Creation/pull/14",
+      "commit": "2d545f3",
+      "note": "Cause: GitHub's scheduler fired only 3 of the HQ data job's scheduled runs since Nov 13, and none after Sat 1:31 PM. Fix: the job now runs every 2 hours, shipping runs start it by hand, and a fresh refresh was started this morning.",
+      "owner_action": "",
+      "at": "2026-11-15T09:20-05:00"
+    },
+    {
+      "id": "fix-hq-data-lag",
+      "title": "Find out why the HQ data refresh missed its overnight slots",
+      "repo": "TeamComeback/Creation",
+      "pr": "https://github.com/TeamComeback/Creation/pull/15",
+      "commit": "9eceb72",
+      "time": "2026-11-16T09:10-05:00",
+      "summary": "Cause: every run that started succeeded; GitHub simply never started several scheduled slots (none between 1:30 AM and 9:08 AM ET). Added a second cron line at :47 on the odd hours so a dropped slot is covered an hour later; shipping runs still start the job by hand. The collector is unchanged."
+    },
+    {
+      "id": "fix-hq-data-lag",
+      "title": "Find out why the HQ data refresh missed its overnight slots",
+      "repo": "TeamComeback/Creation",
+      "pr": "https://github.com/TeamComeback/Creation/pull/15",
+      "commit": "9eceb72",
+      "time": "2026-11-16T20:05-05:00",
+      "summary": "Check after PR #15: of about 10 scheduled slots between 9:10 AM and 8 PM ET only 2 started (1:33 PM and 6:51 PM); every run that started succeeded, so the cause is GitHub not starting scheduled runs, not a failure in the job. More cron lines did not raise the rate, so I'm leaving the two-line schedule as is. What keeps the data fresh is the by-hand start from each shipping run (9:05 AM, 8:05 PM) and the upkeep run's own fallback, which is written but not yet published. Closing the repair as done; the publish of that fallback is the open step."
+    },
+    {
+      "id": "p20261115perseverance",
+      "status": "shipped",
+      "repo": "TeamComeback/Perseverance",
+      "link": "https://github.com/TeamComeback/Perseverance/pull/6",
+      "commit": "59a4616",
+      "note": "Props now need an 8% edge (was 4%). The live value sits in docs/data/state.json, so that is what changed, with a journal note to revert to 4% once CLV is positive over 30+ bets. The $5 minimum bet, game-bet edge and credit floor are unchanged. Tests pass; no live agent run was possible from here.",
+      "owner_action": "",
+      "at": "2026-11-17T20:11-05:00"
+    },
+    {
+      "id": "p20261114curiosity",
+      "status": "shipped",
+      "repo": "TeamComeback/Curiosity",
+      "link": "https://github.com/TeamComeback/Curiosity/pull/13",
+      "commit": "5397e2f",
+      "note": "Premium House is now an exhibition firm: it keeps trading on paper but is out of the race pool, leaderboard and SPY comparison until its thesis review passes. Tests pass; no live agent run was possible from here.",
+      "owner_action": "",
+      "at": "2026-11-17T20:11-05:00"
+    },
+    {
+      "id": "p20261115curiosity",
+      "status": "shipped",
+      "repo": "TeamComeback/Curiosity",
+      "link": "https://github.com/TeamComeback/Curiosity/pull/13",
+      "commit": "5397e2f",
+      "note": "Snapback's minimum reward-to-risk is now 0.8:1. The 1:1 floor was the agent's own rule, so the change is in its decision prompt, and each thesis must state the ratio so the change can be judged later. Other firms and all size caps are unchanged.",
+      "owner_action": "",
+      "at": "2026-11-17T20:11-05:00"
+    },
+    {
+      "id": "p20261114ingenuity",
+      "status": "shipped",
+      "repo": "TeamComeback/Ingenuity",
+      "link": "https://github.com/TeamComeback/Ingenuity/pull/4",
+      "commit": "352843c",
+      "note": "The Refresh stats workflow has an offseason guard: scheduled runs do nothing until 2027-03-01, then run every morning; manual runs always fetch. It was switched off by hand on Oct 25, so I switched it back on (the guard makes that safe); the first scheduled run tomorrow should show a clean skip. The v2.7 engine is untouched.",
+      "owner_action": "",
+      "at": "2026-11-17T20:11-05:00"
+    },
+    {
+      "id": "p20261115ingenuity",
+      "status": "shipped",
+      "repo": "TeamComeback/Ingenuity",
+      "link": "https://github.com/TeamComeback/Ingenuity/pull/5",
+      "commit": "bd5a065",
+      "note": "Backtest says a narrower band isn't needed: v2.7's 80% band covers 80.2% of its 489 games with a recorded band (target 80%); the 82% in the proposal did not reproduce. Tool, data and result are in the repo (PRs #5 and #6); v2.7 stays the published model.",
+      "owner_action": "",
+      "at": "2026-11-17T20:11-05:00"
+    },
+    {
+      "id": "p20261114jobs",
+      "status": "shipped",
+      "repo": "TeamComeback/Creation",
+      "link": "https://github.com/TeamComeback/Creation/pull/16",
+      "commit": "d0e33ef",
+      "note": "Four receivable search terms added (ar specialist, payment posting specialist, collections specialist, cash applications analyst) and payment-posting and collections titles score higher. Florida only, Tampa Bay first. Real scans still wait on the CRON_TOKEN secret (fix-empty-jobs).",
+      "owner_action": "Add the CRON_TOKEN secret (see fix-empty-jobs).",
+      "at": "2026-11-17T20:11-05:00"
+    },
+    {
+      "id": "p20261115jobs",
+      "status": "shipped",
+      "repo": "TeamComeback/Creation",
+      "link": "https://github.com/TeamComeback/Creation/pull/16",
+      "commit": "d0e33ef",
+      "note": "A second free job source (The Muse, no key) now runs inside the scan beside Adzuna and JSearch, and a failure there never stops the others. Tested with sample data only: this workspace could not reach the feed, so the first real scan is the live check, and step 5 (run the snapshot job and confirm the board count) waits on the CRON_TOKEN secret.",
+      "owner_action": "Add the CRON_TOKEN secret (see fix-empty-jobs).",
+      "at": "2026-11-17T20:11-05:00"
+    },
+    {
+      "id": "p20261114nfl",
+      "status": "shipped",
+      "repo": "TeamComeback/Fantasy-Tracker",
+      "link": "https://github.com/TeamComeback/Fantasy-Tracker/pull/5",
+      "commit": "3b7264d",
+      "note": "Lost slips are greyed out with no pace alerts or injury flags (New Systems and Fun are lost; Goat Whale is the only live slip and still shows its Herbert alert). The HQ collector (Creation PR #16) skips flags on lost slips too.",
+      "owner_action": "",
+      "at": "2026-11-17T20:11-05:00"
+    },
+    {
+      "id": "p20261115nfl",
+      "status": "shipped",
+      "repo": "TeamComeback/Fantasy-Tracker",
+      "link": "https://github.com/TeamComeback/Fantasy-Tracker/pull/5",
+      "commit": "3b7264d",
+      "note": "The stats auto-fill now runs Tuesday, Wednesday, Thursday and Friday mornings (Friday added so the Thursday-night game lands). It only adds missing weeks, never overwriting settled legs or notes. Not run by hand: nothing new to fetch before Thursday's game.",
+      "owner_action": "",
+      "at": "2026-11-17T20:11-05:00"
+    },
+    {
+      "id": "fix-stale-nfl",
+      "status": "shipped",
+      "repo": "TeamComeback/Fantasy-Tracker",
+      "link": "https://github.com/TeamComeback/Fantasy-Tracker/pull/5",
+      "commit": "3b7264d",
+      "note": "Week 10 stat lines were already filled (data through Week 10, updated Nov 17), and Lamar Jackson and McLaurin are settled as losses, so New Systems and Fun show as lost. The remaining steps shipped in the two Fantasy-Tracker items above.",
+      "owner_action": "",
+      "at": "2026-11-17T20:11-05:00"
+    },
+    {
+      "id": "fix-hq-data-late",
+      "status": "shipped",
+      "repo": "TeamComeback/Creation",
+      "link": "https://github.com/TeamComeback/Creation/pull/17",
+      "commit": "6a90617",
+      "note": "Scheduled vs actual since Nov 20: every run that started succeeded, but GitHub started only about six a day, often 20 to 60 minutes late, and none in the hours before upkeep on several days (Nov 22: nothing between 4:51 AM and the 8:33 AM run). Added three schedule lines at 12:37, 17:37 and 23:37 UTC, about 55 minutes before each upkeep run (move them one hour earlier after the March 8 2027 clock change). A hand-started run at 9:06 AM published a fresh snapshot (updated 9:06 AM). The new lines raise the odds, they cannot guarantee GitHub starts them; the dependable fix is the upkeep run starting the refresh itself when data is stale.",
+      "owner_action": "",
+      "at": "2026-11-22T09:10-05:00"
+    },
+    {
+      "id": "fix-hq-data-morning",
+      "status": "shipped",
+      "repo": "TeamComeback/Creation",
+      "link": "https://github.com/TeamComeback/Creation/pull/18",
+      "commit": "4743a15",
+      "note": "Listed the HQ data runs: 12:37 UTC slot (7:37 AM ET) was never started by GitHub; only the 2:39 AM run ran before upkeep. Added an extra 7:07 AM ET (12:07 UTC) cron line. Other times unchanged.",
+      "owner_action": "None.",
+      "at": "2026-11-23T09:15-05:00"
+    },
+    {
+      "id": "fix-value-dog-leak",
+      "status": "shipped",
+      "repo": "TeamComeback/Perseverance",
+      "link": "https://github.com/TeamComeback/Creation/pull/18",
+      "commit": "",
+      "note": "No code change: the Tenn-Martin value_dog bet (placed Nov 22 02:00 ET, run 2) is the designed exploratory bet. Benched playbooks still place a bet 15% of the time so closing-line value keeps updating (config.py CLV_GATED, owner-approved Nov 13). value_dog is 11 bets, avg CLV -0.33, so it stays benched. Closed as no change; left the open bet and all parameters alone.",
+      "owner_action": "None.",
+      "at": "2026-11-23T09:15-05:00"
+    },
+    {
+      "id": "p20261118curiosity",
+      "status": "shipped",
+      "repo": "TeamComeback/Curiosity",
+      "link": "https://github.com/TeamComeback/curiosity/pull/14",
+      "commit": "5655023",
+      "note": "Trend Co. is now an exhibition firm (trades on paper, out of the race pool and SPY comparison). Rejoin rule is a config value, rejoin_win_rate 0.30 (min 10 closed trades), checked every run; the reason and rejoin condition show on its dashboard card. Open positions run to their stops as before.",
+      "owner_action": "None.",
+      "at": "2026-11-23T20:30-05:00"
+    },
+    {
+      "id": "p20261119curiosity",
+      "status": "shipped",
+      "repo": "TeamComeback/Curiosity",
+      "link": "https://github.com/TeamComeback/curiosity/pull/14",
+      "commit": "5655023",
+      "note": "Firm cards show average win, average loss (dollars and percent) and the win/loss size ratio from fully closed trades; a dash when a firm has no wins or no losses. Check: Snapback Partners averages +$3.50 (+2.5%) on 17 wins and -$6.91 (-5.3%) on 11 losses in the ledger, a 0.51:1 size ratio, so its exits (losses twice the size of wins), not its entries, are the leak.",
+      "owner_action": "None.",
+      "at": "2026-11-23T20:30-05:00"
+    },
+    {
+      "id": "p20261118nfl",
+      "status": "shipped",
+      "repo": "TeamComeback/Fantasy-Tracker",
+      "link": "https://github.com/TeamComeback/Fantasy-Tracker/pull/6",
+      "commit": "8f49d82",
+      "note": "Over legs needing more than 3x their current per-game rate now read 'Out of reach' (OUT_OF_REACH_MULT, never settles a leg) on the leg and on the slip card. Goat Whale shows Herbert as out of reach (needs 2.50 TD/g, 3.8x his 0.67). The HQ collector (Creation PR #19) reads the same 3x rule as a state, so the pace finding follows.",
+      "owner_action": "None.",
+      "at": "2026-11-23T20:30-05:00"
+    },
+    {
+      "id": "p20261119nfl",
+      "status": "shipped",
+      "repo": "TeamComeback/Fantasy-Tracker",
+      "link": "https://github.com/TeamComeback/Fantasy-Tracker/pull/6",
+      "commit": "8f49d82",
+      "note": "Each live leg shows 'Next: <opponent> allows x/g to <position>s, rank n of 32', from a new allowed block autofill.py writes to data.json (nflverse, position-level, refreshed in the Tue-Fri auto-fill). Examples: Bowers at DEN allows 70 yds/g to TEs (rank 4); Moore vs MIA allows 128 yds/g to WRs (rank 28).",
+      "owner_action": "None.",
+      "at": "2026-11-23T20:30-05:00"
+    },
+    {
+      "id": "p20261118jobs",
+      "status": "shipped",
+      "repo": "TeamComeback/Creation",
+      "link": "https://github.com/TeamComeback/Creation/pull/22",
+      "commit": "211697c",
+      "note": "Dry run added (Muse dry run workflow, saves nothing) and run from GitHub: The Muse returns 0 postings. Cause: 403 to the default python client, then 404 on every request shape (even no filters), so its public jobs endpoint has moved or been shut down. Added browser headers and 'Tampa, FL' form (PRs #20-#21), neither helps. No parser fix possible. The scan stays failure-safe (a dead source is skipped). Next step needs a new source or the Muse's current API address.",
+      "owner_action": "Optional: tell me whether to look for another free job source.",
+      "at": "2026-11-23T20:30-05:00"
+    },
+    {
+      "id": "p20261119perseverance",
+      "status": "shipped",
+      "repo": "TeamComeback/Perseverance",
+      "link": "https://github.com/TeamComeback/Perseverance/pull/11",
+      "commit": "ab06b49",
+      "note": "Agent tab has a Playbook scorecard (bets, record, staked, profit, ROI, average CLV, paused flag), current run first with an all-runs toggle; written to state.scorecard every run.",
+      "owner_action": "None.",
+      "at": "2026-11-23T20:30-05:00"
+    },
+    {
+      "id": "t20261123run3",
+      "status": "shipped",
+      "repo": "TeamComeback/Perseverance",
+      "link": "https://github.com/TeamComeback/Perseverance/pull/11",
+      "commit": "ab06b49",
+      "note": "Owner's q10 answer: end run #2, start run #3 at $100. config.END_RUNS puts run #2 in wind-down: no new bets, the 3 open $5 bets settle, then the run is archived with record, ROI, CLV and final equity and run #3 starts at $100. Waiting for the open bets keeps run #2's stakes out of run #3's bankroll. The $5 minimum and credit floor are unchanged.",
+      "owner_action": "None.",
+      "at": "2026-11-23T20:30-05:00"
+    },
+    {
+      "id": "fix-hq-data-morning-recheck",
+      "status": "shipped",
+      "repo": "TeamComeback/Creation",
+      "link": "https://github.com/TeamComeback/Creation/pull/23",
+      "commit": "767e8e4",
+      "note": "Checked: GitHub started no HQ data run between 04:49 and 14:07 UTC on Nov 24, so the 11:49 PM-era snapshot stood in for the 8:33 AM upkeep; the 12:07 and 12:37 slots and every :17/:47 slot were skipped, nothing failed. Added one more early slot (11:37 UTC, 6:37 AM ET). Dropped slots are GitHub's, so the shipping run's manual dispatch remains the backstop.",
+      "owner_action": "None.",
+      "at": "2026-11-24T09:15-05:00"
+    },
+    {
+      "id": "fix-wf-creation-muse-dry-run",
+      "status": "shipped",
+      "repo": "TeamComeback/Creation",
+      "link": "https://github.com/TeamComeback/Creation/pull/23",
+      "commit": "767e8e4",
+      "note": "Muse dry run workflow disabled and renamed (retired); source_muse.ENABLED = False (code kept) and the scan skips it quietly, not as an error. Adzuna and JSearch untouched. A by-hand Job snapshot run at the 10 AM scan slot still fails only on the missing CRON_TOKEN (the known blocker); the non-scan 12:55 UTC snapshot run succeeded.",
+      "owner_action": "None.",
+      "at": "2026-11-24T09:15-05:00"
+    },
+    {
+      "id": "p20261124curiosity",
+      "status": "shipped",
+      "repo": "TeamComeback/Curiosity",
+      "link": "https://github.com/TeamComeback/curiosity/pull/16",
+      "commit": "9eec139",
+      "note": "Snapback now skips an entry whose stop is wider than 1.5x its own average win (2.5% on 19 wins, a 3.8% cap, active once it has 8 winners; MEANREV_LOSS_CAP in config, mult None turns it off). Skips only, never moves the stop. Retro check on its 33 closed trades: 14 losses averaged -4.5%; the 7 over 3.8% (mostly stops and time stops) drive that, the other 7 average -1.7%. The ledger has no stop distance, so it is a proxy and wins from skipped entries are not counted.",
+      "owner_action": "None.",
+      "at": "2026-11-29T09:40-05:00"
+    },
+    {
+      "id": "p20261125curiosity",
+      "status": "shipped",
+      "repo": "TeamComeback/Curiosity",
+      "link": "https://github.com/TeamComeback/curiosity/pull/16",
+      "commit": "9eec139",
+      "note": "Root cause: Black Swan's ALNY bear put spread on Nov 9 was approved for $54 (2 contracts at ~0.27) but the broker reported a 4.15 fill on a ~0.3 limit, so $850 was booked against $267 of cash and cash went to -$411. A limit order can't fill above its limit, so a reported fill above it is now booked at the limit and journaled as a reconcile. Eliminated firms already can't trade, and Black Swan is exhibition so the race pool excludes it. Its two open spreads (marks near 0.02) and history are untouched.",
+      "owner_action": "None.",
+      "at": "2026-11-29T09:40-05:00"
+    },
+    {
+      "id": "p20261124nfl",
+      "status": "shipped",
+      "repo": "TeamComeback/Fantasy-Tracker",
+      "link": "https://github.com/TeamComeback/Fantasy-Tracker/pull/8",
+      "commit": "7d8c788",
+      "note": "Each live over leg now reads 'needs X/g' next to the next opponent and what that defense allows at the leg's stat (this builds on PR #6's allowed block). Checked at 400px, no horizontal scroll.",
+      "owner_action": "None.",
+      "at": "2026-11-29T09:40-05:00"
+    },
+    {
+      "id": "p20261125nfl",
+      "status": "shipped",
+      "repo": "TeamComeback/Fantasy-Tracker",
+      "link": "https://github.com/TeamComeback/Fantasy-Tracker/pull/8",
+      "commit": "7d8c788",
+      "note": "Legs that are still ahead of their own pace show 'can miss N of M games and still clear' at his 2026 per-game rate, or 'needs every remaining game'; hidden for settled legs, lost slips, under legs and legs behind their own rate. Bowers shows can miss 1 of 6 on the live numbers.",
+      "owner_action": "None.",
+      "at": "2026-11-29T09:40-05:00"
+    },
+    {
+      "id": "p20261119jobs",
+      "status": "shipped",
+      "repo": "TeamComeback/Creation",
+      "link": "https://github.com/TeamComeback/Creation/pull/25",
+      "commit": "6daa07c",
+      "note": "Saved resume/cash-application.md: leads with Sysco payment application and check processing, then Regions and Wells Fargo, targets the AR search terms. The repo holds no resume text, so it is built only from facts already in the profile; dates, numbers and contact details are [brackets] to fill in, nothing invented. The README links it; the job board does not, because the board is public.",
+      "owner_action": "Fill in the [brackets] (dates, one result per job, contact details) before using it.",
+      "at": "2026-11-29T09:40-05:00"
+    },
+    {
+      "id": "p20261124jobs",
+      "status": "shipped",
+      "repo": "TeamComeback/Creation",
+      "link": "https://github.com/TeamComeback/Creation/pull/26",
+      "commit": "d688fb5",
+      "note": "Added Remotive (remote jobs, no key) as source_remotive.py, off by default, one request per scan to respect its terms (4 fetches a day, 24 hour delay, link back, no passing jobs on). Dry run from Actions: HTTP 200, 16 postings in the finance category, 15 US-eligible, 0 match a target title, so it stays off. It lists remote roles only, never Tampa Bay or Jacksonville on-site jobs. USAJobs needs a key and Arbeitnow is Europe-focused, so neither was added.",
+      "owner_action": "Optional: say if remote roles are worth searching, or if you'd rather add a paid job-search key.",
+      "at": "2026-11-29T09:40-05:00"
+    },
+    {
+      "id": "fix-ungraded-perseverance",
+      "status": "shipped",
+      "repo": "TeamComeback/Perseverance",
+      "link": "https://github.com/TeamComeback/Perseverance/pull/21",
+      "commit": "ad52788",
+      "note": "Added a read-only score check (Agent workflow, mode scoreprobe, 2 credits per sport) and ran it. Result: the Odds API returns Finnish Liiga (7 games) and boxing (32 games) but marks none of them completed, and the KooKoo vs HPK and Teraji vs Amador event ids are not in the response at all, so neither sport has a usable score source. The grader is not at fault, so nothing was changed in it and betting rules were left alone. KooKoo (8801d46d) will void on Dec 1 and the boxing bet (d4f5633c) follows the same rule, 4 days after its start.",
+      "owner_action": "Decide whether Perseverance should keep betting on Liiga and boxing, which cannot be graded automatically, or settle those bets by hand.",
+      "at": "2026-11-30T09:20-05:00"
+    }
+  ],
+  "runs": [
+    {
+      "id": "r20261028T0700ship",
+      "time": "2026-10-28T07:00-04:00",
+      "summary": "Shipping run: fixed Trend Co.'s failing plan sessions (Curiosity #5: tolerant JSON parsing, bigger retry); set up this shipping log so shipped work reaches the HQ.",
+      "tokens": 60000,
+      "by_company": {
+        "hq": 30000,
+        "curiosity": 30000
+      }
+    },
+    {
+      "id": "r20261028T0945ship",
+      "time": "2026-10-28T09:45-04:00",
+      "summary": "Shipping run: 3 shipped (Fantasy-Tracker #2 weekly stats auto-fill, Perseverance #1 closing-line timing, Curiosity #6 SPY thesis-review flag). Rapid Fire/Full Throttle merge and Ingenuity backtest next.",
+      "tokens": 110000,
+      "by_company": {
+        "hq": 10000,
+        "nfl": 45000,
+        "perseverance": 30000,
+        "curiosity": 25000
+      }
+    },
+    {
+      "id": "r20261029T0020ship",
+      "time": "2026-10-28T20:20-04:00",
+      "summary": "Shipping run: 3 shipped (Creation #8 fit-score retune, Perseverance #2 month-end credit mode, Curiosity #7 Black Swan to exhibition). Still queued: Rapid Fire/Full Throttle merge, Ingenuity backtest, NFL slip hit chance.",
+      "tokens": 120000,
+      "by_company": {
+        "hq": 10000,
+        "jobs": 50000,
+        "perseverance": 30000,
+        "curiosity": 30000
+      }
+    },
+    {
+      "id": "r20261029T0955ship",
+      "time": "2026-10-29T09:55-04:00",
+      "summary": "Shipping run: 2 shipped (Fantasy-Tracker #3 slip hit chances, Curiosity #8 Full Throttle retired into Rapid Fire); Ingenuity backtest blocked until a Backup export of the graded games is shared. Backlog now clear.",
+      "tokens": 90000,
+      "by_company": {
+        "hq": 8000,
+        "nfl": 45000,
+        "curiosity": 25000,
+        "ingenuity": 12000
+      }
+    },
+    {
+      "id": "r20261030T0006ship",
+      "time": "2026-10-29T20:06-04:00",
+      "summary": "Shipping run: nothing approved to ship; Ingenuity backtest still waiting on a Backup export.",
+      "tokens": 5000,
+      "by_company": {
+        "hq": 5000
+      }
+    },
+    {
+      "id": "r20261030T1309ship",
+      "time": "2026-10-30T09:09-04:00",
+      "summary": "Shipping run: nothing approved to ship; Ingenuity backtest still waiting on a Backup export.",
+      "tokens": 5000,
+      "by_company": {
+        "hq": 5000
+      }
+    },
+    {
+      "id": "r20261031T0006ship",
+      "time": "2026-10-30T20:06-04:00",
+      "summary": "Shipping run: nothing approved to ship; Ingenuity backtest still waiting on a Backup export.",
+      "tokens": 5000,
+      "by_company": {
+        "hq": 5000
+      }
+    },
+    {
+      "id": "r20261031T1306ship",
+      "time": "2026-10-31T09:06-04:00",
+      "summary": "Shipping run: nothing approved to ship; Ingenuity backtest still waiting on a Backup export.",
+      "tokens": 5000,
+      "by_company": {
+        "hq": 5000
+      }
+    },
+    {
+      "id": "r20261101T0106ship",
+      "time": "2026-10-31T21:06-04:00",
+      "summary": "Shipping run: nothing approved to ship; Ingenuity backtest still waiting on a Backup export.",
+      "tokens": 5000,
+      "by_company": {
+        "hq": 5000
+      }
+    },
+    {
+      "id": "r20261101T1409ship",
+      "time": "2026-11-01T09:09-05:00",
+      "summary": "Shipping run: nothing approved to ship; Ingenuity backtest still waiting on a Backup export.",
+      "tokens": 5000,
+      "by_company": {
+        "hq": 5000
+      }
+    },
+    {
+      "id": "r20261102T0105ship",
+      "time": "2026-11-01T20:05-05:00",
+      "summary": "Shipping run: nothing approved to ship; Ingenuity backtest still waiting on a Backup export.",
+      "tokens": 5000,
+      "by_company": {
+        "hq": 5000
+      }
+    },
+    {
+      "id": "r20261102T1459ship",
+      "time": "2026-11-02T09:59-05:00",
+      "summary": "Shipping run: nothing approved to ship; Ingenuity backtest still waiting on a Backup export.",
+      "tokens": 5000,
+      "by_company": {
+        "hq": 5000
+      }
+    },
+    {
+      "id": "r20261103T0105ship",
+      "time": "2026-11-02T20:05-05:00",
+      "summary": "Shipping run: nothing approved to ship; Ingenuity backtest still waiting on a Backup export.",
+      "tokens": 5000,
+      "by_company": {
+        "hq": 5000
+      }
+    },
+    {
+      "id": "r20261103T1408ship",
+      "time": "2026-11-03T09:08-05:00",
+      "summary": "Shipping run: nothing approved to ship; Ingenuity backtest still waiting on a Backup export.",
+      "tokens": 5000,
+      "by_company": {
+        "hq": 5000
+      }
+    },
+    {
+      "id": "r20261104T0105ship",
+      "time": "2026-11-03T20:05-05:00",
+      "summary": "Shipping run: nothing approved to ship; Ingenuity backtest still waiting on a Backup export.",
+      "tokens": 5000,
+      "by_company": {
+        "hq": 5000
+      }
+    },
+    {
+      "id": "r20261104T1408ship",
+      "time": "2026-11-04T09:08-05:00",
+      "summary": "Shipping run: nothing approved to ship; Ingenuity backtest still waiting on a Backup export.",
+      "tokens": 5000,
+      "by_company": {
+        "hq": 5000
+      }
+    },
+    {
+      "id": "r20261104T1950ship",
+      "time": "2026-11-04T14:50-05:00",
+      "summary": "Shipping run (owner-reported bug): fixed Curiosity crash loop on Trend Co.'s XLE exit (Curiosity #9: partial fills now booked, insufficient-qty sells reconcile).",
+      "tokens": 40000,
+      "by_company": {
+        "curiosity": 40000
+      }
+    },
+    {
+      "id": "r20261105T0105ship",
+      "time": "2026-11-04T20:15-05:00",
+      "summary": "Shipping run: shipped Trend Co. 6-position cap (Curiosity PR #10) and Rapid Fire volume gate (Curiosity PR #11); Ingenuity backtest still waiting on a Backup export.",
+      "tokens": 30000,
+      "by_company": {
+        "hq": 5000,
+        "curiosity": 25000
+      }
+    },
+    {
+      "id": "r20261105T1405ship",
+      "time": "2026-11-05T09:05-05:00",
+      "summary": "Shipping run: nothing new to ship (Curiosity PR #10 and #11 already shipped, awaiting HQ sync); Ingenuity backtest still waiting on a Backup export.",
+      "tokens": 5000,
+      "by_company": {
+        "hq": 5000
+      }
+    },
+    {
+      "id": "r20261106T0105ship",
+      "time": "2026-11-05T20:05-05:00",
+      "summary": "Shipping run: nothing approved to ship; Ingenuity backtest still waiting on a Backup export.",
+      "tokens": 4000,
+      "by_company": {
+        "hq": 4000
+      }
+    },
+    {
+      "id": "r20261106T1405ship",
+      "time": "2026-11-06T09:05-05:00",
+      "summary": "Shipping run: nothing approved to ship; Ingenuity backtest still waiting on a Backup export.",
+      "tokens": 4000,
+      "by_company": {
+        "hq": 4000
+      }
+    },
+    {
+      "id": "r20261107T0105ship",
+      "time": "2026-11-06T20:05-05:00",
+      "summary": "Shipping run: nothing approved to ship; Ingenuity backtest still waiting on a Backup export.",
+      "tokens": 4000,
+      "by_company": {
+        "hq": 4000
+      }
+    },
+    {
+      "id": "r20261107T1405ship",
+      "time": "2026-11-07T09:05-05:00",
+      "summary": "Shipping run: nothing approved to ship; Ingenuity backtest still waiting on a Backup export.",
+      "tokens": 4000,
+      "by_company": {
+        "hq": 4000
+      }
+    },
+    {
+      "id": "r20261108T0105ship",
+      "time": "2026-11-07T20:05-05:00",
+      "summary": "Shipping run: nothing approved to ship; Ingenuity backtest still waiting on a Backup export.",
+      "tokens": 4000,
+      "by_company": {
+        "hq": 4000
+      }
+    },
+    {
+      "id": "r20261108T1405ship",
+      "time": "2026-11-08T09:05-05:00",
+      "summary": "Shipping run: nothing approved to ship; Ingenuity backtest still waiting on a Backup export.",
+      "tokens": 4000,
+      "by_company": {
+        "hq": 4000
+      }
+    },
+    {
+      "id": "r20261109T0105ship",
+      "time": "2026-11-08T20:05-05:00",
+      "summary": "Shipping run: nothing approved to ship; Ingenuity backtest still waiting on a Backup export.",
+      "tokens": 4000,
+      "by_company": {
+        "hq": 4000
+      }
+    },
+    {
+      "id": "r20261109T1255ship",
+      "time": "2026-11-09T07:55-05:00",
+      "summary": "Shipped Ingenuity offseason backtest (PR #3): calibration change rejected, v2.7 stays live.",
+      "tokens": 40000,
+      "by_company": {
+        "hq": 5000,
+        "ingenuity": 35000
+      }
+    },
+    {
+      "id": "r20261109T1405ship",
+      "time": "2026-11-09T09:05-05:00",
+      "summary": "Shipping run: nothing approved to ship; backlog is clear.",
+      "tokens": 3000,
+      "by_company": {
+        "hq": 3000
+      }
+    },
+    {
+      "id": "r20261113T1718ship",
+      "time": "2026-11-13T12:18-05:00",
+      "summary": "Shipping run (delayed: the Nov 9 8:05 PM run was delivered 3.5 days late, so no runs happened Nov 10-13): nothing approved to ship; backlog is clear.",
+      "tokens": 5000,
+      "by_company": {
+        "hq": 5000
+      }
+    },
+    {
+      "id": "r20261114T0105ship",
+      "time": "2026-11-13T20:05-05:00",
+      "summary": "Shipped 10 approved items across 4 apps (Curiosity #12, Perseverance #5, Fantasy-Tracker #4, Creation #11) plus the JustBaked checklist page and Square research; repaired the job-board scan, which still needs one owner step (CRON_TOKEN secret).",
+      "tokens": 260000,
+      "by_company": {
+        "hq": 20000,
+        "curiosity": 45000,
+        "perseverance": 35000,
+        "jobs": 45000,
+        "nfl": 50000,
+        "justbaked": 65000
+      }
+    },
+    {
+      "id": "r20261114T1405ship",
+      "time": "2026-11-14T09:15-05:00",
+      "summary": "Shipped the job-scan guardrails (Creation PR #12); the board stays empty until the CRON_TOKEN secret is added. Nothing else approved; last night's 10 items are already in the log.",
+      "tokens": 30000,
+      "by_company": {
+        "hq": 8000,
+        "jobs": 22000
+      }
+    },
+    {
+      "id": "r20261115T0105ship",
+      "time": "2026-11-14T20:05-05:00",
+      "summary": "Shipping run cut short: it moved the HQ data refresh earlier (Creation PR #13) but stopped at an approval prompt before logging or scheduling the next run, which broke the chain until this morning.",
+      "tokens": 40000,
+      "by_company": {
+        "hq": 40000
+      }
+    },
+    {
+      "id": "r20261115T1405ship",
+      "time": "2026-11-15T09:20-05:00",
+      "summary": "Repaired the HQ data refresh (Creation PR #14: every 2 hours, plus manual starts from shipping runs) and restored the shipping schedule, which had lapsed after last night's interrupted run.",
+      "tokens": 45000,
+      "by_company": {
+        "hq": 45000
+      }
+    },
+    {
+      "id": "r20261116T0105ship",
+      "time": "2026-11-15T20:05-05:00",
+      "summary": "Shipping run: nothing approved; the HQ data repair is working (fresh data at 2:47 PM and 6:59 PM, last upkeep run ok). The upkeep instructions' stale-data fallback is written but not yet published; it needs an approval in the setup chat.",
+      "tokens": 15000,
+      "by_company": {
+        "hq": 15000
+      }
+    },
+    {
+      "id": "r20261116T1405ship",
+      "time": "2026-11-16T09:10-05:00",
+      "summary": "Shipped the HQ data lag repair (Creation PR #15, second refresh schedule). fix-empty-jobs is still waiting on the CRON_TOKEN secret. Next shipping runs are scheduled.",
+      "tokens": 20000,
+      "by_company": {
+        "hq": 20000
+      }
+    },
+    {
+      "id": "r20261117T0105ship",
+      "time": "2026-11-16T20:05-05:00",
+      "summary": "Shipping run: nothing new approved. Checked the data repair: GitHub started only 2 of about 10 scheduled slots since 9:10 AM, so the schedule alone can't be relied on; data refreshes come from the by-hand starts. fix-empty-jobs still waits on CRON_TOKEN. Next shipping runs are scheduled.",
+      "tokens": 18000,
+      "by_company": {
+        "hq": 18000
+      }
+    },
+    {
+      "id": "r20261117T1405ship",
+      "time": "2026-11-17T09:10-05:00",
+      "summary": "Shipping run: nothing approved. fix-empty-jobs still waits on the CRON_TOKEN secret. Last upkeep run (8:36 AM) was ok. Next shipping runs are scheduled.",
+      "tokens": 12000,
+      "by_company": {
+        "hq": 12000
+      }
+    },
+    {
+      "id": "r20261118T0105ship",
+      "time": "2026-11-17T20:11-05:00",
+      "summary": "Shipped all 10 items you approved Monday: Perseverance prop edge 8%, Curiosity Premium House exhibition and Snapback 0.8:1, Ingenuity March-1 restart guard (workflow switched back on) and the interval backtest (not needed), Creation receivable terms and second job source, Fantasy-Tracker lost-slip greying and the Thursday/Friday stats fill. Open: the second job source is untested live and the job board still waits on CRON_TOKEN.",
+      "tokens": 150000,
+      "by_company": {
+        "hq": 20000,
+        "perseverance": 15000,
+        "curiosity": 20000,
+        "ingenuity": 35000,
+        "jobs": 35000,
+        "nfl": 25000
+      }
+    },
+    {
+      "id": "r20261118T1405ship",
+      "time": "2026-11-18T09:10-05:00",
+      "summary": "Shipping run: nothing approved. fix-empty-jobs still waits on the CRON_TOKEN secret. Last upkeep run (8:50 AM) was ok. Next shipping runs are scheduled.",
+      "tokens": 10000,
+      "by_company": {
+        "hq": 10000
+      }
+    },
+    {
+      "id": "r20261119T0105ship",
+      "time": "2026-11-18T20:05-05:00",
+      "summary": "Shipping run: nothing approved. fix-empty-jobs still waits on the CRON_TOKEN secret. Last upkeep run (7:23 PM) was ok. Next shipping runs are scheduled.",
+      "tokens": 10000,
+      "by_company": {
+        "hq": 10000
+      }
+    },
+    {
+      "id": "r20261119T1405ship",
+      "time": "2026-11-19T09:10-05:00",
+      "summary": "Shipping run: nothing approved. fix-empty-jobs still waits on the CRON_TOKEN secret. Last upkeep run (7:13 AM) was ok. Next shipping runs are scheduled.",
+      "tokens": 10000,
+      "by_company": {
+        "hq": 10000
+      }
+    },
+    {
+      "id": "r20261120T0105ship",
+      "time": "2026-11-19T20:05-05:00",
+      "summary": "Shipping run: nothing approved. fix-empty-jobs still waits on the CRON_TOKEN secret. Last upkeep run (4:51 PM) was ok. Next shipping runs are scheduled.",
+      "tokens": 10000,
+      "by_company": {
+        "hq": 10000
+      }
+    },
+    {
+      "id": "r20261120T1405ship",
+      "time": "2026-11-20T09:10-05:00",
+      "summary": "Shipping run: nothing approved. fix-empty-jobs still waits on the CRON_TOKEN secret. Last upkeep run (7:54 AM) was ok. Next shipping runs are scheduled.",
+      "tokens": 10000,
+      "by_company": {
+        "hq": 10000
+      }
+    },
+    {
+      "id": "r20261121T0105ship",
+      "time": "2026-11-20T20:05-05:00",
+      "summary": "Shipping run: nothing approved. fix-empty-jobs still waits on the CRON_TOKEN secret. Last upkeep run (5:23 PM) was ok. Next shipping runs are scheduled.",
+      "tokens": 10000,
+      "by_company": {
+        "hq": 10000
+      }
+    },
+    {
+      "id": "r20261121T1405ship",
+      "time": "2026-11-21T09:10-05:00",
+      "summary": "Shipping run: nothing approved. fix-empty-jobs still waits on the CRON_TOKEN secret. Last upkeep run (7:40 AM) was ok. Next shipping runs are scheduled.",
+      "tokens": 10000,
+      "by_company": {
+        "hq": 10000
+      }
+    },
+    {
+      "id": "r20261122T0105ship",
+      "time": "2026-11-21T20:05-05:00",
+      "summary": "Shipping run: nothing approved. fix-empty-jobs still waits on the CRON_TOKEN secret. Last upkeep run (7:35 PM) was ok to run; two of the last three flagged stale data. Next shipping runs are scheduled.",
+      "tokens": 10000,
+      "by_company": {
+        "hq": 10000
+      }
+    },
+    {
+      "id": "r20261122T1405ship",
+      "time": "2026-11-22T09:10-05:00",
+      "summary": "Shipped fix-hq-data-late (Creation PR #17: three refresh slots before each upkeep run) and confirmed a hand-started refresh publishes. The last three upkeep runs all flagged stale data (ok false). fix-empty-jobs still waits on the CRON_TOKEN secret. Next shipping runs are scheduled.",
+      "tokens": 25000,
+      "by_company": {
+        "hq": 25000
+      }
+    },
+    {
+      "id": "r20261123T0105ship",
+      "time": "2026-11-22T20:05-05:00",
+      "summary": "Shipping run: nothing approved. fix-empty-jobs still waits on the CRON_TOKEN secret. The last two upkeep runs (1:35 PM and 7:36 PM) ran on fresh data, so the PR #17 refresh slots are working. Next shipping runs are scheduled.",
+      "tokens": 10000,
+      "by_company": {
+        "hq": 10000
+      }
+    },
+    {
+      "id": "r20261123T1405ship",
+      "time": "2026-11-23T09:15-05:00",
+      "summary": "Shipping run: fix-hq-data-morning shipped (extra 7:07 AM ET refresh line); fix-value-dog-leak closed as no change (benched playbooks place exploratory bets by design). fix-empty-jobs still waits on CRON_TOKEN.",
+      "tokens": 30000,
+      "by_company": {
+        "hq": 20000,
+        "perseverance": 10000
+      }
+    },
+    {
+      "id": "r20261124T0105ship",
+      "time": "2026-11-23T20:30-05:00",
+      "summary": "Shipping run: 7 approved items shipped across Curiosity, Fantasy-Tracker, Creation and Perseverance. The Muse feed is gone (404 on every shape), so that dry run proved the source can't work. Run #2 winds down, then run #3 starts at $100. fix-empty-jobs still waits on CRON_TOKEN.",
+      "tokens": 150000,
+      "by_company": {
+        "curiosity": 30000,
+        "nfl": 30000,
+        "jobs": 30000,
+        "perseverance": 30000,
+        "hq": 30000
+      }
+    },
+    {
+      "id": "r20261124T1405ship",
+      "time": "2026-11-24T09:15-05:00",
+      "summary": "Shipping run: 2 repairs shipped (Creation PR #23): Muse source and dry run retired, extra 6:37 AM HQ data slot after GitHub skipped every morning slot. Upkeep check fine (last run 8:41 AM). fix-empty-jobs still waits on CRON_TOKEN.",
+      "tokens": 40000,
+      "by_company": {
+        "hq": 20000,
+        "jobs": 20000
+      }
+    },
+    {
+      "id": "r20261125T0105ship",
+      "time": "2026-11-24T20:06-05:00",
+      "summary": "Shipping run: nothing approved. The last upkeep run (7:36 PM) was on fresh data. fix-empty-jobs still waits on the CRON_TOKEN secret. Next shipping runs are scheduled.",
+      "tokens": 10000,
+      "by_company": {
+        "hq": 10000
+      }
+    },
+    {
+      "id": "r20261125T1405ship",
+      "time": "2026-11-25T09:08-05:00",
+      "summary": "Shipping run: nothing approved. The last upkeep run (8:36 AM) was on slightly stale data but ran. fix-empty-jobs still waits on the CRON_TOKEN secret. Next shipping runs are scheduled.",
+      "tokens": 10000,
+      "by_company": {
+        "hq": 10000
+      }
+    },
+    {
+      "id": "r20261126T0105ship",
+      "time": "2026-11-25T20:06-05:00",
+      "summary": "Shipping run: nothing approved. The last upkeep run (7:38 PM) was on fresh data. fix-empty-jobs still waits on the CRON_TOKEN secret. Next shipping runs are scheduled.",
+      "tokens": 10000,
+      "by_company": {
+        "hq": 10000
+      }
+    },
+    {
+      "id": "r20261126T1405ship",
+      "time": "2026-11-26T09:08-05:00",
+      "summary": "Shipping run: nothing approved. The last upkeep run (8:37 AM) was on fresh data. fix-empty-jobs still waits on the CRON_TOKEN secret. Next shipping runs are scheduled.",
+      "tokens": 10000,
+      "by_company": {
+        "hq": 10000
+      }
+    },
+    {
+      "id": "r20261127T0105ship",
+      "time": "2026-11-26T20:07-05:00",
+      "summary": "Shipping run: nothing approved. The last upkeep run (7:36 PM) was on fresh data. fix-empty-jobs still waits on the CRON_TOKEN secret. Next shipping runs are scheduled.",
+      "tokens": 10000,
+      "by_company": {
+        "hq": 10000
+      }
+    },
+    {
+      "id": "r20261127T1405ship",
+      "time": "2026-11-27T09:07-05:00",
+      "summary": "Shipping run: nothing approved. The last upkeep run (8:40 AM) ran on slightly stale data. fix-empty-jobs still waits on the CRON_TOKEN secret. Next shipping runs are scheduled.",
+      "tokens": 10000,
+      "by_company": {
+        "hq": 10000
+      }
+    },
+    {
+      "id": "r20261128T0105ship",
+      "time": "2026-11-27T20:07-05:00",
+      "summary": "Shipping run: nothing approved. The last upkeep run (7:35 PM) was on fresh data. fix-empty-jobs still waits on the CRON_TOKEN secret. Next shipping runs are scheduled.",
+      "tokens": 10000,
+      "by_company": {
+        "hq": 10000
+      }
+    },
+    {
+      "id": "r20261128T1405ship",
+      "time": "2026-11-28T09:07-05:00",
+      "summary": "Shipping run: nothing approved. The last upkeep run (8:45 AM) was on fresh data. fix-empty-jobs still waits on the CRON_TOKEN secret. Next shipping runs are scheduled.",
+      "tokens": 10000,
+      "by_company": {
+        "hq": 10000
+      }
+    },
+    {
+      "id": "r20261129T0105ship",
+      "time": "2026-11-28T20:07-05:00",
+      "summary": "Shipping run: nothing approved. The last upkeep run (7:35 PM) was on fresh data. fix-empty-jobs still waits on the CRON_TOKEN secret. Next shipping runs are scheduled.",
+      "tokens": 10000,
+      "by_company": {
+        "hq": 10000
+      }
+    },
+    {
+      "id": "r20261129T1405ship",
+      "time": "2026-11-29T09:40-05:00",
+      "summary": "Shipping run: 6 approved items shipped across Curiosity (Snapback loss cap; Black Swan root cause and fill guard), Fantasy-Tracker (need beside matchup, games to spare) and Creation (resume variant draft; Remotive feed added off after a dry run with 0 matches). fix-empty-jobs still waits on CRON_TOKEN.",
+      "tokens": 160000,
+      "by_company": {
+        "curiosity": 40000,
+        "nfl": 30000,
+        "jobs": 70000,
+        "hq": 20000
+      }
+    },
+    {
+      "id": "r20261130T0105ship",
+      "time": "2026-11-29T20:07-05:00",
+      "summary": "Shipping run: nothing approved. The last upkeep run (7:35 PM) was on fresh data. fix-empty-jobs still waits on the CRON_TOKEN secret. Next shipping runs are scheduled.",
+      "tokens": 10000,
+      "by_company": {
+        "hq": 10000
+      }
+    },
+    {
+      "id": "r20261130T1405ship",
+      "time": "2026-11-30T09:20-05:00",
+      "summary": "Shipping run: ran the Perseverance score check. Liiga and boxing have no completed-game scores from the Odds API, so those bets cannot be graded and will void. Owner decision noted. fix-empty-jobs still waits on the CRON_TOKEN secret.",
+      "tokens": 25000,
+      "by_company": {
+        "hq": 25000
+      }
+    }
+  ]
 }
