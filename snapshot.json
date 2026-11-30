@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T19:17-05:00",
+ "updated": "2026-11-29T20:06-05:00",
  "businesses": {
   "curiosity": {
    "start": 1000.0,
@@ -730,7 +730,7 @@
    "stage_note": "Feeds the day job search"
   },
   "perseverance": {
-   "updated": "2026-11-30T00:15:29Z",
+   "updated": "2026-11-30T01:01:01Z",
    "age_days": 0.0,
    "start": 100.0,
    "goal": 1000.0,
@@ -790,7 +790,7 @@
     "matchup_under": 0.3
    },
    "strategist_on": false,
-   "credits": 8205,
+   "credits": 8197,
    "credits_monthly": 20000,
    "per_scan": 0,
    "open_bets": [
@@ -895,16 +895,6 @@
    ],
    "journal": [
     {
-     "ts": "2026-11-29T22:01:39Z",
-     "kind": "props",
-     "text": "NBA matchups: 6 games, strongest spots: Aaron Wiggins ast -14% vs NY; Luguentz Dort ra -14% vs NY; Karl-Anthony Towns ra +13% vs ATL. No credits to price props this run (allowance 0). "
-    },
-    {
-     "ts": "2026-11-29T22:07:21Z",
-     "kind": "scan",
-     "text": "No scan this run (allowance 0 credits, 8205 left this cycle)."
-    },
-    {
      "ts": "2026-11-29T22:15:30Z",
      "kind": "research",
      "text": "Research refresh for Sun Nov 29: 10 games, 229 players projected, lineups for 10 games."
@@ -923,19 +913,19 @@
      "ts": "2026-11-30T00:00:53Z",
      "kind": "research",
      "text": "Research refresh for Sun Nov 29: 10 games, 225 players projected, lineups for 10 games."
+    },
+    {
+     "ts": "2026-11-30T00:30:48Z",
+     "kind": "props",
+     "text": "NBA matchups: 2 games, strongest spots: Brandon Ingram ast +10% vs GS; Rudy Gobert ast -8% vs SAC; De'Andre Hunter tpm -7% vs MIN. No credits to price props this run (allowance 0). "
+    },
+    {
+     "ts": "2026-11-30T01:00:49Z",
+     "kind": "props",
+     "text": "NBA matchups: 2 games, strongest spots: Brandon Ingram ast +10% vs GS; Rudy Gobert ast -8% vs SAC; De'Andre Hunter tpm -7% vs MIN. No credits to price props this run (allowance 0). "
     }
    ],
    "curve": [
-    {
-     "ts": "2026-11-26T19:01:30Z",
-     "agent": 85.81,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-11-26T23:44:31Z",
-     "agent": 85.81,
-     "you": 125.1
-    },
     {
      "ts": "2026-11-27T02:03:37Z",
      "agent": 85.81,
@@ -1125,6 +1115,16 @@
      "ts": "2026-11-29T22:07:21Z",
      "agent": 50.83,
      "you": 125.1
+    },
+    {
+     "ts": "2026-11-30T00:30:48Z",
+     "agent": 50.83,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-11-30T01:00:49Z",
+     "agent": 50.83,
+     "you": 125.1
     }
    ],
    "runs": [
@@ -1190,7 +1190,7 @@
     "Premium package contents",
     "Burn Heart Cake price"
    ],
-   "age_days": 100.8,
+   "age_days": 100.9,
    "efficiency": 35,
    "profitability": 35,
    "automation": "Netlify forms take orders; site handed off for self-editing",
@@ -1200,7 +1200,7 @@
    "as_of": "2026-07-18",
    "stage": "Parked",
    "blocker": "Polygon.io key needs MacBook",
-   "age_days": 134.8,
+   "age_days": 134.9,
    "efficiency": 15,
    "profitability": 20,
    "automation": "None: never deployed",
@@ -1213,13 +1213,13 @@
   "low": 2
  },
  "health": {
-  "checked": "2026-11-29T19:17-05:00",
+  "checked": "2026-11-29T20:06-05:00",
   "mode": "action",
   "shipping": {
-   "last": "2026-11-29T09:40-05:00",
-   "age_hours": 9.6,
+   "last": "2026-11-29T20:07-05:00",
+   "age_hours": -0.0,
    "ok": true,
-   "summary": "Shipping run: 6 approved items shipped across Curiosity (Snapback loss cap; Black Swan root cause and fill guard), Fantasy-Tracker (need beside matchup, games t"
+   "summary": "Shipping run: nothing approved. The last upkeep run (7:35 PM) was on fresh data. fix-empty-jobs still waits on the CRON_TOKEN secret. Next shipping runs are sch"
   },
   "feeds": [
    {
@@ -1299,20 +1299,20 @@
    {
     "repo": "Creation",
     "business": "jobs",
+    "name": "HQ data",
+    "ok": true,
+    "conclusion": "success",
+    "at": "2026-11-30T00:18:14Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/46328005468"
+   },
+   {
+    "repo": "Creation",
+    "business": "jobs",
     "name": "Job snapshot",
     "ok": true,
     "conclusion": "success",
     "at": "2026-11-29T21:56:12Z",
     "url": "https://github.com/TeamComeback/Creation/actions/runs/46314859356"
-   },
-   {
-    "repo": "Creation",
-    "business": "jobs",
-    "name": "HQ data",
-    "ok": true,
-    "conclusion": "success",
-    "at": "2026-11-29T21:29:06Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/46312326367"
    },
    {
     "repo": "Creation",
@@ -1329,8 +1329,8 @@
     "name": "Agent",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-11-30T00:15:49Z",
-    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/46327772053"
+    "at": "2026-11-30T01:01:25Z",
+    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/46332236227"
    }
   ],
   "ok": true
