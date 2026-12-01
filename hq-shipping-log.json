@@ -1170,6 +1170,15 @@
       "by_company": {
         "hq": 25000
       }
+    },
+    {
+      "id": "r20261201T0105ship",
+      "time": "2026-11-30T20:07-05:00",
+      "summary": "Shipping run: nothing approved. The last upkeep run (7:35 PM) was on fresh data. fix-empty-jobs still waits on the CRON_TOKEN secret. Next shipping runs are scheduled.",
+      "tokens": 10000,
+      "by_company": {
+        "hq": 10000
+      }
     }
   ]
 }
