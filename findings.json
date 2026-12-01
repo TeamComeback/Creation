@@ -18,6 +18,15 @@
   "action": "At a computer: copy CRON_TOKEN from Render (creation-lc6a, Environment) into GitHub: TeamComeback/Creation, Settings, Secrets and variables, Actions, New secret named CRON_TOKEN. Scans start the next morning."
  },
  {
+  "id": "inj-bowers",
+  "agent": "overseer",
+  "business": "nfl",
+  "severity": "med",
+  "title": "Brock Bowers injury designation: O",
+  "detail": "Leg on Goat Whale (receiving yards).",
+  "action": "Check practice reports before the weekend."
+ },
+ {
   "id": "pace-herbert",
   "agent": "overseer",
   "business": "nfl",
@@ -40,8 +49,8 @@
   "agent": "settlement",
   "business": "perseverance",
   "severity": "med",
-  "title": "1 paper bet should be graded by now",
-  "detail": "Games started more than 2 days ago but the bets are still open: KooKoo.",
+  "title": "2 paper bets should be graded by now",
+  "detail": "Games started more than 2 days ago but the bets are still open: KooKoo; Jassiel Amador.",
   "action": "Check the overnight grading run; bets void automatically after 4 days with no final score."
  },
  {
