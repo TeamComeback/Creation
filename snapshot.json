@@ -1,21 +1,21 @@
 {
- "updated": "2026-11-30T09:34-05:00",
+ "updated": "2026-11-30T19:19-05:00",
  "businesses": {
   "curiosity": {
    "start": 1000.0,
    "goal": 10000.0,
-   "updated": "2026-11-27T12:39-05:00",
-   "age_days": 2.9,
-   "pool_now": 1985.17,
+   "updated": "2026-11-30T15:38-05:00",
+   "age_days": 0.2,
+   "pool_now": 1982.48,
    "pool_start": 2000.0,
-   "pool_ret": -0.74,
-   "spy_ret": -5.97,
-   "edge": 5.23,
+   "pool_ret": -0.88,
+   "spy_ret": -5.01,
+   "edge": 4.13,
    "leader": {
     "name": "Rapid Fire Trading",
-    "equity": 1001.35,
-    "ret_pct": 0.13,
-    "progress_pct": 10.01,
+    "equity": 998.66,
+    "ret_pct": -0.13,
+    "progress_pct": 9.99,
     "days_to_goal": null
    },
    "agents": [
@@ -49,87 +49,87 @@
      "exhibition": false,
      "risk_adj": -0.26,
      "ret_pct": -1.62,
-     "note": "No trade. WST is about 0.68:1 (16.21 reward vs 23.94 risk) and MDT about 0.39:1 (2.07 vs 5.35), both below the 0.8:1 floor and in avoid-list sectors. Stay in cash for a Financials RSI(2)<=10 setup above the 200-day that clears 0.8:1."
+     "note": "[weekly] Mean-reversion with a win rate under 50% and losses twice the size of wins loses money. Fix the payoff asymmetry with tighter stops and shorter holds before adding size. Don't draw conclusions about confidence levels from 1-2 trade"
     },
     {
      "id": "volsell",
      "name": "Premium House",
-     "equity": 883.5,
+     "equity": 891.5,
      "status": "active",
-     "progress_pct": 8.83,
+     "progress_pct": 8.91,
      "open": 1,
      "closed": 7,
      "win_rate": 14.3,
-     "max_dd_pct": 11.9,
+     "max_dd_pct": 12.2,
      "competing": false,
      "exhibition": true,
-     "risk_adj": -0.97,
-     "ret_pct": -11.65,
-     "note": "No candidates and the only open TLT spread is a duplicate-underlying block. Holding under default exits (mark 0.30 vs 0.20 entry, stop near 0.40). Next entry needs a rich-vol setup on a non-TLT underlying with crash radar under 40."
+     "risk_adj": -0.89,
+     "ret_pct": -10.85,
+     "note": "Passed the only candidate (TLT 79/78 bull put). It duplicates the open TLT 80/79 spread, so it would be blocked and would concentrate risk in one underlying. Holding under default exits; next entry needs a rich-vol setup on a non-TLT underl"
     },
     {
      "id": "baseline",
      "name": "Index Booth (SPY)",
-     "equity": 940.27,
+     "equity": 949.9,
      "status": "active",
-     "progress_pct": 9.4,
+     "progress_pct": 9.5,
      "open": 3,
      "closed": 0,
      "win_rate": null,
      "max_dd_pct": 10.8,
      "competing": false,
      "exhibition": false,
-     "risk_adj": -0.55,
-     "ret_pct": -5.97,
+     "risk_adj": -0.46,
+     "ret_pct": -5.01,
      "note": ""
     },
     {
      "id": "monkey",
      "name": "Monkey Business",
-     "equity": 816.02,
+     "equity": 814.04,
      "status": "active",
-     "progress_pct": 8.16,
-     "open": 2,
-     "closed": 13,
-     "win_rate": 46.2,
+     "progress_pct": 8.14,
+     "open": 0,
+     "closed": 15,
+     "win_rate": 46.7,
      "max_dd_pct": 19.3,
      "competing": false,
      "exhibition": false,
-     "risk_adj": -0.95,
-     "ret_pct": -18.4,
+     "risk_adj": -0.96,
+     "ret_pct": -18.6,
      "note": ""
     },
     {
      "id": "blackswan",
      "name": "Black Swan & Co.",
-     "equity": -391.26,
+     "equity": -136.26,
      "status": "eliminated",
-     "progress_pct": -3.91,
+     "progress_pct": -1.36,
      "open": 2,
      "closed": 5,
      "win_rate": 20.0,
      "max_dd_pct": 141.1,
      "competing": false,
      "exhibition": true,
-     "risk_adj": -0.99,
-     "ret_pct": -139.13,
+     "risk_adj": -0.81,
+     "ret_pct": -113.63,
      "note": "Per-trade cap is now $61.91. Skip SH and TLT: SH would double the PSQ hedge and TLT costs more than the cap. If the ALNY spread is blocked for cost, the next step is a cheaper, narrower spread rather than a larger budget."
     },
     {
      "id": "scalper",
      "name": "Rapid Fire Trading",
-     "equity": 1001.35,
+     "equity": 998.66,
      "status": "active",
-     "progress_pct": 10.01,
+     "progress_pct": 9.99,
      "open": 0,
-     "closed": 99,
-     "win_rate": 45.5,
-     "max_dd_pct": 0.7,
+     "closed": 100,
+     "win_rate": 45.0,
+     "max_dd_pct": 0.8,
      "competing": true,
      "exhibition": false,
-     "risk_adj": 0.03,
-     "ret_pct": 0.13,
-     "note": "[weekly] [weekly] 21 closed trades, win rate 42.9%, avg win 0.70 vs avg loss -0.49, so the edge is marginal and unproven. Several time-limit exits sit near 0% and a few trades gave back gains, which suggests the 0.5% target is a bit far for"
+     "risk_adj": -0.03,
+     "ret_pct": -0.13,
+     "note": "[weekly] Only one param changed (target_pct 0.5 to 0.4) based on the giveback pattern. Stops and slices are unchanged because the sample is too small. Trade frequency is very low (1 trade this week), so check whether min_rel_volume or max_e"
     },
     {
      "id": "hyper",
@@ -149,12 +149,6 @@
     }
    ],
    "curve": [
-    {
-     "date": "2026-10-16",
-     "racing": 1999.39,
-     "leader": 1000.02,
-     "spy": 986.28
-    },
     {
      "date": "2026-10-19",
      "racing": 2008.76,
@@ -328,24 +322,30 @@
      "racing": 1985.17,
      "leader": 1001.35,
      "spy": 940.27
+    },
+    {
+     "date": "2026-11-30",
+     "racing": 1982.48,
+     "leader": 998.66,
+     "spy": 949.9
     }
    ],
    "health_ok": true,
    "health_bad": [],
    "regime": {
-    "trend": "down",
-    "vs200": -0.9,
-    "radar": 49,
-    "tier": "warning"
+    "trend": "up",
+    "vs200": 0.1,
+    "radar": 38,
+    "tier": "calm"
    },
    "brain": "AI (claude-haiku-5-5)",
    "compliance": {
-    "approved": 1,
+    "approved": 2,
     "denied": 0,
     "last_denied": null
    },
-   "efficiency": 68,
-   "profitability": 76,
+   "efficiency": 96,
+   "profitability": 71,
    "automation": "Full: GitHub Actions trade, plan and recap on schedule",
    "stage": "Testing",
    "stage_note": "Paper money: proving a strategy before real capital"
@@ -353,7 +353,7 @@
   "nfl": {
    "updated": "2026-11-27",
    "through_week": 12,
-   "age_days": 3.4,
+   "age_days": 3.8,
    "stake": 50.01,
    "payout": 1437.88,
    "slips": [
@@ -671,7 +671,7 @@
      "health": 75
     }
    ],
-   "efficiency": 58,
+   "efficiency": 57,
    "profitability": 44,
    "automation": "Partial: weekly stats entered by hand, site publishes from data.json",
    "stage": "Live bets",
@@ -680,7 +680,7 @@
   "ingenuity": {
    "generated": "2026-10-25T14:57:58Z",
    "data_through": "2026-09-27",
-   "age_days": 36.0,
+   "age_days": 36.4,
    "datasets": [
     {
      "label": "Batters \u00b7 season",
@@ -730,7 +730,7 @@
    "stage_note": "Feeds the day job search"
   },
   "perseverance": {
-   "updated": "2026-11-30T14:30:40Z",
+   "updated": "2026-12-01T00:16:50Z",
    "age_days": 0.0,
    "start": 100.0,
    "goal": 1000.0,
@@ -742,7 +742,7 @@
     "lost": 77,
     "push": 2,
     "roi": -0.3139,
-    "clv": 0.0021,
+    "clv": 0.0072,
     "open": 4,
     "profit": -205.16,
     "staked": 653.54
@@ -790,9 +790,9 @@
     "matchup_under": 0.3
    },
    "strategist_on": false,
-   "credits": 8102,
+   "credits": 19954,
    "credits_monthly": 20000,
-   "per_scan": 0,
+   "per_scan": 150,
    "open_bets": [
     {
      "what": "KooKoo",
@@ -919,72 +919,37 @@
    ],
    "journal": [
     {
-     "ts": "2026-11-30T04:28:02Z",
-     "kind": "scan",
-     "text": "No scan this run (allowance 0 credits, 8185 left this cycle)."
+     "ts": "2026-11-30T23:00:42Z",
+     "kind": "props",
+     "text": "NBA matchups: 7 games, strongest spots: Naz Reid ra +16% vs WSH; Naz Reid pra +15% vs WSH; Moussa Diabate ra +15% vs WSH. No credits to price props this run (allowance 0). "
     },
     {
-     "ts": "2026-11-30T05:00:29Z",
-     "kind": "scan",
-     "text": "Scout: icehockey_nhl (6), basketball_ncaab (10), americanfootball_nfl (1), basketball_nba (6), soccer_italy_serie_a (2), soccer_spain_la_liga (1), soccer_denmark_superliga (1), soccer_germany_dfb_pokal (2) for 20 credits. Placed 2: Washington St Cougars @ +500"
-    },
-    {
-     "ts": "2026-11-30T05:01:35Z",
+     "ts": "2026-11-30T23:19:09Z",
      "kind": "research",
-     "text": "Research refresh for Mon Nov 30: 7 games, 159 players projected, lineups for 10 games."
+     "text": "Research refresh for Mon Nov 30: 7 games, 161 players projected, lineups for 7 games."
     },
     {
-     "ts": "2026-11-30T09:16:30Z",
-     "kind": "research",
-     "text": "Research refresh for Mon Nov 30: 7 games, 154 players projected, lineups for 7 games."
+     "ts": "2026-11-30T23:30:57Z",
+     "kind": "props",
+     "text": "NBA matchups: 7 games, strongest spots: Naz Reid ra +16% vs WSH; Naz Reid pra +15% vs WSH; Moussa Diabate ra +15% vs WSH. No credits to price props this run (allowance 0). "
     },
     {
-     "ts": "2026-11-30T10:33:51Z",
+     "ts": "2026-11-30T23:46:01Z",
      "kind": "research",
-     "text": "Research refresh for Mon Nov 30: 7 games, 154 players projected, lineups for 7 games."
+     "text": "Research refresh for Mon Nov 30: 7 games, 163 players projected, lineups for 7 games."
     },
     {
-     "ts": "2026-11-30T14:00:47Z",
+     "ts": "2026-12-01T00:00:55Z",
+     "kind": "props",
+     "text": "NBA matchups: 5 games, strongest spots: Quentin Grimes ra -12% vs HOU; Ziaire Williams ra -12% vs HOU; Darius Acuff Jr. ast +13% vs NO. Bought prop odds for LAL@HOU (ra, pra, team totals), SA@MIL (ast, ra, pra, team totals), BOS@DAL (ast, ra, pra, team totals)"
+    },
+    {
+     "ts": "2026-12-01T00:16:16Z",
      "kind": "research",
-     "text": "Research refresh for Mon Nov 30: 7 games, 151 players projected, lineups for 7 games."
+     "text": "Research refresh for Mon Nov 30: 7 games, 162 players projected, lineups for 7 games."
     }
    ],
    "curve": [
-    {
-     "ts": "2026-11-27T18:00:44Z",
-     "agent": 80.81,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-11-27T19:00:10Z",
-     "agent": 80.81,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-11-27T22:00:47Z",
-     "agent": 80.28,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-11-27T23:01:49Z",
-     "agent": 80.28,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-11-27T23:22:48Z",
-     "agent": 80.28,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-11-27T23:33:29Z",
-     "agent": 80.28,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-11-28T00:00:48Z",
-     "agent": 80.28,
-     "you": 125.1
-    },
     {
      "ts": "2026-11-28T00:30:38Z",
      "agent": 80.28,
@@ -1149,6 +1114,41 @@
      "ts": "2026-11-30T05:00:29Z",
      "agent": 50.83,
      "you": 125.1
+    },
+    {
+     "ts": "2026-11-30T15:00:56Z",
+     "agent": 50.83,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-11-30T18:00:52Z",
+     "agent": 50.83,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-11-30T22:00:42Z",
+     "agent": 50.83,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-11-30T22:33:47Z",
+     "agent": 50.83,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-11-30T23:00:42Z",
+     "agent": 50.83,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-11-30T23:30:57Z",
+     "agent": 50.83,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-12-01T00:00:55Z",
+     "agent": 50.83,
+     "you": 125.1
     }
    ],
    "runs": [
@@ -1214,7 +1214,7 @@
     "Premium package contents",
     "Burn Heart Cake price"
    ],
-   "age_days": 101.4,
+   "age_days": 101.8,
    "efficiency": 35,
    "profitability": 35,
    "automation": "Netlify forms take orders; site handed off for self-editing",
@@ -1224,7 +1224,7 @@
    "as_of": "2026-07-18",
    "stage": "Parked",
    "blocker": "Polygon.io key needs MacBook",
-   "age_days": 135.4,
+   "age_days": 135.8,
    "efficiency": 15,
    "profitability": 20,
    "automation": "None: never deployed",
@@ -1237,11 +1237,11 @@
   "low": 2
  },
  "health": {
-  "checked": "2026-11-30T09:34-05:00",
+  "checked": "2026-11-30T19:19-05:00",
   "mode": "action",
   "shipping": {
    "last": "2026-11-30T09:20-05:00",
-   "age_hours": 0.2,
+   "age_hours": 10.0,
    "ok": true,
    "summary": "Shipping run: ran the Perseverance score check. Liiga and boxing have no completed-game scores from the Odds API, so those bets cannot be graded and will void. "
   },
@@ -1290,8 +1290,8 @@
     "name": "Trading agent race",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-11-30T08:28:48Z",
-    "url": "https://github.com/TeamComeback/Curiosity/actions/runs/46382010569"
+    "at": "2026-11-30T21:40:50Z",
+    "url": "https://github.com/TeamComeback/Curiosity/actions/runs/46475474422"
    },
    {
     "repo": "Fantasy-Tracker",
@@ -1317,8 +1317,8 @@
     "name": "Refresh stats",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-11-29T19:14:04Z",
-    "url": "https://github.com/TeamComeback/Ingenuity/actions/runs/46299721127"
+    "at": "2026-12-01T00:05:01Z",
+    "url": "https://github.com/TeamComeback/Ingenuity/actions/runs/46542169593"
    },
    {
     "repo": "Creation",
@@ -1326,8 +1326,8 @@
     "name": "HQ data",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-11-30T14:12:54Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/46436308554"
+    "at": "2026-11-30T14:35:22Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/46440498701"
    },
    {
     "repo": "Creation",
@@ -1353,8 +1353,8 @@
     "name": "Agent",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-11-30T14:31:16Z",
-    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/46439675242"
+    "at": "2026-12-01T00:17:17Z",
+    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/46543636585"
    }
   ],
   "ok": true
