@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-01T20:07-05:00",
+ "updated": "2026-12-02T00:02-05:00",
  "businesses": {
   "curiosity": {
    "start": 1000.0,
    "goal": 10000.0,
    "updated": "2026-12-01T15:37-05:00",
-   "age_days": 0.2,
+   "age_days": 0.4,
    "pool_now": 1981.45,
    "pool_start": 2000.0,
    "pool_ret": -0.93,
@@ -344,7 +344,7 @@
     "denied": 0,
     "last_denied": null
    },
-   "efficiency": 96,
+   "efficiency": 94,
    "profitability": 67,
    "automation": "Full: GitHub Actions trade, plan and recap on schedule",
    "stage": "Testing",
@@ -353,7 +353,7 @@
   "nfl": {
    "updated": "2026-11-27",
    "through_week": 12,
-   "age_days": 4.8,
+   "age_days": 5.0,
    "stake": 50.01,
    "payout": 1437.88,
    "slips": [
@@ -671,7 +671,7 @@
      "health": 75
     }
    ],
-   "efficiency": 53,
+   "efficiency": 52,
    "profitability": 44,
    "automation": "Partial: weekly stats entered by hand, site publishes from data.json",
    "stage": "Live bets",
@@ -680,7 +680,7 @@
   "ingenuity": {
    "generated": "2026-10-25T14:57:58Z",
    "data_through": "2026-09-27",
-   "age_days": 37.4,
+   "age_days": 37.6,
    "datasets": [
     {
      "label": "Batters \u00b7 season",
@@ -730,7 +730,7 @@
    "stage_note": "Feeds the day job search"
   },
   "perseverance": {
-   "updated": "2026-12-02T01:01:24Z",
+   "updated": "2026-12-02T04:45:33Z",
    "age_days": 0.0,
    "start": 100.0,
    "goal": 1000.0,
@@ -742,7 +742,7 @@
     "lost": 78,
     "push": 3,
     "roi": -0.2732,
-    "clv": 0.0121,
+    "clv": 0.012,
     "open": 6,
     "profit": -182.66,
     "staked": 668.54
@@ -790,7 +790,7 @@
     "matchup_under": 0.3
    },
    "strategist_on": false,
-   "credits": 19057,
+   "credits": 18908,
    "credits_monthly": 20000,
    "per_scan": 150,
    "open_bets": [
@@ -943,21 +943,6 @@
    ],
    "journal": [
     {
-     "ts": "2026-12-01T23:00:47Z",
-     "kind": "research",
-     "text": "Research refresh for Tue Dec 1: 8 games, 189 players projected, lineups for 8 games."
-    },
-    {
-     "ts": "2026-12-01T23:01:59Z",
-     "kind": "props",
-     "text": "NBA matchups: 8 games, strongest spots: Isaac Okoro ra -13% vs NY; Jalen Brunson ast +14% vs CHI; Nic Claxton pra -11% vs NY. Bought prop odds for NY@CHI (ra, ast, pra, team totals), TOR@HOU (ra, ast, pra, team totals), IND@CLE (pra, ra, ast, team totals), ATL"
-    },
-    {
-     "ts": "2026-12-01T23:30:42Z",
-     "kind": "props",
-     "text": "NBA matchups: 8 games, strongest spots: Isaac Okoro ra -13% vs NY; Jalen Brunson ast +14% vs CHI; Nic Claxton pra -11% vs NY. Bought prop odds for NY@CHI (ra, ast, pra, team totals), TOR@HOU (ra, ast, pra, team totals), IND@CLE (pra, ra, ast, team totals), ATL"
-    },
-    {
      "ts": "2026-12-02T00:01:00Z",
      "kind": "props",
      "text": "NBA matchups: 6 games, strongest spots: Isaac Okoro ra -13% vs NY; Jalen Brunson ast +14% vs CHI; Nic Claxton pra -11% vs NY. Bought prop odds for NY@CHI (ra, ast, pra, team totals), TOR@HOU (ra, ast, pra, team totals), ATL@MIA (ra, ast, team totals), UTAH@GS "
@@ -971,19 +956,24 @@
      "ts": "2026-12-02T01:00:53Z",
      "kind": "props",
      "text": "NBA matchups: 4 games, strongest spots: Scottie Barnes ra -11% vs HOU; Collin Murray-Boyles ra -11% vs HOU; Jamison Battle ra -11% vs HOU. Bought prop odds for TOR@HOU (ra, ast, pra, team totals), UTAH@GS (pra, ast, tpm, ra, team totals), LAC@PHX (ast, ra, tpm"
+    },
+    {
+     "ts": "2026-12-02T01:45:43Z",
+     "kind": "research",
+     "text": "Research refresh for Tue Dec 1: 8 games, 189 players projected, lineups for 8 games."
+    },
+    {
+     "ts": "2026-12-02T02:00:52Z",
+     "kind": "props",
+     "text": "NBA matchups: 2 games, strongest spots: Brandin Podziemski pra +9% vs UTAH; Brandin Podziemski ast +9% vs UTAH; De'Anthony Melton pra +8% vs UTAH. Bought prop odds for UTAH@GS (pra, ast, tpm, ra, team totals) (7 credits). Nothing cleared the bar."
+    },
+    {
+     "ts": "2026-12-02T03:00:58Z",
+     "kind": "props",
+     "text": "NBA matchups: 1 games, strongest spots: Toumani Camara tpm -7% vs MIN; Ayo Dosunmu ra -7% vs POR; Toumani Camara pra -6% vs MIN. No credits to price props this run (allowance 150). "
     }
    ],
    "curve": [
-    {
-     "ts": "2026-11-29T00:14:57Z",
-     "agent": 70.83,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-11-29T00:30:42Z",
-     "agent": 70.83,
-     "you": 125.1
-    },
     {
      "ts": "2026-11-29T01:11:26Z",
      "agent": 65.83,
@@ -1173,6 +1163,16 @@
      "ts": "2026-12-02T01:00:53Z",
      "agent": 73.33,
      "you": 125.1
+    },
+    {
+     "ts": "2026-12-02T02:00:52Z",
+     "agent": 73.33,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-12-02T03:00:58Z",
+     "agent": 73.33,
+     "you": 125.1
     }
    ],
    "runs": [
@@ -1238,7 +1238,7 @@
     "Premium package contents",
     "Burn Heart Cake price"
    ],
-   "age_days": 102.9,
+   "age_days": 103.0,
    "efficiency": 34,
    "profitability": 35,
    "automation": "Netlify forms take orders; site handed off for self-editing",
@@ -1248,7 +1248,7 @@
    "as_of": "2026-07-18",
    "stage": "Parked",
    "blocker": "Polygon.io key needs MacBook",
-   "age_days": 136.9,
+   "age_days": 137.0,
    "efficiency": 15,
    "profitability": 20,
    "automation": "None: never deployed",
@@ -1261,13 +1261,13 @@
   "low": 2
  },
  "health": {
-  "checked": "2026-12-01T20:07-05:00",
+  "checked": "2026-12-02T00:02-05:00",
   "mode": "action",
   "shipping": {
-   "last": "2026-12-01T09:07-05:00",
-   "age_hours": 11.0,
+   "last": "2026-12-01T20:10-05:00",
+   "age_hours": 3.9,
    "ok": true,
-   "summary": "Shipping run: nothing approved. The last upkeep run (8:36 AM) is fresh. fix-empty-jobs still waits on the CRON_TOKEN secret. Next shipping runs are scheduled."
+   "summary": "Shipping run: fix-hq-data-dec1 done. GitHub dropped most hq-data cron slots on Dec 1 (6 of about 28 ran, none failed), which explains the stale upkeep runs; sta"
   },
   "feeds": [
    {
@@ -1314,8 +1314,8 @@
     "name": "Trading agent race",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-01T21:40:56Z",
-    "url": "https://github.com/TeamComeback/Curiosity/actions/runs/46705253764"
+    "at": "2026-12-02T01:10:34Z",
+    "url": "https://github.com/TeamComeback/Curiosity/actions/runs/46751516436"
    },
    {
     "repo": "Fantasy-Tracker",
@@ -1350,8 +1350,8 @@
     "name": "HQ data",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-02T01:07:33Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/46784570178"
+    "at": "2026-12-02T01:08:08Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/46784699728"
    },
    {
     "repo": "Creation",
@@ -1377,8 +1377,8 @@
     "name": "Agent",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-02T01:01:52Z",
-    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/46783633597"
+    "at": "2026-12-02T04:46:02Z",
+    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/46812107491"
    }
   ],
   "ok": true

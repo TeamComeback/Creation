@@ -569,6 +569,16 @@
    "note": "Added a read-only score check (Agent workflow, mode scoreprobe, 2 credits per sport) and ran it. Result: the Odds API returns Finnish Liiga (7 games) and boxing (32 games) but marks none of them completed, and the KooKoo vs HPK and Teraji vs Amador event ids are not in the response at all, so neither sport has a usable score source. The grader is not at fault, so nothing was changed in it and betting rules were left alone. KooKoo (8801d46d) will void on Dec 1 and the boxing bet (d4f5633c) follows the same rule, 4 days after its start.",
    "owner_action": "Decide whether Perseverance should keep betting on Liiga and boxing, which cannot be graded automatically, or settle those bets by hand.",
    "at": "2026-11-30T09:20-05:00"
+  },
+  {
+   "id": "fix-hq-data-dec1",
+   "status": "shipped",
+   "repo": "TeamComeback/Creation",
+   "link": "https://github.com/TeamComeback/Creation/actions/workflows/hq-data.yml",
+   "commit": "",
+   "note": "Cause found: no run failed. GitHub's scheduler dropped most of the hq-data cron slots. Of about 28 scheduled slots between Dec 1 00:00 and Dec 2 01:00 UTC only 6 ran (00:19, 01:47, 02:05, 03:02, 06:11, 19:17), all successful. Nothing ran between 06:11 and 14:06 UTC (the 14:06 run was my manual dispatch) or between 19:17 and 01:06 UTC, which is why the 8:33 AM and 7:33 PM upkeep runs saw old data. Started one run by hand at 01:06 UTC Dec 2 (success). No code change: nothing failed, and the collector was not touched. The manual dispatch at the end of each shipping run (14:05 and 01:05 UTC) is the only reliable trigger left.",
+   "owner_action": "None. If you want it more reliable, the upkeep run could also dispatch hq-data at its start (8:33, 13:33 and 19:33 ET); say so and I will propose it.",
+   "at": "2026-12-01T20:10-05:00"
   }
  ],
  "runs": [
@@ -1187,6 +1197,15 @@
    "tokens": 10000,
    "by_company": {
     "hq": 10000
+   }
+  },
+  {
+   "id": "r20261202T0105ship",
+   "time": "2026-12-01T20:10-05:00",
+   "summary": "Shipping run: fix-hq-data-dec1 done. GitHub dropped most hq-data cron slots on Dec 1 (6 of about 28 ran, none failed), which explains the stale upkeep runs; started a run by hand. No code change. fix-empty-jobs still waits on the CRON_TOKEN secret.",
+   "tokens": 40000,
+   "by_company": {
+    "hq": 40000
    }
   }
  ]
