@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-02T00:02-05:00",
+ "updated": "2026-12-02T04:22-05:00",
  "businesses": {
   "curiosity": {
    "start": 1000.0,
    "goal": 10000.0,
    "updated": "2026-12-01T15:37-05:00",
-   "age_days": 0.4,
+   "age_days": 0.5,
    "pool_now": 1981.45,
    "pool_start": 2000.0,
    "pool_ret": -0.93,
@@ -344,16 +344,16 @@
     "denied": 0,
     "last_denied": null
    },
-   "efficiency": 94,
+   "efficiency": 92,
    "profitability": 67,
    "automation": "Full: GitHub Actions trade, plan and recap on schedule",
    "stage": "Testing",
    "stage_note": "Paper money: proving a strategy before real capital"
   },
   "nfl": {
-   "updated": "2026-11-27",
+   "updated": "2026-12-02",
    "through_week": 12,
-   "age_days": 5.0,
+   "age_days": 0.2,
    "stake": 50.01,
    "payout": 1437.88,
    "slips": [
@@ -373,9 +373,9 @@
        "dir": "over",
        "cur": 676,
        "played": 8,
-       "rem": 6,
+       "rem": 5,
        "rate": 84.5,
-       "need": 41.58,
+       "need": 49.9,
        "inj": "O",
        "state": "ahead",
        "settled": null
@@ -390,9 +390,9 @@
        "dir": "over",
        "cur": 8,
        "played": 10,
-       "rem": 7,
+       "rem": 6,
        "rate": 0.8,
-       "need": 2.5,
+       "need": 2.92,
        "inj": "O",
        "state": "out of reach",
        "settled": null
@@ -422,23 +422,22 @@
        "stat": "receiving touchdowns",
        "line": 5.5,
        "dir": "over",
-       "cur": 3,
-       "played": 10,
-       "rem": 6,
-       "rate": 0.3,
-       "need": 0.42,
+       "cur": 4,
+       "played": 11,
+       "rem": 5,
+       "rate": 0.36,
+       "need": 0.3,
        "inj": "",
-       "state": "behind",
+       "state": "ahead",
        "settled": null
       }
      ],
      "alive": true,
      "weak": [
       "Justin Herbert",
-      "DJ Moore",
-      "Zay Flowers"
+      "DJ Moore"
      ],
-     "health": 25
+     "health": 50
     },
     {
      "key": "new",
@@ -455,12 +454,12 @@
        "line": 6.5,
        "dir": "over",
        "cur": 4,
-       "played": 8,
-       "rem": 7,
-       "rate": 0.5,
-       "need": 0.36,
+       "played": 9,
+       "rem": 6,
+       "rate": 0.44,
+       "need": 0.42,
        "inj": "",
-       "state": "ahead",
+       "state": "on pace",
        "settled": null
       },
       {
@@ -488,11 +487,11 @@
        "stat": "receptions",
        "line": 65.5,
        "dir": "over",
-       "cur": 35,
-       "played": 10,
-       "rem": 7,
-       "rate": 3.5,
-       "need": 4.36,
+       "cur": 37,
+       "played": 11,
+       "rem": 6,
+       "rate": 3.36,
+       "need": 4.75,
        "inj": "",
        "state": "behind",
        "settled": null
@@ -506,10 +505,10 @@
        "line": 5.5,
        "dir": "over",
        "cur": 1,
-       "played": 9,
-       "rem": 7,
-       "rate": 0.11,
-       "need": 0.64,
+       "played": 10,
+       "rem": 6,
+       "rate": 0.1,
+       "need": 0.75,
        "inj": "",
        "state": "out of reach",
        "settled": null
@@ -539,11 +538,11 @@
        "stat": "receiving yards",
        "line": 924.5,
        "dir": "over",
-       "cur": 398,
-       "played": 10,
-       "rem": 7,
-       "rate": 39.8,
-       "need": 75.21,
+       "cur": 451,
+       "played": 11,
+       "rem": 6,
+       "rate": 41.0,
+       "need": 78.92,
        "inj": "",
        "state": "far behind",
        "settled": null
@@ -606,10 +605,10 @@
        "line": 11.5,
        "dir": "over",
        "cur": 0,
-       "played": 9,
-       "rem": 7,
+       "played": 10,
+       "rem": 6,
        "rate": 0.0,
-       "need": 1.64,
+       "need": 1.92,
        "inj": "",
        "state": "needs a play",
        "settled": null
@@ -623,12 +622,12 @@
        "line": 54.5,
        "dir": "over",
        "cur": 38,
-       "played": 10,
-       "rem": 6,
-       "rate": 3.8,
-       "need": 2.75,
+       "played": 11,
+       "rem": 5,
+       "rate": 3.45,
+       "need": 3.3,
        "inj": "",
-       "state": "ahead",
+       "state": "on pace",
        "settled": null
       },
       {
@@ -671,8 +670,8 @@
      "health": 75
     }
    ],
-   "efficiency": 52,
-   "profitability": 44,
+   "efficiency": 76,
+   "profitability": 53,
    "automation": "Partial: weekly stats entered by hand, site publishes from data.json",
    "stage": "Live bets",
    "stage_note": "Real money on three PrizePicks slips"
@@ -680,7 +679,7 @@
   "ingenuity": {
    "generated": "2026-10-25T14:57:58Z",
    "data_through": "2026-09-27",
-   "age_days": 37.6,
+   "age_days": 37.8,
    "datasets": [
     {
      "label": "Batters \u00b7 season",
@@ -730,22 +729,22 @@
    "stage_note": "Feeds the day job search"
   },
   "perseverance": {
-   "updated": "2026-12-02T04:45:33Z",
+   "updated": "2026-12-02T09:17:53Z",
    "age_days": 0.0,
    "start": 100.0,
    "goal": 1000.0,
    "run": 3,
    "agent": {
-    "equity": 73.33,
-    "bets": 117,
-    "won": 36,
-    "lost": 78,
+    "equity": 84.57,
+    "bets": 122,
+    "won": 37,
+    "lost": 82,
     "push": 3,
-    "roi": -0.2732,
-    "clv": 0.012,
-    "open": 6,
-    "profit": -182.66,
-    "staked": 668.54
+    "roi": -0.2472,
+    "clv": 0.0121,
+    "open": 7,
+    "profit": -171.42,
+    "staked": 693.54
    },
    "you": {
     "equity": 125.1,
@@ -783,16 +782,16 @@
    "weights": {
     "value_fav": 0.696,
     "value_dog": 0.396,
-    "longshot": 0.47,
+    "longshot": 0.771,
     "arb": 1.115,
     "parlay_ev": 1.0,
     "matchup_over": 1.386,
     "matchup_under": 0.3
    },
    "strategist_on": false,
-   "credits": 18908,
+   "credits": 18770,
    "credits_monthly": 20000,
-   "per_scan": 150,
+   "per_scan": 43,
    "open_bets": [
     {
      "what": "Jassiel Amador",
@@ -807,15 +806,113 @@
      "start": "2026-11-29T10:00:00Z"
     },
     {
-     "what": "Alabama A&M Bulldogs",
-     "odds": 625,
-     "book": "kalshi",
-     "game": "Alabama A&M Bulldogs @ Chattanooga Mocs",
+     "what": "Brooklyn Nets",
+     "odds": 475,
+     "book": "espnbet",
+     "game": "Brooklyn Nets @ Oklahoma City Thunder",
      "stake": 5.0,
      "profit": null,
      "status": "open",
      "playbook": "longshot",
-     "ev": 0.1372,
+     "ev": 0.0435,
+     "start": "2026-12-03T01:10:00Z"
+    },
+    {
+     "what": "Toronto Raptors",
+     "odds": 480,
+     "book": "fanduel",
+     "game": "Toronto Raptors @ San Antonio Spurs",
+     "stake": 5.0,
+     "profit": null,
+     "status": "open",
+     "playbook": "longshot",
+     "ev": 0.0335,
+     "start": "2026-12-03T01:10:00Z"
+    },
+    {
+     "what": "Memphis Grizzlies",
+     "odds": 235,
+     "book": "betrivers",
+     "game": "Memphis Grizzlies @ Detroit Pistons",
+     "stake": 5.0,
+     "profit": null,
+     "status": "open",
+     "playbook": "value_dog",
+     "ev": 0.0227,
+     "start": "2026-12-03T00:10:00Z"
+    },
+    {
+     "what": "Sport +1.5",
+     "odds": -147,
+     "book": "draftkings",
+     "game": "Sport @ Jokerit",
+     "stake": 5.0,
+     "profit": null,
+     "status": "open",
+     "playbook": "value_fav",
+     "ev": 0.0125,
+     "start": "2026-12-02T16:30:00Z"
+    },
+    {
+     "what": "Lukko -1.5",
+     "odds": 136,
+     "book": "draftkings",
+     "game": "Lukko @ KooKoo",
+     "stake": 5.0,
+     "profit": null,
+     "status": "open",
+     "playbook": "value_dog",
+     "ev": 0.0204,
+     "start": "2026-12-02T16:30:00Z"
+    },
+    {
+     "what": "Leeds United",
+     "odds": 410,
+     "book": "betrivers",
+     "game": "Leeds United @ Manchester City",
+     "stake": 5.0,
+     "profit": null,
+     "status": "open",
+     "playbook": "longshot",
+     "ev": 0.0104,
+     "start": "2026-12-02T19:30:00Z"
+    }
+   ],
+   "recent": [
+    {
+     "what": "Stephen F. Austin Lumberjacks",
+     "odds": 574,
+     "book": "kalshi",
+     "game": "Stephen F. Austin Lumberjacks @ SMU Mustangs",
+     "stake": 5.0,
+     "profit": -5.0,
+     "status": "lost",
+     "playbook": "longshot",
+     "ev": 0.0516,
+     "start": "2026-12-02T01:00:00Z"
+    },
+    {
+     "what": "Wake Forest Demon Deacons",
+     "odds": 470,
+     "book": "draftkings",
+     "game": "Wake Forest Demon Deacons @ LSU Tigers",
+     "stake": 5.0,
+     "profit": -5.0,
+     "status": "lost",
+     "playbook": "longshot",
+     "ev": 0.0367,
+     "start": "2026-12-02T02:00:00Z"
+    },
+    {
+     "what": "Brown Bears",
+     "odds": 574,
+     "book": "kalshi",
+     "game": "Brown Bears @ Rhode Island Rams",
+     "stake": 5.0,
+     "profit": -5.0,
+     "status": "lost",
+     "playbook": "longshot",
+     "ev": 0.0964,
      "start": "2026-12-02T00:00:00Z"
     },
     {
@@ -824,50 +921,24 @@
      "book": "kalshi",
      "game": "Oregon Ducks @ UCLA Bruins",
      "stake": 5.0,
-     "profit": null,
-     "status": "open",
+     "profit": -5.0,
+     "status": "lost",
      "playbook": "longshot",
      "ev": 0.1152,
      "start": "2026-12-02T03:00:00Z"
     },
     {
-     "what": "Brown Bears",
-     "odds": 574,
+     "what": "Alabama A&M Bulldogs",
+     "odds": 625,
      "book": "kalshi",
-     "game": "Brown Bears @ Rhode Island Rams",
+     "game": "Alabama A&M Bulldogs @ Chattanooga Mocs",
      "stake": 5.0,
-     "profit": null,
-     "status": "open",
+     "profit": 31.24,
+     "status": "won",
      "playbook": "longshot",
-     "ev": 0.0964,
+     "ev": 0.1372,
      "start": "2026-12-02T00:00:00Z"
     },
-    {
-     "what": "Wake Forest Demon Deacons",
-     "odds": 470,
-     "book": "draftkings",
-     "game": "Wake Forest Demon Deacons @ LSU Tigers",
-     "stake": 5.0,
-     "profit": null,
-     "status": "open",
-     "playbook": "longshot",
-     "ev": 0.0367,
-     "start": "2026-12-02T02:00:00Z"
-    },
-    {
-     "what": "Stephen F. Austin Lumberjacks",
-     "odds": 574,
-     "book": "kalshi",
-     "game": "Stephen F. Austin Lumberjacks @ SMU Mustangs",
-     "stake": 5.0,
-     "profit": null,
-     "status": "open",
-     "playbook": "longshot",
-     "ev": 0.0516,
-     "start": "2026-12-02T01:00:00Z"
-    }
-   ],
-   "recent": [
     {
      "what": "Milwaukee Bucks",
      "odds": 550,
@@ -879,116 +950,41 @@
      "playbook": "longshot",
      "ev": 0.0406,
      "start": "2026-12-01T01:10:00Z"
-    },
-    {
-     "what": "Washington St Cougars",
-     "odds": 500,
-     "book": "draftkings",
-     "game": "Washington St Cougars @ Murray St Racers",
-     "stake": 5.0,
-     "profit": -5.0,
-     "status": "lost",
-     "playbook": "longshot",
-     "ev": 0.0731,
-     "start": "2026-12-01T01:00:00Z"
-    },
-    {
-     "what": "New Orleans Saints",
-     "odds": 456,
-     "book": "kalshi",
-     "game": "New Orleans Saints @ Cincinnati Bengals",
-     "stake": 5.0,
-     "profit": -5.0,
-     "status": "lost",
-     "playbook": "longshot",
-     "ev": 0.0138,
-     "start": "2026-11-29T18:00:00Z"
-    },
-    {
-     "what": "UT Rio Grande Valley Vaqueros",
-     "odds": 475,
-     "book": "betmgm",
-     "game": "UT Rio Grande Valley Vaqueros @ UNLV Rebels",
-     "stake": 5.0,
-     "profit": -5.0,
-     "status": "lost",
-     "playbook": "longshot",
-     "ev": 0.034,
-     "start": "2026-11-28T20:00:00Z"
-    },
-    {
-     "what": "New England Revolution",
-     "odds": 460,
-     "book": "betrivers",
-     "game": "New England Revolution @ Philadelphia Union",
-     "stake": 5.0,
-     "profit": -5.0,
-     "status": "lost",
-     "playbook": "longshot",
-     "ev": 0.0349,
-     "start": "2026-11-28T21:30:00Z"
-    },
-    {
-     "what": "Draw",
-     "odds": 685,
-     "book": "kalshi",
-     "game": "Barcelona @ Deportivo La Coru\u00f1a",
-     "stake": 5.0,
-     "profit": -5.0,
-     "status": "lost",
-     "playbook": "longshot",
-     "ev": 0.0394,
-     "start": "2026-11-29T15:15:00Z"
     }
    ],
    "journal": [
     {
-     "ts": "2026-12-02T00:01:00Z",
-     "kind": "props",
-     "text": "NBA matchups: 6 games, strongest spots: Isaac Okoro ra -13% vs NY; Jalen Brunson ast +14% vs CHI; Nic Claxton pra -11% vs NY. Bought prop odds for NY@CHI (ra, ast, pra, team totals), TOR@HOU (ra, ast, pra, team totals), ATL@MIA (ra, ast, team totals), UTAH@GS "
+     "ts": "2026-12-02T06:59:13Z",
+     "kind": "focus",
+     "text": "Prop prices start from the market; the model moves them in no stat yet (walk-forward test, 13,294 graded props)."
     },
     {
-     "ts": "2026-12-02T00:30:53Z",
-     "kind": "props",
-     "text": "NBA matchups: 5 games, strongest spots: Isaac Okoro ra -13% vs NY; Jalen Brunson ast +14% vs CHI; Nic Claxton pra -11% vs NY. Bought prop odds for NY@CHI (ra, ast, pra, team totals), TOR@HOU (ra, ast, pra, team totals), UTAH@GS (pra, ast, tpm, ra, team totals)"
+     "ts": "2026-12-02T06:59:15Z",
+     "kind": "adapt",
+     "text": "Learning loop: PTS raw projections ran +5.8% vs actual over 4056 player-games: level x0.953 (was x0.957); REB raw projections ran +4.6% vs actual over 4056 player-games: level x0.962 (was x0.970); TPM raw projections ran +0.9% vs actual over 4056 player-games:"
     },
     {
-     "ts": "2026-12-02T01:00:53Z",
-     "kind": "props",
-     "text": "NBA matchups: 4 games, strongest spots: Scottie Barnes ra -11% vs HOU; Collin Murray-Boyles ra -11% vs HOU; Jamison Battle ra -11% vs HOU. Bought prop odds for TOR@HOU (ra, ast, pra, team totals), UTAH@GS (pra, ast, tpm, ra, team totals), LAC@PHX (ast, ra, tpm"
+     "ts": "2026-12-02T06:59:15Z",
+     "kind": "daily",
+     "text": "Day close \u2014 equity $84.57 (run #3), 37-82-3, ROI -24.7%, CLV +1.2%."
     },
     {
-     "ts": "2026-12-02T01:45:43Z",
+     "ts": "2026-12-02T07:00:36Z",
+     "kind": "scan",
+     "text": "Scout: basketball_nba (11), soccer_spain_copa_del_rey (16) for 5 credits. Placed 3: Brooklyn Nets @ +475 (theScore Bet); Toronto Raptors @ +480 (FanDuel); Memphis Grizzlies @ +235 (BetRivers). Equity $84.57."
+    },
+    {
+     "ts": "2026-12-02T07:15:23Z",
+     "kind": "scan",
+     "text": "Scout: soccer_epl (8), icehockey_nhl (3), icehockey_liiga (7), cricket_international_t20 (1) for 11 credits. Placed 3: Sport +1.5 @ -147 (DraftKings); Lukko -1.5 @ +136 (DraftKings); Leeds United @ +410 (BetRivers). Equity $84.57."
+    },
+    {
+     "ts": "2026-12-02T09:16:38Z",
      "kind": "research",
-     "text": "Research refresh for Tue Dec 1: 8 games, 189 players projected, lineups for 8 games."
-    },
-    {
-     "ts": "2026-12-02T02:00:52Z",
-     "kind": "props",
-     "text": "NBA matchups: 2 games, strongest spots: Brandin Podziemski pra +9% vs UTAH; Brandin Podziemski ast +9% vs UTAH; De'Anthony Melton pra +8% vs UTAH. Bought prop odds for UTAH@GS (pra, ast, tpm, ra, team totals) (7 credits). Nothing cleared the bar."
-    },
-    {
-     "ts": "2026-12-02T03:00:58Z",
-     "kind": "props",
-     "text": "NBA matchups: 1 games, strongest spots: Toumani Camara tpm -7% vs MIN; Ayo Dosunmu ra -7% vs POR; Toumani Camara pra -6% vs MIN. No credits to price props this run (allowance 150). "
+     "text": "Research refresh for Wed Dec 2: 11 games, 261 players projected, lineups for 11 games."
     }
    ],
    "curve": [
-    {
-     "ts": "2026-11-29T01:11:26Z",
-     "agent": 65.83,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-11-29T02:00:42Z",
-     "agent": 65.83,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-11-29T03:54:10Z",
-     "agent": 65.83,
-     "you": 125.1
-    },
     {
      "ts": "2026-11-29T15:00:45Z",
      "agent": 65.83,
@@ -1173,6 +1169,21 @@
      "ts": "2026-12-02T03:00:58Z",
      "agent": 73.33,
      "you": 125.1
+    },
+    {
+     "ts": "2026-12-02T06:59:15Z",
+     "agent": 84.57,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-12-02T07:00:36Z",
+     "agent": 84.57,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-12-02T07:15:23Z",
+     "agent": 84.57,
+     "you": 125.1
     }
    ],
    "runs": [
@@ -1207,7 +1218,7 @@
     }
    ],
    "efficiency": 95,
-   "profitability": 0,
+   "profitability": 1,
    "automation": "Full: GitHub Actions scan 3x daily, grade overnight and self-tune; your bets log through GitHub issues",
    "stage": "Testing",
    "stage_note": "Paper money: racing $100 to $1,000"
@@ -1238,7 +1249,7 @@
     "Premium package contents",
     "Burn Heart Cake price"
    ],
-   "age_days": 103.0,
+   "age_days": 103.2,
    "efficiency": 34,
    "profitability": 35,
    "automation": "Netlify forms take orders; site handed off for self-editing",
@@ -1248,7 +1259,7 @@
    "as_of": "2026-07-18",
    "stage": "Parked",
    "blocker": "Polygon.io key needs MacBook",
-   "age_days": 137.0,
+   "age_days": 137.2,
    "efficiency": 15,
    "profitability": 20,
    "automation": "None: never deployed",
@@ -1261,11 +1272,11 @@
   "low": 2
  },
  "health": {
-  "checked": "2026-12-02T00:02-05:00",
+  "checked": "2026-12-02T04:22-05:00",
   "mode": "action",
   "shipping": {
    "last": "2026-12-01T20:10-05:00",
-   "age_hours": 3.9,
+   "age_hours": 8.2,
    "ok": true,
    "summary": "Shipping run: fix-hq-data-dec1 done. GitHub dropped most hq-data cron slots on Dec 1 (6 of about 28 ran, none failed), which explains the stale upkeep runs; sta"
   },
@@ -1320,6 +1331,15 @@
    {
     "repo": "Fantasy-Tracker",
     "business": "nfl",
+    "name": "Auto-fill weekly stats",
+    "ok": true,
+    "conclusion": "success",
+    "at": "2026-12-02T08:56:39Z",
+    "url": "https://github.com/TeamComeback/Fantasy-Tracker/actions/runs/46846024114"
+   },
+   {
+    "repo": "Fantasy-Tracker",
+    "business": "nfl",
     "name": "Refresh injury tags",
     "ok": true,
     "conclusion": "success",
@@ -1327,22 +1347,13 @@
     "url": "https://github.com/TeamComeback/Fantasy-Tracker/actions/runs/46633762222"
    },
    {
-    "repo": "Fantasy-Tracker",
-    "business": "nfl",
-    "name": "Auto-fill weekly stats",
-    "ok": true,
-    "conclusion": "success",
-    "at": "2026-11-27T19:55:54Z",
-    "url": "https://github.com/TeamComeback/Fantasy-Tracker/actions/runs/46060087795"
-   },
-   {
     "repo": "Ingenuity",
     "business": "ingenuity",
     "name": "Refresh stats",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-01T00:05:01Z",
-    "url": "https://github.com/TeamComeback/Ingenuity/actions/runs/46542169593"
+    "at": "2026-12-02T09:00:30Z",
+    "url": "https://github.com/TeamComeback/Ingenuity/actions/runs/46846653623"
    },
    {
     "repo": "Creation",
@@ -1350,8 +1361,8 @@
     "name": "HQ data",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-02T01:08:08Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/46784699728"
+    "at": "2026-12-02T05:02:43Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/46814127886"
    },
    {
     "repo": "Creation",
@@ -1374,11 +1385,20 @@
    {
     "repo": "Perseverance",
     "business": "perseverance",
+    "name": "Patterns",
+    "ok": true,
+    "conclusion": "success",
+    "at": "2026-12-02T09:19:51Z",
+    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/46849805501"
+   },
+   {
+    "repo": "Perseverance",
+    "business": "perseverance",
     "name": "Agent",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-02T04:46:02Z",
-    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/46812107491"
+    "at": "2026-12-02T09:18:27Z",
+    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/46849113342"
    }
   ],
   "ok": true
