@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-03T09:06-05:00",
+ "updated": "2026-12-03T09:59-05:00",
  "businesses": {
   "curiosity": {
    "start": 1000.0,
    "goal": 10000.0,
    "updated": "2026-12-02T15:38-05:00",
-   "age_days": 0.7,
+   "age_days": 0.8,
    "pool_now": 1983.81,
    "pool_start": 2000.0,
    "pool_ret": -0.81,
@@ -344,7 +344,7 @@
     "denied": 0,
     "last_denied": null
    },
-   "efficiency": 89,
+   "efficiency": 88,
    "profitability": 67,
    "automation": "Full: GitHub Actions trade, plan and recap on schedule",
    "stage": "Testing",
@@ -729,7 +729,7 @@
    "stage_note": "Feeds the day job search"
   },
   "perseverance": {
-   "updated": "2026-12-03T14:00:35Z",
+   "updated": "2026-12-03T14:45:59Z",
    "age_days": 0.0,
    "start": 100.0,
    "goal": 1000.0,
@@ -742,7 +742,7 @@
     "push": 4,
     "roi": -0.2185,
     "clv": 0.0109,
-    "open": 2,
+    "open": 8,
     "profit": -158.12,
     "staked": 723.54
    },
@@ -788,9 +788,9 @@
     "matchup_under": 0.3
    },
    "strategist_on": false,
-   "credits": 17580,
+   "credits": 17547,
    "credits_monthly": 20000,
-   "per_scan": 0,
+   "per_scan": 15,
    "open_bets": [
     {
      "what": "Sport +1.5",
@@ -815,6 +815,78 @@
      "playbook": "value_dog",
      "ev": 0.0204,
      "start": "2026-12-02T16:30:00Z"
+    },
+    {
+     "what": "Cal Baptist Lancers",
+     "odds": 685,
+     "book": "polymarket_us",
+     "game": "Cal Baptist Lancers @ UC San Diego Tritons",
+     "stake": 5.0,
+     "profit": null,
+     "status": "open",
+     "playbook": "longshot",
+     "ev": 0.0812,
+     "start": "2026-12-04T03:30:00Z"
+    },
+    {
+     "what": "Francis Waitai",
+     "odds": 650,
+     "book": "draftkings",
+     "game": "Francis Waitai @ Max McIntyre",
+     "stake": 5.0,
+     "profit": null,
+     "status": "open",
+     "playbook": "longshot",
+     "ev": 0.0686,
+     "start": "2026-12-04T10:00:00Z"
+    },
+    {
+     "what": "Under 144.5",
+     "odds": 105,
+     "book": "kalshi",
+     "game": "Binghamton Bearcats @ Le Moyne Dolphins",
+     "stake": 5.0,
+     "profit": null,
+     "status": "open",
+     "playbook": "value_fav",
+     "ev": 0.0323,
+     "start": "2026-12-04T00:00:00Z"
+    },
+    {
+     "what": "Over 141.5",
+     "odds": 105,
+     "book": "kalshi",
+     "game": "UT Rio Grande Valley Vaqueros @ Nicholls St Colonels",
+     "stake": 5.0,
+     "profit": null,
+     "status": "open",
+     "playbook": "value_fav",
+     "ev": 0.0269,
+     "start": "2026-12-04T01:00:00Z"
+    },
+    {
+     "what": "Over 158.5",
+     "odds": -114,
+     "book": "betrivers",
+     "game": "Missouri St Bears @ Arkansas St Red Wolves",
+     "stake": 5.0,
+     "profit": null,
+     "status": "open",
+     "playbook": "value_fav",
+     "ev": 0.0202,
+     "start": "2026-12-04T01:00:00Z"
+    },
+    {
+     "what": "CSU Northridge Matadors -4.5",
+     "odds": 100,
+     "book": "espnbet",
+     "game": "Cal Poly Mustangs @ CSU Northridge Matadors",
+     "stake": 5.0,
+     "profit": null,
+     "status": "open",
+     "playbook": "value_fav",
+     "ev": 0.0149,
+     "start": "2026-12-04T03:00:00Z"
     }
    ],
    "recent": [
@@ -893,21 +965,6 @@
    ],
    "journal": [
     {
-     "ts": "2026-12-03T11:28:48Z",
-     "kind": "result",
-     "text": "PUSH $0.00: Jassiel Amador @ +650 (DraftKings) \u2014 PUSH: Voided (no final score) [lost-closing-line, void]"
-    },
-    {
-     "ts": "2026-12-03T11:30:45Z",
-     "kind": "adapt",
-     "text": "Bringing back the value_dog playbook."
-    },
-    {
-     "ts": "2026-12-03T11:33:48Z",
-     "kind": "focus",
-     "text": "Prop prices start from the market; the model moves them in ast (walk-forward test, 14,078 graded props)."
-    },
-    {
      "ts": "2026-12-03T11:33:49Z",
      "kind": "adapt",
      "text": "Learning loop: REB raw projections ran +4.0% vs actual over 4279 player-games: level x0.967 (was x0.962); PRA raw projections ran +4.3% vs actual over 4279 player-games: level x0.964 (was x0.961); RA raw projections ran +3.0% vs actual over 4279 player-games: "
@@ -921,14 +978,24 @@
      "ts": "2026-12-03T13:30:41Z",
      "kind": "research",
      "text": "Research refresh for Thu Dec 3: 3 games, 71 players projected, lineups for 3 games."
+    },
+    {
+     "ts": "2026-12-03T14:15:29Z",
+     "kind": "scan",
+     "text": "Scout: icehockey_nhl (12), basketball_ncaab (24), boxing_boxing (9), mma_mixed_martial_arts (2) for 8 credits. Placed 6: Cal Baptist Lancers @ +685 (Polymarket); Francis Waitai @ +650 (DraftKings); Under 144.5 @ +105 (Kalshi); Over 141.5 @ +105 (Kalshi); Over "
+    },
+    {
+     "ts": "2026-12-03T14:15:38Z",
+     "kind": "research",
+     "text": "Research refresh for Thu Dec 3: 3 games, 71 players projected, lineups for 3 games."
+    },
+    {
+     "ts": "2026-12-03T14:45:37Z",
+     "kind": "research",
+     "text": "Research refresh for Thu Dec 3: 3 games, 71 players projected, lineups for 3 games."
     }
    ],
    "curve": [
-    {
-     "ts": "2026-11-30T05:00:29Z",
-     "agent": 50.83,
-     "you": 125.1
-    },
     {
      "ts": "2026-11-30T15:00:56Z",
      "agent": 50.83,
@@ -1123,6 +1190,11 @@
      "ts": "2026-12-03T11:33:49Z",
      "agent": 97.87,
      "you": 125.1
+    },
+    {
+     "ts": "2026-12-03T14:15:29Z",
+     "agent": 97.87,
+     "you": 125.1
     }
    ],
    "runs": [
@@ -1188,7 +1260,7 @@
     "Premium package contents",
     "Burn Heart Cake price"
    ],
-   "age_days": 104.4,
+   "age_days": 104.5,
    "efficiency": 34,
    "profitability": 35,
    "automation": "Netlify forms take orders; site handed off for self-editing",
@@ -1198,7 +1270,7 @@
    "as_of": "2026-07-18",
    "stage": "Parked",
    "blocker": "Polygon.io key needs MacBook",
-   "age_days": 138.4,
+   "age_days": 138.5,
    "efficiency": 15,
    "profitability": 20,
    "automation": "None: never deployed",
@@ -1211,11 +1283,11 @@
   "low": 2
  },
  "health": {
-  "checked": "2026-12-03T09:06-05:00",
+  "checked": "2026-12-03T09:59-05:00",
   "mode": "action",
   "shipping": {
    "last": "2026-12-03T09:08-05:00",
-   "age_hours": -0.0,
+   "age_hours": 0.9,
    "ok": true,
    "summary": "Shipping run: nothing approved. The last upkeep run (8:50 AM) is fresh but ran on stale data (known skipped cron slots), covered by the manual hq-data dispatch."
   },
@@ -1300,8 +1372,8 @@
     "name": "HQ data",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-03T13:48:40Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/47119494655"
+    "at": "2026-12-03T14:07:40Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/47122991742"
    },
    {
     "repo": "Creation",
@@ -1327,8 +1399,8 @@
     "name": "Agent",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-03T14:01:09Z",
-    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/47121757432"
+    "at": "2026-12-03T14:46:32Z",
+    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/47130285374"
    },
    {
     "repo": "Perseverance",
