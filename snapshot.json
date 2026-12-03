@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-03T09:59-05:00",
+ "updated": "2026-12-03T10:16-05:00",
  "businesses": {
   "curiosity": {
    "start": 1000.0,
    "goal": 10000.0,
-   "updated": "2026-12-02T15:38-05:00",
-   "age_days": 0.8,
-   "pool_now": 1983.81,
+   "updated": "2026-12-03T10:08-05:00",
+   "age_days": 0.0,
+   "pool_now": 1982.18,
    "pool_start": 2000.0,
-   "pool_ret": -0.81,
-   "spy_ret": -4.26,
-   "edge": 3.45,
+   "pool_ret": -0.89,
+   "spy_ret": -4.84,
+   "edge": 3.95,
    "leader": {
     "name": "Rapid Fire Trading",
     "equity": 997.37,
@@ -22,9 +22,9 @@
     {
      "id": "trend",
      "name": "Trend Co.",
-     "equity": 568.68,
+     "equity": 569.7,
      "status": "active",
-     "progress_pct": 5.69,
+     "progress_pct": 5.7,
      "open": 1,
      "closed": 28,
      "win_rate": 14.3,
@@ -32,24 +32,24 @@
      "competing": false,
      "exhibition": true,
      "risk_adj": -0.75,
-     "ret_pct": -43.13,
-     "note": "Only candidate is a duplicate ARGX breakout, already held about 15% above its level. Pass, keep the 1099.12 stop, and hold settled cash for a Communication Services trigger at 3x+ volume."
+     "ret_pct": -43.03,
+     "note": "Passed on all six candidates: five are Technology and one is a Financials short, both on the avoid list. Holding settled cash for a Communication Services trigger at 3x+ volume; revisit the sector focus if it expires 12/07 without a qualify"
     },
     {
      "id": "meanrev",
      "name": "Snapback Partners",
-     "equity": 986.44,
+     "equity": 984.81,
      "status": "active",
-     "progress_pct": 9.86,
+     "progress_pct": 9.85,
      "open": 2,
      "closed": 33,
      "win_rate": 57.6,
      "max_dd_pct": 6.3,
      "competing": true,
      "exhibition": false,
-     "risk_adj": -0.21,
-     "ret_pct": -1.36,
-     "note": "WMT RSI(2) 9.9 washout rejected: stop 122.36 to target 129.87 is about 0.63:1, below the 0.8:1 floor, and Consumer Staples is on the avoid list. Holding PGR (stop 219.27, target 234.37) and CAH (stop 257.50, target 278.66) to their exits; w"
+     "risk_adj": -0.24,
+     "ret_pct": -1.52,
+     "note": "Passed on AAPL (0.50:1, below the 0.8:1 floor) and CTAS (0.95:1 clears the floor, but the live RSI(2) washout is tied to an FTC suit over the UniFirst deal, a headline risk outside the Financials focus). Holding PGR and CAH to their exits; "
     },
     {
      "id": "volsell",
@@ -70,17 +70,17 @@
     {
      "id": "baseline",
      "name": "Index Booth (SPY)",
-     "equity": 957.35,
+     "equity": 951.64,
      "status": "active",
-     "progress_pct": 9.57,
+     "progress_pct": 9.52,
      "open": 3,
      "closed": 0,
      "win_rate": null,
      "max_dd_pct": 10.8,
      "competing": false,
      "exhibition": false,
-     "risk_adj": -0.39,
-     "ret_pct": -4.26,
+     "risk_adj": -0.45,
+     "ret_pct": -4.84,
      "note": ""
     },
     {
@@ -102,17 +102,17 @@
     {
      "id": "blackswan",
      "name": "Black Swan & Co.",
-     "equity": -310.26,
+     "equity": -378.26,
      "status": "eliminated",
-     "progress_pct": -3.1,
+     "progress_pct": -3.78,
      "open": 2,
      "closed": 5,
      "win_rate": 20.0,
      "max_dd_pct": 141.1,
      "competing": false,
      "exhibition": true,
-     "risk_adj": -0.93,
-     "ret_pct": -131.03,
+     "risk_adj": -0.98,
+     "ret_pct": -137.83,
      "note": "Per-trade cap is now $61.91. Skip SH and TLT: SH would double the PSQ hedge and TLT costs more than the cap. If the ALNY spread is blocked for cost, the next step is a cheaper, narrower spread rather than a larger budget."
     },
     {
@@ -149,12 +149,6 @@
     }
    ],
    "curve": [
-    {
-     "date": "2026-10-21",
-     "racing": 2013.98,
-     "leader": 1005.76,
-     "spy": 999.81
-    },
     {
      "date": "2026-10-22",
      "racing": 2012.16,
@@ -328,24 +322,30 @@
      "racing": 1983.81,
      "leader": 997.37,
      "spy": 957.35
+    },
+    {
+     "date": "2026-12-03",
+     "racing": 1982.18,
+     "leader": 997.37,
+     "spy": 951.64
     }
    ],
    "health_ok": true,
    "health_bad": [],
    "regime": {
     "trend": "up",
-    "vs200": 0.9,
+    "vs200": 0.2,
     "radar": 31,
     "tier": "calm"
    },
    "brain": "AI (claude-haiku-5-5)",
    "compliance": {
-    "approved": 1,
+    "approved": 0,
     "denied": 0,
     "last_denied": null
    },
-   "efficiency": 88,
-   "profitability": 67,
+   "efficiency": 100,
+   "profitability": 70,
    "automation": "Full: GitHub Actions trade, plan and recap on schedule",
    "stage": "Testing",
    "stage_note": "Paper money: proving a strategy before real capital"
@@ -729,7 +729,7 @@
    "stage_note": "Feeds the day job search"
   },
   "perseverance": {
-   "updated": "2026-12-03T14:45:59Z",
+   "updated": "2026-12-03T15:15:25Z",
    "age_days": 0.0,
    "start": 100.0,
    "goal": 1000.0,
@@ -741,7 +741,7 @@
     "lost": 85,
     "push": 4,
     "roi": -0.2185,
-    "clv": 0.0109,
+    "clv": 0.0113,
     "open": 8,
     "profit": -158.12,
     "staked": 723.54
@@ -788,9 +788,9 @@
     "matchup_under": 0.3
    },
    "strategist_on": false,
-   "credits": 17547,
+   "credits": 17511,
    "credits_monthly": 20000,
-   "per_scan": 15,
+   "per_scan": 17,
    "open_bets": [
     {
      "what": "Sport +1.5",
@@ -966,11 +966,6 @@
    "journal": [
     {
      "ts": "2026-12-03T11:33:49Z",
-     "kind": "adapt",
-     "text": "Learning loop: REB raw projections ran +4.0% vs actual over 4279 player-games: level x0.967 (was x0.962); PRA raw projections ran +4.3% vs actual over 4279 player-games: level x0.964 (was x0.961); RA raw projections ran +3.0% vs actual over 4279 player-games: "
-    },
-    {
-     "ts": "2026-12-03T11:33:49Z",
      "kind": "daily",
      "text": "Day close \u2014 equity $97.87 (run #3), 39-85-4, ROI -21.9%, CLV +1.1%."
     },
@@ -993,14 +988,14 @@
      "ts": "2026-12-03T14:45:37Z",
      "kind": "research",
      "text": "Research refresh for Thu Dec 3: 3 games, 71 players projected, lineups for 3 games."
+    },
+    {
+     "ts": "2026-12-03T15:00:57Z",
+     "kind": "props",
+     "text": "NBA matchups: 3 games, strongest spots: Bam Adebayo pra +17% vs WSH; Bam Adebayo ra +16% vs WSH; Bam Adebayo ast +14% vs WSH. Bought prop odds for WSH@MIA (pra, ra, ast, team totals), CLE@CHI (ast, pra, ra, team totals) (10 credits). Nothing cleared the bar."
     }
    ],
    "curve": [
-    {
-     "ts": "2026-11-30T15:00:56Z",
-     "agent": 50.83,
-     "you": 125.1
-    },
     {
      "ts": "2026-11-30T18:00:52Z",
      "agent": 50.83,
@@ -1195,6 +1190,11 @@
      "ts": "2026-12-03T14:15:29Z",
      "agent": 97.87,
      "you": 125.1
+    },
+    {
+     "ts": "2026-12-03T15:00:57Z",
+     "agent": 97.87,
+     "you": 125.1
     }
    ],
    "runs": [
@@ -1279,15 +1279,15 @@
  },
  "counts": {
   "high": 2,
-  "med": 4,
+  "med": 5,
   "low": 2
  },
  "health": {
-  "checked": "2026-12-03T09:59-05:00",
+  "checked": "2026-12-03T10:16-05:00",
   "mode": "action",
   "shipping": {
    "last": "2026-12-03T09:08-05:00",
-   "age_hours": 0.9,
+   "age_hours": 1.1,
    "ok": true,
    "summary": "Shipping run: nothing approved. The last upkeep run (8:50 AM) is fresh but ran on stale data (known skipped cron slots), covered by the manual hq-data dispatch."
   },
@@ -1334,10 +1334,10 @@
     "repo": "Curiosity",
     "business": "curiosity",
     "name": "Trading agent race",
-    "ok": true,
-    "conclusion": "success",
-    "at": "2026-12-03T01:10:50Z",
-    "url": "https://github.com/TeamComeback/Curiosity/actions/runs/46976175538"
+    "ok": false,
+    "conclusion": "failure",
+    "at": "2026-12-03T15:05:54Z",
+    "url": "https://github.com/TeamComeback/Curiosity/actions/runs/47104037224"
    },
    {
     "repo": "Fantasy-Tracker",
@@ -1372,8 +1372,8 @@
     "name": "HQ data",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-03T14:07:40Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/47122991742"
+    "at": "2026-12-03T14:59:58Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/47133061746"
    },
    {
     "repo": "Creation",
@@ -1399,8 +1399,8 @@
     "name": "Agent",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-03T14:46:32Z",
-    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/47130285374"
+    "at": "2026-12-03T15:15:55Z",
+    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/47136279553"
    },
    {
     "repo": "Perseverance",
@@ -1412,6 +1412,6 @@
     "url": "https://github.com/TeamComeback/Perseverance/actions/runs/47118614267"
    }
   ],
-  "ok": true
+  "ok": false
  }
 }
