@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T08:47-05:00",
+ "updated": "2026-12-03T09:06-05:00",
  "businesses": {
   "curiosity": {
    "start": 1000.0,
@@ -729,7 +729,7 @@
    "stage_note": "Feeds the day job search"
   },
   "perseverance": {
-   "updated": "2026-12-03T13:45:22Z",
+   "updated": "2026-12-03T14:00:35Z",
    "age_days": 0.0,
    "start": 100.0,
    "goal": 1000.0,
@@ -1211,13 +1211,13 @@
   "low": 2
  },
  "health": {
-  "checked": "2026-12-03T08:47-05:00",
+  "checked": "2026-12-03T09:06-05:00",
   "mode": "action",
   "shipping": {
-   "last": "2026-12-02T20:08-05:00",
-   "age_hours": 12.7,
+   "last": "2026-12-03T09:08-05:00",
+   "age_hours": -0.0,
    "ok": true,
-   "summary": "Shipping run: nothing approved. The last upkeep run (7:36 PM) ran on stale data (known skipped cron slots), covered by the manual hq-data dispatch. fix-empty-jo"
+   "summary": "Shipping run: nothing approved. The last upkeep run (8:50 AM) is fresh but ran on stale data (known skipped cron slots), covered by the manual hq-data dispatch."
   },
   "feeds": [
    {
@@ -1300,8 +1300,8 @@
     "name": "HQ data",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-03T05:40:36Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/47044214678"
+    "at": "2026-12-03T13:48:40Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/47119494655"
    },
    {
     "repo": "Creation",
@@ -1327,8 +1327,8 @@
     "name": "Agent",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-03T13:45:49Z",
-    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/47119002649"
+    "at": "2026-12-03T14:01:09Z",
+    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/47121757432"
    },
    {
     "repo": "Perseverance",
