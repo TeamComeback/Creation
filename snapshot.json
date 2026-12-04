@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T04:16-05:00",
+ "updated": "2026-12-04T04:41-05:00",
  "businesses": {
   "curiosity": {
    "start": 1000.0,
@@ -729,7 +729,7 @@
    "stage_note": "Feeds the day job search"
   },
   "perseverance": {
-   "updated": "2026-12-04T09:00:33Z",
+   "updated": "2026-12-04T09:30:29Z",
    "age_days": 0.0,
    "start": 100.0,
    "goal": 1000.0,
@@ -965,11 +965,6 @@
    ],
    "journal": [
     {
-     "ts": "2026-12-03T23:30:45Z",
-     "kind": "props",
-     "text": "NBA matchups: 3 games, strongest spots: Bam Adebayo pra +17% vs WSH; Bam Adebayo ra +16% vs WSH; Bam Adebayo ast +14% vs WSH. Bought prop odds for WSH@MIA (pra, ra, ast, team totals), CLE@CHI (ast, pra, ra, team totals) (10 credits). Nothing cleared the bar."
-    },
-    {
      "ts": "2026-12-04T00:01:00Z",
      "kind": "props",
      "text": "NBA matchups: 3 games, strongest spots: Bam Adebayo pra +17% vs WSH; Bam Adebayo ra +16% vs WSH; Bam Adebayo ast +14% vs WSH. Bought prop odds for WSH@MIA (pra, ra, ast, team totals), CLE@CHI (ast, pra, ra, team totals) (10 credits). Nothing cleared the bar."
@@ -993,6 +988,11 @@
      "ts": "2026-12-04T05:01:27Z",
      "kind": "research",
      "text": "Research refresh for Fri Dec 4: 2 games, 48 players projected, lineups for 3 games."
+    },
+    {
+     "ts": "2026-12-04T09:15:29Z",
+     "kind": "research",
+     "text": "Research refresh for Fri Dec 4: 2 games, 43 players projected, lineups for 2 games."
     }
    ],
    "curve": [
@@ -1283,11 +1283,11 @@
   "low": 2
  },
  "health": {
-  "checked": "2026-12-04T04:16-05:00",
+  "checked": "2026-12-04T04:41-05:00",
   "mode": "action",
   "shipping": {
    "last": "2026-12-03T20:15-05:00",
-   "age_hours": 8.0,
+   "age_hours": 8.4,
    "ok": true,
    "summary": "Shipping run: fix-wf-curiosity-trading-agent-race closed. The Dec 3 failure was a one-off (log expired, next run passed, chain healthy), no code change. fix-emp"
   },
@@ -1369,20 +1369,20 @@
    {
     "repo": "Creation",
     "business": "jobs",
-    "name": "HQ data",
+    "name": "Job snapshot",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-04T06:24:12Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/47280949510"
+    "at": "2026-12-04T09:17:43Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/47305164336"
    },
    {
     "repo": "Creation",
     "business": "jobs",
-    "name": "Job snapshot",
+    "name": "HQ data",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-03T16:51:48Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/47155525559"
+    "at": "2026-12-04T09:16:36Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/47304901415"
    },
    {
     "repo": "Perseverance",
@@ -1390,8 +1390,8 @@
     "name": "Agent",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-04T09:16:08Z",
-    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/47304772210"
+    "at": "2026-12-04T09:31:00Z",
+    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/47307108898"
    }
   ],
   "ok": true
