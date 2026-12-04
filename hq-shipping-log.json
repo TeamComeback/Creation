@@ -1254,6 +1254,15 @@
         "hq": 15000,
         "curiosity": 15000
       }
+    },
+    {
+      "id": "r20261204T1405ship",
+      "time": "2026-12-04T09:08-05:00",
+      "summary": "Shipping run: nothing approved. The last upkeep run (8:42 AM) is fresh but ran on stale data (known skipped cron slots), covered by the manual hq-data dispatch. fix-empty-jobs still waits on the CRON_TOKEN secret. Next shipping runs are scheduled.",
+      "tokens": 10000,
+      "by_company": {
+        "hq": 10000
+      }
     }
   ]
 }
