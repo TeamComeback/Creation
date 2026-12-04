@@ -579,6 +579,16 @@
    "note": "Cause found: no run failed. GitHub's scheduler dropped most of the hq-data cron slots. Of about 28 scheduled slots between Dec 1 00:00 and Dec 2 01:00 UTC only 6 ran (00:19, 01:47, 02:05, 03:02, 06:11, 19:17), all successful. Nothing ran between 06:11 and 14:06 UTC (the 14:06 run was my manual dispatch) or between 19:17 and 01:06 UTC, which is why the 8:33 AM and 7:33 PM upkeep runs saw old data. Started one run by hand at 01:06 UTC Dec 2 (success). No code change: nothing failed, and the collector was not touched. The manual dispatch at the end of each shipping run (14:05 and 01:05 UTC) is the only reliable trigger left.",
    "owner_action": "None. If you want it more reliable, the upkeep run could also dispatch hq-data at its start (8:33, 13:33 and 19:33 ET); say so and I will propose it.",
    "at": "2026-12-01T20:10-05:00"
+  },
+  {
+   "id": "fix-wf-curiosity-trading-agent-race",
+   "status": "shipped",
+   "repo": "TeamComeback/Curiosity",
+   "link": "https://github.com/TeamComeback/Curiosity/actions/runs/47104037224",
+   "commit": "",
+   "note": "No code change. The failed run was a manual dispatch (Dec 3, 12:16Z) that ended in failure at 15:05Z, 2h50m in, well under the 358-minute limit; GitHub no longer keeps its log or step list, so the cause cannot be read. The run queued behind it (13:35Z schedule) then passed, and the day chain has run clean since: the agent committed every 10 minutes through 21:40Z, and the 20:37Z run is in its after-hours tail and was still going at 01:05Z, in line with earlier days. A one-off failure with nothing to fix, so no re-run was needed.",
+   "owner_action": "None.",
+   "at": "2026-12-03T20:15-05:00"
   }
  ],
  "runs": [
@@ -1233,6 +1243,16 @@
    "tokens": 10000,
    "by_company": {
     "hq": 10000
+   }
+  },
+  {
+   "id": "r20261204T0105ship",
+   "time": "2026-12-03T20:15-05:00",
+   "summary": "Shipping run: fix-wf-curiosity-trading-agent-race closed. The Dec 3 failure was a one-off (log expired, next run passed, chain healthy), no code change. fix-empty-jobs still waits on the CRON_TOKEN secret. Next shipping runs are scheduled.",
+   "tokens": 30000,
+   "by_company": {
+    "hq": 15000,
+    "curiosity": 15000
    }
   }
  ]
