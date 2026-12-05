@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-05T09:06-05:00",
+ "updated": "2026-12-05T14:28-05:00",
  "businesses": {
   "curiosity": {
    "start": 1000.0,
    "goal": 10000.0,
    "updated": "2026-12-04T15:37-05:00",
-   "age_days": 0.7,
+   "age_days": 1.0,
    "pool_now": 1987.34,
    "pool_start": 2000.0,
    "pool_ret": -0.63,
@@ -344,7 +344,7 @@
     "denied": 0,
     "last_denied": null
    },
-   "efficiency": 89,
+   "efficiency": 86,
    "profitability": 76,
    "automation": "Full: GitHub Actions trade, plan and recap on schedule",
    "stage": "Testing",
@@ -353,7 +353,7 @@
   "nfl": {
    "updated": "2026-12-04",
    "through_week": 13,
-   "age_days": 1.4,
+   "age_days": 1.6,
    "stake": 50.01,
    "payout": 1437.88,
    "slips": [
@@ -679,7 +679,7 @@
   "ingenuity": {
    "generated": "2026-10-25T14:57:58Z",
    "data_through": "2026-09-27",
-   "age_days": 41.0,
+   "age_days": 41.2,
    "datasets": [
     {
      "label": "Batters \u00b7 season",
@@ -729,22 +729,22 @@
    "stage_note": "Feeds the day job search"
   },
   "perseverance": {
-   "updated": "2026-12-05T14:00:50Z",
+   "updated": "2026-12-05T19:15:23Z",
    "age_days": 0.0,
    "start": 100.0,
    "goal": 1000.0,
    "run": 3,
    "agent": {
-    "equity": 132.39,
-    "bets": 135,
-    "won": 43,
-    "lost": 88,
+    "equity": 178.12,
+    "bets": 138,
+    "won": 45,
+    "lost": 89,
     "push": 4,
-    "roi": -0.1629,
-    "clv": 0.0106,
-    "open": 11,
-    "profit": -123.6,
-    "staked": 758.54
+    "roi": -0.1007,
+    "clv": 0.0114,
+    "open": 13,
+    "profit": -77.87,
+    "staked": 773.54
    },
    "you": {
     "equity": 125.1,
@@ -758,7 +758,7 @@
    },
    "params": {
     "min_edge": 0.005,
-    "kelly_mult": 0.05,
+    "kelly_mult": 0.0525,
     "max_bet_pct": 0.08,
     "max_exposure_pct": 0.45,
     "max_bets_per_run": 6,
@@ -780,66 +780,18 @@
    ],
    "weights": {
     "value_fav": 0.904,
-    "value_dog": 0.343,
-    "longshot": 1.238,
+    "value_dog": 0.617,
+    "longshot": 1.586,
     "arb": 1.115,
     "parlay_ev": 1.0,
-    "matchup_over": 1.386,
+    "matchup_over": 1.289,
     "matchup_under": 0.3
    },
    "strategist_on": false,
-   "credits": 15537,
+   "credits": 15277,
    "credits_monthly": 20000,
-   "per_scan": 0,
+   "per_scan": 16,
    "open_bets": [
-    {
-     "what": "Draw",
-     "odds": 330,
-     "book": "fanatics",
-     "game": "TSG Hoffenheim @ SC Freiburg",
-     "stake": 5.0,
-     "profit": null,
-     "status": "open",
-     "playbook": "value_dog",
-     "ev": 0.0242,
-     "start": "2026-12-05T14:30:00Z"
-    },
-    {
-     "what": "Monza",
-     "odds": 685,
-     "book": "kalshi",
-     "game": "Como @ Monza",
-     "stake": 5.0,
-     "profit": null,
-     "status": "open",
-     "playbook": "longshot",
-     "ev": 0.0498,
-     "start": "2026-12-05T14:00:00Z"
-    },
-    {
-     "what": "Ipswich Town",
-     "odds": 625,
-     "book": "kalshi",
-     "game": "Ipswich Town @ Leeds United",
-     "stake": 5.0,
-     "profit": null,
-     "status": "open",
-     "playbook": "longshot",
-     "ev": 0.0191,
-     "start": "2026-12-05T15:00:00Z"
-    },
-    {
-     "what": "Frosinone",
-     "odds": 456,
-     "book": "kalshi",
-     "game": "Inter Milan @ Frosinone",
-     "stake": 5.0,
-     "profit": null,
-     "status": "open",
-     "playbook": "longshot",
-     "ev": 0.0136,
-     "start": "2026-12-05T17:00:00Z"
-    },
     {
      "what": "Draw",
      "odds": 340,
@@ -851,18 +803,6 @@
      "playbook": "value_dog",
      "ev": 0.0166,
      "start": "2026-12-05T15:00:00Z"
-    },
-    {
-     "what": "Stephon Castle Over 5.5",
-     "odds": -145,
-     "book": "fanduel",
-     "game": "San Antonio Spurs @ Dallas Mavericks",
-     "stake": 5.0,
-     "profit": null,
-     "status": "open",
-     "playbook": "matchup_over",
-     "ev": 0.0305,
-     "start": "2026-12-05T02:40:00Z"
     },
     {
      "what": "Texas Stars +1.5",
@@ -887,9 +827,81 @@
      "playbook": "value_fav",
      "ev": 0.1585,
      "start": "2026-12-06T02:00:00Z"
+    },
+    {
+     "what": "Coventry City",
+     "odds": 425,
+     "book": "hardrockbet",
+     "game": "Coventry City @ Manchester United",
+     "stake": 5.0,
+     "profit": null,
+     "status": "open",
+     "playbook": "longshot",
+     "ev": 0.0223,
+     "start": "2026-12-05T16:00:00Z"
+    },
+    {
+     "what": "Marquette Golden Eagles",
+     "odds": -244,
+     "book": "fanduel",
+     "game": "Wisconsin Badgers @ Marquette Golden Eagles",
+     "stake": 16.2,
+     "profit": null,
+     "status": "open",
+     "playbook": "arb",
+     "ev": 0.0051,
+     "start": "2026-12-05T19:00:00Z"
+    },
+    {
+     "what": "Wisconsin Badgers",
+     "odds": 250,
+     "book": "betrivers",
+     "game": "Wisconsin Badgers @ Marquette Golden Eagles",
+     "stake": 6.53,
+     "profit": null,
+     "status": "open",
+     "playbook": "arb",
+     "ev": 0.0051,
+     "start": "2026-12-05T19:00:00Z"
+    },
+    {
+     "what": "Real Betis",
+     "odds": 426,
+     "book": "kalshi",
+     "game": "Real Betis @ Atl\u00e9tico Madrid",
+     "stake": 5.0,
+     "profit": null,
+     "status": "open",
+     "playbook": "longshot",
+     "ev": 0.0186,
+     "start": "2026-12-06T20:00:00Z"
+    },
+    {
+     "what": "UCLA Bruins",
+     "odds": 574,
+     "book": "kalshi",
+     "game": "UCLA Bruins @ Indiana Hoosiers",
+     "stake": 5.0,
+     "profit": null,
+     "status": "open",
+     "playbook": "longshot",
+     "ev": 0.1053,
+     "start": "2026-12-06T01:00:00Z"
     }
    ],
    "recent": [
+    {
+     "what": "Stephon Castle Over 5.5",
+     "odds": -145,
+     "book": "fanduel",
+     "game": "San Antonio Spurs @ Dallas Mavericks",
+     "stake": 5.0,
+     "profit": -5.0,
+     "status": "lost",
+     "playbook": "matchup_over",
+     "ev": 0.0305,
+     "start": "2026-12-05T02:40:00Z"
+    },
     {
      "what": "UConn Huskies",
      "odds": 180,
@@ -915,6 +927,30 @@
      "start": "2026-12-04T23:00:00Z"
     },
     {
+     "what": "Monza",
+     "odds": 685,
+     "book": "kalshi",
+     "game": "Como @ Monza",
+     "stake": 5.0,
+     "profit": 34.23,
+     "status": "won",
+     "playbook": "longshot",
+     "ev": 0.0498,
+     "start": "2026-12-05T14:00:00Z"
+    },
+    {
+     "what": "Draw",
+     "odds": 330,
+     "book": "fanatics",
+     "game": "TSG Hoffenheim @ SC Freiburg",
+     "stake": 5.0,
+     "profit": 16.5,
+     "status": "won",
+     "playbook": "value_dog",
+     "ev": 0.0242,
+     "start": "2026-12-05T14:30:00Z"
+    },
+    {
      "what": "CSU Northridge Matadors -4.5",
      "odds": 100,
      "book": "espnbet",
@@ -925,112 +961,41 @@
      "playbook": "value_fav",
      "ev": 0.0149,
      "start": "2026-12-04T03:00:00Z"
-    },
-    {
-     "what": "Over 158.5",
-     "odds": -114,
-     "book": "betrivers",
-     "game": "Missouri St Bears @ Arkansas St Red Wolves",
-     "stake": 5.0,
-     "profit": -5.0,
-     "status": "lost",
-     "playbook": "value_fav",
-     "ev": 0.0202,
-     "start": "2026-12-04T01:00:00Z"
-    },
-    {
-     "what": "Over 141.5",
-     "odds": 105,
-     "book": "kalshi",
-     "game": "UT Rio Grande Valley Vaqueros @ Nicholls St Colonels",
-     "stake": 5.0,
-     "profit": 5.27,
-     "status": "won",
-     "playbook": "value_fav",
-     "ev": 0.0269,
-     "start": "2026-12-04T01:00:00Z"
-    },
-    {
-     "what": "Under 144.5",
-     "odds": 105,
-     "book": "kalshi",
-     "game": "Binghamton Bearcats @ Le Moyne Dolphins",
-     "stake": 5.0,
-     "profit": 5.27,
-     "status": "won",
-     "playbook": "value_fav",
-     "ev": 0.0323,
-     "start": "2026-12-04T00:00:00Z"
     }
    ],
    "journal": [
     {
-     "ts": "2026-12-05T04:40:07Z",
+     "ts": "2026-12-05T18:04:27Z",
+     "kind": "daily",
+     "text": "Day close \u2014 equity $161.62 (run #3), 44-89-4, ROI -12.3%, CLV +1.1%."
+    },
+    {
+     "ts": "2026-12-05T18:05:24Z",
      "kind": "scan",
-     "text": "No scan this run (allowance 0 credits, 15727 left this cycle)."
+     "text": "Scout: basketball_ncaab (122), icehockey_nhl (18), americanfootball_nfl (12), basketball_nba (9), mma_mixed_martial_arts (17), soccer_germany_liga3 (3), soccer_turkey_super_league (4), soccer_austria_bundesliga (4) for 19 credits. Placed 2: Marquette Golden Ea"
     },
     {
-     "ts": "2026-12-05T05:00:35Z",
+     "ts": "2026-12-05T18:05:33Z",
+     "kind": "result",
+     "text": "WON +$16.50: Draw @ +330 (Fanatics) \u2014 WON: Draw [beat-closing-line]"
+    },
+    {
+     "ts": "2026-12-05T18:05:38Z",
+     "kind": "props",
+     "text": "NBA matchups: 2 games, strongest spots: Neemias Queta pra -10% vs DET; Paul George ast -10% vs DET; Payton Pritchard ast -8% vs DET. Bought prop odds for BOS@DET (pra, ast, ra, team totals) (10 credits). Nothing cleared the bar."
+    },
+    {
+     "ts": "2026-12-05T18:15:21Z",
      "kind": "scan",
-     "text": "Scout: basketball_ncaab (113), icehockey_nhl (12), soccer_germany_bundesliga (8), soccer_epl (10), mma_mixed_martial_arts (25), soccer_italy_serie_a (6), soccer_spain_la_liga (6), soccer_turkey_super_league (7), basketball_nba (2), americanfootball_ncaaf (5), "
+     "text": "Scout: soccer_spain_la_liga (5) for 2 credits. Placed 1: Real Betis @ +426 (Kalshi). Equity $178.12."
     },
     {
-     "ts": "2026-12-05T05:01:02Z",
-     "kind": "research",
-     "text": "Research refresh for Sat Dec 5: 2 games, 49 players projected, lineups for 2 games."
-    },
-    {
-     "ts": "2026-12-05T09:15:34Z",
-     "kind": "research",
-     "text": "Research refresh for Sat Dec 5: 2 games, 49 players projected, lineups for 2 games."
-    },
-    {
-     "ts": "2026-12-05T09:45:24Z",
-     "kind": "research",
-     "text": "Research refresh for Sat Dec 5: 2 games, 49 players projected, lineups for 2 games."
-    },
-    {
-     "ts": "2026-12-05T14:00:37Z",
-     "kind": "research",
-     "text": "Research refresh for Sat Dec 5: 2 games, 49 players projected, lineups for 2 games."
+     "ts": "2026-12-05T18:30:26Z",
+     "kind": "scan",
+     "text": "Scout: soccer_germany_bundesliga (2), soccer_netherlands_eredivisie (6), soccer_france_ligue_two (1), icehockey_ahl (15), americanfootball_ncaaf (3), soccer_korea_kleague1 (3) for 14 credits. Placed 1: UCLA Bruins @ +574 (Kalshi). Equity $178.12."
     }
    ],
    "curve": [
-    {
-     "ts": "2026-12-02T07:00:36Z",
-     "agent": 84.57,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-12-02T07:15:23Z",
-     "agent": 84.57,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-12-02T13:03:42Z",
-     "agent": 84.57,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-12-02T15:02:58Z",
-     "agent": 84.57,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-12-02T15:30:20Z",
-     "agent": 84.57,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-12-02T16:02:31Z",
-     "agent": 84.57,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-12-02T18:02:28Z",
-     "agent": 84.57,
-     "you": 125.1
-    },
     {
      "ts": "2026-12-02T18:25:36Z",
      "agent": 84.57,
@@ -1195,6 +1160,41 @@
      "ts": "2026-12-05T05:00:35Z",
      "agent": 132.39,
      "you": 125.1
+    },
+    {
+     "ts": "2026-12-05T15:00:51Z",
+     "agent": 127.39,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-12-05T15:15:24Z",
+     "agent": 127.39,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-12-05T18:04:27Z",
+     "agent": 161.62,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-12-05T18:05:24Z",
+     "agent": 161.62,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-12-05T18:05:38Z",
+     "agent": 178.12,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-12-05T18:15:21Z",
+     "agent": 178.12,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-12-05T18:30:26Z",
+     "agent": 178.12,
+     "you": 125.1
     }
    ],
    "runs": [
@@ -1229,7 +1229,7 @@
     }
    ],
    "efficiency": 95,
-   "profitability": 17,
+   "profitability": 30,
    "automation": "Full: GitHub Actions scan 3x daily, grade overnight and self-tune; your bets log through GitHub issues",
    "stage": "Testing",
    "stage_note": "Paper money: racing $100 to $1,000"
@@ -1260,7 +1260,7 @@
     "Premium package contents",
     "Burn Heart Cake price"
    ],
-   "age_days": 106.4,
+   "age_days": 106.6,
    "efficiency": 34,
    "profitability": 35,
    "automation": "Netlify forms take orders; site handed off for self-editing",
@@ -1270,7 +1270,7 @@
    "as_of": "2026-07-18",
    "stage": "Parked",
    "blocker": "Polygon.io key needs MacBook",
-   "age_days": 140.4,
+   "age_days": 140.6,
    "efficiency": 15,
    "profitability": 20,
    "automation": "None: never deployed",
@@ -1283,11 +1283,11 @@
   "low": 2
  },
  "health": {
-  "checked": "2026-12-05T09:06-05:00",
+  "checked": "2026-12-05T14:28-05:00",
   "mode": "action",
   "shipping": {
    "last": "2026-12-05T09:08-05:00",
-   "age_hours": -0.0,
+   "age_hours": 5.3,
    "ok": true,
    "summary": "Shipping run: nothing approved. The last upkeep run (8:40 AM) is fresh and ran on fresh data. fix-empty-jobs still waits on the CRON_TOKEN secret. Next shipping"
   },
@@ -1363,8 +1363,8 @@
     "name": "Refresh stats",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-04T19:43:13Z",
-    "url": "https://github.com/TeamComeback/Ingenuity/actions/runs/47411186661"
+    "at": "2026-12-05T19:14:54Z",
+    "url": "https://github.com/TeamComeback/Ingenuity/actions/runs/47558457334"
    },
    {
     "repo": "Creation",
@@ -1372,8 +1372,8 @@
     "name": "HQ data",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-05T13:22:03Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/47524557132"
+    "at": "2026-12-05T14:07:12Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/47528621156"
    },
    {
     "repo": "Creation",
@@ -1387,11 +1387,20 @@
    {
     "repo": "Perseverance",
     "business": "perseverance",
+    "name": "Patterns",
+    "ok": true,
+    "conclusion": "success",
+    "at": "2026-12-05T19:28:12Z",
+    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/47559728947"
+   },
+   {
+    "repo": "Perseverance",
+    "business": "perseverance",
     "name": "Agent",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-05T14:01:23Z",
-    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/47528035655"
+    "at": "2026-12-05T19:15:53Z",
+    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/47558495851"
    }
   ],
   "ok": true
