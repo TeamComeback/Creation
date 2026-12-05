@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-04T21:27-05:00",
+ "updated": "2026-12-04T23:40-05:00",
  "businesses": {
   "curiosity": {
    "start": 1000.0,
    "goal": 10000.0,
    "updated": "2026-12-04T15:37-05:00",
-   "age_days": 0.2,
+   "age_days": 0.3,
    "pool_now": 1987.34,
    "pool_start": 2000.0,
    "pool_ret": -0.63,
@@ -344,7 +344,7 @@
     "denied": 0,
     "last_denied": null
    },
-   "efficiency": 96,
+   "efficiency": 95,
    "profitability": 76,
    "automation": "Full: GitHub Actions trade, plan and recap on schedule",
    "stage": "Testing",
@@ -353,7 +353,7 @@
   "nfl": {
    "updated": "2026-12-04",
    "through_week": 13,
-   "age_days": 0.9,
+   "age_days": 1.0,
    "stake": 50.01,
    "payout": 1437.88,
    "slips": [
@@ -670,7 +670,7 @@
      "health": 75
     }
    ],
-   "efficiency": 72,
+   "efficiency": 71,
    "profitability": 53,
    "automation": "Partial: weekly stats entered by hand, site publishes from data.json",
    "stage": "Live bets",
@@ -679,7 +679,7 @@
   "ingenuity": {
    "generated": "2026-10-25T14:57:58Z",
    "data_through": "2026-09-27",
-   "age_days": 40.5,
+   "age_days": 40.6,
    "datasets": [
     {
      "label": "Batters \u00b7 season",
@@ -729,7 +729,7 @@
    "stage_note": "Feeds the day job search"
   },
   "perseverance": {
-   "updated": "2026-12-05T02:23:14Z",
+   "updated": "2026-12-05T04:30:33Z",
    "age_days": 0.0,
    "start": 100.0,
    "goal": 1000.0,
@@ -741,7 +741,7 @@
     "lost": 87,
     "push": 4,
     "roi": -0.1648,
-    "clv": 0.011,
+    "clv": 0.0109,
     "open": 11,
     "profit": -123.35,
     "staked": 748.54
@@ -788,9 +788,9 @@
     "matchup_under": 0.3
    },
    "strategist_on": false,
-   "credits": 15818,
+   "credits": 15733,
    "credits_monthly": 20000,
-   "per_scan": 6,
+   "per_scan": 0,
    "open_bets": [
     {
      "what": "Draw",
@@ -965,16 +965,6 @@
    ],
    "journal": [
     {
-     "ts": "2026-12-04T22:26:27Z",
-     "kind": "scan",
-     "text": "Scanned basketball_ncaab (98), icehockey_nhl (16), mma_mixed_martial_arts (25) for 11 credits. Nothing cleared the bar. Equity $132.64."
-    },
-    {
-     "ts": "2026-12-04T23:00:49Z",
-     "kind": "props",
-     "text": "NBA matchups: 2 games, strongest spots: Stephon Castle ra +11% vs DAL; De'Aaron Fox ast +11% vs DAL; Stephon Castle ast +11% vs DAL. Bought prop odds for SA@DAL (ra, ast, pra, team totals), PHI@ATL (ra, ast, pra, team totals) (12 credits). Nothing cleared the "
-    },
-    {
      "ts": "2026-12-05T00:45:32Z",
      "kind": "research",
      "text": "Research refresh for Fri Dec 4: 2 games, 43 players projected, lineups for 2 games."
@@ -993,6 +983,16 @@
      "ts": "2026-12-05T02:23:14Z",
      "kind": "scan",
      "text": "Scanned soccer_epl (9) for 6 credits. Nothing cleared the bar. Equity $132.64."
+    },
+    {
+     "ts": "2026-12-05T02:41:56Z",
+     "kind": "research",
+     "text": "Research refresh for Fri Dec 4: 2 games, 44 players projected, lineups for 2 games."
+    },
+    {
+     "ts": "2026-12-05T04:21:14Z",
+     "kind": "research",
+     "text": "Research refresh for Fri Dec 4: 2 games, 44 players projected, lineups for 2 games."
     }
    ],
    "curve": [
@@ -1260,7 +1260,7 @@
     "Premium package contents",
     "Burn Heart Cake price"
    ],
-   "age_days": 105.9,
+   "age_days": 106.0,
    "efficiency": 34,
    "profitability": 35,
    "automation": "Netlify forms take orders; site handed off for self-editing",
@@ -1270,7 +1270,7 @@
    "as_of": "2026-07-18",
    "stage": "Parked",
    "blocker": "Polygon.io key needs MacBook",
-   "age_days": 139.9,
+   "age_days": 140.0,
    "efficiency": 15,
    "profitability": 20,
    "automation": "None: never deployed",
@@ -1283,11 +1283,11 @@
   "low": 2
  },
  "health": {
-  "checked": "2026-12-04T21:27-05:00",
+  "checked": "2026-12-04T23:40-05:00",
   "mode": "action",
   "shipping": {
    "last": "2026-12-04T20:08-05:00",
-   "age_hours": 1.3,
+   "age_hours": 3.5,
    "ok": true,
    "summary": "Shipping run: nothing approved. The last upkeep run (7:38 PM) is fresh and ran on fresh data. fix-empty-jobs still waits on the CRON_TOKEN secret. Next shipping"
   },
@@ -1336,8 +1336,17 @@
     "name": "Trading agent race",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-04T22:30:47Z",
-    "url": "https://github.com/TeamComeback/Curiosity/actions/runs/47411930008"
+    "at": "2026-12-05T02:31:34Z",
+    "url": "https://github.com/TeamComeback/Curiosity/actions/runs/47468025803"
+   },
+   {
+    "repo": "Fantasy-Tracker",
+    "business": "nfl",
+    "name": "Refresh injury tags",
+    "ok": true,
+    "conclusion": "success",
+    "at": "2026-12-05T03:05:04Z",
+    "url": "https://github.com/TeamComeback/Fantasy-Tracker/actions/runs/47471218611"
    },
    {
     "repo": "Fantasy-Tracker",
@@ -1347,15 +1356,6 @@
     "conclusion": "success",
     "at": "2026-12-04T19:41:56Z",
     "url": "https://github.com/TeamComeback/Fantasy-Tracker/actions/runs/47410965971"
-   },
-   {
-    "repo": "Fantasy-Tracker",
-    "business": "nfl",
-    "name": "Refresh injury tags",
-    "ok": true,
-    "conclusion": "success",
-    "at": "2026-12-04T10:48:56Z",
-    "url": "https://github.com/TeamComeback/Fantasy-Tracker/actions/runs/47319400999"
    },
    {
     "repo": "Ingenuity",
@@ -1372,8 +1372,8 @@
     "name": "HQ data",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-05T01:06:48Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/47459076629"
+    "at": "2026-12-05T02:27:44Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/47467600630"
    },
    {
     "repo": "Creation",
@@ -1390,17 +1390,8 @@
     "name": "Agent",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-05T02:26:40Z",
-    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/47467493558"
-   },
-   {
-    "repo": "Perseverance",
-    "business": "perseverance",
-    "name": "Patterns",
-    "ok": true,
-    "conclusion": "success",
-    "at": "2026-12-04T23:48:53Z",
-    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/47449615520"
+    "at": "2026-12-05T04:40:39Z",
+    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/47479817490"
    }
   ],
   "ok": true
