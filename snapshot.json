@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-05T23:15-05:00",
+ "updated": "2026-12-06T04:30-05:00",
  "businesses": {
   "curiosity": {
    "start": 1000.0,
    "goal": 10000.0,
    "updated": "2026-12-04T15:37-05:00",
-   "age_days": 1.3,
+   "age_days": 1.5,
    "pool_now": 1987.34,
    "pool_start": 2000.0,
    "pool_ret": -0.63,
@@ -344,7 +344,7 @@
     "denied": 0,
     "last_denied": null
    },
-   "efficiency": 82,
+   "efficiency": 80,
    "profitability": 76,
    "automation": "Full: GitHub Actions trade, plan and recap on schedule",
    "stage": "Testing",
@@ -353,7 +353,7 @@
   "nfl": {
    "updated": "2026-12-04",
    "through_week": 13,
-   "age_days": 2.0,
+   "age_days": 2.2,
    "stake": 50.01,
    "payout": 1437.88,
    "slips": [
@@ -670,7 +670,7 @@
      "health": 75
     }
    ],
-   "efficiency": 66,
+   "efficiency": 64,
    "profitability": 53,
    "automation": "Partial: weekly stats entered by hand, site publishes from data.json",
    "stage": "Live bets",
@@ -679,7 +679,7 @@
   "ingenuity": {
    "generated": "2026-10-25T14:57:58Z",
    "data_through": "2026-09-27",
-   "age_days": 41.6,
+   "age_days": 41.8,
    "datasets": [
     {
      "label": "Batters \u00b7 season",
@@ -729,7 +729,7 @@
    "stage_note": "Feeds the day job search"
   },
   "perseverance": {
-   "updated": "2026-12-06T04:13:38Z",
+   "updated": "2026-12-06T09:27:38Z",
    "age_days": 0.0,
    "start": 100.0,
    "goal": 1000.0,
@@ -741,7 +741,7 @@
     "lost": 93,
     "push": 4,
     "roi": -0.0928,
-    "clv": 0.0109,
+    "clv": 0.0094,
     "open": 16,
     "profit": -75.76,
     "staked": 816.27
@@ -788,7 +788,7 @@
     "matchup_under": 0.3
    },
    "strategist_on": false,
-   "credits": 14732,
+   "credits": 13570,
    "credits_monthly": 20000,
    "per_scan": 0,
    "open_bets": [
@@ -965,26 +965,6 @@
    ],
    "journal": [
     {
-     "ts": "2026-12-06T01:55:11Z",
-     "kind": "research",
-     "text": "Research refresh for Sat Dec 5: 2 games, 49 players projected, lineups for 2 games."
-    },
-    {
-     "ts": "2026-12-06T02:00:51Z",
-     "kind": "props",
-     "text": "NBA matchups: 1 games, strongest spots: Deni Avdija ra +8% vs MEM; Deni Avdija ast +7% vs MEM; Cam Spencer tpm -7% vs POR. No credits to price props this run (allowance 96). "
-    },
-    {
-     "ts": "2026-12-06T02:30:39Z",
-     "kind": "research",
-     "text": "Research refresh for Sat Dec 5: 2 games, 49 players projected, lineups for 2 games."
-    },
-    {
-     "ts": "2026-12-06T03:00:43Z",
-     "kind": "research",
-     "text": "Research refresh for Sat Dec 5: 2 games, 49 players projected, lineups for 2 games."
-    },
-    {
      "ts": "2026-12-06T03:56:17Z",
      "kind": "research",
      "text": "Research refresh for Sat Dec 5: 2 games, 49 players projected, lineups for 2 games."
@@ -993,6 +973,26 @@
      "ts": "2026-12-06T04:13:38Z",
      "kind": "scan",
      "text": "No scan this run (allowance 0 credits, 14732 left this cycle)."
+    },
+    {
+     "ts": "2026-12-06T05:06:13Z",
+     "kind": "research",
+     "text": "Research refresh for Sun Dec 6: 7 games, 165 players projected, lineups for 2 games."
+    },
+    {
+     "ts": "2026-12-06T08:30:56Z",
+     "kind": "research",
+     "text": "Backtester (986 credits): Agent's bets: 132 of 144 settled legs have a closing price; average CLV +1.1% (beating the close). Prop model side, 3732 lines: CLV -4.0% on average, positive on 7%; the market moved toward the model 57% of the time it moved (1916 lin"
+    },
+    {
+     "ts": "2026-12-06T09:16:34Z",
+     "kind": "research",
+     "text": "Research refresh for Sun Dec 6: 7 games, 158 players projected, lineups for 7 games."
+    },
+    {
+     "ts": "2026-12-06T09:27:08Z",
+     "kind": "research",
+     "text": "Research refresh for Sun Dec 6: 7 games, 158 players projected, lineups for 7 games."
     }
    ],
    "curve": [
@@ -1260,7 +1260,7 @@
     "Premium package contents",
     "Burn Heart Cake price"
    ],
-   "age_days": 107.0,
+   "age_days": 107.2,
    "efficiency": 34,
    "profitability": 35,
    "automation": "Netlify forms take orders; site handed off for self-editing",
@@ -1270,7 +1270,7 @@
    "as_of": "2026-07-18",
    "stage": "Parked",
    "blocker": "Polygon.io key needs MacBook",
-   "age_days": 141.0,
+   "age_days": 141.2,
    "efficiency": 15,
    "profitability": 20,
    "automation": "None: never deployed",
@@ -1283,11 +1283,11 @@
   "low": 2
  },
  "health": {
-  "checked": "2026-12-05T23:15-05:00",
+  "checked": "2026-12-06T04:30-05:00",
   "mode": "action",
   "shipping": {
    "last": "2026-12-05T20:08-05:00",
-   "age_hours": 3.1,
+   "age_hours": 8.4,
    "ok": true,
    "summary": "Shipping run: nothing approved. The last upkeep run (7:34 PM) is fresh and ran on fresh data. fix-empty-jobs still waits on the CRON_TOKEN secret. Next shipping"
   },
@@ -1369,20 +1369,20 @@
    {
     "repo": "Creation",
     "business": "jobs",
-    "name": "HQ data",
+    "name": "Job snapshot",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-06T03:16:10Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/47602302516"
+    "at": "2026-12-06T04:17:11Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/47607434057"
    },
    {
     "repo": "Creation",
     "business": "jobs",
-    "name": "Job snapshot",
+    "name": "HQ data",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-05T21:59:49Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/47574283653"
+    "at": "2026-12-06T04:15:43Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/47607262578"
    },
    {
     "repo": "Perseverance",
@@ -1390,8 +1390,8 @@
     "name": "Agent",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-06T04:14:07Z",
-    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/47607102976"
+    "at": "2026-12-06T09:28:00Z",
+    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/47633155655"
    }
   ],
   "ok": true
