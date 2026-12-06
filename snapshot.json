@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-06T15:52-05:00",
+ "updated": "2026-12-06T16:53-05:00",
  "businesses": {
   "curiosity": {
    "start": 1000.0,
    "goal": 10000.0,
    "updated": "2026-12-04T15:37-05:00",
-   "age_days": 2.0,
+   "age_days": 2.1,
    "pool_now": 1987.34,
    "pool_start": 2000.0,
    "pool_ret": -0.63,
@@ -344,7 +344,7 @@
     "denied": 0,
     "last_denied": null
    },
-   "efficiency": 75,
+   "efficiency": 74,
    "profitability": 76,
    "automation": "Full: GitHub Actions trade, plan and recap on schedule",
    "stage": "Testing",
@@ -393,7 +393,7 @@
        "rem": 6,
        "rate": 0.8,
        "need": 2.92,
-       "inj": "Q",
+       "inj": "",
        "state": "out of reach",
        "settled": null
       },
@@ -458,7 +458,7 @@
        "rem": 6,
        "rate": 0.44,
        "need": 0.42,
-       "inj": "Q",
+       "inj": "",
        "state": "on pace",
        "settled": null
       },
@@ -679,7 +679,7 @@
   "ingenuity": {
    "generated": "2026-10-25T14:57:58Z",
    "data_through": "2026-09-27",
-   "age_days": 42.2,
+   "age_days": 42.3,
    "datasets": [
     {
      "label": "Batters \u00b7 season",
@@ -729,7 +729,7 @@
    "stage_note": "Feeds the day job search"
   },
   "perseverance": {
-   "updated": "2026-12-06T20:46:14Z",
+   "updated": "2026-12-06T21:45:25Z",
    "age_days": 0.0,
    "start": 100.0,
    "goal": 1000.0,
@@ -741,7 +741,7 @@
     "lost": 96,
     "push": 6,
     "roi": -0.1079,
-    "clv": 0.0099,
+    "clv": 0.011,
     "open": 14,
     "profit": -90.76,
     "staked": 841.27
@@ -788,9 +788,9 @@
     "matchup_under": 0.3
    },
    "strategist_on": false,
-   "credits": 13160,
+   "credits": 13087,
    "credits_monthly": 20000,
-   "per_scan": 20,
+   "per_scan": 13,
    "open_bets": [
     {
      "what": "Pacific Tigers",
@@ -965,21 +965,6 @@
    ],
    "journal": [
     {
-     "ts": "2026-12-06T18:00:56Z",
-     "kind": "props",
-     "text": "NBA matchups: 7 games, strongest spots: Karl-Anthony Towns ra +19% vs WSH; Karl-Anthony Towns pra +17% vs WSH; Devin Booker ra -14% vs HOU. Bought prop odds for WSH@NY (ra, pra, ast, team totals), PHX@HOU (ra, ast, pra, tpm, team totals), MIL@UTAH (ast, ra, pr"
-    },
-    {
-     "ts": "2026-12-06T19:30:49Z",
-     "kind": "result",
-     "text": "LOST -$5.00: IK Start @ +475 (BetRivers) \u2014 LOST: IK Start lost by 5 [beat-closing-line, blowout, underdog-lost]"
-    },
-    {
-     "ts": "2026-12-06T19:30:49Z",
-     "kind": "result",
-     "text": "LOST -$5.00: Athletic Bilbao @ +460 (BetRivers) \u2014 LOST: Athletic Bilbao tied by 0 [lost-closing-line]"
-    },
-    {
      "ts": "2026-12-06T19:31:01Z",
      "kind": "props",
      "text": "NBA matchups: 7 games, strongest spots: Karl-Anthony Towns ra +19% vs WSH; Karl-Anthony Towns pra +17% vs WSH; Devin Booker ra -14% vs HOU. Bought prop odds for WSH@NY (ra, pra, ast, team totals), PHX@HOU (ra, ast, pra, tpm, team totals), MIL@UTAH (ast, ra, pr"
@@ -993,14 +978,24 @@
      "ts": "2026-12-06T20:45:35Z",
      "kind": "research",
      "text": "Research refresh for Sun Dec 6: 7 games, 160 players projected, lineups for 7 games."
+    },
+    {
+     "ts": "2026-12-06T21:00:55Z",
+     "kind": "props",
+     "text": "NBA matchups: 6 games, strongest spots: Karl-Anthony Towns ra +19% vs WSH; Karl-Anthony Towns pra +17% vs WSH; Jalen Brunson ast +14% vs WSH. Bought prop odds for WSH@NY (ra, pra, ast, team totals), MIL@UTAH (ast, ra, pra, tpm, team totals), LAL@OKC (ra, ast, "
+    },
+    {
+     "ts": "2026-12-06T21:29:17Z",
+     "kind": "research",
+     "text": "Research refresh for Sun Dec 6: 7 games, 161 players projected, lineups for 7 games."
+    },
+    {
+     "ts": "2026-12-06T21:31:41Z",
+     "kind": "research",
+     "text": "Research refresh for Sun Dec 6: 7 games, 161 players projected, lineups for 7 games."
     }
    ],
    "curve": [
-    {
-     "ts": "2026-12-03T22:00:48Z",
-     "agent": 97.87,
-     "you": 125.1
-    },
     {
      "ts": "2026-12-03T22:15:35Z",
      "agent": 97.87,
@@ -1195,6 +1190,11 @@
      "ts": "2026-12-06T19:31:01Z",
      "agent": 165.23,
      "you": 125.1
+    },
+    {
+     "ts": "2026-12-06T21:00:55Z",
+     "agent": 165.23,
+     "you": 125.1
     }
    ],
    "runs": [
@@ -1283,11 +1283,11 @@
   "low": 2
  },
  "health": {
-  "checked": "2026-12-06T15:52-05:00",
+  "checked": "2026-12-06T16:53-05:00",
   "mode": "action",
   "shipping": {
    "last": "2026-12-06T09:20-05:00",
-   "age_hours": 6.5,
+   "age_hours": 7.6,
    "ok": true,
    "summary": "Shipping run: fix-ungraded-perseverance-2 closed with no code change. The 4-day void works (KooKoo and the boxing bet voided on time); the three bets named are "
   },
@@ -1345,8 +1345,8 @@
     "name": "Refresh injury tags",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-05T03:05:04Z",
-    "url": "https://github.com/TeamComeback/Fantasy-Tracker/actions/runs/47471218611"
+    "at": "2026-12-06T21:27:56Z",
+    "url": "https://github.com/TeamComeback/Fantasy-Tracker/actions/runs/47704039591"
    },
    {
     "repo": "Fantasy-Tracker",
@@ -1372,8 +1372,8 @@
     "name": "HQ data",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-06T20:21:10Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/47697021916"
+    "at": "2026-12-06T20:52:40Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/47700282342"
    },
    {
     "repo": "Creation",
@@ -1390,8 +1390,8 @@
     "name": "Agent",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-06T20:46:44Z",
-    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/47699569296"
+    "at": "2026-12-06T21:45:59Z",
+    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/47705817352"
    },
    {
     "repo": "Perseverance",
