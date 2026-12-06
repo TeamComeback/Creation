@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-06T13:18-05:00",
+ "updated": "2026-12-06T14:29-05:00",
  "businesses": {
   "curiosity": {
    "start": 1000.0,
    "goal": 10000.0,
    "updated": "2026-12-04T15:37-05:00",
-   "age_days": 1.9,
+   "age_days": 2.0,
    "pool_now": 1987.34,
    "pool_start": 2000.0,
    "pool_ret": -0.63,
@@ -344,7 +344,7 @@
     "denied": 0,
     "last_denied": null
    },
-   "efficiency": 76,
+   "efficiency": 75,
    "profitability": 76,
    "automation": "Full: GitHub Actions trade, plan and recap on schedule",
    "stage": "Testing",
@@ -679,7 +679,7 @@
   "ingenuity": {
    "generated": "2026-10-25T14:57:58Z",
    "data_through": "2026-09-27",
-   "age_days": 42.1,
+   "age_days": 42.2,
    "datasets": [
     {
      "label": "Batters \u00b7 season",
@@ -729,7 +729,7 @@
    "stage_note": "Feeds the day job search"
   },
   "perseverance": {
-   "updated": "2026-12-06T18:15:24Z",
+   "updated": "2026-12-06T19:15:28Z",
    "age_days": 0.0,
    "start": 100.0,
    "goal": 1000.0,
@@ -741,7 +741,7 @@
     "lost": 94,
     "push": 6,
     "roi": -0.0972,
-    "clv": 0.0095,
+    "clv": 0.0096,
     "open": 15,
     "profit": -80.76,
     "staked": 831.27
@@ -788,9 +788,9 @@
     "matchup_under": 0.3
    },
    "strategist_on": false,
-   "credits": 13321,
+   "credits": 13274,
    "credits_monthly": 20000,
-   "per_scan": 1,
+   "per_scan": 24,
    "open_bets": [
     {
      "what": "Athletic Bilbao",
@@ -1283,11 +1283,11 @@
   "low": 2
  },
  "health": {
-  "checked": "2026-12-06T13:18-05:00",
+  "checked": "2026-12-06T14:29-05:00",
   "mode": "action",
   "shipping": {
    "last": "2026-12-06T09:20-05:00",
-   "age_hours": 4.0,
+   "age_hours": 5.2,
    "ok": true,
    "summary": "Shipping run: fix-ungraded-perseverance-2 closed with no code change. The 4-day void works (KooKoo and the boxing bet voided on time); the three bets named are "
   },
@@ -1363,8 +1363,8 @@
     "name": "Refresh stats",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-05T19:14:54Z",
-    "url": "https://github.com/TeamComeback/Ingenuity/actions/runs/47558457334"
+    "at": "2026-12-06T19:16:25Z",
+    "url": "https://github.com/TeamComeback/Ingenuity/actions/runs/47690394480"
    },
    {
     "repo": "Creation",
@@ -1372,8 +1372,8 @@
     "name": "HQ data",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-06T14:07:52Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/47658913921"
+    "at": "2026-12-06T18:19:19Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/47684454943"
    },
    {
     "repo": "Creation",
@@ -1387,11 +1387,20 @@
    {
     "repo": "Perseverance",
     "business": "perseverance",
+    "name": "Patterns",
+    "ok": true,
+    "conclusion": "success",
+    "at": "2026-12-06T19:28:20Z",
+    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/47691594042"
+   },
+   {
+    "repo": "Perseverance",
+    "business": "perseverance",
     "name": "Agent",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-06T18:15:56Z",
-    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/47684081872"
+    "at": "2026-12-06T19:15:56Z",
+    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/47690272946"
    }
   ],
   "ok": true
