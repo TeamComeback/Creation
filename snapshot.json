@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T08:30-05:00",
+ "updated": "2026-12-06T09:07-05:00",
  "businesses": {
   "curiosity": {
    "start": 1000.0,
@@ -679,7 +679,7 @@
   "ingenuity": {
    "generated": "2026-10-25T14:57:58Z",
    "data_through": "2026-09-27",
-   "age_days": 41.9,
+   "age_days": 42.0,
    "datasets": [
     {
      "label": "Batters \u00b7 season",
@@ -729,7 +729,7 @@
    "stage_note": "Feeds the day job search"
   },
   "perseverance": {
-   "updated": "2026-12-06T13:15:21Z",
+   "updated": "2026-12-06T14:00:38Z",
    "age_days": 0.0,
    "start": 100.0,
    "goal": 1000.0,
@@ -965,11 +965,6 @@
    ],
    "journal": [
     {
-     "ts": "2026-12-06T03:56:17Z",
-     "kind": "research",
-     "text": "Research refresh for Sat Dec 5: 2 games, 49 players projected, lineups for 2 games."
-    },
-    {
      "ts": "2026-12-06T04:13:38Z",
      "kind": "scan",
      "text": "No scan this run (allowance 0 credits, 14732 left this cycle)."
@@ -991,6 +986,11 @@
     },
     {
      "ts": "2026-12-06T09:27:08Z",
+     "kind": "research",
+     "text": "Research refresh for Sun Dec 6: 7 games, 158 players projected, lineups for 7 games."
+    },
+    {
+     "ts": "2026-12-06T13:30:37Z",
      "kind": "research",
      "text": "Research refresh for Sun Dec 6: 7 games, 158 players projected, lineups for 7 games."
     }
@@ -1283,13 +1283,13 @@
   "low": 2
  },
  "health": {
-  "checked": "2026-12-06T08:30-05:00",
+  "checked": "2026-12-06T09:07-05:00",
   "mode": "action",
   "shipping": {
-   "last": "2026-12-05T20:08-05:00",
-   "age_hours": 12.4,
+   "last": "2026-12-06T09:20-05:00",
+   "age_hours": -0.2,
    "ok": true,
-   "summary": "Shipping run: nothing approved. The last upkeep run (7:34 PM) is fresh and ran on fresh data. fix-empty-jobs still waits on the CRON_TOKEN secret. Next shipping"
+   "summary": "Shipping run: fix-ungraded-perseverance-2 closed with no code change. The 4-day void works (KooKoo and the boxing bet voided on time); the three bets named are "
   },
   "feeds": [
    {
@@ -1372,8 +1372,8 @@
     "name": "HQ data",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-06T09:30:47Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/47633427942"
+    "at": "2026-12-06T13:31:41Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/47655416717"
    },
    {
     "repo": "Creation",
@@ -1390,8 +1390,8 @@
     "name": "Agent",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-06T13:15:51Z",
-    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/47653877283"
+    "at": "2026-12-06T14:01:20Z",
+    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/47658226757"
    }
   ],
   "ok": true
