@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-06T04:30-05:00",
+ "updated": "2026-12-06T08:30-05:00",
  "businesses": {
   "curiosity": {
    "start": 1000.0,
    "goal": 10000.0,
    "updated": "2026-12-04T15:37-05:00",
-   "age_days": 1.5,
+   "age_days": 1.7,
    "pool_now": 1987.34,
    "pool_start": 2000.0,
    "pool_ret": -0.63,
@@ -344,7 +344,7 @@
     "denied": 0,
     "last_denied": null
    },
-   "efficiency": 80,
+   "efficiency": 78,
    "profitability": 76,
    "automation": "Full: GitHub Actions trade, plan and recap on schedule",
    "stage": "Testing",
@@ -353,7 +353,7 @@
   "nfl": {
    "updated": "2026-12-04",
    "through_week": 13,
-   "age_days": 2.2,
+   "age_days": 2.4,
    "stake": 50.01,
    "payout": 1437.88,
    "slips": [
@@ -679,7 +679,7 @@
   "ingenuity": {
    "generated": "2026-10-25T14:57:58Z",
    "data_through": "2026-09-27",
-   "age_days": 41.8,
+   "age_days": 41.9,
    "datasets": [
     {
      "label": "Batters \u00b7 season",
@@ -729,7 +729,7 @@
    "stage_note": "Feeds the day job search"
   },
   "perseverance": {
-   "updated": "2026-12-06T09:27:38Z",
+   "updated": "2026-12-06T13:15:21Z",
    "age_days": 0.0,
    "start": 100.0,
    "goal": 1000.0,
@@ -788,7 +788,7 @@
     "matchup_under": 0.3
    },
    "strategist_on": false,
-   "credits": 13570,
+   "credits": 13567,
    "credits_monthly": 20000,
    "per_scan": 0,
    "open_bets": [
@@ -1260,7 +1260,7 @@
     "Premium package contents",
     "Burn Heart Cake price"
    ],
-   "age_days": 107.2,
+   "age_days": 107.4,
    "efficiency": 34,
    "profitability": 35,
    "automation": "Netlify forms take orders; site handed off for self-editing",
@@ -1270,7 +1270,7 @@
    "as_of": "2026-07-18",
    "stage": "Parked",
    "blocker": "Polygon.io key needs MacBook",
-   "age_days": 141.2,
+   "age_days": 141.4,
    "efficiency": 15,
    "profitability": 20,
    "automation": "None: never deployed",
@@ -1283,11 +1283,11 @@
   "low": 2
  },
  "health": {
-  "checked": "2026-12-06T04:30-05:00",
+  "checked": "2026-12-06T08:30-05:00",
   "mode": "action",
   "shipping": {
    "last": "2026-12-05T20:08-05:00",
-   "age_hours": 8.4,
+   "age_hours": 12.4,
    "ok": true,
    "summary": "Shipping run: nothing approved. The last upkeep run (7:34 PM) is fresh and ran on fresh data. fix-empty-jobs still waits on the CRON_TOKEN secret. Next shipping"
   },
@@ -1369,6 +1369,15 @@
    {
     "repo": "Creation",
     "business": "jobs",
+    "name": "HQ data",
+    "ok": true,
+    "conclusion": "success",
+    "at": "2026-12-06T09:30:47Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/47633427942"
+   },
+   {
+    "repo": "Creation",
+    "business": "jobs",
     "name": "Job snapshot",
     "ok": true,
     "conclusion": "success",
@@ -1376,22 +1385,13 @@
     "url": "https://github.com/TeamComeback/Creation/actions/runs/47607434057"
    },
    {
-    "repo": "Creation",
-    "business": "jobs",
-    "name": "HQ data",
-    "ok": true,
-    "conclusion": "success",
-    "at": "2026-12-06T04:15:43Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/47607262578"
-   },
-   {
     "repo": "Perseverance",
     "business": "perseverance",
     "name": "Agent",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-06T09:28:00Z",
-    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/47633155655"
+    "at": "2026-12-06T13:15:51Z",
+    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/47653877283"
    }
   ],
   "ok": true
