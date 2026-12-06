@@ -589,6 +589,16 @@
       "note": "No code change. The failed run was a manual dispatch (Dec 3, 12:16Z) that ended in failure at 15:05Z, 2h50m in, well under the 358-minute limit; GitHub no longer keeps its log or step list, so the cause cannot be read. The run queued behind it (13:35Z schedule) then passed, and the day chain has run clean since: the agent committed every 10 minutes through 21:40Z, and the 20:37Z run is in its after-hours tail and was still going at 01:05Z, in line with earlier days. A one-off failure with nothing to fix, so no re-run was needed.",
       "owner_action": "None.",
       "at": "2026-12-03T20:15-05:00"
+    },
+    {
+      "id": "fix-ungraded-perseverance-2",
+      "status": "shipped",
+      "repo": "TeamComeback/Perseverance",
+      "link": "https://github.com/TeamComeback/Perseverance/blob/main/agent/book.py",
+      "commit": "",
+      "note": "No code change: the 4-day void already works and nothing is stuck. The earlier stuck bets voided on time (KooKoo on Dec 1 at 18:00Z, 4 days and 1.5 hours after its Nov 27 start; Teraji vs Amador on Dec 3 at 11:28Z, 1.5 hours after its 4-day mark). The three bets in the item are not a week old: Sport +1.5 and Lukko -1.5 started Dec 2 at 16:30Z, so they pass 4 days at 16:30Z today and void on the next grading cycle after that (stake back, paper money only). Francis Waitai started Dec 4 at 10:00Z and voids after 10:00Z on Dec 8. The void check runs on every grading pass and the scores call costs 2 credits per sport, so credit use is unchanged. Betting rules and the $5 minimum are untouched; whether to keep betting Liiga and boxing stays with you (q12).",
+      "owner_action": "None for this item. q12 still waits on you: keep betting Liiga and boxing, which can only ever void, or drop them.",
+      "at": "2026-12-06T09:20-05:00"
     }
   ],
   "runs": [
@@ -1289,6 +1299,16 @@
       "tokens": 10000,
       "by_company": {
         "hq": 10000
+      }
+    },
+    {
+      "id": "r20261206T1405ship",
+      "time": "2026-12-06T09:20-05:00",
+      "summary": "Shipping run: fix-ungraded-perseverance-2 closed with no code change. The 4-day void works (KooKoo and the boxing bet voided on time); the three bets named are only 2 to 4 days old and void on their own by Dec 8. q12 still waits on you. fix-empty-jobs still waits on the CRON_TOKEN secret.",
+      "tokens": 40000,
+      "by_company": {
+        "hq": 20000,
+        "perseverance": 20000
       }
     }
   ]
