@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-06T09:07-05:00",
+ "updated": "2026-12-06T13:18-05:00",
  "businesses": {
   "curiosity": {
    "start": 1000.0,
    "goal": 10000.0,
    "updated": "2026-12-04T15:37-05:00",
-   "age_days": 1.7,
+   "age_days": 1.9,
    "pool_now": 1987.34,
    "pool_start": 2000.0,
    "pool_ret": -0.63,
@@ -344,7 +344,7 @@
     "denied": 0,
     "last_denied": null
    },
-   "efficiency": 78,
+   "efficiency": 76,
    "profitability": 76,
    "automation": "Full: GitHub Actions trade, plan and recap on schedule",
    "stage": "Testing",
@@ -353,7 +353,7 @@
   "nfl": {
    "updated": "2026-12-04",
    "through_week": 13,
-   "age_days": 2.4,
+   "age_days": 2.6,
    "stake": 50.01,
    "payout": 1437.88,
    "slips": [
@@ -670,7 +670,7 @@
      "health": 75
     }
    ],
-   "efficiency": 64,
+   "efficiency": 62,
    "profitability": 53,
    "automation": "Partial: weekly stats entered by hand, site publishes from data.json",
    "stage": "Live bets",
@@ -679,7 +679,7 @@
   "ingenuity": {
    "generated": "2026-10-25T14:57:58Z",
    "data_through": "2026-09-27",
-   "age_days": 42.0,
+   "age_days": 42.1,
    "datasets": [
     {
      "label": "Batters \u00b7 season",
@@ -729,22 +729,22 @@
    "stage_note": "Feeds the day job search"
   },
   "perseverance": {
-   "updated": "2026-12-06T14:00:38Z",
+   "updated": "2026-12-06T18:15:24Z",
    "age_days": 0.0,
    "start": 100.0,
    "goal": 1000.0,
    "run": 3,
    "agent": {
-    "equity": 180.23,
-    "bets": 144,
+    "equity": 175.23,
+    "bets": 147,
     "won": 47,
-    "lost": 93,
-    "push": 4,
-    "roi": -0.0928,
-    "clv": 0.0094,
-    "open": 16,
-    "profit": -75.76,
-    "staked": 816.27
+    "lost": 94,
+    "push": 6,
+    "roi": -0.0972,
+    "clv": 0.0095,
+    "open": 15,
+    "profit": -80.76,
+    "staked": 831.27
    },
    "you": {
     "equity": 125.1,
@@ -779,43 +779,19 @@
     "matchup_under"
    ],
    "weights": {
-    "value_fav": 0.904,
-    "value_dog": 0.878,
-    "longshot": 1.394,
+    "value_fav": 0.907,
+    "value_dog": 0.882,
+    "longshot": 1.35,
     "arb": 1.109,
     "parlay_ev": 1.0,
     "matchup_over": 1.289,
     "matchup_under": 0.3
    },
    "strategist_on": false,
-   "credits": 13567,
+   "credits": 13321,
    "credits_monthly": 20000,
-   "per_scan": 0,
+   "per_scan": 1,
    "open_bets": [
-    {
-     "what": "Washington Wizards",
-     "odds": 450,
-     "book": "betmgm",
-     "game": "Washington Wizards @ New York Knicks",
-     "stake": 5.0,
-     "profit": null,
-     "status": "open",
-     "playbook": "longshot",
-     "ev": 0.0375,
-     "start": "2026-12-06T23:10:00Z"
-    },
-    {
-     "what": "IK Start",
-     "odds": 475,
-     "book": "betrivers",
-     "game": "IK Start @ Tromso",
-     "stake": 5.0,
-     "profit": null,
-     "status": "open",
-     "playbook": "longshot",
-     "ev": 0.0253,
-     "start": "2026-12-06T16:00:00Z"
-    },
     {
      "what": "Athletic Bilbao",
      "odds": 460,
@@ -887,9 +863,45 @@
      "playbook": "longshot",
      "ev": 0.0333,
      "start": "2026-12-06T20:00:00Z"
+    },
+    {
+     "what": "M\u00e1laga",
+     "odds": 650,
+     "book": "fanduel",
+     "game": "M\u00e1laga @ Sevilla",
+     "stake": 5.0,
+     "profit": null,
+     "status": "open",
+     "playbook": "longshot",
+     "ev": 0.0247,
+     "start": "2026-12-07T20:00:00Z"
+    },
+    {
+     "what": "Chicago Blackhawks",
+     "odds": 195,
+     "book": "williamhill_us",
+     "game": "Edmonton Oilers @ Chicago Blackhawks",
+     "stake": 5.0,
+     "profit": null,
+     "status": "open",
+     "playbook": "value_dog",
+     "ev": 0.0113,
+     "start": "2026-12-07T00:10:00Z"
     }
    ],
    "recent": [
+    {
+     "what": "UCLA Bruins",
+     "odds": 574,
+     "book": "kalshi",
+     "game": "UCLA Bruins @ Indiana Hoosiers",
+     "stake": 5.0,
+     "profit": -5.0,
+     "status": "lost",
+     "playbook": "longshot",
+     "ev": 0.1053,
+     "start": "2026-12-06T01:00:00Z"
+    },
     {
      "what": "Wisconsin Badgers",
      "odds": 250,
@@ -949,73 +961,41 @@
      "playbook": "value_dog",
      "ev": 0.0166,
      "start": "2026-12-05T15:00:00Z"
-    },
-    {
-     "what": "UConn Huskies",
-     "odds": 180,
-     "book": "draftkings",
-     "game": "UConn Huskies @ Illinois Fighting Illini",
-     "stake": 5.0,
-     "profit": -5.0,
-     "status": "lost",
-     "playbook": "value_dog",
-     "ev": 0.0217,
-     "start": "2026-12-05T00:00:00Z"
     }
    ],
    "journal": [
     {
-     "ts": "2026-12-06T04:13:38Z",
+     "ts": "2026-12-06T17:50:14Z",
+     "kind": "result",
+     "text": "PUSH $0.00: Lukko -1.5 @ +136 (DraftKings) \u2014 PUSH: Voided (no final score) [lost-closing-line, void]"
+    },
+    {
+     "ts": "2026-12-06T17:55:42Z",
+     "kind": "focus",
+     "text": "Prop prices start from the market; the model moves them in reb, ast (walk-forward test, 14,594 graded props)."
+    },
+    {
+     "ts": "2026-12-06T17:55:43Z",
+     "kind": "adapt",
+     "text": "Learning loop: bench minutes (raw) were off by +1.9 on average over 1898 player-games: correction -1.6 min (was -1.4)."
+    },
+    {
+     "ts": "2026-12-06T17:55:43Z",
+     "kind": "daily",
+     "text": "Day close \u2014 equity $175.23 (run #3), 47-94-6, ROI -9.7%, CLV +0.9%."
+    },
+    {
+     "ts": "2026-12-06T18:00:32Z",
      "kind": "scan",
-     "text": "No scan this run (allowance 0 credits, 14732 left this cycle)."
+     "text": "Scout: icehockey_nhl (10), basketball_nba (7), soccer_italy_serie_a (3), soccer_spain_la_liga (2), cricket_odi (1), soccer_fa_cup (1), soccer_spain_segunda_division (3), soccer_greece_super_league (1) for 19 credits. Placed 2: M\u00e1laga @ +650 (FanDuel); Chicago "
     },
     {
-     "ts": "2026-12-06T05:06:13Z",
-     "kind": "research",
-     "text": "Research refresh for Sun Dec 6: 7 games, 165 players projected, lineups for 2 games."
-    },
-    {
-     "ts": "2026-12-06T08:30:56Z",
-     "kind": "research",
-     "text": "Backtester (986 credits): Agent's bets: 132 of 144 settled legs have a closing price; average CLV +1.1% (beating the close). Prop model side, 3732 lines: CLV -4.0% on average, positive on 7%; the market moved toward the model 57% of the time it moved (1916 lin"
-    },
-    {
-     "ts": "2026-12-06T09:16:34Z",
-     "kind": "research",
-     "text": "Research refresh for Sun Dec 6: 7 games, 158 players projected, lineups for 7 games."
-    },
-    {
-     "ts": "2026-12-06T09:27:08Z",
-     "kind": "research",
-     "text": "Research refresh for Sun Dec 6: 7 games, 158 players projected, lineups for 7 games."
-    },
-    {
-     "ts": "2026-12-06T13:30:37Z",
-     "kind": "research",
-     "text": "Research refresh for Sun Dec 6: 7 games, 158 players projected, lineups for 7 games."
+     "ts": "2026-12-06T18:00:56Z",
+     "kind": "props",
+     "text": "NBA matchups: 7 games, strongest spots: Karl-Anthony Towns ra +19% vs WSH; Karl-Anthony Towns pra +17% vs WSH; Devin Booker ra -14% vs HOU. Bought prop odds for WSH@NY (ra, pra, ast, team totals), PHX@HOU (ra, ast, pra, tpm, team totals), MIL@UTAH (ast, ra, pr"
     }
    ],
    "curve": [
-    {
-     "ts": "2026-12-03T15:00:57Z",
-     "agent": 97.87,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-12-03T17:12:18Z",
-     "agent": 97.87,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-12-03T18:00:44Z",
-     "agent": 97.87,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-12-03T20:05:44Z",
-     "agent": 97.87,
-     "you": 125.1
-    },
     {
      "ts": "2026-12-03T20:31:43Z",
      "agent": 97.87,
@@ -1195,6 +1175,26 @@
      "ts": "2026-12-06T04:13:38Z",
      "agent": 180.23,
      "you": 125.1
+    },
+    {
+     "ts": "2026-12-06T15:01:00Z",
+     "agent": 175.23,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-12-06T17:55:43Z",
+     "agent": 175.23,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-12-06T18:00:32Z",
+     "agent": 175.23,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-12-06T18:00:56Z",
+     "agent": 175.23,
+     "you": 125.1
     }
    ],
    "runs": [
@@ -1260,7 +1260,7 @@
     "Premium package contents",
     "Burn Heart Cake price"
    ],
-   "age_days": 107.4,
+   "age_days": 107.6,
    "efficiency": 34,
    "profitability": 35,
    "automation": "Netlify forms take orders; site handed off for self-editing",
@@ -1270,7 +1270,7 @@
    "as_of": "2026-07-18",
    "stage": "Parked",
    "blocker": "Polygon.io key needs MacBook",
-   "age_days": 141.4,
+   "age_days": 141.6,
    "efficiency": 15,
    "profitability": 20,
    "automation": "None: never deployed",
@@ -1283,11 +1283,11 @@
   "low": 2
  },
  "health": {
-  "checked": "2026-12-06T09:07-05:00",
+  "checked": "2026-12-06T13:18-05:00",
   "mode": "action",
   "shipping": {
    "last": "2026-12-06T09:20-05:00",
-   "age_hours": -0.2,
+   "age_hours": 4.0,
    "ok": true,
    "summary": "Shipping run: fix-ungraded-perseverance-2 closed with no code change. The 4-day void works (KooKoo and the boxing bet voided on time); the three bets named are "
   },
@@ -1372,8 +1372,8 @@
     "name": "HQ data",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-06T13:31:41Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/47655416717"
+    "at": "2026-12-06T14:07:52Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/47658913921"
    },
    {
     "repo": "Creation",
@@ -1390,8 +1390,8 @@
     "name": "Agent",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-06T14:01:20Z",
-    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/47658226757"
+    "at": "2026-12-06T18:15:56Z",
+    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/47684081872"
    }
   ],
   "ok": true
