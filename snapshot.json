@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-07T09:06-05:00",
+ "updated": "2026-12-07T10:23-05:00",
  "businesses": {
   "curiosity": {
    "start": 1000.0,
    "goal": 10000.0,
-   "updated": "2026-12-04T15:37-05:00",
-   "age_days": 2.7,
-   "pool_now": 1987.34,
+   "updated": "2026-12-07T10:07-05:00",
+   "age_days": 0.0,
+   "pool_now": 1987.78,
    "pool_start": 2000.0,
-   "pool_ret": -0.63,
-   "spy_ret": -5.93,
-   "edge": 5.3,
+   "pool_ret": -0.61,
+   "spy_ret": -6.42,
+   "edge": 5.81,
    "leader": {
     "name": "Rapid Fire Trading",
-    "equity": 999.39,
-    "ret_pct": -0.06,
+    "equity": 999.34,
+    "ret_pct": -0.07,
     "progress_pct": 9.99,
     "days_to_goal": null
    },
@@ -22,34 +22,34 @@
     {
      "id": "trend",
      "name": "Trend Co.",
-     "equity": 571.21,
+     "equity": 569.55,
      "status": "active",
-     "progress_pct": 5.71,
+     "progress_pct": 5.7,
      "open": 2,
      "closed": 28,
      "win_rate": 14.3,
      "max_dd_pct": 57.6,
      "competing": false,
      "exhibition": true,
-     "risk_adj": -0.74,
-     "ret_pct": -42.88,
-     "note": "No candidates and no 3x-volume trigger with SPY in a downtrend. Holding ARGX (stop 1126.65 per position record) and NTSK (stop 32.74), and keeping $462 settled cash for a clean Communication Services breakout."
+     "risk_adj": -0.75,
+     "ret_pct": -43.05,
+     "note": "Passed on BFLR: it is a sub-penny broad-market/other name on my avoid list, with a 0.03 stop roughly 190% above the 0.0103 price and no realistic 30-60 DTE put. Holding ARGX (stop 1126.65) and NTSK (stop 32.74) and keeping settled cash for "
     },
     {
      "id": "meanrev",
      "name": "Snapback Partners",
-     "equity": 987.95,
+     "equity": 988.44,
      "status": "active",
      "progress_pct": 9.88,
      "open": 1,
-     "closed": 34,
-     "win_rate": 58.8,
+     "closed": 35,
+     "win_rate": 60.0,
      "max_dd_pct": 6.3,
      "competing": true,
      "exhibition": false,
-     "risk_adj": -0.19,
-     "ret_pct": -1.21,
-     "note": "No entries: AAPL (about 0.41:1 at 344.63 entry, 333.46 stop, 349.25 target) and QUAL (about 0.38:1 at 54.05, 52.67 stop, 54.58 target) both fail the 0.8:1 floor. CAH holds to its 257.50 stop, 278.66 target, or the 12/08 time exit; wait for "
+     "risk_adj": -0.18,
+     "ret_pct": -1.16,
+     "note": "Live BNY washout (RSI2 6.6) clears 0.8:1 even though the overnight plan had it as a fail; BLK (0.55:1), QUAL (0.40:1) and XLY (0.83:1 but outside the Financials lean-in) were passed."
     },
     {
      "id": "volsell",
@@ -65,22 +65,22 @@
      "exhibition": true,
      "risk_adj": -1.0,
      "ret_pct": -13.4,
-     "note": "XLF bull put passed: IV/RV 0.92 is below the 1.15 floor, so no rich-vol edge. Keep cash unspent until IV/RV is at least 1.15 with crash radar calm."
+     "note": "Passed XLF bull put: IV/RV 1.14 is just under the 1.15 floor, so no rich-vol edge. Keep cash until IV/RV is at least 1.15 with crash radar calm."
     },
     {
      "id": "baseline",
      "name": "Index Booth (SPY)",
-     "equity": 940.67,
+     "equity": 935.81,
      "status": "active",
-     "progress_pct": 9.41,
+     "progress_pct": 9.36,
      "open": 3,
      "closed": 0,
      "win_rate": null,
      "max_dd_pct": 10.8,
      "competing": false,
      "exhibition": false,
-     "risk_adj": -0.55,
-     "ret_pct": -5.93,
+     "risk_adj": -0.59,
+     "ret_pct": -6.42,
      "note": ""
     },
     {
@@ -102,34 +102,34 @@
     {
      "id": "blackswan",
      "name": "Black Swan & Co.",
-     "equity": -327.26,
+     "equity": -307.26,
      "status": "eliminated",
-     "progress_pct": -3.27,
+     "progress_pct": -3.07,
      "open": 2,
      "closed": 5,
      "win_rate": 20.0,
      "max_dd_pct": 141.1,
      "competing": false,
      "exhibition": true,
-     "risk_adj": -0.94,
-     "ret_pct": -132.73,
+     "risk_adj": -0.93,
+     "ret_pct": -130.73,
      "note": "Per-trade cap is now $61.91. Skip SH and TLT: SH would double the PSQ hedge and TLT costs more than the cap. If the ALNY spread is blocked for cost, the next step is a cheaper, narrower spread rather than a larger budget."
     },
     {
      "id": "scalper",
      "name": "Rapid Fire Trading",
-     "equity": 999.39,
+     "equity": 999.34,
      "status": "active",
      "progress_pct": 9.99,
-     "open": 0,
+     "open": 1,
      "closed": 106,
      "win_rate": 45.3,
      "max_dd_pct": 1.0,
      "competing": true,
      "exhibition": false,
      "risk_adj": -0.01,
-     "ret_pct": -0.06,
-     "note": "[weekly] Only one param changed (target_pct 0.5 to 0.4) based on the giveback pattern. Stops and slices are unchanged because the sample is too small. Trade frequency is very low (1 trade this week), so check whether min_rel_volume or max_e"
+     "ret_pct": -0.07,
+     "note": "[weekly] Sample is only 14 closed trades and the edge is unproven, so don't over-tune. Stop slippage is getting worse (-0.46% to -0.54% vs 0.3% setting) and is making the average loss larger than the average win. If it persists, consider wh"
     },
     {
      "id": "hyper",
@@ -149,12 +149,6 @@
     }
    ],
    "curve": [
-    {
-     "date": "2026-10-23",
-     "racing": 2014.39,
-     "leader": 1003.6,
-     "spy": 983.43
-    },
     {
      "date": "2026-10-26",
      "racing": 2025.23,
@@ -328,24 +322,30 @@
      "racing": 1987.34,
      "leader": 999.39,
      "spy": 940.67
+    },
+    {
+     "date": "2026-12-07",
+     "racing": 1987.78,
+     "leader": 999.34,
+     "spy": 935.81
     }
    ],
    "health_ok": true,
    "health_bad": [],
    "regime": {
     "trend": "down",
-    "vs200": -1.0,
-    "radar": 38,
+    "vs200": -1.5,
+    "radar": 37,
     "tier": "calm"
    },
    "brain": "AI (claude-haiku-5-5)",
    "compliance": {
-    "approved": 1,
+    "approved": 2,
     "denied": 0,
     "last_denied": null
    },
-   "efficiency": 70,
-   "profitability": 76,
+   "efficiency": 100,
+   "profitability": 79,
    "automation": "Full: GitHub Actions trade, plan and recap on schedule",
    "stage": "Testing",
    "stage_note": "Paper money: proving a strategy before real capital"
@@ -729,22 +729,22 @@
    "stage_note": "Feeds the day job search"
   },
   "perseverance": {
-   "updated": "2026-12-07T14:00:35Z",
+   "updated": "2026-12-07T15:15:27Z",
    "age_days": 0.0,
    "start": 100.0,
    "goal": 1000.0,
    "run": 3,
    "agent": {
-    "equity": 187.92,
-    "bets": 160,
-    "won": 51,
+    "equity": 202.42,
+    "bets": 161,
+    "won": 52,
     "lost": 103,
     "push": 6,
-    "roi": -0.0759,
-    "clv": 0.0101,
-    "open": 16,
-    "profit": -68.07,
-    "staked": 896.27
+    "roi": -0.0594,
+    "clv": 0.011,
+    "open": 18,
+    "profit": -53.57,
+    "staked": 901.27
    },
    "you": {
     "equity": 125.1,
@@ -780,7 +780,7 @@
    ],
    "weights": {
     "value_fav": 0.96,
-    "value_dog": 0.95,
+    "value_dog": 1.134,
     "longshot": 1.349,
     "arb": 1.109,
     "parlay_ev": 1.0,
@@ -788,46 +788,10 @@
     "matchup_under": 0.3
    },
    "strategist_on": false,
-   "credits": 12563,
+   "credits": 12490,
    "credits_monthly": 20000,
-   "per_scan": 0,
+   "per_scan": 21,
    "open_bets": [
-    {
-     "what": "SE Louisiana Lions +1.5",
-     "odds": -110,
-     "book": "fanduel",
-     "game": "Houston Christian Huskies @ SE Louisiana Lions",
-     "stake": 5.0,
-     "profit": null,
-     "status": "open",
-     "playbook": "value_fav",
-     "ev": 0.0206,
-     "start": "2026-12-08T00:00:00Z"
-    },
-    {
-     "what": "Under 141.5",
-     "odds": 105,
-     "book": "kalshi",
-     "game": "Incarnate Word Cardinals @ McNeese Cowboys",
-     "stake": 5.0,
-     "profit": null,
-     "status": "open",
-     "playbook": "value_dog",
-     "ev": 0.0215,
-     "start": "2026-12-08T00:30:00Z"
-    },
-    {
-     "what": "Florida Gulf Coast Eagles",
-     "odds": 325,
-     "book": "fanatics",
-     "game": "Florida Gulf Coast Eagles @ Loyola Marymount Lions",
-     "stake": 5.0,
-     "profit": null,
-     "status": "open",
-     "playbook": "value_dog",
-     "ev": 0.0214,
-     "start": "2026-12-08T00:30:00Z"
-    },
     {
      "what": "Texas A&M-CC Islanders -3.5",
      "odds": -102,
@@ -887,9 +851,57 @@
      "playbook": "value_dog",
      "ev": 0.0319,
      "start": "2026-12-08T16:30:00Z"
+    },
+    {
+     "what": "De'Anthony Melton Over 2.5",
+     "odds": -133,
+     "book": "betrivers",
+     "game": "Golden State Warriors @ New Orleans Pelicans",
+     "stake": 5.0,
+     "profit": null,
+     "status": "open",
+     "playbook": "matchup_over",
+     "ev": 0.0915,
+     "start": "2026-12-08T01:10:00Z"
+    },
+    {
+     "what": "Andrew Nembhard Over 6.5",
+     "odds": 110,
+     "book": "betrivers",
+     "game": "Miami Heat @ Indiana Pacers",
+     "stake": 5.0,
+     "profit": null,
+     "status": "open",
+     "playbook": "matchup_over",
+     "ev": 0.0688,
+     "start": "2026-12-08T00:10:00Z"
+    },
+    {
+     "what": "Sporting Lisbon",
+     "odds": 550,
+     "book": "fanduel",
+     "game": "Sporting Lisbon @ AS Roma",
+     "stake": 5.0,
+     "profit": null,
+     "status": "open",
+     "playbook": "longshot",
+     "ev": 0.0513,
+     "start": "2026-12-08T20:00:00Z"
     }
    ],
    "recent": [
+    {
+     "what": "Draw",
+     "odds": 290,
+     "book": "fanduel",
+     "game": "Monterrey @ Guadalajara",
+     "stake": 5.0,
+     "profit": 14.5,
+     "status": "won",
+     "playbook": "value_dog",
+     "ev": 0.0114,
+     "start": "2026-12-07T02:07:00Z"
+    },
     {
      "what": "NC State Wolfpack",
      "odds": 190,
@@ -949,63 +961,41 @@
      "playbook": "longshot",
      "ev": 0.0404,
      "start": "2026-12-06T18:00:00Z"
-    },
-    {
-     "what": "Air Force Falcons -6.5",
-     "odds": -114,
-     "book": "draftkings",
-     "game": "Navy Midshipmen @ Air Force Falcons",
-     "stake": 5.0,
-     "profit": 4.4,
-     "status": "won",
-     "playbook": "value_fav",
-     "ev": 0.0844,
-     "start": "2026-12-06T19:00:00Z"
     }
    ],
    "journal": [
     {
-     "ts": "2026-12-07T04:29:01Z",
-     "kind": "scan",
-     "text": "Scanned basketball_ncaab (14), soccer_italy_serie_a (2), basketball_nba (4), icehockey_nhl (4), americanfootball_nfl (1), soccer_spain_la_liga (1), soccer_italy_serie_b (4), soccer_france_ligue_two (1) for 30 credits. Placed 3: Florida Gulf Coast Eagles @ +325"
-    },
-    {
-     "ts": "2026-12-07T04:30:37Z",
-     "kind": "scan",
-     "text": "Scout: soccer_turkey_super_league (1) for 2 credits. Placed 1: Under 2.5 @ +105 (Kalshi). Equity $187.92."
-    },
-    {
-     "ts": "2026-12-07T04:45:21Z",
-     "kind": "scan",
-     "text": "Scout: icehockey_liiga (4), soccer_poland_ekstraklasa (1) for 5 credits. Placed 2: Pelicans @ +180 (DraftKings); Sport @ +180 (BetRivers). Equity $187.92."
-    },
-    {
-     "ts": "2026-12-07T05:03:08Z",
-     "kind": "research",
-     "text": "Research refresh for Mon Dec 7: 4 games, 97 players projected, lineups for 7 games."
-    },
-    {
-     "ts": "2026-12-07T09:15:42Z",
-     "kind": "research",
-     "text": "Research refresh for Mon Dec 7: 4 games, 92 players projected, lineups for 4 games."
-    },
-    {
      "ts": "2026-12-07T10:30:23Z",
      "kind": "research",
      "text": "Research refresh for Mon Dec 7: 4 games, 92 players projected, lineups for 4 games."
+    },
+    {
+     "ts": "2026-12-07T14:15:35Z",
+     "kind": "research",
+     "text": "Research refresh for Mon Dec 7: 4 games, 92 players projected, lineups for 4 games."
+    },
+    {
+     "ts": "2026-12-07T14:45:34Z",
+     "kind": "research",
+     "text": "Research refresh for Mon Dec 7: 4 games, 92 players projected, lineups for 4 games."
+    },
+    {
+     "ts": "2026-12-07T15:00:57Z",
+     "kind": "result",
+     "text": "WON +$14.50: Draw @ +290 (FanDuel) \u2014 WON: Draw [lost-closing-line]"
+    },
+    {
+     "ts": "2026-12-07T15:01:05Z",
+     "kind": "props",
+     "text": "NBA matchups: 4 games, strongest spots: Andrew Nembhard ast +13% vs MIA; Allen Graves ra -12% vs CHA; Gui Santos ra +11% vs NO. Bought prop odds for MIA@IND (ast, ra, team totals), CHA@TOR (ra, pra, team totals), GS@NO (ra, ast, team totals), BKN@CHI (ast, pra"
+    },
+    {
+     "ts": "2026-12-07T15:15:27Z",
+     "kind": "scan",
+     "text": "Scout: basketball_ncaab (14), basketball_nba (6), soccer_uefa_champs_league (9), soccer_italy_serie_a (2), icehockey_nhl (4), soccer_spain_la_liga (1), icehockey_pwhl (1), icehockey_liiga (4) for 21 credits. Placed 1: Sporting Lisbon @ +550 (FanDuel). Equity $"
     }
    ],
    "curve": [
-    {
-     "ts": "2026-12-05T01:30:40Z",
-     "agent": 132.64,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-12-05T01:36:08Z",
-     "agent": 132.64,
-     "you": 125.1
-    },
     {
      "ts": "2026-12-05T02:23:14Z",
      "agent": 132.64,
@@ -1195,6 +1185,16 @@
      "ts": "2026-12-07T04:45:21Z",
      "agent": 187.92,
      "you": 125.1
+    },
+    {
+     "ts": "2026-12-07T15:01:05Z",
+     "agent": 202.42,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-12-07T15:15:27Z",
+     "agent": 202.42,
+     "you": 125.1
     }
    ],
    "runs": [
@@ -1229,7 +1229,7 @@
     }
    ],
    "efficiency": 95,
-   "profitability": 35,
+   "profitability": 38,
    "automation": "Full: GitHub Actions scan 3x daily, grade overnight and self-tune; your bets log through GitHub issues",
    "stage": "Testing",
    "stage_note": "Paper money: racing $100 to $1,000"
@@ -1260,7 +1260,7 @@
     "Premium package contents",
     "Burn Heart Cake price"
    ],
-   "age_days": 108.4,
+   "age_days": 108.5,
    "efficiency": 34,
    "profitability": 35,
    "automation": "Netlify forms take orders; site handed off for self-editing",
@@ -1270,7 +1270,7 @@
    "as_of": "2026-07-18",
    "stage": "Parked",
    "blocker": "Polygon.io key needs MacBook",
-   "age_days": 142.4,
+   "age_days": 142.5,
    "efficiency": 15,
    "profitability": 20,
    "automation": "None: never deployed",
@@ -1283,11 +1283,11 @@
   "low": 2
  },
  "health": {
-  "checked": "2026-12-07T09:06-05:00",
+  "checked": "2026-12-07T10:23-05:00",
   "mode": "action",
   "shipping": {
    "last": "2026-12-07T09:08-05:00",
-   "age_hours": -0.0,
+   "age_hours": 1.3,
    "ok": true,
    "summary": "Shipping run: nothing approved. The last upkeep run (8:42 AM) is fresh and ran on fresh data. fix-empty-jobs still waits on the CRON_TOKEN secret. Next shipping"
   },
@@ -1372,8 +1372,8 @@
     "name": "HQ data",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-07T10:34:31Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/47801383649"
+    "at": "2026-12-07T14:07:25Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/47837989354"
    },
    {
     "repo": "Creation",
@@ -1390,8 +1390,17 @@
     "name": "Agent",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-07T14:01:10Z",
-    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/47836756335"
+    "at": "2026-12-07T15:15:53Z",
+    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/47851743585"
+   },
+   {
+    "repo": "Perseverance",
+    "business": "perseverance",
+    "name": "Patterns",
+    "ok": true,
+    "conclusion": "success",
+    "at": "2026-12-07T15:02:35Z",
+    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/47848944971"
    }
   ],
   "ok": true
