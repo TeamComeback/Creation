@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-06T23:31-05:00",
+ "updated": "2026-12-07T05:33-05:00",
  "businesses": {
   "curiosity": {
    "start": 1000.0,
    "goal": 10000.0,
    "updated": "2026-12-04T15:37-05:00",
-   "age_days": 2.3,
+   "age_days": 2.6,
    "pool_now": 1987.34,
    "pool_start": 2000.0,
    "pool_ret": -0.63,
@@ -344,7 +344,7 @@
     "denied": 0,
     "last_denied": null
    },
-   "efficiency": 72,
+   "efficiency": 70,
    "profitability": 76,
    "automation": "Full: GitHub Actions trade, plan and recap on schedule",
    "stage": "Testing",
@@ -353,7 +353,7 @@
   "nfl": {
    "updated": "2026-12-04",
    "through_week": 13,
-   "age_days": 3.0,
+   "age_days": 3.2,
    "stake": 50.01,
    "payout": 1437.88,
    "slips": [
@@ -679,7 +679,7 @@
   "ingenuity": {
    "generated": "2026-10-25T14:57:58Z",
    "data_through": "2026-09-27",
-   "age_days": 42.6,
+   "age_days": 42.8,
    "datasets": [
     {
      "label": "Batters \u00b7 season",
@@ -729,7 +729,7 @@
    "stage_note": "Feeds the day job search"
   },
   "perseverance": {
-   "updated": "2026-12-07T04:29:01Z",
+   "updated": "2026-12-07T10:31:33Z",
    "age_days": 0.0,
    "start": 100.0,
    "goal": 1000.0,
@@ -741,8 +741,8 @@
     "lost": 103,
     "push": 6,
     "roi": -0.0759,
-    "clv": 0.01,
-    "open": 13,
+    "clv": 0.0101,
+    "open": 16,
     "profit": -68.07,
     "staked": 896.27
    },
@@ -788,46 +788,10 @@
     "matchup_under": 0.3
    },
    "strategist_on": false,
-   "credits": 12719,
+   "credits": 12566,
    "credits_monthly": 20000,
-   "per_scan": 62,
+   "per_scan": 0,
    "open_bets": [
-    {
-     "what": "Charlotte Hornets",
-     "odds": 198,
-     "book": "polymarket_us",
-     "game": "Charlotte Hornets @ Toronto Raptors",
-     "stake": 5.0,
-     "profit": null,
-     "status": "open",
-     "playbook": "value_dog",
-     "ev": 0.0263,
-     "start": "2026-12-08T00:40:00Z"
-    },
-    {
-     "what": "Draw",
-     "odds": 290,
-     "book": "fanduel",
-     "game": "Monterrey @ Guadalajara",
-     "stake": 5.0,
-     "profit": null,
-     "status": "open",
-     "playbook": "value_dog",
-     "ev": 0.0114,
-     "start": "2026-12-07T02:07:00Z"
-    },
-    {
-     "what": "East Texas A&M Lions",
-     "odds": 575,
-     "book": "betmgm",
-     "game": "East Texas A&M Lions @ Lamar Cardinals",
-     "stake": 5.0,
-     "profit": null,
-     "status": "open",
-     "playbook": "longshot",
-     "ev": 0.0222,
-     "start": "2026-12-08T00:00:00Z"
-    },
     {
      "what": "SE Louisiana Lions +1.5",
      "odds": -110,
@@ -887,6 +851,42 @@
      "playbook": "value_dog",
      "ev": 0.0065,
      "start": "2026-12-08T00:10:00Z"
+    },
+    {
+     "what": "Under 2.5",
+     "odds": 105,
+     "book": "kalshi",
+     "game": "Goztepe @ Kasimpasa SK",
+     "stake": 5.0,
+     "profit": null,
+     "status": "open",
+     "playbook": "value_dog",
+     "ev": 0.0213,
+     "start": "2026-12-07T17:00:00Z"
+    },
+    {
+     "what": "Pelicans",
+     "odds": 180,
+     "book": "draftkings",
+     "game": "Pelicans @ Tappara",
+     "stake": 5.0,
+     "profit": null,
+     "status": "open",
+     "playbook": "value_dog",
+     "ev": 0.033,
+     "start": "2026-12-08T16:30:00Z"
+    },
+    {
+     "what": "Sport",
+     "odds": 180,
+     "book": "betrivers",
+     "game": "Sport @ HIFK",
+     "stake": 5.0,
+     "profit": null,
+     "status": "open",
+     "playbook": "value_dog",
+     "ev": 0.0319,
+     "start": "2026-12-08T16:30:00Z"
     }
    ],
    "recent": [
@@ -965,47 +965,37 @@
    ],
    "journal": [
     {
-     "ts": "2026-12-07T04:28:57Z",
-     "kind": "result",
-     "text": "LOST -$5.00: Sacramento Kings @ +600 (BetMGM) \u2014 LOST: Sacramento Kings lost by 13 [lost-closing-line, underdog-lost]"
-    },
-    {
-     "ts": "2026-12-07T04:28:57Z",
-     "kind": "result",
-     "text": "WON +$22.50: Washington Wizards @ +450 (BetMGM) \u2014 WON: Washington Wizards won by 3 [beat-closing-line, narrow-win, upset-hit]"
-    },
-    {
-     "ts": "2026-12-07T04:28:58Z",
-     "kind": "result",
-     "text": "LOST -$5.00: Missouri St Bears @ +456 (Polymarket) \u2014 LOST: Missouri St Bears lost by 25 [blowout, lost-closing-line, underdog-lost]"
-    },
-    {
-     "ts": "2026-12-07T04:28:58Z",
-     "kind": "result",
-     "text": "WON +$9.50: NC State Wolfpack @ +190 (Hard Rock Bet) \u2014 WON: NC State Wolfpack won by 1 [lost-closing-line, narrow-win, upset-hit]"
-    },
-    {
-     "ts": "2026-12-07T04:28:58Z",
-     "kind": "result",
-     "text": "LOST -$5.00: Chicago Blackhawks @ +195 (Caesars) \u2014 LOST: Chicago Blackhawks lost by 2 [beat-closing-line, underdog-lost]"
-    },
-    {
      "ts": "2026-12-07T04:29:01Z",
      "kind": "scan",
      "text": "Scanned basketball_ncaab (14), soccer_italy_serie_a (2), basketball_nba (4), icehockey_nhl (4), americanfootball_nfl (1), soccer_spain_la_liga (1), soccer_italy_serie_b (4), soccer_france_ligue_two (1) for 30 credits. Placed 3: Florida Gulf Coast Eagles @ +325"
+    },
+    {
+     "ts": "2026-12-07T04:30:37Z",
+     "kind": "scan",
+     "text": "Scout: soccer_turkey_super_league (1) for 2 credits. Placed 1: Under 2.5 @ +105 (Kalshi). Equity $187.92."
+    },
+    {
+     "ts": "2026-12-07T04:45:21Z",
+     "kind": "scan",
+     "text": "Scout: icehockey_liiga (4), soccer_poland_ekstraklasa (1) for 5 credits. Placed 2: Pelicans @ +180 (DraftKings); Sport @ +180 (BetRivers). Equity $187.92."
+    },
+    {
+     "ts": "2026-12-07T05:03:08Z",
+     "kind": "research",
+     "text": "Research refresh for Mon Dec 7: 4 games, 97 players projected, lineups for 7 games."
+    },
+    {
+     "ts": "2026-12-07T09:15:42Z",
+     "kind": "research",
+     "text": "Research refresh for Mon Dec 7: 4 games, 92 players projected, lineups for 4 games."
+    },
+    {
+     "ts": "2026-12-07T10:30:23Z",
+     "kind": "research",
+     "text": "Research refresh for Mon Dec 7: 4 games, 92 players projected, lineups for 4 games."
     }
    ],
    "curve": [
-    {
-     "ts": "2026-12-04T22:26:27Z",
-     "agent": 132.64,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-12-04T23:00:49Z",
-     "agent": 132.64,
-     "you": 125.1
-    },
     {
      "ts": "2026-12-05T01:30:40Z",
      "agent": 132.64,
@@ -1195,6 +1185,16 @@
      "ts": "2026-12-07T04:29:01Z",
      "agent": 187.92,
      "you": 125.1
+    },
+    {
+     "ts": "2026-12-07T04:30:37Z",
+     "agent": 187.92,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-12-07T04:45:21Z",
+     "agent": 187.92,
+     "you": 125.1
     }
    ],
    "runs": [
@@ -1260,7 +1260,7 @@
     "Premium package contents",
     "Burn Heart Cake price"
    ],
-   "age_days": 108.0,
+   "age_days": 108.3,
    "efficiency": 34,
    "profitability": 35,
    "automation": "Netlify forms take orders; site handed off for self-editing",
@@ -1270,7 +1270,7 @@
    "as_of": "2026-07-18",
    "stage": "Parked",
    "blocker": "Polygon.io key needs MacBook",
-   "age_days": 142.0,
+   "age_days": 142.3,
    "efficiency": 15,
    "profitability": 20,
    "automation": "None: never deployed",
@@ -1283,11 +1283,11 @@
   "low": 2
  },
  "health": {
-  "checked": "2026-12-06T23:31-05:00",
+  "checked": "2026-12-07T05:33-05:00",
   "mode": "action",
   "shipping": {
    "last": "2026-12-06T20:08-05:00",
-   "age_hours": 3.4,
+   "age_hours": 9.4,
    "ok": true,
    "summary": "Shipping run: nothing approved. The last upkeep run (7:36 PM) is fresh and ran on fresh data. fix-empty-jobs still waits on the CRON_TOKEN secret. Next shipping"
   },
@@ -1336,8 +1336,8 @@
     "name": "Trading agent race",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-07T04:19:40Z",
-    "url": "https://github.com/TeamComeback/Curiosity/actions/runs/47748447431"
+    "at": "2026-12-07T08:19:52Z",
+    "url": "https://github.com/TeamComeback/Curiosity/actions/runs/47779296365"
    },
    {
     "repo": "Fantasy-Tracker",
@@ -1369,20 +1369,20 @@
    {
     "repo": "Creation",
     "business": "jobs",
-    "name": "HQ data",
+    "name": "Job snapshot",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-07T03:31:23Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/47742875738"
+    "at": "2026-12-07T04:36:07Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/47750402655"
    },
    {
     "repo": "Creation",
     "business": "jobs",
-    "name": "Job snapshot",
+    "name": "HQ data",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-06T22:03:33Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/47707673038"
+    "at": "2026-12-07T04:31:52Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/47749853110"
    },
    {
     "repo": "Perseverance",
@@ -1390,8 +1390,8 @@
     "name": "Agent",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-07T04:31:09Z",
-    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/47749722108"
+    "at": "2026-12-07T10:32:07Z",
+    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/47800777732"
    }
   ],
   "ok": true
