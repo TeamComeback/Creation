@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T20:06-05:00",
+ "updated": "2026-12-07T20:49-05:00",
  "businesses": {
   "curiosity": {
    "start": 1000.0,
@@ -353,7 +353,7 @@
   "nfl": {
    "updated": "2026-12-04",
    "through_week": 13,
-   "age_days": 3.8,
+   "age_days": 3.9,
    "stake": 50.01,
    "payout": 1437.88,
    "slips": [
@@ -670,7 +670,7 @@
      "health": 75
     }
    ],
-   "efficiency": 57,
+   "efficiency": 56,
    "profitability": 53,
    "automation": "Partial: weekly stats entered by hand, site publishes from data.json",
    "stage": "Live bets",
@@ -679,7 +679,7 @@
   "ingenuity": {
    "generated": "2026-10-25T14:57:58Z",
    "data_through": "2026-09-27",
-   "age_days": 43.4,
+   "age_days": 43.5,
    "datasets": [
     {
      "label": "Batters \u00b7 season",
@@ -729,7 +729,7 @@
    "stage_note": "Feeds the day job search"
   },
   "perseverance": {
-   "updated": "2026-12-08T01:00:36Z",
+   "updated": "2026-12-08T01:45:28Z",
    "age_days": 0.0,
    "start": 100.0,
    "goal": 1000.0,
@@ -788,7 +788,7 @@
     "matchup_under": 0.3
    },
    "strategist_on": false,
-   "credits": 12042,
+   "credits": 12025,
    "credits_monthly": 20000,
    "per_scan": 150,
    "open_bets": [
@@ -1283,11 +1283,11 @@
   "low": 2
  },
  "health": {
-  "checked": "2026-12-07T20:06-05:00",
+  "checked": "2026-12-07T20:49-05:00",
   "mode": "action",
   "shipping": {
    "last": "2026-12-07T20:08-05:00",
-   "age_hours": -0.0,
+   "age_hours": 0.7,
    "ok": true,
    "summary": "Shipping run: nothing approved. The last upkeep run (7:40 PM) is fresh but ran on stale data (known skipped hq-data cron slots), covered by the manual hq-data d"
   },
@@ -1336,8 +1336,8 @@
     "name": "Trading agent race",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-07T21:40:45Z",
-    "url": "https://github.com/TeamComeback/Curiosity/actions/runs/47881156665"
+    "at": "2026-12-08T01:11:02Z",
+    "url": "https://github.com/TeamComeback/Curiosity/actions/runs/47955103977"
    },
    {
     "repo": "Fantasy-Tracker",
@@ -1372,8 +1372,8 @@
     "name": "HQ data",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-08T00:49:39Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/47957189411"
+    "at": "2026-12-08T01:06:52Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/47959637343"
    },
    {
     "repo": "Creation",
@@ -1390,8 +1390,8 @@
     "name": "Agent",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-08T01:01:00Z",
-    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/47958775143"
+    "at": "2026-12-08T01:45:58Z",
+    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/47965183153"
    },
    {
     "repo": "Perseverance",
