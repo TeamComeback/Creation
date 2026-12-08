@@ -40,8 +40,8 @@
   "agent": "settlement",
   "business": "perseverance",
   "severity": "med",
-  "title": "3 paper bets should be graded by now",
-  "detail": "Games started more than 2 days ago but the bets are still open: Francis Waitai; Texas Stars +1.5; San Diego Gulls.",
+  "title": "2 paper bets should be graded by now",
+  "detail": "Games started more than 2 days ago but the bets are still open: Texas Stars +1.5; San Diego Gulls.",
   "action": "Check the overnight grading run; bets void automatically after 4 days with no final score."
  },
  {
@@ -67,7 +67,7 @@
   "agent": "memory",
   "business": "screener",
   "severity": "low",
-  "title": "Stock screener has sat undeployed for 143 days",
+  "title": "Stock screener has sat undeployed for 144 days",
   "detail": "Curiosity's agents now scan a 7,000-symbol universe on their own, which covers most of what the screener was for.",
   "action": "Decide: deploy it, fold its charts into Curiosity, or archive it."
  }
