@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-08T23:48-05:00",
+ "updated": "2026-12-09T08:43-05:00",
  "businesses": {
   "curiosity": {
    "start": 1000.0,
    "goal": 10000.0,
    "updated": "2026-12-08T15:35-05:00",
-   "age_days": 0.3,
+   "age_days": 0.7,
    "pool_now": 1989.44,
    "pool_start": 2000.0,
    "pool_ret": -0.53,
@@ -344,7 +344,7 @@
     "denied": 0,
     "last_denied": null
    },
-   "efficiency": 95,
+   "efficiency": 89,
    "profitability": 78,
    "automation": "Full: GitHub Actions trade, plan and recap on schedule",
    "stage": "Testing",
@@ -353,7 +353,7 @@
   "nfl": {
    "updated": "2026-12-08",
    "through_week": 13,
-   "age_days": 1.0,
+   "age_days": 1.4,
    "stake": 50.01,
    "payout": 1437.88,
    "slips": [
@@ -671,7 +671,7 @@
      "health": 75
     }
    ],
-   "efficiency": 71,
+   "efficiency": 68,
    "profitability": 47,
    "automation": "Partial: weekly stats entered by hand, site publishes from data.json",
    "stage": "Live bets",
@@ -680,7 +680,7 @@
   "ingenuity": {
    "generated": "2026-10-25T14:57:58Z",
    "data_through": "2026-09-27",
-   "age_days": 44.6,
+   "age_days": 44.9,
    "datasets": [
     {
      "label": "Batters \u00b7 season",
@@ -730,22 +730,22 @@
    "stage_note": "Feeds the day job search"
   },
   "perseverance": {
-   "updated": "2026-12-09T04:45:24Z",
+   "updated": "2026-12-09T13:39:35Z",
    "age_days": 0.0,
    "start": 100.0,
    "goal": 1000.0,
    "run": 3,
    "agent": {
-    "equity": 166.21,
-    "bets": 184,
+    "equity": 151.21,
+    "bets": 187,
     "won": 59,
-    "lost": 118,
+    "lost": 121,
     "push": 7,
-    "roi": -0.0883,
-    "clv": 0.0108,
-    "open": 14,
-    "profit": -89.78,
-    "staked": 1016.27
+    "roi": -0.1016,
+    "clv": 0.0104,
+    "open": 13,
+    "profit": -104.78,
+    "staked": 1031.27
    },
    "you": {
     "equity": 125.1,
@@ -782,41 +782,17 @@
    "weights": {
     "value_fav": 1.129,
     "value_dog": 1.02,
-    "longshot": 1.121,
+    "longshot": 1.054,
     "arb": 1.109,
     "parlay_ev": 1.0,
-    "matchup_over": 1.005,
+    "matchup_over": 0.955,
     "matchup_under": 0.3
    },
    "strategist_on": false,
-   "credits": 11196,
+   "credits": 11047,
    "credits_monthly": 20000,
-   "per_scan": 150,
+   "per_scan": 0,
    "open_bets": [
-    {
-     "what": "San Diego Toreros",
-     "odds": 490,
-     "book": "kalshi",
-     "game": "USC Trojans @ San Diego Toreros",
-     "stake": 5.0,
-     "profit": null,
-     "status": "open",
-     "playbook": "longshot",
-     "ev": 0.0356,
-     "start": "2026-12-09T02:30:00Z"
-    },
-    {
-     "what": "Georgia Bulldogs",
-     "odds": 625,
-     "book": "polymarket_us",
-     "game": "Georgia Bulldogs @ Duke Blue Devils",
-     "stake": 5.0,
-     "profit": null,
-     "status": "open",
-     "playbook": "longshot",
-     "ev": 0.0505,
-     "start": "2026-12-09T02:00:00Z"
-    },
     {
      "what": "Robert Morris Colonials",
      "odds": 470,
@@ -888,9 +864,57 @@
      "playbook": "value_dog",
      "ev": 0.0236,
      "start": "2026-12-09T16:00:00Z"
+    },
+    {
+     "what": "Draw",
+     "odds": 650,
+     "book": "fanduel",
+     "game": "Inter Club d'Escaldes @ Getafe",
+     "stake": 5.0,
+     "profit": null,
+     "status": "open",
+     "playbook": "longshot",
+     "ev": 0.0487,
+     "start": "2026-12-10T17:45:00Z"
+    },
+    {
+     "what": "KalPa -1.5",
+     "odds": 210,
+     "book": "betrivers",
+     "game": "TPS @ KalPa",
+     "stake": 5.0,
+     "profit": null,
+     "status": "open",
+     "playbook": "value_dog",
+     "ev": 0.035,
+     "start": "2026-12-09T16:30:00Z"
     }
    ],
    "recent": [
+    {
+     "what": "Georgia Bulldogs",
+     "odds": 625,
+     "book": "polymarket_us",
+     "game": "Georgia Bulldogs @ Duke Blue Devils",
+     "stake": 5.0,
+     "profit": -5.0,
+     "status": "lost",
+     "playbook": "longshot",
+     "ev": 0.0505,
+     "start": "2026-12-09T02:00:00Z"
+    },
+    {
+     "what": "San Diego Toreros",
+     "odds": 490,
+     "book": "kalshi",
+     "game": "USC Trojans @ San Diego Toreros",
+     "stake": 5.0,
+     "profit": -5.0,
+     "status": "lost",
+     "playbook": "longshot",
+     "ev": 0.0356,
+     "start": "2026-12-09T02:30:00Z"
+    },
     {
      "what": "Jalen Johnson Over 5.5",
      "odds": -114,
@@ -902,6 +926,18 @@
      "playbook": "matchup_over",
      "ev": 0.033,
      "start": "2026-12-09T00:10:00Z"
+    },
+    {
+     "what": "Kris Murray Over 1.5",
+     "odds": 106,
+     "book": "draftkings",
+     "game": "San Antonio Spurs @ Memphis Grizzlies",
+     "stake": 5.0,
+     "profit": -5.0,
+     "status": "lost",
+     "playbook": "matchup_over",
+     "ev": 0.035,
+     "start": "2026-12-09T02:40:00Z"
     },
     {
      "what": "Minnesota Golden Gophers",
@@ -926,82 +962,41 @@
      "playbook": "value_dog",
      "ev": 0.026,
      "start": "2026-12-09T00:00:00Z"
-    },
-    {
-     "what": "Loyola (MD) Greyhounds",
-     "odds": 210,
-     "book": "betrivers",
-     "game": "Loyola (MD) Greyhounds @ Manhattan Jaspers",
-     "stake": 5.0,
-     "profit": -5.0,
-     "status": "lost",
-     "playbook": "value_dog",
-     "ev": 0.026,
-     "start": "2026-12-09T00:00:00Z"
-    },
-    {
-     "what": "Boston Univ. Terriers",
-     "odds": 370,
-     "book": "betrivers",
-     "game": "Boston Univ. Terriers @ Saint Joseph's Hawks",
-     "stake": 5.0,
-     "profit": -5.0,
-     "status": "lost",
-     "playbook": "value_dog",
-     "ev": 0.0289,
-     "start": "2026-12-09T00:00:00Z"
-    },
-    {
-     "what": "South Dakota Coyotes +4.5",
-     "odds": -110,
-     "book": "espnbet",
-     "game": "South Dakota Coyotes @ Montana Grizzlies",
-     "stake": 5.0,
-     "profit": 4.55,
-     "status": "won",
-     "playbook": "value_fav",
-     "ev": 0.0318,
-     "start": "2026-12-09T02:00:00Z"
     }
    ],
    "journal": [
     {
-     "ts": "2026-12-09T04:01:48Z",
+     "ts": "2026-12-09T07:52:26Z",
      "kind": "result",
-     "text": "LOST -$5.00: Loyola (MD) Greyhounds @ +210 (BetRivers) \u2014 LOST: Loyola (MD) Greyhounds lost by 11 [beat-closing-line, underdog-lost]"
+     "text": "LOST -$5.00: Kris Murray Over 1.5 @ +106 (DraftKings) \u2014 LOST: 1 assists vs Over 1.5 [beat-closing-line, blowout, matchup-read-right, near-miss, ordinary-variance]"
     },
     {
-     "ts": "2026-12-09T04:01:48Z",
+     "ts": "2026-12-09T07:52:26Z",
      "kind": "result",
-     "text": "WON +$10.50: Hofstra Pride @ +210 (BetRivers) \u2014 WON: Hofstra Pride won by 10 [beat-closing-line, upset-hit]"
+     "text": "LOST -$5.00: San Diego Toreros @ +490 (Kalshi) \u2014 LOST: San Diego Toreros lost by 7 [beat-closing-line, underdog-lost]"
     },
     {
-     "ts": "2026-12-09T04:01:48Z",
+     "ts": "2026-12-09T07:52:26Z",
      "kind": "result",
-     "text": "LOST -$5.00: Minnesota Golden Gophers @ +530 (Kalshi) \u2014 LOST: Minnesota Golden Gophers lost by 14 [lost-closing-line, underdog-lost]"
+     "text": "LOST -$5.00: Georgia Bulldogs @ +625 (Polymarket) \u2014 LOST: Georgia Bulldogs lost by 11 [beat-closing-line, underdog-lost]"
     },
     {
-     "ts": "2026-12-09T04:01:56Z",
-     "kind": "props",
-     "text": "No NBA games left to bet today."
-    },
-    {
-     "ts": "2026-12-09T04:15:24Z",
+     "ts": "2026-12-09T07:52:35Z",
      "kind": "scan",
-     "text": "Scout: basketball_ncaab (38), soccer_uefa_champs_league (9), icehockey_nhl (3) for 8 credits. Placed 6: Robert Morris Colonials @ +470 (DraftKings); North Carolina A&T Aggies @ +220 (Hard Rock Bet); SE Missouri St Redhawks @ +530 (FanDuel); SIU-Edwardsville Co"
+     "text": "Scanned basketball_ncaab (38), soccer_uefa_champs_league (9), soccer_uefa_europa_conference_league (10), icehockey_nhl (3), icehockey_ahl (9), icehockey_liiga (6), icehockey_sweden_allsvenskan (4), icehockey_pwhl (2) for 28 credits. Placed 2: Draw @ +650 (FanD"
     },
     {
-     "ts": "2026-12-09T04:40:26Z",
-     "kind": "scan",
-     "text": "Scanned basketball_ncaab (38), soccer_uefa_champs_league (9), icehockey_nhl (3), soccer_spain_segunda_division (3), soccer_efl_champ (4), soccer_england_efl_trophy (1) for 18 credits. Nothing cleared the bar. Equity $166.21."
+     "ts": "2026-12-09T13:35:59Z",
+     "kind": "research",
+     "text": "Research refresh for Thu Dec 10: 13 games, 298 players projected, lineups for 0 games."
+    },
+    {
+     "ts": "2026-12-09T13:38:07Z",
+     "kind": "research",
+     "text": "Research refresh for Thu Dec 10: 13 games, 298 players projected, lineups for 0 games."
     }
    ],
    "curve": [
-    {
-     "ts": "2026-12-06T19:31:01Z",
-     "agent": 165.23,
-     "you": 125.1
-    },
     {
      "ts": "2026-12-06T21:00:55Z",
      "agent": 165.23,
@@ -1196,6 +1191,11 @@
      "ts": "2026-12-09T04:40:26Z",
      "agent": 166.21,
      "you": 125.1
+    },
+    {
+     "ts": "2026-12-09T07:52:35Z",
+     "agent": 151.21,
+     "you": 125.1
     }
    ],
    "runs": [
@@ -1230,7 +1230,7 @@
     }
    ],
    "efficiency": 95,
-   "profitability": 32,
+   "profitability": 30,
    "automation": "Full: GitHub Actions scan 3x daily, grade overnight and self-tune; your bets log through GitHub issues",
    "stage": "Testing",
    "stage_note": "Paper money: racing $100 to $1,000"
@@ -1261,7 +1261,7 @@
     "Premium package contents",
     "Burn Heart Cake price"
    ],
-   "age_days": 110.0,
+   "age_days": 110.4,
    "efficiency": 34,
    "profitability": 35,
    "automation": "Netlify forms take orders; site handed off for self-editing",
@@ -1271,7 +1271,7 @@
    "as_of": "2026-07-18",
    "stage": "Parked",
    "blocker": "Polygon.io key needs MacBook",
-   "age_days": 144.0,
+   "age_days": 144.4,
    "efficiency": 15,
    "profitability": 20,
    "automation": "None: never deployed",
@@ -1284,11 +1284,11 @@
   "low": 2
  },
  "health": {
-  "checked": "2026-12-08T23:48-05:00",
+  "checked": "2026-12-09T08:43-05:00",
   "mode": "action",
   "shipping": {
    "last": "2026-12-08T20:08-05:00",
-   "age_hours": 3.7,
+   "age_hours": 12.6,
    "ok": true,
    "summary": "Shipping run: nothing approved. The last upkeep run (7:38 PM) is fresh and ran on fresh data. fix-empty-jobs still waits on the CRON_TOKEN secret. Next shipping"
   },
@@ -1337,8 +1337,8 @@
     "name": "Trading agent race",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-09T01:11:06Z",
-    "url": "https://github.com/TeamComeback/Curiosity/actions/runs/48176636477"
+    "at": "2026-12-09T07:44:23Z",
+    "url": "https://github.com/TeamComeback/Curiosity/actions/runs/48254499370"
    },
    {
     "repo": "Fantasy-Tracker",
@@ -1373,8 +1373,8 @@
     "name": "HQ data",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-09T01:06:24Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/48201885719"
+    "at": "2026-12-09T04:48:43Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/48231176607"
    },
    {
     "repo": "Creation",
@@ -1391,17 +1391,8 @@
     "name": "Agent",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-09T04:47:07Z",
-    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/48231000038"
-   },
-   {
-    "repo": "Perseverance",
-    "business": "perseverance",
-    "name": "Patterns",
-    "ok": true,
-    "conclusion": "success",
-    "at": "2026-12-09T02:29:49Z",
-    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/48213454973"
+    "at": "2026-12-09T13:40:10Z",
+    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/48314308607"
    }
   ],
   "ok": true
