@@ -1,55 +1,55 @@
 {
- "updated": "2026-12-09T09:05-05:00",
+ "updated": "2026-12-09T16:00-05:00",
  "businesses": {
   "curiosity": {
    "start": 1000.0,
    "goal": 10000.0,
-   "updated": "2026-12-08T15:35-05:00",
-   "age_days": 0.7,
-   "pool_now": 1989.44,
+   "updated": "2026-12-09T15:35-05:00",
+   "age_days": 0.0,
+   "pool_now": 1990.04,
    "pool_start": 2000.0,
-   "pool_ret": -0.53,
-   "spy_ret": -6.22,
-   "edge": 5.69,
+   "pool_ret": -0.5,
+   "spy_ret": -7.21,
+   "edge": 6.71,
    "leader": {
     "name": "Rapid Fire Trading",
-    "equity": 998.56,
-    "ret_pct": -0.14,
-    "progress_pct": 9.99,
+    "equity": 1000.03,
+    "ret_pct": 0.0,
+    "progress_pct": 10.0,
     "days_to_goal": null
    },
    "agents": [
     {
      "id": "trend",
      "name": "Trend Co.",
-     "equity": 570.62,
+     "equity": 565.9,
      "status": "active",
-     "progress_pct": 5.71,
+     "progress_pct": 5.66,
      "open": 3,
      "closed": 28,
      "win_rate": 14.3,
-     "max_dd_pct": 57.6,
+     "max_dd_pct": 57.8,
      "competing": false,
      "exhibition": true,
-     "risk_adj": -0.74,
-     "ret_pct": -42.94,
-     "note": "No candidates today and the only prior setup (BAH) is already held. Keep ARGX, NTSK, and BAH on their stops, and only take fresh 3x-volume breakouts while SPY is below its 200-day SMA."
+     "risk_adj": -0.75,
+     "ret_pct": -43.41,
+     "note": "No candidates and SPY is below its 200-day SMA, so I'm holding ARGX, NTSK, and BAH on their existing stops and keeping settled cash for a fresh breakout with at least 3x relative volume."
     },
     {
      "id": "meanrev",
      "name": "Snapback Partners",
-     "equity": 990.88,
+     "equity": 990.01,
      "status": "active",
-     "progress_pct": 9.91,
-     "open": 4,
-     "closed": 35,
-     "win_rate": 60.0,
+     "progress_pct": 9.9,
+     "open": 3,
+     "closed": 37,
+     "win_rate": 62.2,
      "max_dd_pct": 6.3,
      "competing": true,
      "exhibition": false,
-     "risk_adj": -0.14,
-     "ret_pct": -0.91,
-     "note": "No entries: SBUX is about 0.2:1 (108.70 price vs 105.36 stop and 109.35 target), BLK, XLY and XEL are already held, and JHX is not in today's candidates. Hold BNY, XLY, XEL and BLK to their stops and targets while SPY is below its 200-day."
+     "risk_adj": -0.16,
+     "ret_pct": -1.0,
+     "note": "Financials has carried the book, so a 0.9:1 washout there is a valid starter even with SPY below its 200-day; keep sizes small in the down tape and keep the stop as the hard exit."
     },
     {
      "id": "volsell",
@@ -65,22 +65,22 @@
      "exhibition": true,
      "risk_adj": -1.0,
      "ret_pct": -13.4,
-     "note": "First Premium House trade: enter at the IV/RV floor only with calm radar, and cap risk near 15-20% of cash per spread."
+     "note": "Edge is marginal at IV/RV 1.16 in a SPY downtrend, and recent XLF fills failed on wide natural prices, so keep to one contract and skip any setup that doesn't clear the 1.15 floor with a calm radar."
     },
     {
      "id": "baseline",
      "name": "Index Booth (SPY)",
-     "equity": 937.78,
+     "equity": 927.89,
      "status": "active",
-     "progress_pct": 9.38,
+     "progress_pct": 9.28,
      "open": 3,
      "closed": 0,
      "win_rate": null,
      "max_dd_pct": 10.8,
      "competing": false,
      "exhibition": false,
-     "risk_adj": -0.57,
-     "ret_pct": -6.22,
+     "risk_adj": -0.67,
+     "ret_pct": -7.21,
      "note": ""
     },
     {
@@ -102,33 +102,33 @@
     {
      "id": "blackswan",
      "name": "Black Swan & Co.",
-     "equity": -411.26,
+     "equity": -403.26,
      "status": "eliminated",
-     "progress_pct": -4.11,
+     "progress_pct": -4.03,
      "open": 1,
      "closed": 6,
      "win_rate": 16.7,
      "max_dd_pct": 141.1,
      "competing": false,
      "exhibition": true,
-     "risk_adj": -1.0,
-     "ret_pct": -141.13,
+     "risk_adj": -0.99,
+     "ret_pct": -140.33,
      "note": "Per-trade cap is now $61.91. Skip SH and TLT: SH would double the PSQ hedge and TLT costs more than the cap. If the ALNY spread is blocked for cost, the next step is a cheaper, narrower spread rather than a larger budget."
     },
     {
      "id": "scalper",
      "name": "Rapid Fire Trading",
-     "equity": 998.56,
+     "equity": 1000.03,
      "status": "active",
-     "progress_pct": 9.99,
+     "progress_pct": 10.0,
      "open": 0,
-     "closed": 109,
-     "win_rate": 45.0,
+     "closed": 112,
+     "win_rate": 45.5,
      "max_dd_pct": 1.0,
      "competing": true,
      "exhibition": false,
-     "risk_adj": -0.03,
-     "ret_pct": -0.14,
+     "risk_adj": 0.0,
+     "ret_pct": 0.0,
      "note": "[weekly] Sample is only 14 closed trades and the edge is unproven, so don't over-tune. Stop slippage is getting worse (-0.46% to -0.54% vs 0.3% setting) and is making the average loss larger than the average win. If it persists, consider wh"
     },
     {
@@ -149,12 +149,6 @@
     }
    ],
    "curve": [
-    {
-     "date": "2026-10-27",
-     "racing": 2024.88,
-     "leader": 1006.86,
-     "spy": 996.98
-    },
     {
      "date": "2026-10-28",
      "racing": 2022.0,
@@ -328,24 +322,30 @@
      "racing": 1989.44,
      "leader": 998.56,
      "spy": 937.78
+    },
+    {
+     "date": "2026-12-09",
+     "racing": 1990.04,
+     "leader": 1000.03,
+     "spy": 927.89
     }
    ],
    "health_ok": true,
    "health_bad": [],
    "regime": {
     "trend": "down",
-    "vs200": -1.3,
-    "radar": 38,
+    "vs200": -2.4,
+    "radar": 40,
     "tier": "calm"
    },
    "brain": "AI (claude-haiku-5-5)",
    "compliance": {
-    "approved": 6,
+    "approved": 7,
     "denied": 0,
     "last_denied": null
    },
-   "efficiency": 89,
-   "profitability": 78,
+   "efficiency": 100,
+   "profitability": 84,
    "automation": "Full: GitHub Actions trade, plan and recap on schedule",
    "stage": "Testing",
    "stage_note": "Paper money: proving a strategy before real capital"
@@ -353,7 +353,7 @@
   "nfl": {
    "updated": "2026-12-08",
    "through_week": 13,
-   "age_days": 1.4,
+   "age_days": 1.7,
    "stake": 50.01,
    "payout": 1437.88,
    "slips": [
@@ -671,7 +671,7 @@
      "health": 75
     }
    ],
-   "efficiency": 68,
+   "efficiency": 67,
    "profitability": 47,
    "automation": "Partial: weekly stats entered by hand, site publishes from data.json",
    "stage": "Live bets",
@@ -680,7 +680,7 @@
   "ingenuity": {
    "generated": "2026-10-25T14:57:58Z",
    "data_through": "2026-09-27",
-   "age_days": 45.0,
+   "age_days": 45.3,
    "datasets": [
     {
      "label": "Batters \u00b7 season",
@@ -730,7 +730,7 @@
    "stage_note": "Feeds the day job search"
   },
   "perseverance": {
-   "updated": "2026-12-09T14:00:36Z",
+   "updated": "2026-12-09T20:45:27Z",
    "age_days": 0.0,
    "start": 100.0,
    "goal": 1000.0,
@@ -742,7 +742,7 @@
     "lost": 121,
     "push": 7,
     "roi": -0.1016,
-    "clv": 0.0104,
+    "clv": 0.0106,
     "open": 13,
     "profit": -104.78,
     "staked": 1031.27
@@ -789,9 +789,9 @@
     "matchup_under": 0.3
    },
    "strategist_on": false,
-   "credits": 11047,
+   "credits": 10808,
    "credits_monthly": 20000,
-   "per_scan": 0,
+   "per_scan": 150,
    "open_bets": [
     {
      "what": "Robert Morris Colonials",
@@ -1261,7 +1261,7 @@
     "Premium package contents",
     "Burn Heart Cake price"
    ],
-   "age_days": 110.4,
+   "age_days": 110.7,
    "efficiency": 34,
    "profitability": 35,
    "automation": "Netlify forms take orders; site handed off for self-editing",
@@ -1271,7 +1271,7 @@
    "as_of": "2026-07-18",
    "stage": "Parked",
    "blocker": "Polygon.io key needs MacBook",
-   "age_days": 144.4,
+   "age_days": 144.7,
    "efficiency": 15,
    "profitability": 20,
    "automation": "None: never deployed",
@@ -1280,15 +1280,15 @@
  },
  "counts": {
   "high": 2,
-  "med": 4,
+  "med": 5,
   "low": 2
  },
  "health": {
-  "checked": "2026-12-09T09:05-05:00",
+  "checked": "2026-12-09T16:00-05:00",
   "mode": "action",
   "shipping": {
    "last": "2026-12-09T09:08-05:00",
-   "age_hours": -0.0,
+   "age_hours": 6.9,
    "ok": true,
    "summary": "Shipping run: nothing approved. The last upkeep run (8:45 AM) is fresh but ran on stale data (known skipped hq-data cron slots), covered by the manual hq-data d"
   },
@@ -1337,8 +1337,8 @@
     "name": "Trading agent race",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-09T07:44:23Z",
-    "url": "https://github.com/TeamComeback/Curiosity/actions/runs/48254499370"
+    "at": "2026-12-09T16:36:34Z",
+    "url": "https://github.com/TeamComeback/Curiosity/actions/runs/48291849989"
    },
    {
     "repo": "Fantasy-Tracker",
@@ -1370,20 +1370,20 @@
    {
     "repo": "Creation",
     "business": "jobs",
-    "name": "HQ data",
-    "ok": true,
-    "conclusion": "success",
-    "at": "2026-12-09T13:44:05Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/48315437107"
+    "name": "Job snapshot",
+    "ok": false,
+    "conclusion": "failure",
+    "at": "2026-12-09T15:29:01Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/48336817748"
    },
    {
     "repo": "Creation",
     "business": "jobs",
-    "name": "Job snapshot",
+    "name": "HQ data",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-09T00:57:55Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/48200610921"
+    "at": "2026-12-09T14:06:40Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/48319737119"
    },
    {
     "repo": "Perseverance",
@@ -1391,10 +1391,10 @@
     "name": "Agent",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-09T14:01:13Z",
-    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/48318636020"
+    "at": "2026-12-09T20:46:02Z",
+    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/48401247259"
    }
   ],
-  "ok": true
+  "ok": false
  }
 }
