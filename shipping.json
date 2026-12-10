@@ -1373,6 +1373,15 @@
    "by_company": {
     "hq": 15000
    }
+  },
+  {
+   "id": "r20261210T1405ship",
+   "time": "2026-12-10T09:08-05:00",
+   "summary": "Shipping run: nothing approved. Upkeep check failed again: the last three upkeep runs (7:33 PM, 8:33 AM today and 1:36 PM yesterday) all ran on slightly stale data, same cause as yesterday (late or dropped GitHub cron slots; the hq-data workflow itself succeeds). fix-empty-jobs still waits on the CRON_TOKEN secret.",
+   "tokens": 10000,
+   "by_company": {
+    "hq": 10000
+   }
   }
  ]
 }
