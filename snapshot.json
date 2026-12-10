@@ -1,28 +1,28 @@
 {
- "updated": "2026-12-10T09:06-05:00",
+ "updated": "2026-12-10T16:26-05:00",
  "businesses": {
   "curiosity": {
    "start": 1000.0,
    "goal": 10000.0,
-   "updated": "2026-12-09T15:35-05:00",
-   "age_days": 0.7,
-   "pool_now": 1990.04,
+   "updated": "2026-12-10T15:35-05:00",
+   "age_days": 0.0,
+   "pool_now": 1985.64,
    "pool_start": 2000.0,
-   "pool_ret": -0.5,
-   "spy_ret": -7.21,
-   "edge": 6.71,
+   "pool_ret": -0.72,
+   "spy_ret": -8.69,
+   "edge": 7.97,
    "leader": {
     "name": "Rapid Fire Trading",
-    "equity": 1000.03,
-    "ret_pct": 0.0,
-    "progress_pct": 10.0,
+    "equity": 999.5,
+    "ret_pct": -0.05,
+    "progress_pct": 9.99,
     "days_to_goal": null
    },
    "agents": [
     {
      "id": "trend",
      "name": "Trend Co.",
-     "equity": 565.9,
+     "equity": 565.68,
      "status": "active",
      "progress_pct": 5.66,
      "open": 3,
@@ -32,24 +32,24 @@
      "competing": false,
      "exhibition": true,
      "risk_adj": -0.75,
-     "ret_pct": -43.41,
-     "note": "No candidates and SPY is below its 200-day SMA, so I'm holding ARGX, NTSK, and BAH on their existing stops and keeping settled cash for a fresh breakout with at least 3x relative volume."
+     "ret_pct": -43.43,
+     "note": "Passed on ADBE put again: a 30-60 DTE ~0.5-delta put on a ~$200 stock costs far more than the $405 settled cash, and SPY is in a downtrend with crash radar at 47. Holding ARGX, NTSK, and BAH on default stops; only take breakdowns whose prem"
     },
     {
      "id": "meanrev",
      "name": "Snapback Partners",
-     "equity": 990.01,
+     "equity": 986.14,
      "status": "active",
-     "progress_pct": 9.9,
-     "open": 3,
-     "closed": 37,
-     "win_rate": 62.2,
+     "progress_pct": 9.86,
+     "open": 4,
+     "closed": 39,
+     "win_rate": 59.0,
      "max_dd_pct": 6.3,
      "competing": true,
      "exhibition": false,
-     "risk_adj": -0.16,
-     "ret_pct": -1.0,
-     "note": "Financials has carried the book, so a 0.9:1 washout there is a valid starter even with SPY below its 200-day; keep sizes small in the down tape and keep the stop as the hard exit."
+     "risk_adj": -0.22,
+     "ret_pct": -1.39,
+     "note": "SPY is below its 200-day at crash radar 47 with four starter positions already open. The only lean-in Financials setups (XLF, SCHD, IWD) are already held, so I'm staying flat on new risk and letting the open positions run to their stops and"
     },
     {
      "id": "volsell",
@@ -70,17 +70,17 @@
     {
      "id": "baseline",
      "name": "Index Booth (SPY)",
-     "equity": 927.89,
+     "equity": 913.11,
      "status": "active",
-     "progress_pct": 9.28,
+     "progress_pct": 9.13,
      "open": 3,
      "closed": 0,
      "win_rate": null,
      "max_dd_pct": 10.8,
      "competing": false,
      "exhibition": false,
-     "risk_adj": -0.67,
-     "ret_pct": -7.21,
+     "risk_adj": -0.8,
+     "ret_pct": -8.69,
      "note": ""
     },
     {
@@ -102,33 +102,33 @@
     {
      "id": "blackswan",
      "name": "Black Swan & Co.",
-     "equity": -403.26,
+     "equity": -411.26,
      "status": "eliminated",
-     "progress_pct": -4.03,
+     "progress_pct": -4.11,
      "open": 1,
      "closed": 6,
      "win_rate": 16.7,
      "max_dd_pct": 141.1,
      "competing": false,
      "exhibition": true,
-     "risk_adj": -0.99,
-     "ret_pct": -140.33,
+     "risk_adj": -1.0,
+     "ret_pct": -141.13,
      "note": "Per-trade cap is now $61.91. Skip SH and TLT: SH would double the PSQ hedge and TLT costs more than the cap. If the ALNY spread is blocked for cost, the next step is a cheaper, narrower spread rather than a larger budget."
     },
     {
      "id": "scalper",
      "name": "Rapid Fire Trading",
-     "equity": 1000.03,
+     "equity": 999.5,
      "status": "active",
-     "progress_pct": 10.0,
+     "progress_pct": 9.99,
      "open": 0,
-     "closed": 112,
-     "win_rate": 45.5,
+     "closed": 113,
+     "win_rate": 45.1,
      "max_dd_pct": 1.0,
      "competing": true,
      "exhibition": false,
-     "risk_adj": 0.0,
-     "ret_pct": 0.0,
+     "risk_adj": -0.01,
+     "ret_pct": -0.05,
      "note": "[weekly] Sample is only 14 closed trades and the edge is unproven, so don't over-tune. Stop slippage is getting worse (-0.46% to -0.54% vs 0.3% setting) and is making the average loss larger than the average win. If it persists, consider wh"
     },
     {
@@ -149,12 +149,6 @@
     }
    ],
    "curve": [
-    {
-     "date": "2026-10-28",
-     "racing": 2022.0,
-     "leader": 1004.78,
-     "spy": 997.04
-    },
     {
      "date": "2026-10-29",
      "racing": 2018.25,
@@ -328,24 +322,30 @@
      "racing": 1990.04,
      "leader": 1000.03,
      "spy": 927.89
+    },
+    {
+     "date": "2026-12-10",
+     "racing": 1985.64,
+     "leader": 999.5,
+     "spy": 913.11
     }
    ],
    "health_ok": true,
    "health_bad": [],
    "regime": {
     "trend": "down",
-    "vs200": -2.4,
-    "radar": 40,
-    "tier": "calm"
+    "vs200": -4.0,
+    "radar": 47,
+    "tier": "warning"
    },
    "brain": "AI (claude-haiku-5-5)",
    "compliance": {
-    "approved": 7,
+    "approved": 5,
     "denied": 0,
     "last_denied": null
    },
-   "efficiency": 89,
-   "profitability": 84,
+   "efficiency": 100,
+   "profitability": 90,
    "automation": "Full: GitHub Actions trade, plan and recap on schedule",
    "stage": "Testing",
    "stage_note": "Paper money: proving a strategy before real capital"
@@ -353,7 +353,7 @@
   "nfl": {
    "updated": "2026-12-08",
    "through_week": 13,
-   "age_days": 2.4,
+   "age_days": 2.7,
    "stake": 50.01,
    "payout": 1437.88,
    "slips": [
@@ -671,7 +671,7 @@
      "health": 75
     }
    ],
-   "efficiency": 64,
+   "efficiency": 62,
    "profitability": 47,
    "automation": "Partial: weekly stats entered by hand, site publishes from data.json",
    "stage": "Live bets",
@@ -680,7 +680,7 @@
   "ingenuity": {
    "generated": "2026-10-25T14:57:58Z",
    "data_through": "2026-09-27",
-   "age_days": 46.0,
+   "age_days": 46.3,
    "datasets": [
     {
      "label": "Batters \u00b7 season",
@@ -730,7 +730,7 @@
    "stage_note": "Feeds the day job search"
   },
   "perseverance": {
-   "updated": "2026-12-10T14:00:35Z",
+   "updated": "2026-12-10T21:15:24Z",
    "age_days": 0.0,
    "start": 100.0,
    "goal": 1000.0,
@@ -742,7 +742,7 @@
     "lost": 126,
     "push": 9,
     "roi": -0.116,
-    "clv": 0.0106,
+    "clv": 0.0088,
     "open": 11,
     "profit": -124.32,
     "staked": 1071.27
@@ -789,9 +789,9 @@
     "matchup_under": 0.3
    },
    "strategist_on": false,
-   "credits": 7369,
+   "credits": 6954,
    "credits_monthly": 20000,
-   "per_scan": 0,
+   "per_scan": 30,
    "open_bets": [
     {
      "what": "Draw",
@@ -966,47 +966,37 @@
    ],
    "journal": [
     {
-     "ts": "2026-12-10T05:38:58Z",
-     "kind": "scan",
-     "text": "Scanned basketball_nba (13), icehockey_nhl (11), basketball_ncaab (15), americanfootball_nfl (1), soccer_germany_bundesliga_women (1), icehockey_mestis (3), cricket_international_t20 (1) for 26 credits. Placed 5: Nicholls St Colonels @ +574 (Kalshi); Air Force"
+     "ts": "2026-12-10T18:00:54Z",
+     "kind": "research",
+     "text": "Research refresh for Thu Dec 10: 13 games, 294 players projected, lineups for 13 games."
     },
     {
-     "ts": "2026-12-10T08:06:36Z",
+     "ts": "2026-12-10T18:02:39Z",
      "kind": "props",
      "text": "NBA matchups: 13 games, strongest spots: Andrew Nembhard ast +15% vs WSH; Ivica Zubac pra +14% vs WSH; Donovan Mitchell ast +14% vs MIA. Bought prop odds for IND@WSH (ast, pra, ra, team totals), HOU@LAC (ra, pra, ast, team totals), CLE@MIA (ast, ra, pra, tpm, "
     },
     {
-     "ts": "2026-12-10T08:47:23Z",
-     "kind": "scan",
-     "text": "No scan this run (allowance 0 credits, 7374 left this cycle)."
-    },
-    {
-     "ts": "2026-12-10T09:04:30Z",
+     "ts": "2026-12-10T18:45:48Z",
      "kind": "research",
      "text": "Research refresh for Thu Dec 10: 13 games, 294 players projected, lineups for 13 games."
     },
     {
-     "ts": "2026-12-10T11:17:26Z",
+     "ts": "2026-12-10T19:45:47Z",
      "kind": "research",
-     "text": "Research refresh for Thu Dec 10: 13 games, 294 players projected, lineups for 13 games."
+     "text": "Research refresh for Thu Dec 10: 13 games, 295 players projected, lineups for 13 games."
     },
     {
-     "ts": "2026-12-10T11:29:41Z",
-     "kind": "scan",
-     "text": "No scan this run (allowance 0 credits, 7369 left this cycle)."
+     "ts": "2026-12-10T20:30:45Z",
+     "kind": "research",
+     "text": "Research refresh for Thu Dec 10: 13 games, 295 players projected, lineups for 13 games."
+    },
+    {
+     "ts": "2026-12-10T21:01:05Z",
+     "kind": "research",
+     "text": "Research refresh for Thu Dec 10: 13 games, 298 players projected, lineups for 13 games."
     }
    ],
    "curve": [
-    {
-     "ts": "2026-12-07T01:00:46Z",
-     "agent": 175.92,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-12-07T01:01:59Z",
-     "agent": 175.92,
-     "you": 125.1
-    },
     {
      "ts": "2026-12-07T01:30:31Z",
      "agent": 175.92,
@@ -1196,6 +1186,16 @@
      "ts": "2026-12-10T11:29:41Z",
      "agent": 131.67,
      "you": 125.1
+    },
+    {
+     "ts": "2026-12-10T15:01:12Z",
+     "agent": 131.67,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-12-10T18:02:39Z",
+     "agent": 131.67,
+     "you": 125.1
     }
    ],
    "runs": [
@@ -1261,7 +1261,7 @@
     "Premium package contents",
     "Burn Heart Cake price"
    ],
-   "age_days": 111.4,
+   "age_days": 111.7,
    "efficiency": 34,
    "profitability": 35,
    "automation": "Netlify forms take orders; site handed off for self-editing",
@@ -1271,7 +1271,7 @@
    "as_of": "2026-07-18",
    "stage": "Parked",
    "blocker": "Polygon.io key needs MacBook",
-   "age_days": 145.4,
+   "age_days": 145.7,
    "efficiency": 15,
    "profitability": 20,
    "automation": "None: never deployed",
@@ -1280,15 +1280,15 @@
  },
  "counts": {
   "high": 2,
-  "med": 2,
+  "med": 3,
   "low": 2
  },
  "health": {
-  "checked": "2026-12-10T09:06-05:00",
+  "checked": "2026-12-10T16:26-05:00",
   "mode": "action",
   "shipping": {
    "last": "2026-12-10T09:08-05:00",
-   "age_hours": -0.0,
+   "age_hours": 7.3,
    "ok": true,
    "summary": "Shipping run: nothing approved. Upkeep check failed again: the last three upkeep runs (7:33 PM, 8:33 AM today and 1:36 PM yesterday) all ran on slightly stale d"
   },
@@ -1336,9 +1336,9 @@
     "business": "curiosity",
     "name": "Trading agent race",
     "ok": true,
-    "conclusion": "success",
-    "at": "2026-12-10T01:34:46Z",
-    "url": "https://github.com/TeamComeback/Curiosity/actions/runs/48449489952"
+    "conclusion": "cancelled",
+    "at": "2026-12-10T17:35:50Z",
+    "url": "https://github.com/TeamComeback/Curiosity/actions/runs/48568690736"
    },
    {
     "repo": "Fantasy-Tracker",
@@ -1364,8 +1364,8 @@
     "name": "Overseer check",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-10T13:28:53Z",
-    "url": "https://github.com/TeamComeback/Ingenuity/actions/runs/48556697240"
+    "at": "2026-12-10T14:45:40Z",
+    "url": "https://github.com/TeamComeback/Ingenuity/actions/runs/48571695969"
    },
    {
     "repo": "Ingenuity",
@@ -1382,8 +1382,8 @@
     "name": "HQ data",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-10T10:26:08Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/48524820511"
+    "at": "2026-12-10T14:06:50Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/48563764197"
    },
    {
     "repo": "Creation",
@@ -1400,8 +1400,8 @@
     "name": "Agent",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-10T14:01:33Z",
-    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/48562617869"
+    "at": "2026-12-10T21:16:02Z",
+    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/48649219553"
    }
   ],
   "ok": true
