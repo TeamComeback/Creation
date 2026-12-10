@@ -18,15 +18,6 @@
   "action": "At a computer: copy CRON_TOKEN from Render (creation-lc6a, Environment) into GitHub: TeamComeback/Creation, Settings, Secrets and variables, Actions, New secret named CRON_TOKEN. Scans start the next morning."
  },
  {
-  "id": "inj-bowers",
-  "agent": "overseer",
-  "business": "nfl",
-  "severity": "med",
-  "title": "Brock Bowers injury designation: O",
-  "detail": "Leg on Goat Whale (receiving yards).",
-  "action": "Check practice reports before the weekend."
- },
- {
   "id": "pace-herbert",
   "agent": "overseer",
   "business": "nfl",
@@ -36,15 +27,6 @@
   "action": "Watch usage and injury news. One more miss likely sinks this slip."
  },
  {
-  "id": "ungraded-perseverance",
-  "agent": "settlement",
-  "business": "perseverance",
-  "severity": "med",
-  "title": "2 paper bets should be graded by now",
-  "detail": "Games started more than 2 days ago but the bets are still open: Texas Stars +1.5; San Diego Gulls.",
-  "action": "Check the overnight grading run; bets void automatically after 4 days with no final score."
- },
- {
   "id": "bdl-issue1",
   "agent": "deadline",
   "business": "balldontlie",
@@ -52,15 +34,6 @@
   "title": "Week 1 newsletter isn't built yet",
   "detail": "The draft was Oct 18 and the season is underway. The Dan storyline is ready to open with.",
   "action": "Publish issue 1 by Mon Oct 26."
- },
- {
-  "id": "wf-creation-job-snapshot",
-  "agent": "watchdog",
-  "business": "jobs",
-  "severity": "med",
-  "title": "Creation: the \"Job snapshot\" automation failed on its last run",
-  "detail": "Last run ended failure at 2026-12-09T15:29:01Z.",
-  "action": "Have the company agent read the failed run's log and repair it."
  },
  {
   "id": "strategist-perseverance",
