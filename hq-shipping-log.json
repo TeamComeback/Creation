@@ -1364,6 +1364,15 @@
       "by_company": {
         "hq": 10000
       }
+    },
+    {
+      "id": "r20261210T0105ship",
+      "time": "2026-12-09T20:08-05:00",
+      "summary": "Shipping run: nothing approved. Upkeep check failed: the last three upkeep runs (8:45 AM, 1:36 PM, 7:33 PM) all ran on stale data. The hq-data workflow itself succeeded every time; GitHub starts its scheduled runs late or drops them (last scheduled run before the 7:33 PM upkeep was 4:00 PM). The manual hq-data dispatch at the end of each shipping run is the only trigger that lands on time. fix-empty-jobs still waits on the CRON_TOKEN secret.",
+      "tokens": 15000,
+      "by_company": {
+        "hq": 15000
+      }
     }
   ]
 }
