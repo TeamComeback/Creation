@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T00:45-05:00",
+ "updated": "2026-12-11T00:53-05:00",
  "businesses": {
   "curiosity": {
    "start": 1000.0,
@@ -1284,11 +1284,11 @@
   "low": 2
  },
  "health": {
-  "checked": "2026-12-11T00:45-05:00",
+  "checked": "2026-12-11T00:53-05:00",
   "mode": "action",
   "shipping": {
    "last": "2026-12-10T20:08-05:00",
-   "age_hours": 4.6,
+   "age_hours": 4.8,
    "ok": true,
    "summary": "Shipping run: nothing approved. Upkeep check failed: the last three upkeep runs (8:33 AM, 1:36 PM, 7:33 PM yesterday) all ran on slightly stale data; cause is l"
   },
@@ -1382,8 +1382,8 @@
     "name": "HQ data",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-11T04:41:54Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/48715075126"
+    "at": "2026-12-11T05:46:12Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/48723066990"
    },
    {
     "repo": "Creation",
@@ -1400,8 +1400,8 @@
     "name": "Agent",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-11T05:38:36Z",
-    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/48721143862"
+    "at": "2026-12-11T05:53:42Z",
+    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/48723025981"
    },
    {
     "repo": "Perseverance",
