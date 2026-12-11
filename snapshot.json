@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-10T16:26-05:00",
+ "updated": "2026-12-10T20:06-05:00",
  "businesses": {
   "curiosity": {
    "start": 1000.0,
    "goal": 10000.0,
    "updated": "2026-12-10T15:35-05:00",
-   "age_days": 0.0,
+   "age_days": 0.2,
    "pool_now": 1985.64,
    "pool_start": 2000.0,
    "pool_ret": -0.72,
@@ -344,7 +344,7 @@
     "denied": 0,
     "last_denied": null
    },
-   "efficiency": 100,
+   "efficiency": 96,
    "profitability": 90,
    "automation": "Full: GitHub Actions trade, plan and recap on schedule",
    "stage": "Testing",
@@ -353,7 +353,7 @@
   "nfl": {
    "updated": "2026-12-08",
    "through_week": 13,
-   "age_days": 2.7,
+   "age_days": 2.8,
    "stake": 50.01,
    "payout": 1437.88,
    "slips": [
@@ -680,7 +680,7 @@
   "ingenuity": {
    "generated": "2026-10-25T14:57:58Z",
    "data_through": "2026-09-27",
-   "age_days": 46.3,
+   "age_days": 46.4,
    "datasets": [
     {
      "label": "Batters \u00b7 season",
@@ -730,22 +730,22 @@
    "stage_note": "Feeds the day job search"
   },
   "perseverance": {
-   "updated": "2026-12-10T21:15:24Z",
+   "updated": "2026-12-11T00:54:26Z",
    "age_days": 0.0,
    "start": 100.0,
    "goal": 1000.0,
    "run": 3,
    "agent": {
-    "equity": 131.67,
-    "bets": 195,
+    "equity": 121.67,
+    "bets": 197,
     "won": 60,
-    "lost": 126,
+    "lost": 128,
     "push": 9,
-    "roi": -0.116,
-    "clv": 0.0088,
-    "open": 11,
-    "profit": -124.32,
-    "staked": 1071.27
+    "roi": -0.1242,
+    "clv": 0.0089,
+    "open": 10,
+    "profit": -134.32,
+    "staked": 1081.27
    },
    "you": {
     "equity": 125.1,
@@ -781,29 +781,29 @@
    ],
    "weights": {
     "value_fav": 1.128,
-    "value_dog": 0.976,
-    "longshot": 0.964,
+    "value_dog": 0.935,
+    "longshot": 0.925,
     "arb": 1.109,
     "parlay_ev": 1.0,
     "matchup_over": 0.955,
     "matchup_under": 0.3
    },
    "strategist_on": false,
-   "credits": 6954,
+   "credits": 6524,
    "credits_monthly": 20000,
-   "per_scan": 30,
+   "per_scan": 0,
    "open_bets": [
     {
-     "what": "Draw",
-     "odds": 650,
-     "book": "fanduel",
-     "game": "Inter Club d'Escaldes @ Getafe",
+     "what": "TPS",
+     "odds": 160,
+     "book": "betrivers",
+     "game": "TPS @ JYP",
      "stake": 5.0,
      "profit": null,
      "status": "open",
-     "playbook": "longshot",
-     "ev": 0.0487,
-     "start": "2026-12-10T17:45:00Z"
+     "playbook": "value_dog",
+     "ev": 0.0273,
+     "start": "2026-12-08T16:30:00Z"
     },
     {
      "what": "KalPa -1.5",
@@ -816,18 +816,6 @@
      "playbook": "value_dog",
      "ev": 0.035,
      "start": "2026-12-09T16:30:00Z"
-    },
-    {
-     "what": "Anadolu Efes",
-     "odds": 300,
-     "book": "betmgm",
-     "game": "Anadolu Efes @ Fenerbahce SK",
-     "stake": 5.0,
-     "profit": null,
-     "status": "open",
-     "playbook": "value_dog",
-     "ev": 0.0353,
-     "start": "2026-12-10T17:45:00Z"
     },
     {
      "what": "Nicholls St Colonels",
@@ -888,9 +876,45 @@
      "playbook": "value_dog",
      "ev": 0.0209,
      "start": "2026-12-10T16:00:00Z"
+    },
+    {
+     "what": "Josh Giddey Over 7.5",
+     "odds": -111,
+     "book": "betmgm",
+     "game": "Chicago Bulls @ Orlando Magic",
+     "stake": 5.0,
+     "profit": null,
+     "status": "open",
+     "playbook": "matchup_over",
+     "ev": 0.0608,
+     "start": "2026-12-11T00:10:00Z"
     }
    ],
    "recent": [
+    {
+     "what": "Anadolu Efes",
+     "odds": 300,
+     "book": "betmgm",
+     "game": "Anadolu Efes @ Fenerbahce SK",
+     "stake": 5.0,
+     "profit": -5.0,
+     "status": "lost",
+     "playbook": "value_dog",
+     "ev": 0.0353,
+     "start": "2026-12-10T17:45:00Z"
+    },
+    {
+     "what": "Draw",
+     "odds": 650,
+     "book": "fanduel",
+     "game": "Inter Club d'Escaldes @ Getafe",
+     "stake": 5.0,
+     "profit": -5.0,
+     "status": "lost",
+     "playbook": "longshot",
+     "ev": 0.0487,
+     "start": "2026-12-10T17:45:00Z"
+    },
     {
      "what": "Sacred Heart Pioneers",
      "odds": 126,
@@ -938,85 +962,41 @@
      "playbook": "longshot",
      "ev": 0.0276,
      "start": "2026-12-10T01:00:00Z"
-    },
-    {
-     "what": "North Carolina A&T Aggies",
-     "odds": 220,
-     "book": "hardrockbet",
-     "game": "James Madison Dukes @ North Carolina A&T Aggies",
-     "stake": 5.0,
-     "profit": -5.0,
-     "status": "lost",
-     "playbook": "value_dog",
-     "ev": 0.0333,
-     "start": "2026-12-10T00:00:00Z"
-    },
-    {
-     "what": "Robert Morris Colonials",
-     "odds": 470,
-     "book": "draftkings",
-     "game": "Robert Morris Colonials @ Duquesne Dukes",
-     "stake": 5.0,
-     "profit": -5.0,
-     "status": "lost",
-     "playbook": "longshot",
-     "ev": 0.0727,
-     "start": "2026-12-10T01:30:00Z"
     }
    ],
    "journal": [
     {
-     "ts": "2026-12-10T18:00:54Z",
+     "ts": "2026-12-10T22:45:50Z",
      "kind": "research",
-     "text": "Research refresh for Thu Dec 10: 13 games, 294 players projected, lineups for 13 games."
+     "text": "Research refresh for Thu Dec 10: 13 games, 298 players projected, lineups for 13 games."
     },
     {
-     "ts": "2026-12-10T18:02:39Z",
+     "ts": "2026-12-10T23:01:01Z",
      "kind": "props",
      "text": "NBA matchups: 13 games, strongest spots: Andrew Nembhard ast +15% vs WSH; Ivica Zubac pra +14% vs WSH; Donovan Mitchell ast +14% vs MIA. Bought prop odds for IND@WSH (ast, pra, ra, team totals), HOU@LAC (ra, pra, ast, team totals), CLE@MIA (ast, ra, pra, tpm, "
     },
     {
-     "ts": "2026-12-10T18:45:48Z",
-     "kind": "research",
-     "text": "Research refresh for Thu Dec 10: 13 games, 294 players projected, lineups for 13 games."
+     "ts": "2026-12-10T23:30:56Z",
+     "kind": "props",
+     "text": "NBA matchups: 13 games, strongest spots: Andrew Nembhard ast +15% vs WSH; Ivica Zubac pra +14% vs WSH; Donovan Mitchell ast +14% vs MIA. Bought prop odds for IND@WSH (ast, pra, ra, team totals), HOU@LAC (ra, pra, ast, team totals), CLE@MIA (ast, ra, pra, tpm, "
     },
     {
-     "ts": "2026-12-10T19:45:47Z",
-     "kind": "research",
-     "text": "Research refresh for Thu Dec 10: 13 games, 295 players projected, lineups for 13 games."
+     "ts": "2026-12-11T00:01:07Z",
+     "kind": "props",
+     "text": "NBA matchups: 9 games, strongest spots: Donovan Mitchell ast +14% vs MIA; James Harden ast +14% vs MIA; Max Strus ra -12% vs HOU. Bought prop odds for HOU@LAC (ra, pra, ast, team totals), CLE@MIA (ast, ra, pra, tpm, team totals), TOR@MIL (ast, ra, pra, team to"
     },
     {
-     "ts": "2026-12-10T20:30:45Z",
+     "ts": "2026-12-11T00:45:39Z",
      "kind": "research",
-     "text": "Research refresh for Thu Dec 10: 13 games, 295 players projected, lineups for 13 games."
+     "text": "Research refresh for Thu Dec 10: 13 games, 301 players projected, lineups for 13 games."
     },
     {
-     "ts": "2026-12-10T21:01:05Z",
+     "ts": "2026-12-11T00:54:26Z",
      "kind": "research",
-     "text": "Research refresh for Thu Dec 10: 13 games, 298 players projected, lineups for 13 games."
+     "text": "Self-checks pass again: Team minutes \u2248 240 recovered."
     }
    ],
    "curve": [
-    {
-     "ts": "2026-12-07T01:30:31Z",
-     "agent": 175.92,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-12-07T01:49:46Z",
-     "agent": 170.92,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-12-07T02:45:34Z",
-     "agent": 170.92,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-12-07T04:29:01Z",
-     "agent": 187.92,
-     "you": 125.1
-    },
     {
      "ts": "2026-12-07T04:30:37Z",
      "agent": 187.92,
@@ -1196,6 +1176,26 @@
      "ts": "2026-12-10T18:02:39Z",
      "agent": 131.67,
      "you": 125.1
+    },
+    {
+     "ts": "2026-12-10T22:01:05Z",
+     "agent": 121.67,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-12-10T23:01:01Z",
+     "agent": 121.67,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-12-10T23:30:56Z",
+     "agent": 121.67,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-12-11T00:01:07Z",
+     "agent": 121.67,
+     "you": 125.1
     }
    ],
    "runs": [
@@ -1230,7 +1230,7 @@
     }
    ],
    "efficiency": 95,
-   "profitability": 27,
+   "profitability": 25,
    "automation": "Full: GitHub Actions scan 3x daily, grade overnight and self-tune; your bets log through GitHub issues",
    "stage": "Testing",
    "stage_note": "Paper money: racing $100 to $1,000"
@@ -1261,7 +1261,7 @@
     "Premium package contents",
     "Burn Heart Cake price"
    ],
-   "age_days": 111.7,
+   "age_days": 111.9,
    "efficiency": 34,
    "profitability": 35,
    "automation": "Netlify forms take orders; site handed off for self-editing",
@@ -1271,7 +1271,7 @@
    "as_of": "2026-07-18",
    "stage": "Parked",
    "blocker": "Polygon.io key needs MacBook",
-   "age_days": 145.7,
+   "age_days": 145.9,
    "efficiency": 15,
    "profitability": 20,
    "automation": "None: never deployed",
@@ -1284,13 +1284,13 @@
   "low": 2
  },
  "health": {
-  "checked": "2026-12-10T16:26-05:00",
+  "checked": "2026-12-10T20:06-05:00",
   "mode": "action",
   "shipping": {
-   "last": "2026-12-10T09:08-05:00",
-   "age_hours": 7.3,
+   "last": "2026-12-10T20:08-05:00",
+   "age_hours": -0.0,
    "ok": true,
-   "summary": "Shipping run: nothing approved. Upkeep check failed again: the last three upkeep runs (7:33 PM, 8:33 AM today and 1:36 PM yesterday) all ran on slightly stale d"
+   "summary": "Shipping run: nothing approved. Upkeep check failed: the last three upkeep runs (8:33 AM, 1:36 PM, 7:33 PM yesterday) all ran on slightly stale data; cause is l"
   },
   "feeds": [
    {
@@ -1336,9 +1336,9 @@
     "business": "curiosity",
     "name": "Trading agent race",
     "ok": true,
-    "conclusion": "cancelled",
-    "at": "2026-12-10T17:35:50Z",
-    "url": "https://github.com/TeamComeback/Curiosity/actions/runs/48568690736"
+    "conclusion": "success",
+    "at": "2026-12-10T21:41:00Z",
+    "url": "https://github.com/TeamComeback/Curiosity/actions/runs/48606094324"
    },
    {
     "repo": "Fantasy-Tracker",
@@ -1382,8 +1382,8 @@
     "name": "HQ data",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-10T14:06:50Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/48563764197"
+    "at": "2026-12-10T21:27:03Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/48651318907"
    },
    {
     "repo": "Creation",
@@ -1400,8 +1400,8 @@
     "name": "Agent",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-10T21:16:02Z",
-    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/48649219553"
+    "at": "2026-12-11T00:55:09Z",
+    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/48684318724"
    }
   ],
   "ok": true
