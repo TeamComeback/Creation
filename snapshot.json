@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-11T06:11-05:00",
+ "updated": "2026-12-11T09:05-05:00",
  "businesses": {
   "curiosity": {
    "start": 1000.0,
    "goal": 10000.0,
    "updated": "2026-12-10T15:35-05:00",
-   "age_days": 0.6,
+   "age_days": 0.7,
    "pool_now": 1985.64,
    "pool_start": 2000.0,
    "pool_ret": -0.72,
@@ -344,7 +344,7 @@
     "denied": 0,
     "last_denied": null
    },
-   "efficiency": 90,
+   "efficiency": 89,
    "profitability": 90,
    "automation": "Full: GitHub Actions trade, plan and recap on schedule",
    "stage": "Testing",
@@ -353,7 +353,7 @@
   "nfl": {
    "updated": "2026-12-08",
    "through_week": 13,
-   "age_days": 3.3,
+   "age_days": 3.4,
    "stake": 50.01,
    "payout": 1437.88,
    "slips": [
@@ -671,7 +671,7 @@
      "health": 75
     }
    ],
-   "efficiency": 59,
+   "efficiency": 58,
    "profitability": 47,
    "automation": "Partial: weekly stats entered by hand, site publishes from data.json",
    "stage": "Live bets",
@@ -680,7 +680,7 @@
   "ingenuity": {
    "generated": "2026-10-25T14:57:58Z",
    "data_through": "2026-09-27",
-   "age_days": 46.8,
+   "age_days": 47.0,
    "datasets": [
     {
      "label": "Batters \u00b7 season",
@@ -730,7 +730,7 @@
    "stage_note": "Feeds the day job search"
   },
   "perseverance": {
-   "updated": "2026-12-11T11:00:31Z",
+   "updated": "2026-12-11T14:00:31Z",
    "age_days": 0.0,
    "start": 100.0,
    "goal": 1000.0,
@@ -789,7 +789,7 @@
     "matchup_under": 0.3
    },
    "strategist_on": false,
-   "credits": 6170,
+   "credits": 6163,
    "credits_monthly": 20000,
    "per_scan": 0,
    "open_bets": [
@@ -966,16 +966,6 @@
    ],
    "journal": [
     {
-     "ts": "2026-12-11T07:34:41Z",
-     "kind": "result",
-     "text": "LOST -$5.00: Air Force Falcons @ +275 (BetRivers) \u2014 LOST: Air Force Falcons lost by 8 [lost-closing-line, underdog-lost]"
-    },
-    {
-     "ts": "2026-12-11T07:34:41Z",
-     "kind": "result",
-     "text": "LOST -$5.00: Southern Miss Golden Eagles @ +574 (Polymarket) \u2014 LOST: Southern Miss Golden Eagles lost by 15 [lost-closing-line, underdog-lost]"
-    },
-    {
      "ts": "2026-12-11T07:34:47Z",
      "kind": "scan",
      "text": "Scanned soccer_germany_bundesliga (6), basketball_ncaab (14), soccer_england_league1 (11), soccer_spain_la_liga (4), soccer_italy_serie_a (3), soccer_epl (4), basketball_nba (1), icehockey_nhl (4), mma_mixed_martial_arts (5), soccer_spl (3), cricket_internatio"
@@ -994,14 +984,19 @@
      "ts": "2026-12-11T10:39:53Z",
      "kind": "research",
      "text": "Research refresh for Fri Dec 11: 1 games, 21 players projected, lineups for 1 games."
+    },
+    {
+     "ts": "2026-12-11T12:02:13Z",
+     "kind": "research",
+     "text": "Research refresh for Fri Dec 11: 1 games, 21 players projected, lineups for 1 games."
+    },
+    {
+     "ts": "2026-12-11T12:14:57Z",
+     "kind": "scan",
+     "text": "No scan this run (allowance 0 credits, 6163 left this cycle)."
     }
    ],
    "curve": [
-    {
-     "ts": "2026-12-07T22:57:28Z",
-     "agent": 207.69,
-     "you": 125.1
-    },
     {
      "ts": "2026-12-07T23:00:52Z",
      "agent": 207.69,
@@ -1196,6 +1191,11 @@
      "ts": "2026-12-11T10:06:58Z",
      "agent": 118.67,
      "you": 125.1
+    },
+    {
+     "ts": "2026-12-11T12:14:57Z",
+     "agent": 118.67,
+     "you": 125.1
     }
    ],
    "runs": [
@@ -1261,7 +1261,7 @@
     "Premium package contents",
     "Burn Heart Cake price"
    ],
-   "age_days": 112.3,
+   "age_days": 112.4,
    "efficiency": 34,
    "profitability": 35,
    "automation": "Netlify forms take orders; site handed off for self-editing",
@@ -1271,7 +1271,7 @@
    "as_of": "2026-07-18",
    "stage": "Parked",
    "blocker": "Polygon.io key needs MacBook",
-   "age_days": 146.3,
+   "age_days": 146.4,
    "efficiency": 15,
    "profitability": 20,
    "automation": "None: never deployed",
@@ -1284,13 +1284,13 @@
   "low": 2
  },
  "health": {
-  "checked": "2026-12-11T06:11-05:00",
+  "checked": "2026-12-11T09:05-05:00",
   "mode": "action",
   "shipping": {
-   "last": "2026-12-10T20:08-05:00",
-   "age_hours": 10.1,
+   "last": "2026-12-11T09:08-05:00",
+   "age_hours": -0.0,
    "ok": true,
-   "summary": "Shipping run: nothing approved. Upkeep check failed: the last three upkeep runs (8:33 AM, 1:36 PM, 7:33 PM yesterday) all ran on slightly stale data; cause is l"
+   "summary": "Shipping run: nothing approved. Upkeep check passed (8:33 AM run ok on fresh data). fix-empty-jobs still waits on the CRON_TOKEN secret."
   },
   "feeds": [
    {
@@ -1379,6 +1379,15 @@
    {
     "repo": "Creation",
     "business": "jobs",
+    "name": "HQ data",
+    "ok": true,
+    "conclusion": "success",
+    "at": "2026-12-11T11:12:09Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/48770745370"
+   },
+   {
+    "repo": "Creation",
+    "business": "jobs",
     "name": "Job snapshot",
     "ok": true,
     "conclusion": "success",
@@ -1386,22 +1395,13 @@
     "url": "https://github.com/TeamComeback/Creation/actions/runs/48735094376"
    },
    {
-    "repo": "Creation",
-    "business": "jobs",
-    "name": "HQ data",
-    "ok": true,
-    "conclusion": "success",
-    "at": "2026-12-11T06:07:07Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/48725720968"
-   },
-   {
     "repo": "Perseverance",
     "business": "perseverance",
     "name": "Agent",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-11T11:01:10Z",
-    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/48768917017"
+    "at": "2026-12-11T14:01:12Z",
+    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/48797694192"
    }
   ],
   "ok": true
