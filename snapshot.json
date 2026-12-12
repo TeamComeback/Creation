@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-12T09:49-05:00",
+ "updated": "2026-12-12T16:06-05:00",
  "businesses": {
   "curiosity": {
    "start": 1000.0,
    "goal": 10000.0,
    "updated": "2026-12-11T15:36-05:00",
-   "age_days": 0.8,
+   "age_days": 1.0,
    "pool_now": 1984.1,
    "pool_start": 2000.0,
    "pool_ret": -0.8,
@@ -344,7 +344,7 @@
     "denied": 0,
     "last_denied": null
    },
-   "efficiency": 88,
+   "efficiency": 86,
    "profitability": 89,
    "automation": "Full: GitHub Actions trade, plan and recap on schedule",
    "stage": "Testing",
@@ -353,7 +353,7 @@
   "nfl": {
    "updated": "2026-12-08",
    "through_week": 13,
-   "age_days": 4.4,
+   "age_days": 4.7,
    "stake": 50.01,
    "payout": 1437.88,
    "slips": [
@@ -680,7 +680,7 @@
   "ingenuity": {
    "generated": "2026-10-25T14:57:58Z",
    "data_through": "2026-09-27",
-   "age_days": 48.0,
+   "age_days": 48.3,
    "datasets": [
     {
      "label": "Batters \u00b7 season",
@@ -730,22 +730,22 @@
    "stage_note": "Feeds the day job search"
   },
   "perseverance": {
-   "updated": "2026-12-12T14:46:34Z",
+   "updated": "2026-12-12T21:01:43Z",
    "age_days": 0.0,
    "start": 100.0,
    "goal": 1000.0,
    "run": 3,
    "agent": {
-    "equity": 108.67,
-    "bets": 204,
+    "equity": 88.67,
+    "bets": 211,
     "won": 61,
-    "lost": 134,
-    "push": 9,
-    "roi": -0.132,
-    "clv": 0.0087,
-    "open": 9,
-    "profit": -147.32,
-    "staked": 1116.27
+    "lost": 138,
+    "push": 12,
+    "roi": -0.1453,
+    "clv": 0.0093,
+    "open": 7,
+    "profit": -167.32,
+    "staked": 1151.27
    },
    "you": {
     "equity": 125.1,
@@ -781,42 +781,18 @@
    ],
    "weights": {
     "value_fav": 1.128,
-    "value_dog": 0.993,
-    "longshot": 0.831,
+    "value_dog": 0.956,
+    "longshot": 0.764,
     "arb": 1.109,
     "parlay_ev": 1.0,
     "matchup_over": 0.893,
     "matchup_under": 0.3
    },
    "strategist_on": false,
-   "credits": 5152,
+   "credits": 4829,
    "credits_monthly": 20000,
-   "per_scan": 0,
+   "per_scan": 150,
    "open_bets": [
-    {
-     "what": "Sport",
-     "odds": 180,
-     "book": "betrivers",
-     "game": "Sport @ HIFK",
-     "stake": 5.0,
-     "profit": null,
-     "status": "open",
-     "playbook": "value_dog",
-     "ev": 0.0319,
-     "start": "2026-12-08T16:30:00Z"
-    },
-    {
-     "what": "TPS",
-     "odds": 160,
-     "book": "betrivers",
-     "game": "TPS @ JYP",
-     "stake": 5.0,
-     "profit": null,
-     "status": "open",
-     "playbook": "value_dog",
-     "ev": 0.0273,
-     "start": "2026-12-08T16:30:00Z"
-    },
     {
      "what": "KalPa -1.5",
      "odds": 210,
@@ -842,28 +818,78 @@
      "start": "2026-12-10T16:00:00Z"
     },
     {
-     "what": "Union Berlin",
-     "odds": 650,
+     "what": "Ousmane Dieng Over 2.5",
+     "odds": -149,
+     "book": "espnbet",
+     "game": "Milwaukee Bucks @ Memphis Grizzlies",
+     "stake": 5.0,
+     "profit": null,
+     "status": "open",
+     "playbook": "matchup_over",
+     "ev": 0.0461,
+     "start": "2026-12-12T22:10:00Z"
+    },
+    {
+     "what": "Dennis Schroder Over 2.5",
+     "odds": 108,
      "book": "betrivers",
-     "game": "Union Berlin @ VfB Stuttgart",
+     "game": "Charlotte Hornets @ Washington Wizards",
+     "stake": 5.0,
+     "profit": null,
+     "status": "open",
+     "playbook": "matchup_over",
+     "ev": 0.0312,
+     "start": "2026-12-13T00:10:00Z"
+    },
+    {
+     "what": "Albany Great Danes",
+     "odds": 490,
+     "book": "fanduel",
+     "game": "Siena Saints @ Albany Great Danes",
      "stake": 5.0,
      "profit": null,
      "status": "open",
      "playbook": "longshot",
-     "ev": 0.08,
-     "start": "2026-12-12T14:30:00Z"
+     "ev": 0.0823,
+     "start": "2026-12-13T00:00:00Z"
     },
     {
-     "what": "Ipswich Town",
-     "odds": 275,
-     "book": "hardrockbet",
-     "game": "Newcastle United @ Ipswich Town",
+     "what": "Central Arkansas Bears",
+     "odds": 530,
+     "book": "kalshi",
+     "game": "Central Arkansas Bears @ Colorado Buffaloes",
      "stake": 5.0,
      "profit": null,
      "status": "open",
-     "playbook": "value_dog",
-     "ev": 0.0249,
-     "start": "2026-12-12T15:00:00Z"
+     "playbook": "longshot",
+     "ev": 0.0782,
+     "start": "2026-12-13T02:00:00Z"
+    },
+    {
+     "what": "Mikal Bridges Over 2.5",
+     "odds": -130,
+     "book": "betmgm",
+     "game": "New York Knicks @ Miami Heat",
+     "stake": 5.0,
+     "profit": null,
+     "status": "open",
+     "playbook": "matchup_over",
+     "ev": 0.0431,
+     "start": "2026-12-13T01:40:00Z"
+    }
+   ],
+   "recent": [
+    {
+     "what": "UCF Knights",
+     "odds": 685,
+     "book": "kalshi",
+     "game": "UCF Knights @ Indiana Hoosiers",
+     "stake": 5.0,
+     "profit": -5.0,
+     "status": "lost",
+     "playbook": "longshot",
+     "ev": 0.0841,
+     "start": "2026-12-12T17:00:00Z"
     },
     {
      "what": "Chelsea",
@@ -871,26 +897,24 @@
      "book": "hardrockbet",
      "game": "Chelsea @ Manchester City",
      "stake": 5.0,
-     "profit": null,
-     "status": "open",
+     "profit": -5.0,
+     "status": "lost",
      "playbook": "longshot",
      "ev": 0.0239,
      "start": "2026-12-12T17:30:00Z"
     },
     {
-     "what": "UCF Knights",
-     "odds": 685,
-     "book": "kalshi",
-     "game": "UCF Knights @ Indiana Hoosiers",
+     "what": "Ipswich Town",
+     "odds": 275,
+     "book": "hardrockbet",
+     "game": "Newcastle United @ Ipswich Town",
      "stake": 5.0,
-     "profit": null,
-     "status": "open",
-     "playbook": "longshot",
-     "ev": 0.0841,
-     "start": "2026-12-12T17:00:00Z"
-    }
-   ],
-   "recent": [
+     "profit": -5.0,
+     "status": "lost",
+     "playbook": "value_dog",
+     "ev": 0.0249,
+     "start": "2026-12-12T15:00:00Z"
+    },
     {
      "what": "New York Islanders",
      "odds": 350,
@@ -916,107 +940,51 @@
      "start": "2026-12-12T02:30:00Z"
     },
     {
-     "what": "Josh Giddey Over 7.5",
-     "odds": -111,
-     "book": "betmgm",
-     "game": "Chicago Bulls @ Orlando Magic",
-     "stake": 5.0,
-     "profit": -5.0,
-     "status": "lost",
-     "playbook": "matchup_over",
-     "ev": 0.0608,
-     "start": "2026-12-11T00:10:00Z"
-    },
-    {
-     "what": "Sacramento Kings",
-     "odds": 340,
-     "book": "espnbet",
-     "game": "Minnesota Timberwolves @ Sacramento Kings",
-     "stake": 5.0,
-     "profit": 17.0,
-     "status": "won",
-     "playbook": "value_dog",
-     "ev": 0.021,
-     "start": "2026-12-11T03:10:00Z"
-    },
-    {
-     "what": "Southern Miss Golden Eagles",
-     "odds": 574,
-     "book": "polymarket_us",
-     "game": "Southern Miss Golden Eagles @ McNeese Cowboys",
+     "what": "Union Berlin",
+     "odds": 650,
+     "book": "betrivers",
+     "game": "Union Berlin @ VfB Stuttgart",
      "stake": 5.0,
      "profit": -5.0,
      "status": "lost",
      "playbook": "longshot",
-     "ev": 0.0289,
-     "start": "2026-12-11T00:30:00Z"
-    },
-    {
-     "what": "Air Force Falcons",
-     "odds": 275,
-     "book": "betrivers",
-     "game": "Air Force Falcons @ Austin Peay Governors",
-     "stake": 5.0,
-     "profit": -5.0,
-     "status": "lost",
-     "playbook": "value_dog",
-     "ev": 0.0414,
-     "start": "2026-12-11T01:00:00Z"
+     "ev": 0.08,
+     "start": "2026-12-12T14:30:00Z"
     }
    ],
    "journal": [
     {
-     "ts": "2026-12-12T10:29:41Z",
-     "kind": "scan",
-     "text": "No scan this run (allowance 0 credits, 5159 left this cycle)."
-    },
-    {
-     "ts": "2026-12-12T10:46:52Z",
+     "ts": "2026-12-12T19:30:42Z",
      "kind": "research",
      "text": "Research refresh for Sat Dec 12: 8 games, 180 players projected, lineups for 8 games."
     },
     {
-     "ts": "2026-12-12T12:19:32Z",
+     "ts": "2026-12-12T20:45:43Z",
      "kind": "research",
      "text": "Research refresh for Sat Dec 12: 8 games, 180 players projected, lineups for 8 games."
     },
     {
-     "ts": "2026-12-12T12:26:25Z",
-     "kind": "scan",
-     "text": "No scan this run (allowance 0 credits, 5155 left this cycle)."
+     "ts": "2026-12-12T21:00:48Z",
+     "kind": "result",
+     "text": "LOST -$5.00: UCF Knights @ +685 (Kalshi) \u2014 LOST: UCF Knights lost by 2 [near-miss, underdog-lost]"
     },
     {
-     "ts": "2026-12-12T14:15:40Z",
-     "kind": "research",
-     "text": "Research refresh for Sat Dec 12: 8 games, 180 players projected, lineups for 8 games."
+     "ts": "2026-12-12T21:00:48Z",
+     "kind": "result",
+     "text": "LOST -$5.00: Ipswich Town @ +275 (Hard Rock Bet) \u2014 LOST: Ipswich Town lost by 3 [beat-closing-line, blowout, underdog-lost]"
     },
     {
-     "ts": "2026-12-12T14:45:35Z",
-     "kind": "research",
-     "text": "Research refresh for Sat Dec 12: 8 games, 180 players projected, lineups for 8 games."
+     "ts": "2026-12-12T21:00:48Z",
+     "kind": "result",
+     "text": "LOST -$5.00: Chelsea @ +425 (Hard Rock Bet) \u2014 LOST: Chelsea tied by 0 [beat-closing-line]"
+    },
+    {
+     "ts": "2026-12-12T21:01:00Z",
+     "kind": "props",
+     "text": "NBA matchups: 8 games, strongest spots: Naz Reid ra +17% vs WSH; Moussa Diabate ra +15% vs WSH; Naz Reid pra +15% vs WSH. Bought prop odds for CHA@WSH (ra, pra, ast, team totals), NY@MIA (ast, ra, pra, team totals), MIL@MEM (ast, ra, pra, team totals), DEN@UTA"
     }
    ],
    "curve": [
-    {
-     "ts": "2026-12-08T15:15:26Z",
-     "agent": 186.16,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-12-08T18:01:25Z",
-     "agent": 186.16,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-12-08T21:27:46Z",
-     "agent": 186.16,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-12-08T22:00:55Z",
-     "agent": 186.16,
-     "you": 125.1
-    },
     {
      "ts": "2026-12-08T23:00:56Z",
      "agent": 186.16,
@@ -1196,6 +1164,26 @@
      "ts": "2026-12-12T12:26:25Z",
      "agent": 108.67,
      "you": 125.1
+    },
+    {
+     "ts": "2026-12-12T15:01:02Z",
+     "agent": 108.67,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-12-12T18:00:58Z",
+     "agent": 103.67,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-12-12T18:45:25Z",
+     "agent": 103.67,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-12-12T21:01:00Z",
+     "agent": 88.67,
+     "you": 125.1
     }
    ],
    "runs": [
@@ -1230,7 +1218,7 @@
     }
    ],
    "efficiency": 95,
-   "profitability": 24,
+   "profitability": 21,
    "automation": "Full: GitHub Actions scan 3x daily, grade overnight and self-tune; your bets log through GitHub issues",
    "stage": "Testing",
    "stage_note": "Paper money: racing $100 to $1,000"
@@ -1261,7 +1249,7 @@
     "Premium package contents",
     "Burn Heart Cake price"
    ],
-   "age_days": 113.5,
+   "age_days": 113.7,
    "efficiency": 34,
    "profitability": 35,
    "automation": "Netlify forms take orders; site handed off for self-editing",
@@ -1271,7 +1259,7 @@
    "as_of": "2026-07-18",
    "stage": "Parked",
    "blocker": "Polygon.io key needs MacBook",
-   "age_days": 147.5,
+   "age_days": 147.7,
    "efficiency": 15,
    "profitability": 20,
    "automation": "None: never deployed",
@@ -1284,11 +1272,11 @@
   "low": 2
  },
  "health": {
-  "checked": "2026-12-12T09:49-05:00",
+  "checked": "2026-12-12T16:06-05:00",
   "mode": "action",
   "shipping": {
    "last": "2026-12-12T09:08-05:00",
-   "age_hours": 0.7,
+   "age_hours": 7.0,
    "ok": true,
    "summary": "Shipping run: nothing approved. Upkeep check passed (8:33 AM run on 7.5h-old data, but newest run is recent and the last three are not all failed). fix-empty-jo"
   },
@@ -1382,8 +1370,8 @@
     "name": "HQ data",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-12T14:06:27Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/48983375309"
+    "at": "2026-12-12T14:50:03Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/48987639361"
    },
    {
     "repo": "Creation",
@@ -1400,8 +1388,8 @@
     "name": "Agent",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-12T14:47:14Z",
-    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/48987237060"
+    "at": "2026-12-12T21:02:21Z",
+    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/49025644290"
    }
   ],
   "ok": true
