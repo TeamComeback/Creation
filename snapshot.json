@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-12T09:05-05:00",
+ "updated": "2026-12-12T09:49-05:00",
  "businesses": {
   "curiosity": {
    "start": 1000.0,
    "goal": 10000.0,
    "updated": "2026-12-11T15:36-05:00",
-   "age_days": 0.7,
+   "age_days": 0.8,
    "pool_now": 1984.1,
    "pool_start": 2000.0,
    "pool_ret": -0.8,
@@ -344,7 +344,7 @@
     "denied": 0,
     "last_denied": null
    },
-   "efficiency": 89,
+   "efficiency": 88,
    "profitability": 89,
    "automation": "Full: GitHub Actions trade, plan and recap on schedule",
    "stage": "Testing",
@@ -730,7 +730,7 @@
    "stage_note": "Feeds the day job search"
   },
   "perseverance": {
-   "updated": "2026-12-12T14:00:31Z",
+   "updated": "2026-12-12T14:46:34Z",
    "age_days": 0.0,
    "start": 100.0,
    "goal": 1000.0,
@@ -966,16 +966,6 @@
    ],
    "journal": [
     {
-     "ts": "2026-12-12T07:37:58Z",
-     "kind": "scan",
-     "text": "Scanned soccer_germany_bundesliga (8), soccer_italy_serie_a (6), americanfootball_nfl (9), soccer_epl (9), basketball_nba (8), soccer_spain_la_liga (7), basketball_ncaab (91), icehockey_nhl (13), mma_mixed_martial_arts (24), soccer_austria_bundesliga (5), amer"
-    },
-    {
-     "ts": "2026-12-12T10:02:07Z",
-     "kind": "props",
-     "text": "NBA matchups: 8 games, strongest spots: Naz Reid ra +17% vs WSH; Moussa Diabate ra +15% vs WSH; Naz Reid pra +15% vs WSH. Bought prop odds for CHA@WSH (ra, pra, ast, team totals), NY@MIA (ast, ra, pra, team totals), MIL@MEM (ast, ra, pra, team totals), DEN@UTA"
-    },
-    {
      "ts": "2026-12-12T10:29:41Z",
      "kind": "scan",
      "text": "No scan this run (allowance 0 credits, 5159 left this cycle)."
@@ -994,6 +984,16 @@
      "ts": "2026-12-12T12:26:25Z",
      "kind": "scan",
      "text": "No scan this run (allowance 0 credits, 5155 left this cycle)."
+    },
+    {
+     "ts": "2026-12-12T14:15:40Z",
+     "kind": "research",
+     "text": "Research refresh for Sat Dec 12: 8 games, 180 players projected, lineups for 8 games."
+    },
+    {
+     "ts": "2026-12-12T14:45:35Z",
+     "kind": "research",
+     "text": "Research refresh for Sat Dec 12: 8 games, 180 players projected, lineups for 8 games."
     }
    ],
    "curve": [
@@ -1261,7 +1261,7 @@
     "Premium package contents",
     "Burn Heart Cake price"
    ],
-   "age_days": 113.4,
+   "age_days": 113.5,
    "efficiency": 34,
    "profitability": 35,
    "automation": "Netlify forms take orders; site handed off for self-editing",
@@ -1271,7 +1271,7 @@
    "as_of": "2026-07-18",
    "stage": "Parked",
    "blocker": "Polygon.io key needs MacBook",
-   "age_days": 147.4,
+   "age_days": 147.5,
    "efficiency": 15,
    "profitability": 20,
    "automation": "None: never deployed",
@@ -1284,11 +1284,11 @@
   "low": 2
  },
  "health": {
-  "checked": "2026-12-12T09:05-05:00",
+  "checked": "2026-12-12T09:49-05:00",
   "mode": "action",
   "shipping": {
    "last": "2026-12-12T09:08-05:00",
-   "age_hours": -0.0,
+   "age_hours": 0.7,
    "ok": true,
    "summary": "Shipping run: nothing approved. Upkeep check passed (8:33 AM run on 7.5h-old data, but newest run is recent and the last three are not all failed). fix-empty-jo"
   },
@@ -1379,6 +1379,15 @@
    {
     "repo": "Creation",
     "business": "jobs",
+    "name": "HQ data",
+    "ok": true,
+    "conclusion": "success",
+    "at": "2026-12-12T14:06:27Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/48983375309"
+   },
+   {
+    "repo": "Creation",
+    "business": "jobs",
     "name": "Job snapshot",
     "ok": true,
     "conclusion": "success",
@@ -1386,22 +1395,13 @@
     "url": "https://github.com/TeamComeback/Creation/actions/runs/48945801532"
    },
    {
-    "repo": "Creation",
-    "business": "jobs",
-    "name": "HQ data",
-    "ok": true,
-    "conclusion": "success",
-    "at": "2026-12-12T06:05:30Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/48939620499"
-   },
-   {
     "repo": "Perseverance",
     "business": "perseverance",
     "name": "Agent",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-12T14:01:26Z",
-    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/48982834132"
+    "at": "2026-12-12T14:47:14Z",
+    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/48987237060"
    }
   ],
   "ok": true
