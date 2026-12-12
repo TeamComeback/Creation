@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T23:28-05:00",
+ "updated": "2026-12-11T23:32-05:00",
  "businesses": {
   "curiosity": {
    "start": 1000.0,
@@ -730,7 +730,7 @@
    "stage_note": "Feeds the day job search"
   },
   "perseverance": {
-   "updated": "2026-12-12T04:15:28Z",
+   "updated": "2026-12-12T04:30:25Z",
    "age_days": 0.0,
    "start": 100.0,
    "goal": 1000.0,
@@ -748,14 +748,14 @@
     "staked": 1106.27
    },
    "you": {
-    "equity": 132.85,
-    "bets": 19,
-    "won": 10,
+    "equity": 125.1,
+    "bets": 18,
+    "won": 9,
     "lost": 9,
     "push": 0,
-    "roi": 0.3107,
+    "roi": 0.2523,
     "open": 0,
-    "profit": 32.85
+    "profit": 25.1
    },
    "params": {
     "min_edge": 0.005,
@@ -1284,11 +1284,11 @@
   "low": 2
  },
  "health": {
-  "checked": "2026-12-11T23:28-05:00",
+  "checked": "2026-12-11T23:32-05:00",
   "mode": "action",
   "shipping": {
    "last": "2026-12-11T20:08-05:00",
-   "age_hours": 3.3,
+   "age_hours": 3.4,
    "ok": true,
    "summary": "Shipping run: nothing approved. Upkeep check passed (7:34 PM run ok on fresh data). fix-empty-jobs still waits on the CRON_TOKEN secret."
   },
@@ -1382,8 +1382,8 @@
     "name": "HQ data",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-12T01:06:26Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/48910473369"
+    "at": "2026-12-12T04:29:04Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/48930905777"
    },
    {
     "repo": "Creation",
@@ -1397,20 +1397,20 @@
    {
     "repo": "Perseverance",
     "business": "perseverance",
+    "name": "Agent",
+    "ok": true,
+    "conclusion": "success",
+    "at": "2026-12-12T04:31:04Z",
+    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/48931071357"
+   },
+   {
+    "repo": "Perseverance",
+    "business": "perseverance",
     "name": "Patterns",
     "ok": true,
     "conclusion": "success",
     "at": "2026-12-12T04:27:34Z",
     "url": "https://github.com/TeamComeback/Perseverance/actions/runs/48930752744"
-   },
-   {
-    "repo": "Perseverance",
-    "business": "perseverance",
-    "name": "Agent",
-    "ok": true,
-    "conclusion": "success",
-    "at": "2026-12-12T04:16:03Z",
-    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/48929668371"
    }
   ],
   "ok": true
