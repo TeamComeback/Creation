@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-13T01:26-05:00",
+ "updated": "2026-12-13T04:18-05:00",
  "businesses": {
   "curiosity": {
    "start": 1000.0,
    "goal": 10000.0,
    "updated": "2026-12-11T15:36-05:00",
-   "age_days": 1.4,
+   "age_days": 1.5,
    "pool_now": 1984.1,
    "pool_start": 2000.0,
    "pool_ret": -0.8,
@@ -344,7 +344,7 @@
     "denied": 0,
     "last_denied": null
    },
-   "efficiency": 81,
+   "efficiency": 80,
    "profitability": 89,
    "automation": "Full: GitHub Actions trade, plan and recap on schedule",
    "stage": "Testing",
@@ -353,7 +353,7 @@
   "nfl": {
    "updated": "2026-12-08",
    "through_week": 13,
-   "age_days": 5.1,
+   "age_days": 5.2,
    "stake": 50.01,
    "payout": 1437.88,
    "slips": [
@@ -680,7 +680,7 @@
   "ingenuity": {
    "generated": "2026-10-25T14:57:58Z",
    "data_through": "2026-09-27",
-   "age_days": 48.6,
+   "age_days": 48.8,
    "datasets": [
     {
      "label": "Batters \u00b7 season",
@@ -730,7 +730,7 @@
    "stage_note": "Feeds the day job search"
   },
   "perseverance": {
-   "updated": "2026-12-13T06:15:33Z",
+   "updated": "2026-12-13T09:15:25Z",
    "age_days": 0.0,
    "start": 100.0,
    "goal": 1000.0,
@@ -742,7 +742,7 @@
     "lost": 140,
     "push": 12,
     "roi": -0.1221,
-    "clv": 0.009,
+    "clv": 0.0086,
     "open": 6,
     "profit": -143.64,
     "staked": 1176.27
@@ -782,16 +782,16 @@
    "weights": {
     "value_fav": 1.128,
     "value_dog": 0.956,
-    "longshot": 0.891,
+    "longshot": 0.886,
     "arb": 1.109,
     "parlay_ev": 1.0,
     "matchup_over": 0.921,
     "matchup_under": 0.3
    },
    "strategist_on": false,
-   "credits": 4245,
+   "credits": 4131,
    "credits_monthly": 20000,
-   "per_scan": 150,
+   "per_scan": 0,
    "open_bets": [
     {
      "what": "KalPa -1.5",
@@ -942,26 +942,6 @@
    ],
    "journal": [
     {
-     "ts": "2026-12-13T05:23:56Z",
-     "kind": "research",
-     "text": "Research refresh for Sun Dec 13: 6 games, 148 players projected, lineups for 8 games."
-    },
-    {
-     "ts": "2026-12-13T05:55:08Z",
-     "kind": "result",
-     "text": "LOST -$5.00: Dennis Schroder Over 2.5 @ +108 (BetRivers) \u2014 LOST: 2 assists vs Over 2.5 [matchup-read-wrong, near-miss, ordinary-variance]"
-    },
-    {
-     "ts": "2026-12-13T05:55:08Z",
-     "kind": "result",
-     "text": "WON +$3.85: Mikal Bridges Over 2.5 @ -130 (BetMGM) \u2014 WON: 4 assists vs Over 2.5 [ordinary-variance]"
-    },
-    {
-     "ts": "2026-12-13T05:55:09Z",
-     "kind": "result",
-     "text": "LOST -$5.00: Albany Great Danes @ +490 (FanDuel) \u2014 LOST: Albany Great Danes lost by 32 [beat-closing-line, blowout, underdog-lost]"
-    },
-    {
      "ts": "2026-12-13T05:55:09Z",
      "kind": "result",
      "text": "WON +$26.48: Central Arkansas Bears @ +530 (Kalshi) \u2014 WON: Central Arkansas Bears won by 2 [beat-closing-line, narrow-win, upset-hit]"
@@ -970,19 +950,29 @@
      "ts": "2026-12-13T05:55:12Z",
      "kind": "scan",
      "text": "Scanned americanfootball_nfl (13), soccer_italy_serie_a (5), basketball_nba (6), basketball_ncaab (28), soccer_spain_la_liga (4), soccer_germany_bundesliga (3), soccer_epl (5), icehockey_nhl (4), soccer_france_ligue_one (3), soccer_norway_eliteserien (8), socc"
+    },
+    {
+     "ts": "2026-12-13T07:53:55Z",
+     "kind": "props",
+     "text": "NBA matchups: 6 games, strongest spots: Darius Acuff Jr. ast +14% vs NO; Daniss Jenkins ast +12% vs IND; Maxime Raynaud ra +12% vs NO. Bought prop odds for HOU@CHI (ast, ra, pra, team totals), NO@SAC (ast, ra, pra, team totals), DET@IND (ast, ra, pra, tpm, tea"
+    },
+    {
+     "ts": "2026-12-13T08:28:14Z",
+     "kind": "scan",
+     "text": "No scan this run (allowance 0 credits, 4141 left this cycle)."
+    },
+    {
+     "ts": "2026-12-13T08:30:28Z",
+     "kind": "research",
+     "text": "Backtester (10 credits): Agent's bets: 201 of 216 settled legs have a closing price; average CLV +0.9% (beating the close). Prop model side, 3732 lines: CLV -4.0% on average, positive on 7%; the market moved toward the model 57% of the time it moved (1916 line"
+    },
+    {
+     "ts": "2026-12-13T08:54:52Z",
+     "kind": "research",
+     "text": "Research refresh for Sun Dec 13: 6 games, 141 players projected, lineups for 6 games."
     }
    ],
    "curve": [
-    {
-     "ts": "2026-12-10T08:47:23Z",
-     "agent": 131.67,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-12-10T11:29:41Z",
-     "agent": 131.67,
-     "you": 125.1
-    },
     {
      "ts": "2026-12-10T15:01:12Z",
      "agent": 131.67,
@@ -1172,6 +1162,16 @@
      "ts": "2026-12-13T05:55:12Z",
      "agent": 112.35,
      "you": 125.1
+    },
+    {
+     "ts": "2026-12-13T07:53:55Z",
+     "agent": 112.35,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-12-13T08:28:14Z",
+     "agent": 112.35,
+     "you": 125.1
     }
    ],
    "runs": [
@@ -1237,7 +1237,7 @@
     "Premium package contents",
     "Burn Heart Cake price"
    ],
-   "age_days": 114.1,
+   "age_days": 114.2,
    "efficiency": 34,
    "profitability": 35,
    "automation": "Netlify forms take orders; site handed off for self-editing",
@@ -1247,7 +1247,7 @@
    "as_of": "2026-07-18",
    "stage": "Parked",
    "blocker": "Polygon.io key needs MacBook",
-   "age_days": 148.1,
+   "age_days": 148.2,
    "efficiency": 15,
    "profitability": 20,
    "automation": "None: never deployed",
@@ -1260,11 +1260,11 @@
   "low": 2
  },
  "health": {
-  "checked": "2026-12-13T01:26-05:00",
+  "checked": "2026-12-13T04:18-05:00",
   "mode": "action",
   "shipping": {
    "last": "2026-12-12T20:08-05:00",
-   "age_hours": 5.3,
+   "age_hours": 8.2,
    "ok": true,
    "summary": "Shipping run: nothing approved. Upkeep check failed: the last three upkeep runs (8:33 AM, 1:33 PM, 7:34 PM) all ran on slightly stale data (3 to 7.5h old); caus"
   },
@@ -1355,6 +1355,15 @@
    {
     "repo": "Creation",
     "business": "jobs",
+    "name": "HQ data",
+    "ok": true,
+    "conclusion": "success",
+    "at": "2026-12-13T06:27:01Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/49076632798"
+   },
+   {
+    "repo": "Creation",
+    "business": "jobs",
     "name": "Job snapshot",
     "ok": true,
     "conclusion": "success",
@@ -1362,22 +1371,13 @@
     "url": "https://github.com/TeamComeback/Creation/actions/runs/49072973974"
    },
    {
-    "repo": "Creation",
-    "business": "jobs",
-    "name": "HQ data",
-    "ok": true,
-    "conclusion": "success",
-    "at": "2026-12-13T04:51:31Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/49068641774"
-   },
-   {
     "repo": "Perseverance",
     "business": "perseverance",
     "name": "Agent",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-13T06:16:10Z",
-    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/49075684458"
+    "at": "2026-12-13T09:15:54Z",
+    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/49091564647"
    },
    {
     "repo": "Perseverance",
@@ -1385,8 +1385,8 @@
     "name": "Patterns",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-13T03:11:36Z",
-    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/49060180010"
+    "at": "2026-12-13T06:50:06Z",
+    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/49078593328"
    }
   ],
   "ok": true
