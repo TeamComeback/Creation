@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-12T16:06-05:00",
+ "updated": "2026-12-12T20:05-05:00",
  "businesses": {
   "curiosity": {
    "start": 1000.0,
    "goal": 10000.0,
    "updated": "2026-12-11T15:36-05:00",
-   "age_days": 1.0,
+   "age_days": 1.2,
    "pool_now": 1984.1,
    "pool_start": 2000.0,
    "pool_ret": -0.8,
@@ -344,7 +344,7 @@
     "denied": 0,
     "last_denied": null
    },
-   "efficiency": 86,
+   "efficiency": 83,
    "profitability": 89,
    "automation": "Full: GitHub Actions trade, plan and recap on schedule",
    "stage": "Testing",
@@ -353,7 +353,7 @@
   "nfl": {
    "updated": "2026-12-08",
    "through_week": 13,
-   "age_days": 4.7,
+   "age_days": 4.8,
    "stake": 50.01,
    "payout": 1437.88,
    "slips": [
@@ -671,7 +671,7 @@
      "health": 75
     }
    ],
-   "efficiency": 54,
+   "efficiency": 53,
    "profitability": 47,
    "automation": "Partial: weekly stats entered by hand, site publishes from data.json",
    "stage": "Live bets",
@@ -680,7 +680,7 @@
   "ingenuity": {
    "generated": "2026-10-25T14:57:58Z",
    "data_through": "2026-09-27",
-   "age_days": 48.3,
+   "age_days": 48.4,
    "datasets": [
     {
      "label": "Batters \u00b7 season",
@@ -730,7 +730,7 @@
    "stage_note": "Feeds the day job search"
   },
   "perseverance": {
-   "updated": "2026-12-12T21:01:43Z",
+   "updated": "2026-12-13T00:53:18Z",
    "age_days": 0.0,
    "start": 100.0,
    "goal": 1000.0,
@@ -742,7 +742,7 @@
     "lost": 138,
     "push": 12,
     "roi": -0.1453,
-    "clv": 0.0093,
+    "clv": 0.0089,
     "open": 7,
     "profit": -167.32,
     "staked": 1151.27
@@ -789,9 +789,9 @@
     "matchup_under": 0.3
    },
    "strategist_on": false,
-   "credits": 4829,
+   "credits": 4429,
    "credits_monthly": 20000,
-   "per_scan": 150,
+   "per_scan": 0,
    "open_bets": [
     {
      "what": "KalPa -1.5",
@@ -954,62 +954,37 @@
    ],
    "journal": [
     {
-     "ts": "2026-12-12T19:30:42Z",
-     "kind": "research",
-     "text": "Research refresh for Sat Dec 12: 8 games, 180 players projected, lineups for 8 games."
-    },
-    {
-     "ts": "2026-12-12T20:45:43Z",
-     "kind": "research",
-     "text": "Research refresh for Sat Dec 12: 8 games, 180 players projected, lineups for 8 games."
-    },
-    {
-     "ts": "2026-12-12T21:00:48Z",
-     "kind": "result",
-     "text": "LOST -$5.00: UCF Knights @ +685 (Kalshi) \u2014 LOST: UCF Knights lost by 2 [near-miss, underdog-lost]"
-    },
-    {
-     "ts": "2026-12-12T21:00:48Z",
-     "kind": "result",
-     "text": "LOST -$5.00: Ipswich Town @ +275 (Hard Rock Bet) \u2014 LOST: Ipswich Town lost by 3 [beat-closing-line, blowout, underdog-lost]"
-    },
-    {
-     "ts": "2026-12-12T21:00:48Z",
-     "kind": "result",
-     "text": "LOST -$5.00: Chelsea @ +425 (Hard Rock Bet) \u2014 LOST: Chelsea tied by 0 [beat-closing-line]"
-    },
-    {
-     "ts": "2026-12-12T21:01:00Z",
+     "ts": "2026-12-12T23:08:40Z",
      "kind": "props",
-     "text": "NBA matchups: 8 games, strongest spots: Naz Reid ra +17% vs WSH; Moussa Diabate ra +15% vs WSH; Naz Reid pra +15% vs WSH. Bought prop odds for CHA@WSH (ra, pra, ast, team totals), NY@MIA (ast, ra, pra, team totals), MIL@MEM (ast, ra, pra, team totals), DEN@UTA"
+     "text": "NBA matchups: 7 games, strongest spots: Naz Reid ra +17% vs WSH; Moussa Diabate ra +15% vs WSH; Naz Reid pra +15% vs WSH. Bought prop odds for CHA@WSH (ra, pra, ast, team totals), NY@MIA (ast, ra, pra, team totals), DEN@UTAH (pra, ra, tpm, ast, team totals), O"
+    },
+    {
+     "ts": "2026-12-12T23:30:43Z",
+     "kind": "research",
+     "text": "Research refresh for Sat Dec 12: 8 games, 182 players projected, lineups for 8 games."
+    },
+    {
+     "ts": "2026-12-12T23:39:18Z",
+     "kind": "props",
+     "text": "NBA matchups: 7 games, strongest spots: Naz Reid ra +17% vs WSH; Moussa Diabate ra +15% vs WSH; Naz Reid pra +15% vs WSH. Bought prop odds for CHA@WSH (ra, pra, ast, team totals), NY@MIA (ast, ra, pra, team totals), DEN@UTAH (pra, ra, tpm, ast, team totals), O"
+    },
+    {
+     "ts": "2026-12-13T00:00:38Z",
+     "kind": "research",
+     "text": "Research refresh for Sat Dec 12: 8 games, 182 players projected, lineups for 8 games."
+    },
+    {
+     "ts": "2026-12-13T00:09:06Z",
+     "kind": "props",
+     "text": "NBA matchups: 6 games, strongest spots: Jalen Brunson ast +14% vs MIA; Ryan Conwell ast -12% vs NY; Ryan Conwell ra -11% vs NY. Bought prop odds for NY@MIA (ast, ra, pra, team totals), DEN@UTAH (pra, ra, tpm, ast, team totals), ORL@PHI (ra, tpm, pra, team tota"
+    },
+    {
+     "ts": "2026-12-13T00:38:45Z",
+     "kind": "props",
+     "text": "NBA matchups: 5 games, strongest spots: Jalen Brunson ast +14% vs MIA; Ryan Conwell ast -12% vs NY; Ryan Conwell ra -11% vs NY. Bought prop odds for NY@MIA (ast, ra, pra, team totals), DEN@UTAH (pra, ra, tpm, ast, team totals), MIN@PHX (ra, tpm, ast, pra, team"
     }
    ],
    "curve": [
-    {
-     "ts": "2026-12-08T23:00:56Z",
-     "agent": 186.16,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-12-09T01:15:32Z",
-     "agent": 181.16,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-12-09T01:30:57Z",
-     "agent": 181.16,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-12-09T04:01:56Z",
-     "agent": 166.21,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-12-09T04:15:24Z",
-     "agent": 166.21,
-     "you": 125.1
-    },
     {
      "ts": "2026-12-09T04:40:26Z",
      "agent": 166.21,
@@ -1184,6 +1159,31 @@
      "ts": "2026-12-12T21:01:00Z",
      "agent": 88.67,
      "you": 125.1
+    },
+    {
+     "ts": "2026-12-12T22:01:02Z",
+     "agent": 88.67,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-12-12T23:08:40Z",
+     "agent": 88.67,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-12-12T23:39:18Z",
+     "agent": 88.67,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-12-13T00:09:06Z",
+     "agent": 88.67,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-12-13T00:38:45Z",
+     "agent": 88.67,
+     "you": 125.1
     }
    ],
    "runs": [
@@ -1249,7 +1249,7 @@
     "Premium package contents",
     "Burn Heart Cake price"
    ],
-   "age_days": 113.7,
+   "age_days": 113.9,
    "efficiency": 34,
    "profitability": 35,
    "automation": "Netlify forms take orders; site handed off for self-editing",
@@ -1259,7 +1259,7 @@
    "as_of": "2026-07-18",
    "stage": "Parked",
    "blocker": "Polygon.io key needs MacBook",
-   "age_days": 147.7,
+   "age_days": 147.9,
    "efficiency": 15,
    "profitability": 20,
    "automation": "None: never deployed",
@@ -1272,13 +1272,13 @@
   "low": 2
  },
  "health": {
-  "checked": "2026-12-12T16:06-05:00",
+  "checked": "2026-12-12T20:05-05:00",
   "mode": "action",
   "shipping": {
-   "last": "2026-12-12T09:08-05:00",
-   "age_hours": 7.0,
+   "last": "2026-12-12T20:08-05:00",
+   "age_hours": -0.0,
    "ok": true,
-   "summary": "Shipping run: nothing approved. Upkeep check passed (8:33 AM run on 7.5h-old data, but newest run is recent and the last three are not all failed). fix-empty-jo"
+   "summary": "Shipping run: nothing approved. Upkeep check failed: the last three upkeep runs (8:33 AM, 1:33 PM, 7:34 PM) all ran on slightly stale data (3 to 7.5h old); caus"
   },
   "feeds": [
    {
@@ -1370,8 +1370,8 @@
     "name": "HQ data",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-12T14:50:03Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/48987639361"
+    "at": "2026-12-12T21:06:36Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/49026218219"
    },
    {
     "repo": "Creation",
@@ -1388,8 +1388,8 @@
     "name": "Agent",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-12T21:02:21Z",
-    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/49025644290"
+    "at": "2026-12-13T00:53:54Z",
+    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/49047343582"
    }
   ],
   "ok": true
