@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-13T09:06-05:00",
+ "updated": "2026-12-13T18:48-05:00",
  "businesses": {
   "curiosity": {
    "start": 1000.0,
    "goal": 10000.0,
    "updated": "2026-12-11T15:36-05:00",
-   "age_days": 1.7,
+   "age_days": 2.1,
    "pool_now": 1984.1,
    "pool_start": 2000.0,
    "pool_ret": -0.8,
@@ -344,7 +344,7 @@
     "denied": 0,
     "last_denied": null
    },
-   "efficiency": 78,
+   "efficiency": 74,
    "profitability": 89,
    "automation": "Full: GitHub Actions trade, plan and recap on schedule",
    "stage": "Testing",
@@ -353,7 +353,7 @@
   "nfl": {
    "updated": "2026-12-08",
    "through_week": 13,
-   "age_days": 5.4,
+   "age_days": 5.8,
    "stake": 50.01,
    "payout": 1437.88,
    "slips": [
@@ -671,7 +671,7 @@
      "health": 75
     }
    ],
-   "efficiency": 51,
+   "efficiency": 50,
    "profitability": 47,
    "automation": "Partial: weekly stats entered by hand, site publishes from data.json",
    "stage": "Live bets",
@@ -680,7 +680,7 @@
   "ingenuity": {
    "generated": "2026-10-25T14:57:58Z",
    "data_through": "2026-09-27",
-   "age_days": 49.0,
+   "age_days": 49.4,
    "datasets": [
     {
      "label": "Batters \u00b7 season",
@@ -730,22 +730,22 @@
    "stage_note": "Feeds the day job search"
   },
   "perseverance": {
-   "updated": "2026-12-13T14:01:32Z",
+   "updated": "2026-12-13T23:38:16Z",
    "age_days": 0.0,
    "start": 100.0,
    "goal": 1000.0,
    "run": 3,
    "agent": {
     "equity": 112.35,
-    "bets": 216,
+    "bets": 217,
     "won": 64,
     "lost": 140,
-    "push": 12,
-    "roi": -0.1221,
-    "clv": 0.0086,
+    "push": 13,
+    "roi": -0.1216,
+    "clv": 0.0085,
     "open": 6,
     "profit": -143.64,
-    "staked": 1176.27
+    "staked": 1181.27
    },
    "you": {
     "equity": 125.1,
@@ -781,7 +781,7 @@
    ],
    "weights": {
     "value_fav": 1.128,
-    "value_dog": 0.956,
+    "value_dog": 0.952,
     "longshot": 0.886,
     "arb": 1.109,
     "parlay_ev": 1.0,
@@ -789,22 +789,10 @@
     "matchup_under": 0.3
    },
    "strategist_on": false,
-   "credits": 4121,
+   "credits": 3554,
    "credits_monthly": 20000,
-   "per_scan": 0,
+   "per_scan": 14,
    "open_bets": [
-    {
-     "what": "KalPa -1.5",
-     "odds": 210,
-     "book": "betrivers",
-     "game": "TPS @ KalPa",
-     "stake": 5.0,
-     "profit": null,
-     "status": "open",
-     "playbook": "value_dog",
-     "ev": 0.035,
-     "start": "2026-12-09T16:30:00Z"
-    },
     {
      "what": "Bangladesh",
      "odds": 310,
@@ -863,6 +851,18 @@
      "status": "open",
      "playbook": "arb",
      "ev": 0.007,
+     "start": "2026-12-13T22:00:00Z"
+    },
+    {
+     "what": "North Dakota St Bison +12.5",
+     "odds": 114,
+     "book": "kalshi",
+     "game": "North Dakota St Bison @ Illinois St Redbirds",
+     "stake": 5.0,
+     "profit": null,
+     "status": "open",
+     "playbook": "value_dog",
+     "ev": 0.0465,
      "start": "2026-12-13T22:00:00Z"
     }
    ],
@@ -942,77 +942,37 @@
    ],
    "journal": [
     {
-     "ts": "2026-12-13T08:28:14Z",
-     "kind": "scan",
-     "text": "No scan this run (allowance 0 credits, 4141 left this cycle)."
+     "ts": "2026-12-13T21:08:44Z",
+     "kind": "props",
+     "text": "NBA matchups: 4 games, strongest spots: Darius Acuff Jr. ast +14% vs NO; Daniss Jenkins ast +12% vs IND; Maxime Raynaud ra +12% vs NO. Bought prop odds for HOU@CHI (ast, ra, pra, team totals), NO@SAC (ast, ra, pra, team totals), DET@IND (ast, ra, pra, tpm, tea"
     },
     {
-     "ts": "2026-12-13T08:30:28Z",
+     "ts": "2026-12-13T21:16:19Z",
      "kind": "research",
-     "text": "Backtester (10 credits): Agent's bets: 201 of 216 settled legs have a closing price; average CLV +0.9% (beating the close). Prop model side, 3732 lines: CLV -4.0% on average, positive on 7%; the market moved toward the model 57% of the time it moved (1916 line"
+     "text": "Research refresh for Sun Dec 13: 6 games, 148 players projected, lineups for 6 games."
     },
     {
-     "ts": "2026-12-13T08:54:52Z",
+     "ts": "2026-12-13T22:08:47Z",
+     "kind": "props",
+     "text": "NBA matchups: 3 games, strongest spots: Darius Acuff Jr. ast +14% vs NO; Maxime Raynaud ra +12% vs NO; Fred VanVleet ast +12% vs CHI. Bought prop odds for HOU@CHI (ast, ra, pra, team totals), NO@SAC (ast, ra, pra, team totals), LAC@SA (tpm, pra, ast, ra, team "
+    },
+    {
+     "ts": "2026-12-13T22:53:18Z",
      "kind": "research",
-     "text": "Research refresh for Sun Dec 13: 6 games, 141 players projected, lineups for 6 games."
+     "text": "Research refresh for Sun Dec 13: 6 games, 148 players projected, lineups for 6 games."
     },
     {
-     "ts": "2026-12-13T09:59:57Z",
+     "ts": "2026-12-13T23:08:40Z",
+     "kind": "props",
+     "text": "NBA matchups: 2 games, strongest spots: Darius Acuff Jr. ast +14% vs NO; Maxime Raynaud ra +12% vs NO; Precious Achiuwa ra +10% vs NO. Bought prop odds for NO@SAC (ast, ra, pra, team totals), LAC@SA (tpm, pra, ast, ra, team totals) (9 credits). Nothing cleared"
+    },
+    {
+     "ts": "2026-12-13T23:15:45Z",
      "kind": "research",
-     "text": "Research refresh for Sun Dec 13: 6 games, 141 players projected, lineups for 6 games."
-    },
-    {
-     "ts": "2026-12-13T10:12:20Z",
-     "kind": "scan",
-     "text": "No scan this run (allowance 0 credits, 4127 left this cycle)."
-    },
-    {
-     "ts": "2026-12-13T14:00:41Z",
-     "kind": "research",
-     "text": "Research refresh for Sun Dec 13: 6 games, 141 players projected, lineups for 6 games."
+     "text": "Research refresh for Sun Dec 13: 6 games, 150 players projected, lineups for 6 games."
     }
    ],
    "curve": [
-    {
-     "ts": "2026-12-10T18:02:39Z",
-     "agent": 131.67,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-12-10T22:01:05Z",
-     "agent": 121.67,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-12-10T23:01:01Z",
-     "agent": 121.67,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-12-10T23:30:56Z",
-     "agent": 121.67,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-12-11T00:01:07Z",
-     "agent": 121.67,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-12-11T01:08:54Z",
-     "agent": 121.67,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-12-11T02:08:46Z",
-     "agent": 121.67,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-12-11T02:40:31Z",
-     "agent": 121.67,
-     "you": 125.1
-    },
     {
      "ts": "2026-12-11T02:50:22Z",
      "agent": 121.67,
@@ -1172,6 +1132,46 @@
      "ts": "2026-12-13T10:12:20Z",
      "agent": 112.35,
      "you": 125.1
+    },
+    {
+     "ts": "2026-12-13T15:01:42Z",
+     "agent": 112.35,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-12-13T18:01:03Z",
+     "agent": 112.35,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-12-13T18:30:25Z",
+     "agent": 112.35,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-12-13T19:04:57Z",
+     "agent": 112.35,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-12-13T19:36:52Z",
+     "agent": 112.35,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-12-13T21:08:44Z",
+     "agent": 112.35,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-12-13T22:08:47Z",
+     "agent": 112.35,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-12-13T23:08:40Z",
+     "agent": 112.35,
+     "you": 125.1
     }
    ],
    "runs": [
@@ -1237,7 +1237,7 @@
     "Premium package contents",
     "Burn Heart Cake price"
    ],
-   "age_days": 114.4,
+   "age_days": 114.8,
    "efficiency": 34,
    "profitability": 35,
    "automation": "Netlify forms take orders; site handed off for self-editing",
@@ -1247,7 +1247,7 @@
    "as_of": "2026-07-18",
    "stage": "Parked",
    "blocker": "Polygon.io key needs MacBook",
-   "age_days": 148.4,
+   "age_days": 148.8,
    "efficiency": 15,
    "profitability": 20,
    "automation": "None: never deployed",
@@ -1260,11 +1260,11 @@
   "low": 2
  },
  "health": {
-  "checked": "2026-12-13T09:06-05:00",
+  "checked": "2026-12-13T18:48-05:00",
   "mode": "action",
   "shipping": {
    "last": "2026-12-13T09:08-05:00",
-   "age_hours": -0.0,
+   "age_hours": 9.7,
    "ok": true,
    "summary": "Shipping run: nothing approved. Upkeep check failed: the last three upkeep runs (7:34 PM, 8:34 AM today, 1:33 PM yesterday) all ran on slightly stale data (3.5 "
   },
@@ -1358,8 +1358,8 @@
     "name": "HQ data",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-13T09:19:16Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/49091891802"
+    "at": "2026-12-13T14:06:51Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/49119289428"
    },
    {
     "repo": "Creation",
@@ -1376,8 +1376,8 @@
     "name": "Agent",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-13T14:02:34Z",
-    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/49118665332"
+    "at": "2026-12-13T23:38:56Z",
+    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/49179091683"
    }
   ],
   "ok": true
