@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-13T22:58-05:00",
+ "updated": "2026-12-14T09:06-05:00",
  "businesses": {
   "curiosity": {
    "start": 1000.0,
    "goal": 10000.0,
    "updated": "2026-12-11T15:36-05:00",
-   "age_days": 2.3,
+   "age_days": 2.7,
    "pool_now": 1984.1,
    "pool_start": 2000.0,
    "pool_ret": -0.8,
@@ -344,7 +344,7 @@
     "denied": 0,
     "last_denied": null
    },
-   "efficiency": 72,
+   "efficiency": 70,
    "profitability": 89,
    "automation": "Full: GitHub Actions trade, plan and recap on schedule",
    "stage": "Testing",
@@ -353,7 +353,7 @@
   "nfl": {
    "updated": "2026-12-08",
    "through_week": 13,
-   "age_days": 6.0,
+   "age_days": 6.4,
    "stake": 50.01,
    "payout": 1437.88,
    "slips": [
@@ -376,7 +376,7 @@
        "rem": 5,
        "rate": 84.5,
        "need": 49.9,
-       "inj": "Q",
+       "inj": "",
        "state": "ahead",
        "settled": null
       },
@@ -458,7 +458,7 @@
        "rem": 5,
        "rate": 0.4,
        "need": 0.5,
-       "inj": "Q",
+       "inj": "",
        "state": "behind",
        "settled": null
       },
@@ -671,7 +671,7 @@
      "health": 75
     }
    ],
-   "efficiency": 50,
+   "efficiency": 48,
    "profitability": 47,
    "automation": "Partial: weekly stats entered by hand, site publishes from data.json",
    "stage": "Live bets",
@@ -680,7 +680,7 @@
   "ingenuity": {
    "generated": "2026-10-25T14:57:58Z",
    "data_through": "2026-09-27",
-   "age_days": 49.5,
+   "age_days": 50.0,
    "datasets": [
     {
      "label": "Batters \u00b7 season",
@@ -730,7 +730,7 @@
    "stage_note": "Feeds the day job search"
   },
   "perseverance": {
-   "updated": "2026-12-14T03:53:00Z",
+   "updated": "2026-12-14T14:00:37Z",
    "age_days": 0.0,
    "start": 100.0,
    "goal": 1000.0,
@@ -742,8 +742,8 @@
     "lost": 143,
     "push": 13,
     "roi": -0.1213,
-    "clv": 0.0083,
-    "open": 8,
+    "clv": 0.0087,
+    "open": 9,
     "profit": -148.32,
     "staked": 1222.6
    },
@@ -789,22 +789,10 @@
     "matchup_under": 0.3
    },
    "strategist_on": false,
-   "credits": 3351,
+   "credits": 3137,
    "credits_monthly": 20000,
-   "per_scan": 53,
+   "per_scan": 0,
    "open_bets": [
-    {
-     "what": "Bangladesh",
-     "odds": 310,
-     "book": "fanduel",
-     "game": "Bangladesh @ South Africa",
-     "stake": 5.0,
-     "profit": null,
-     "status": "open",
-     "playbook": "value_dog",
-     "ev": 0.0209,
-     "start": "2026-12-10T16:00:00Z"
-    },
     {
      "what": "OFI Crete",
      "odds": 296,
@@ -888,6 +876,18 @@
      "playbook": "value_dog",
      "ev": 0.0236,
      "start": "2026-12-14T16:30:00Z"
+    },
+    {
+     "what": "Memphis Grizzlies",
+     "odds": 110,
+     "book": "betrivers",
+     "game": "Golden State Warriors @ Memphis Grizzlies",
+     "stake": 5.0,
+     "profit": null,
+     "status": "open",
+     "playbook": "value_dog",
+     "ev": 0.0084,
+     "start": "2026-12-15T01:10:00Z"
     }
    ],
    "recent": [
@@ -966,62 +966,37 @@
    ],
    "journal": [
     {
-     "ts": "2026-12-14T01:10:29Z",
-     "kind": "scan",
-     "text": "Scout: basketball_nba (3), soccer_greece_super_league (1), soccer_australia_aleague (1) for 7 credits. Placed 1: OFI Crete @ +296 (Kalshi). Equity $107.67."
+     "ts": "2026-12-14T07:34:02Z",
+     "kind": "research",
+     "text": "Research refresh for Mon Dec 14: 11 games, 261 players projected, lineups for 6 games."
     },
     {
-     "ts": "2026-12-14T01:10:56Z",
+     "ts": "2026-12-14T08:31:58Z",
      "kind": "props",
-     "text": "NBA matchups: 1 games, strongest spots: Darius Acuff Jr. ast +14% vs NO; Maxime Raynaud ra +12% vs NO; Precious Achiuwa ra +10% vs NO. Bought prop odds for NO@SAC (ast, ra, pra, team totals) (6 credits). Nothing cleared the bar."
+     "text": "NBA matchups: 11 games, strongest spots: Mitchell Robinson ra +15% vs WSH; Davion Mitchell ast +15% vs CHI; Mitchell Robinson pra +13% vs WSH. Bought prop odds for WSH@BOS (ra, pra, ast, team totals), NY@HOU (ra, ast, pra, team totals), MIA@CHI (ast, ra, pra, "
     },
     {
-     "ts": "2026-12-14T01:38:19Z",
+     "ts": "2026-12-14T08:57:59Z",
      "kind": "scan",
-     "text": "Scout: basketball_ncaab (11), soccer_italy_serie_a (2), basketball_nba (3), americanfootball_nfl (1), icehockey_nhl (5), soccer_mexico_ligamx (1), soccer_germany_bundesliga_women (1), soccer_spain_segunda_division (1) for 20 credits. Placed 3: Northwestern St "
+     "text": "No scan this run (allowance 0 credits, 3145 left this cycle)."
     },
     {
-     "ts": "2026-12-14T01:53:10Z",
-     "kind": "scan",
-     "text": "Scout: basketball_nba (3), soccer_spain_la_liga (1), soccer_epl (1), soccer_portugal_primeira_liga (1) for 9 credits. Placed 1: Braga @ +600 (FanDuel). Equity $107.67."
+     "ts": "2026-12-14T09:12:45Z",
+     "kind": "research",
+     "text": "Research refresh for Mon Dec 14: 11 games, 253 players projected, lineups for 11 games."
     },
     {
-     "ts": "2026-12-14T03:38:15Z",
-     "kind": "scan",
-     "text": "Scout: soccer_italy_serie_a (2), basketball_ncaab (11), americanfootball_nfl (1), icehockey_nhl (5), cricket_big_bash (1), soccer_germany_bundesliga_women (1) for 16 credits. Placed 1: Winthrop Eagles +20.5 @ +109 (Kalshi). Equity $107.67."
+     "ts": "2026-12-14T10:44:22Z",
+     "kind": "research",
+     "text": "Research refresh for Mon Dec 14: 11 games, 253 players projected, lineups for 11 games."
     },
     {
-     "ts": "2026-12-14T03:53:00Z",
+     "ts": "2026-12-14T10:57:16Z",
      "kind": "scan",
-     "text": "Scout: soccer_spain_la_liga (1), soccer_epl (1), icehockey_liiga (1), soccer_portugal_primeira_liga (1), cricket_international_t20 (1) for 12 credits. Placed 1: Kiekko-Espoo -1.5 @ +185 (BetRivers). Equity $107.67."
+     "text": "No scan this run (allowance 0 credits, 3140 left this cycle)."
     }
    ],
    "curve": [
-    {
-     "ts": "2026-12-11T22:00:51Z",
-     "agent": 118.67,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-12-12T00:00:59Z",
-     "agent": 118.67,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-12-12T02:36:12Z",
-     "agent": 118.67,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-12-12T07:37:58Z",
-     "agent": 108.67,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-12-12T10:02:07Z",
-     "agent": 108.67,
-     "you": 125.1
-    },
     {
      "ts": "2026-12-12T10:29:41Z",
      "agent": 108.67,
@@ -1196,6 +1171,31 @@
      "ts": "2026-12-14T03:53:00Z",
      "agent": 107.67,
      "you": 125.1
+    },
+    {
+     "ts": "2026-12-14T04:08:08Z",
+     "agent": 107.67,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-12-14T05:35:44Z",
+     "agent": 107.67,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-12-14T08:31:58Z",
+     "agent": 107.67,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-12-14T08:57:59Z",
+     "agent": 107.67,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-12-14T10:57:16Z",
+     "agent": 107.67,
+     "you": 125.1
     }
    ],
    "runs": [
@@ -1261,7 +1261,7 @@
     "Premium package contents",
     "Burn Heart Cake price"
    ],
-   "age_days": 115.0,
+   "age_days": 115.4,
    "efficiency": 34,
    "profitability": 35,
    "automation": "Netlify forms take orders; site handed off for self-editing",
@@ -1271,7 +1271,7 @@
    "as_of": "2026-07-18",
    "stage": "Parked",
    "blocker": "Polygon.io key needs MacBook",
-   "age_days": 149.0,
+   "age_days": 149.4,
    "efficiency": 15,
    "profitability": 20,
    "automation": "None: never deployed",
@@ -1284,13 +1284,13 @@
   "low": 2
  },
  "health": {
-  "checked": "2026-12-13T22:58-05:00",
+  "checked": "2026-12-14T09:06-05:00",
   "mode": "action",
   "shipping": {
-   "last": "2026-12-13T20:08-05:00",
-   "age_hours": 2.8,
+   "last": "2026-12-14T09:08-05:00",
+   "age_hours": -0.0,
    "ok": true,
-   "summary": "Shipping run: nothing approved. Upkeep check passed (7:34 PM run ok on fresh data). fix-empty-jobs still waits on the CRON_TOKEN secret."
+   "summary": "Shipping run: nothing approved. Upkeep check passed (newest upkeep run 8:35 AM, about 5.5h old; the last three are not all failed). fix-empty-jobs still waits o"
   },
   "feeds": [
    {
@@ -1346,8 +1346,8 @@
     "name": "Refresh injury tags",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-12T11:29:53Z",
-    "url": "https://github.com/TeamComeback/Fantasy-Tracker/actions/runs/48968877719"
+    "at": "2026-12-14T04:33:50Z",
+    "url": "https://github.com/TeamComeback/Fantasy-Tracker/actions/runs/49213154641"
    },
    {
     "repo": "Fantasy-Tracker",
@@ -1379,20 +1379,20 @@
    {
     "repo": "Creation",
     "business": "jobs",
-    "name": "HQ data",
+    "name": "Job snapshot",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-14T03:42:51Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/49207135292"
+    "at": "2026-12-14T05:19:05Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/49218404256"
    },
    {
     "repo": "Creation",
     "business": "jobs",
-    "name": "Job snapshot",
+    "name": "HQ data",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-13T05:43:10Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/49072973974"
+    "at": "2026-12-14T03:58:33Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/49208935931"
    },
    {
     "repo": "Perseverance",
@@ -1400,17 +1400,8 @@
     "name": "Agent",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-14T03:53:36Z",
-    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/49207486340"
-   },
-   {
-    "repo": "Perseverance",
-    "business": "perseverance",
-    "name": "Patterns",
-    "ok": true,
-    "conclusion": "success",
-    "at": "2026-12-14T02:39:33Z",
-    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/49199598182"
+    "at": "2026-12-14T14:01:25Z",
+    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/49303471925"
    }
   ],
   "ok": true
