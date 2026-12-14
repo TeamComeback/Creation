@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T20:05-05:00",
+ "updated": "2026-12-13T20:24-05:00",
  "businesses": {
   "curiosity": {
    "start": 1000.0,
@@ -353,7 +353,7 @@
   "nfl": {
    "updated": "2026-12-08",
    "through_week": 13,
-   "age_days": 5.8,
+   "age_days": 5.9,
    "stake": 50.01,
    "payout": 1437.88,
    "slips": [
@@ -730,7 +730,7 @@
    "stage_note": "Feeds the day job search"
   },
   "perseverance": {
-   "updated": "2026-12-14T01:01:26Z",
+   "updated": "2026-12-14T01:23:20Z",
    "age_days": 0.0,
    "start": 100.0,
    "goal": 1000.0,
@@ -743,7 +743,7 @@
     "push": 13,
     "roi": -0.1213,
     "clv": 0.0085,
-    "open": 1,
+    "open": 2,
     "profit": -148.32,
     "staked": 1222.6
    },
@@ -789,7 +789,7 @@
     "matchup_under": 0.3
    },
    "strategist_on": false,
-   "credits": 3490,
+   "credits": 3464,
    "credits_monthly": 20000,
    "per_scan": 24,
    "open_bets": [
@@ -804,6 +804,18 @@
      "playbook": "value_dog",
      "ev": 0.0209,
      "start": "2026-12-10T16:00:00Z"
+    },
+    {
+     "what": "OFI Crete",
+     "odds": 296,
+     "book": "kalshi",
+     "game": "OFI Crete @ AE Kifisia FC",
+     "stake": 5.0,
+     "profit": null,
+     "status": "open",
+     "playbook": "value_dog",
+     "ev": 0.0097,
+     "start": "2026-12-14T17:00:00Z"
     }
    ],
    "recent": [
@@ -882,21 +894,6 @@
    ],
    "journal": [
     {
-     "ts": "2026-12-14T00:54:10Z",
-     "kind": "result",
-     "text": "WON +$7.67: Fairfield Stags @ -227 (DraftKings) \u2014 WON: Fairfield Stags won by 12 [beat-closing-line]"
-    },
-    {
-     "ts": "2026-12-14T00:54:10Z",
-     "kind": "result",
-     "text": "LOST -$7.49: Le Moyne Dolphins @ +235 (BetRivers) \u2014 LOST: Le Moyne Dolphins lost by 12 [lost-closing-line, underdog-lost]"
-    },
-    {
-     "ts": "2026-12-14T00:54:10Z",
-     "kind": "result",
-     "text": "LOST -$5.00: North Dakota St Bison +12.5 @ +114 (Kalshi) \u2014 LOST: North Dakota St Bison +12.5: missed by 8.5 [beat-closing-line, blowout]"
-    },
-    {
      "ts": "2026-12-14T01:01:23Z",
      "kind": "focus",
      "text": "Prop prices start from the market; the model moves them in reb, tpm (walk-forward test, 17,179 graded props)."
@@ -910,19 +907,24 @@
      "ts": "2026-12-14T01:01:26Z",
      "kind": "daily",
      "text": "Day close \u2014 equity $107.67 (run #3), 66-143-13, ROI -12.1%, CLV +0.9%."
+    },
+    {
+     "ts": "2026-12-14T01:02:32Z",
+     "kind": "research",
+     "text": "Research refresh for Sun Dec 13: 6 games, 150 players projected, lineups for 6 games."
+    },
+    {
+     "ts": "2026-12-14T01:10:29Z",
+     "kind": "scan",
+     "text": "Scout: basketball_nba (3), soccer_greece_super_league (1), soccer_australia_aleague (1) for 7 credits. Placed 1: OFI Crete @ +296 (Kalshi). Equity $107.67."
+    },
+    {
+     "ts": "2026-12-14T01:10:56Z",
+     "kind": "props",
+     "text": "NBA matchups: 1 games, strongest spots: Darius Acuff Jr. ast +14% vs NO; Maxime Raynaud ra +12% vs NO; Precious Achiuwa ra +10% vs NO. Bought prop odds for NO@SAC (ast, ra, pra, team totals) (6 credits). Nothing cleared the bar."
     }
    ],
    "curve": [
-    {
-     "ts": "2026-12-11T07:34:47Z",
-     "agent": 118.67,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-12-11T09:36:38Z",
-     "agent": 118.67,
-     "you": 125.1
-    },
     {
      "ts": "2026-12-11T10:06:58Z",
      "agent": 118.67,
@@ -1112,6 +1114,16 @@
      "ts": "2026-12-14T01:01:26Z",
      "agent": 107.67,
      "you": 125.1
+    },
+    {
+     "ts": "2026-12-14T01:10:29Z",
+     "agent": 107.67,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-12-14T01:10:56Z",
+     "agent": 107.67,
+     "you": 125.1
     }
    ],
    "runs": [
@@ -1200,11 +1212,11 @@
   "low": 2
  },
  "health": {
-  "checked": "2026-12-13T20:05-05:00",
+  "checked": "2026-12-13T20:24-05:00",
   "mode": "action",
   "shipping": {
    "last": "2026-12-13T20:08-05:00",
-   "age_hours": -0.0,
+   "age_hours": 0.3,
    "ok": true,
    "summary": "Shipping run: nothing approved. Upkeep check passed (7:34 PM run ok on fresh data). fix-empty-jobs still waits on the CRON_TOKEN secret."
   },
@@ -1298,8 +1310,8 @@
     "name": "HQ data",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-13T23:49:07Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/49180924747"
+    "at": "2026-12-14T01:06:23Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/49189355423"
    },
    {
     "repo": "Creation",
@@ -1316,8 +1328,8 @@
     "name": "Agent",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-14T01:02:09Z",
-    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/49187571694"
+    "at": "2026-12-14T01:23:55Z",
+    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/49190446693"
    }
   ],
   "ok": true
