@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T22:42-05:00",
+ "updated": "2026-12-13T22:58-05:00",
  "businesses": {
   "curiosity": {
    "start": 1000.0,
@@ -353,7 +353,7 @@
   "nfl": {
    "updated": "2026-12-08",
    "through_week": 13,
-   "age_days": 5.9,
+   "age_days": 6.0,
    "stake": 50.01,
    "payout": 1437.88,
    "slips": [
@@ -730,7 +730,7 @@
    "stage_note": "Feeds the day job search"
   },
   "perseverance": {
-   "updated": "2026-12-14T03:38:15Z",
+   "updated": "2026-12-14T03:53:00Z",
    "age_days": 0.0,
    "start": 100.0,
    "goal": 1000.0,
@@ -742,8 +742,8 @@
     "lost": 143,
     "push": 13,
     "roi": -0.1213,
-    "clv": 0.0082,
-    "open": 7,
+    "clv": 0.0083,
+    "open": 8,
     "profit": -148.32,
     "staked": 1222.6
    },
@@ -789,9 +789,9 @@
     "matchup_under": 0.3
    },
    "strategist_on": false,
-   "credits": 3366,
+   "credits": 3351,
    "credits_monthly": 20000,
-   "per_scan": 69,
+   "per_scan": 53,
    "open_bets": [
     {
      "what": "Bangladesh",
@@ -876,6 +876,18 @@
      "playbook": "value_fav",
      "ev": 0.0455,
      "start": "2026-12-15T01:30:00Z"
+    },
+    {
+     "what": "Kiekko-Espoo -1.5",
+     "odds": 185,
+     "book": "betrivers",
+     "game": "Jukurit @ Kiekko-Espoo",
+     "stake": 5.0,
+     "profit": null,
+     "status": "open",
+     "playbook": "value_dog",
+     "ev": 0.0236,
+     "start": "2026-12-14T16:30:00Z"
     }
    ],
    "recent": [
@@ -954,11 +966,6 @@
    ],
    "journal": [
     {
-     "ts": "2026-12-14T01:02:32Z",
-     "kind": "research",
-     "text": "Research refresh for Sun Dec 13: 6 games, 150 players projected, lineups for 6 games."
-    },
-    {
      "ts": "2026-12-14T01:10:29Z",
      "kind": "scan",
      "text": "Scout: basketball_nba (3), soccer_greece_super_league (1), soccer_australia_aleague (1) for 7 credits. Placed 1: OFI Crete @ +296 (Kalshi). Equity $107.67."
@@ -982,14 +989,14 @@
      "ts": "2026-12-14T03:38:15Z",
      "kind": "scan",
      "text": "Scout: soccer_italy_serie_a (2), basketball_ncaab (11), americanfootball_nfl (1), icehockey_nhl (5), cricket_big_bash (1), soccer_germany_bundesliga_women (1) for 16 credits. Placed 1: Winthrop Eagles +20.5 @ +109 (Kalshi). Equity $107.67."
+    },
+    {
+     "ts": "2026-12-14T03:53:00Z",
+     "kind": "scan",
+     "text": "Scout: soccer_spain_la_liga (1), soccer_epl (1), icehockey_liiga (1), soccer_portugal_primeira_liga (1), cricket_international_t20 (1) for 12 credits. Placed 1: Kiekko-Espoo -1.5 @ +185 (BetRivers). Equity $107.67."
     }
    ],
    "curve": [
-    {
-     "ts": "2026-12-11T18:00:53Z",
-     "agent": 118.67,
-     "you": 125.1
-    },
     {
      "ts": "2026-12-11T22:00:51Z",
      "agent": 118.67,
@@ -1184,6 +1191,11 @@
      "ts": "2026-12-14T03:38:15Z",
      "agent": 107.67,
      "you": 125.1
+    },
+    {
+     "ts": "2026-12-14T03:53:00Z",
+     "agent": 107.67,
+     "you": 125.1
     }
    ],
    "runs": [
@@ -1272,11 +1284,11 @@
   "low": 2
  },
  "health": {
-  "checked": "2026-12-13T22:42-05:00",
+  "checked": "2026-12-13T22:58-05:00",
   "mode": "action",
   "shipping": {
    "last": "2026-12-13T20:08-05:00",
-   "age_hours": 2.6,
+   "age_hours": 2.8,
    "ok": true,
    "summary": "Shipping run: nothing approved. Upkeep check passed (7:34 PM run ok on fresh data). fix-empty-jobs still waits on the CRON_TOKEN secret."
   },
@@ -1370,8 +1382,8 @@
     "name": "HQ data",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-14T02:38:29Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/49199727786"
+    "at": "2026-12-14T03:42:51Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/49207135292"
    },
    {
     "repo": "Creation",
@@ -1388,8 +1400,8 @@
     "name": "Agent",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-14T03:38:49Z",
-    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/49205767268"
+    "at": "2026-12-14T03:53:36Z",
+    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/49207486340"
    },
    {
     "repo": "Perseverance",
