@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T04:58-05:00",
+ "updated": "2026-12-15T05:16-05:00",
  "businesses": {
   "curiosity": {
    "start": 1000.0,
@@ -730,7 +730,7 @@
    "stage_note": "Feeds the day job search"
   },
   "perseverance": {
-   "updated": "2026-12-15T09:45:25Z",
+   "updated": "2026-12-15T10:15:37Z",
    "age_days": 0.0,
    "start": 100.0,
    "goal": 1000.0,
@@ -1249,7 +1249,7 @@
     "Premium package contents",
     "Burn Heart Cake price"
    ],
-   "age_days": 116.2,
+   "age_days": 116.3,
    "efficiency": 34,
    "profitability": 35,
    "automation": "Netlify forms take orders; site handed off for self-editing",
@@ -1259,7 +1259,7 @@
    "as_of": "2026-07-18",
    "stage": "Parked",
    "blocker": "Polygon.io key needs MacBook",
-   "age_days": 150.2,
+   "age_days": 150.3,
    "efficiency": 15,
    "profitability": 20,
    "automation": "None: never deployed",
@@ -1272,11 +1272,11 @@
   "low": 2
  },
  "health": {
-  "checked": "2026-12-15T04:58-05:00",
+  "checked": "2026-12-15T05:16-05:00",
   "mode": "action",
   "shipping": {
    "last": "2026-12-14T20:08-05:00",
-   "age_hours": 8.8,
+   "age_hours": 9.1,
    "ok": true,
    "summary": "Shipping run: nothing approved. Upkeep check passed (7:33 PM run ran on 8h-old data, but the 1:35 PM run was fresh, so the last three are not all failed). fix-e"
   },
@@ -1370,8 +1370,8 @@
     "name": "HQ data",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-15T08:54:47Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/49501997255"
+    "at": "2026-12-15T09:58:43Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/49513351313"
    },
    {
     "repo": "Creation",
@@ -1388,8 +1388,8 @@
     "name": "Agent",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-15T09:46:08Z",
-    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/49511025716"
+    "at": "2026-12-15T10:16:21Z",
+    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/49516464385"
    },
    {
     "repo": "Perseverance",
