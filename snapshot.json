@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-14T11:24-05:00",
+ "updated": "2026-12-14T20:06-05:00",
  "businesses": {
   "curiosity": {
    "start": 1000.0,
    "goal": 10000.0,
-   "updated": "2026-12-14T11:06-05:00",
-   "age_days": 0.0,
-   "pool_now": 1983.01,
+   "updated": "2026-12-14T15:35-05:00",
+   "age_days": 0.2,
+   "pool_now": 1980.66,
    "pool_start": 2000.0,
-   "pool_ret": -0.85,
-   "spy_ret": -8.36,
-   "edge": 7.51,
+   "pool_ret": -0.97,
+   "spy_ret": -9.43,
+   "edge": 8.46,
    "leader": {
     "name": "Rapid Fire Trading",
     "equity": 999.57,
@@ -22,34 +22,34 @@
     {
      "id": "trend",
      "name": "Trend Co.",
-     "equity": 600.2,
+     "equity": 597.69,
      "status": "active",
-     "progress_pct": 6.0,
-     "open": 3,
-     "closed": 29,
-     "win_rate": 17.2,
+     "progress_pct": 5.98,
+     "open": 2,
+     "closed": 30,
+     "win_rate": 16.7,
      "max_dd_pct": 58.8,
      "competing": false,
      "exhibition": true,
      "risk_adj": -0.68,
-     "ret_pct": -39.98,
-     "note": "Crash radar is 59 (warning), so I'm not adding size to the existing longs. CSCO stays passed under the Technology avoid rule. If this put is still unaffordable at $260, skip it rather than keep raising the budget."
+     "ret_pct": -40.23,
+     "note": "No candidates and no game plan with SPY below its 200-day SMA and crash radar at 61. Hold ARGX and BAH on default stops, add no size, and pass on any setup that only fits by raising the budget."
     },
     {
      "id": "meanrev",
      "name": "Snapback Partners",
-     "equity": 983.44,
+     "equity": 981.09,
      "status": "active",
-     "progress_pct": 9.83,
-     "open": 3,
-     "closed": 40,
-     "win_rate": 57.5,
+     "progress_pct": 9.81,
+     "open": 2,
+     "closed": 41,
+     "win_rate": 56.1,
      "max_dd_pct": 6.3,
      "competing": true,
      "exhibition": false,
-     "risk_adj": -0.26,
-     "ret_pct": -1.66,
-     "note": "SPY is still below its 200-day with radar at 59 (warning). SPGI at about 0.95:1 is the only candidate near the floor, but it would be a third correlated Financials name beside XLF and IWD. Stay flat on new risk until SPY reclaims its 200-da"
+     "risk_adj": -0.3,
+     "ret_pct": -1.89,
+     "note": "SPY is below its 200-day with crash radar at 61, and SCHD (about 1.37:1) would be a third Financials name beside open IWD after the 12/11 stop, so I'm passing. Hold IWD and UPS to their stops and targets; revisit only if SPY reclaims its 20"
     },
     {
      "id": "volsell",
@@ -70,17 +70,17 @@
     {
      "id": "baseline",
      "name": "Index Booth (SPY)",
-     "equity": 916.38,
+     "equity": 905.68,
      "status": "active",
-     "progress_pct": 9.16,
+     "progress_pct": 9.06,
      "open": 3,
      "closed": 0,
      "win_rate": null,
      "max_dd_pct": 10.8,
      "competing": false,
      "exhibition": false,
-     "risk_adj": -0.77,
-     "ret_pct": -8.36,
+     "risk_adj": -0.87,
+     "ret_pct": -9.43,
      "note": ""
     },
     {
@@ -102,17 +102,17 @@
     {
      "id": "blackswan",
      "name": "Black Swan & Co.",
-     "equity": -411.26,
+     "equity": -401.26,
      "status": "eliminated",
-     "progress_pct": -4.11,
+     "progress_pct": -4.01,
      "open": 1,
      "closed": 6,
      "win_rate": 16.7,
      "max_dd_pct": 141.1,
      "competing": false,
      "exhibition": true,
-     "risk_adj": -1.0,
-     "ret_pct": -141.13,
+     "risk_adj": -0.99,
+     "ret_pct": -140.13,
      "note": "Per-trade cap is now $61.91. Skip SH and TLT: SH would double the PSQ hedge and TLT costs more than the cap. If the ALNY spread is blocked for cost, the next step is a cheaper, narrower spread rather than a larger budget."
     },
     {
@@ -325,17 +325,17 @@
     },
     {
      "date": "2026-12-14",
-     "racing": 1983.01,
+     "racing": 1980.66,
      "leader": 999.57,
-     "spy": 916.38
+     "spy": 905.68
     }
    ],
    "health_ok": true,
    "health_bad": [],
    "regime": {
     "trend": "down",
-    "vs200": -3.7,
-    "radar": 59,
+    "vs200": -4.8,
+    "radar": 61,
     "tier": "warning"
    },
    "brain": "AI (claude-haiku-5-5)",
@@ -344,8 +344,8 @@
     "denied": 0,
     "last_denied": null
    },
-   "efficiency": 100,
-   "profitability": 88,
+   "efficiency": 96,
+   "profitability": 92,
    "automation": "Full: GitHub Actions trade, plan and recap on schedule",
    "stage": "Testing",
    "stage_note": "Paper money: proving a strategy before real capital"
@@ -353,7 +353,7 @@
   "nfl": {
    "updated": "2026-12-08",
    "through_week": 13,
-   "age_days": 6.5,
+   "age_days": 6.8,
    "stake": 50.01,
    "payout": 1437.88,
    "slips": [
@@ -671,7 +671,7 @@
      "health": 75
     }
    ],
-   "efficiency": 48,
+   "efficiency": 47,
    "profitability": 47,
    "automation": "Partial: weekly stats entered by hand, site publishes from data.json",
    "stage": "Live bets",
@@ -680,7 +680,7 @@
   "ingenuity": {
    "generated": "2026-10-25T14:57:58Z",
    "data_through": "2026-09-27",
-   "age_days": 50.1,
+   "age_days": 50.4,
    "datasets": [
     {
      "label": "Batters \u00b7 season",
@@ -730,22 +730,22 @@
    "stage_note": "Feeds the day job search"
   },
   "perseverance": {
-   "updated": "2026-12-14T16:21:50Z",
+   "updated": "2026-12-15T00:53:11Z",
    "age_days": 0.0,
    "start": 100.0,
    "goal": 1000.0,
    "run": 3,
    "agent": {
-    "equity": 107.67,
-    "bets": 222,
+    "equity": 97.67,
+    "bets": 225,
     "won": 66,
-    "lost": 143,
-    "push": 13,
-    "roi": -0.1213,
-    "clv": 0.0088,
-    "open": 9,
-    "profit": -148.32,
-    "staked": 1222.6
+    "lost": 145,
+    "push": 14,
+    "roi": -0.1279,
+    "clv": 0.0082,
+    "open": 8,
+    "profit": -158.32,
+    "staked": 1237.6
    },
    "you": {
     "equity": 125.1,
@@ -781,30 +781,18 @@
    ],
    "weights": {
     "value_fav": 1.128,
-    "value_dog": 0.916,
-    "longshot": 0.886,
+    "value_dog": 0.879,
+    "longshot": 0.855,
     "arb": 1.098,
     "parlay_ev": 1.0,
     "matchup_over": 0.921,
     "matchup_under": 0.3
    },
    "strategist_on": false,
-   "credits": 3051,
+   "credits": 2357,
    "credits_monthly": 20000,
-   "per_scan": 14,
+   "per_scan": 0,
    "open_bets": [
-    {
-     "what": "OFI Crete",
-     "odds": 296,
-     "book": "kalshi",
-     "game": "OFI Crete @ AE Kifisia FC",
-     "stake": 5.0,
-     "profit": null,
-     "status": "open",
-     "playbook": "value_dog",
-     "ev": 0.0097,
-     "start": "2026-12-14T17:00:00Z"
-    },
     {
      "what": "Northwestern St Demons",
      "odds": 398,
@@ -842,18 +830,6 @@
      "start": "2026-12-15T02:00:00Z"
     },
     {
-     "what": "Braga",
-     "odds": 600,
-     "book": "fanduel",
-     "game": "Braga @ Benfica",
-     "stake": 5.0,
-     "profit": null,
-     "status": "open",
-     "playbook": "longshot",
-     "ev": 0.0629,
-     "start": "2026-12-14T20:15:00Z"
-    },
-    {
      "what": "Winthrop Eagles +20.5",
      "odds": 109,
      "book": "kalshi",
@@ -888,9 +864,57 @@
      "playbook": "value_dog",
      "ev": 0.0084,
      "start": "2026-12-15T01:10:00Z"
+    },
+    {
+     "what": "Los Angeles Kings -1.5",
+     "odds": 225,
+     "book": "betrivers",
+     "game": "Los Angeles Kings @ Detroit Red Wings",
+     "stake": 5.0,
+     "profit": null,
+     "status": "open",
+     "playbook": "value_dog",
+     "ev": 0.0622,
+     "start": "2026-12-16T00:40:00Z"
+    },
+    {
+     "what": "Danny Wolf Over 1.5",
+     "odds": -128,
+     "book": "fanduel",
+     "game": "Brooklyn Nets @ Detroit Pistons",
+     "stake": 5.0,
+     "profit": null,
+     "status": "open",
+     "playbook": "matchup_over",
+     "ev": 0.0341,
+     "start": "2026-12-15T00:10:00Z"
     }
    ],
    "recent": [
+    {
+     "what": "Braga",
+     "odds": 600,
+     "book": "fanduel",
+     "game": "Braga @ Benfica",
+     "stake": 5.0,
+     "profit": -5.0,
+     "status": "lost",
+     "playbook": "longshot",
+     "ev": 0.0629,
+     "start": "2026-12-14T20:15:00Z"
+    },
+    {
+     "what": "OFI Crete",
+     "odds": 296,
+     "book": "kalshi",
+     "game": "OFI Crete @ AE Kifisia FC",
+     "stake": 5.0,
+     "profit": -5.0,
+     "status": "lost",
+     "playbook": "value_dog",
+     "ev": 0.0097,
+     "start": "2026-12-14T17:00:00Z"
+    },
     {
      "what": "North Dakota St Bison +12.5",
      "odds": 114,
@@ -938,100 +962,41 @@
      "playbook": "arb",
      "ev": 0.0113,
      "start": "2026-12-13T21:00:00Z"
-    },
-    {
-     "what": "Eastern Kentucky Colonels -1.5",
-     "odds": 115,
-     "book": "espnbet",
-     "game": "Lipscomb Bisons @ Eastern Kentucky Colonels",
-     "stake": 5.37,
-     "profit": 6.18,
-     "status": "won",
-     "playbook": "arb",
-     "ev": 0.0113,
-     "start": "2026-12-13T21:00:00Z"
-    },
-    {
-     "what": "Mikal Bridges Over 2.5",
-     "odds": -130,
-     "book": "betmgm",
-     "game": "New York Knicks @ Miami Heat",
-     "stake": 5.0,
-     "profit": 3.85,
-     "status": "won",
-     "playbook": "matchup_over",
-     "ev": 0.0431,
-     "start": "2026-12-13T01:40:00Z"
     }
    ],
    "journal": [
     {
-     "ts": "2026-12-14T14:30:45Z",
-     "kind": "research",
-     "text": "Research refresh for Mon Dec 14: 11 games, 251 players projected, lineups for 11 games."
-    },
-    {
-     "ts": "2026-12-14T15:01:12Z",
+     "ts": "2026-12-14T23:01:16Z",
      "kind": "props",
-     "text": "NBA matchups: 11 games, strongest spots: Mitchell Robinson ra +15% vs WSH; Davion Mitchell ast +15% vs CHI; Mitchell Robinson pra +13% vs WSH. Bought prop odds for WSH@BOS (ra, pra, ast, team totals), NY@HOU (ra, ast, pra, team totals), MIA@CHI (ast, ra, pra, "
+     "text": "NBA matchups: 11 games, strongest spots: Neemias Queta pra +16% vs WSH; Neemias Queta ra +16% vs WSH; Davion Mitchell ast +15% vs CHI. Bought prop odds for WSH@BOS (pra, ra, ast, team totals), NY@HOU (ra, ast, pra, team totals), MIA@CHI (ast, ra, pra, team tot"
     },
     {
-     "ts": "2026-12-14T15:15:42Z",
-     "kind": "research",
-     "text": "Research refresh for Mon Dec 14: 11 games, 252 players projected, lineups for 11 games."
+     "ts": "2026-12-14T23:31:08Z",
+     "kind": "props",
+     "text": "NBA matchups: 11 games, strongest spots: Neemias Queta pra +16% vs WSH; Neemias Queta ra +16% vs WSH; Davion Mitchell ast +15% vs CHI. Bought prop odds for WSH@BOS (pra, ra, ast, team totals), NY@HOU (ra, ast, pra, team totals), MIA@CHI (ast, ra, pra, team tot"
     },
     {
-     "ts": "2026-12-14T15:30:50Z",
-     "kind": "research",
-     "text": "Research refresh for Mon Dec 14: 11 games, 249 players projected, lineups for 11 games."
+     "ts": "2026-12-15T00:01:00Z",
+     "kind": "result",
+     "text": "LOST -$5.00: Braga @ +600 (FanDuel) \u2014 LOST: Braga lost by 1 [lost-closing-line, near-miss, underdog-lost]"
     },
     {
-     "ts": "2026-12-14T16:00:50Z",
-     "kind": "research",
-     "text": "Research refresh for Mon Dec 14: 11 games, 249 players projected, lineups for 11 games."
+     "ts": "2026-12-15T00:01:10Z",
+     "kind": "props",
+     "text": "NBA matchups: 8 games, strongest spots: Neemias Queta pra +16% vs WSH; Neemias Queta ra +16% vs WSH; Davion Mitchell ast +15% vs CHI. Bought prop odds for WSH@BOS (pra, ra, ast, team totals), NY@HOU (ra, ast, pra, team totals), MIA@CHI (ast, ra, pra, team tota"
     },
     {
-     "ts": "2026-12-14T16:20:43Z",
+     "ts": "2026-12-15T00:30:47Z",
      "kind": "research",
-     "text": "Research refresh for Mon Dec 14: 11 games, 249 players projected, lineups for 11 games."
+     "text": "Research refresh for Mon Dec 14: 11 games, 261 players projected, lineups for 11 games."
+    },
+    {
+     "ts": "2026-12-15T00:39:46Z",
+     "kind": "props",
+     "text": "NBA matchups: 7 games, strongest spots: Davion Mitchell ast +15% vs CHI; Josh Giddey ast +13% vs MIA; Josh Hart ra -11% vs HOU. Bought prop odds for NY@HOU (ra, ast, pra, team totals), MIA@CHI (ast, ra, pra, team totals), MIL@DAL (ra, ast, pra, team totals), M"
     }
    ],
    "curve": [
-    {
-     "ts": "2026-12-12T12:26:25Z",
-     "agent": 108.67,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-12-12T15:01:02Z",
-     "agent": 108.67,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-12-12T18:00:58Z",
-     "agent": 103.67,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-12-12T18:45:25Z",
-     "agent": 103.67,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-12-12T21:01:00Z",
-     "agent": 88.67,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-12-12T22:01:02Z",
-     "agent": 88.67,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-12-12T23:08:40Z",
-     "agent": 88.67,
-     "you": 125.1
-    },
     {
      "ts": "2026-12-12T23:39:18Z",
      "agent": 88.67,
@@ -1196,6 +1161,41 @@
      "ts": "2026-12-14T15:01:12Z",
      "agent": 107.67,
      "you": 125.1
+    },
+    {
+     "ts": "2026-12-14T18:02:46Z",
+     "agent": 107.67,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-12-14T18:30:32Z",
+     "agent": 107.67,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-12-14T22:00:55Z",
+     "agent": 102.67,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-12-14T23:01:16Z",
+     "agent": 102.67,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-12-14T23:31:08Z",
+     "agent": 102.67,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-12-15T00:01:10Z",
+     "agent": 97.67,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-12-15T00:39:46Z",
+     "agent": 97.67,
+     "you": 125.1
     }
    ],
    "runs": [
@@ -1230,7 +1230,7 @@
     }
    ],
    "efficiency": 95,
-   "profitability": 26,
+   "profitability": 24,
    "automation": "Full: GitHub Actions scan 3x daily, grade overnight and self-tune; your bets log through GitHub issues",
    "stage": "Testing",
    "stage_note": "Paper money: racing $100 to $1,000"
@@ -1261,7 +1261,7 @@
     "Premium package contents",
     "Burn Heart Cake price"
    ],
-   "age_days": 115.5,
+   "age_days": 115.9,
    "efficiency": 34,
    "profitability": 35,
    "automation": "Netlify forms take orders; site handed off for self-editing",
@@ -1271,7 +1271,7 @@
    "as_of": "2026-07-18",
    "stage": "Parked",
    "blocker": "Polygon.io key needs MacBook",
-   "age_days": 149.5,
+   "age_days": 149.9,
    "efficiency": 15,
    "profitability": 20,
    "automation": "None: never deployed",
@@ -1280,17 +1280,17 @@
  },
  "counts": {
   "high": 2,
-  "med": 3,
+  "med": 2,
   "low": 2
  },
  "health": {
-  "checked": "2026-12-14T11:24-05:00",
+  "checked": "2026-12-14T20:06-05:00",
   "mode": "action",
   "shipping": {
-   "last": "2026-12-14T09:08-05:00",
-   "age_hours": 2.3,
+   "last": "2026-12-14T20:08-05:00",
+   "age_hours": -0.0,
    "ok": true,
-   "summary": "Shipping run: nothing approved. Upkeep check passed (newest upkeep run 8:35 AM, about 5.5h old; the last three are not all failed). fix-empty-jobs still waits o"
+   "summary": "Shipping run: nothing approved. Upkeep check passed (7:33 PM run ran on 8h-old data, but the 1:35 PM run was fresh, so the last three are not all failed). fix-e"
   },
   "feeds": [
    {
@@ -1336,9 +1336,9 @@
     "business": "curiosity",
     "name": "Trading agent race",
     "ok": true,
-    "conclusion": "cancelled",
-    "at": "2026-12-14T16:05:48Z",
-    "url": "https://github.com/TeamComeback/Curiosity/actions/runs/49306040348"
+    "conclusion": "success",
+    "at": "2026-12-14T21:05:06Z",
+    "url": "https://github.com/TeamComeback/Curiosity/actions/runs/49330217651"
    },
    {
     "repo": "Fantasy-Tracker",
@@ -1361,6 +1361,15 @@
    {
     "repo": "Ingenuity",
     "business": "ingenuity",
+    "name": "Overseer check",
+    "ok": true,
+    "conclusion": "success",
+    "at": "2026-12-14T21:29:51Z",
+    "url": "https://github.com/TeamComeback/Ingenuity/actions/runs/49397500040"
+   },
+   {
+    "repo": "Ingenuity",
+    "business": "ingenuity",
     "name": "Refresh stats",
     "ok": true,
     "conclusion": "success",
@@ -1368,22 +1377,13 @@
     "url": "https://github.com/TeamComeback/Ingenuity/actions/runs/49198731705"
    },
    {
-    "repo": "Ingenuity",
-    "business": "ingenuity",
-    "name": "Overseer check",
-    "ok": true,
-    "conclusion": "success",
-    "at": "2026-12-10T14:45:40Z",
-    "url": "https://github.com/TeamComeback/Ingenuity/actions/runs/48571695969"
-   },
-   {
     "repo": "Creation",
     "business": "jobs",
     "name": "HQ data",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-14T14:07:19Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/49304804254"
+    "at": "2026-12-14T16:25:07Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/49334265396"
    },
    {
     "repo": "Creation",
@@ -1400,8 +1400,8 @@
     "name": "Agent",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-14T16:22:29Z",
-    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/49333405220"
+    "at": "2026-12-15T00:53:55Z",
+    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/49431961725"
    }
   ],
   "ok": true
