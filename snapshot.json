@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-15T03:54-05:00",
+ "updated": "2026-12-15T04:58-05:00",
  "businesses": {
   "curiosity": {
    "start": 1000.0,
    "goal": 10000.0,
    "updated": "2026-12-14T15:35-05:00",
-   "age_days": 0.5,
+   "age_days": 0.6,
    "pool_now": 1980.66,
    "pool_start": 2000.0,
    "pool_ret": -0.97,
@@ -344,7 +344,7 @@
     "denied": 0,
     "last_denied": null
    },
-   "efficiency": 92,
+   "efficiency": 90,
    "profitability": 92,
    "automation": "Full: GitHub Actions trade, plan and recap on schedule",
    "stage": "Testing",
@@ -680,7 +680,7 @@
   "ingenuity": {
    "generated": "2026-10-25T14:57:58Z",
    "data_through": "2026-09-27",
-   "age_days": 50.7,
+   "age_days": 50.8,
    "datasets": [
     {
      "label": "Batters \u00b7 season",
@@ -730,7 +730,7 @@
    "stage_note": "Feeds the day job search"
   },
   "perseverance": {
-   "updated": "2026-12-15T08:45:23Z",
+   "updated": "2026-12-15T09:45:25Z",
    "age_days": 0.0,
    "start": 100.0,
    "goal": 1000.0,
@@ -954,11 +954,6 @@
    ],
    "journal": [
     {
-     "ts": "2026-12-15T06:34:22Z",
-     "kind": "result",
-     "text": "WON +$5.46: Winthrop Eagles +20.5 @ +109 (Kalshi) \u2014 WON: Winthrop Eagles +20.5: covered by 11.5 [beat-closing-line]"
-    },
-    {
      "ts": "2026-12-15T06:36:32Z",
      "kind": "adapt",
      "text": "Closing-line value is -0.0% over 76 legs, so the market is beating my picks. Raising the minimum edge to 1.0%."
@@ -982,6 +977,11 @@
      "ts": "2026-12-15T07:15:23Z",
      "kind": "scan",
      "text": "Scout: basketball_ncaab (35), icehockey_nhl (11), basketball_nba (2), soccer_spain_copa_del_rey (8), icehockey_liiga (5), americanfootball_ncaaf (2) for 17 credits. Placed 5: KalPa -1.5 @ +170 (BetRivers); KooKoo +1.5 @ -161 (DraftKings); Northern Kentucky Nor"
+    },
+    {
+     "ts": "2026-12-15T08:58:34Z",
+     "kind": "research",
+     "text": "Research refresh for Tue Dec 15: 2 games, 49 players projected, lineups for 2 games."
     }
    ],
    "curve": [
@@ -1272,11 +1272,11 @@
   "low": 2
  },
  "health": {
-  "checked": "2026-12-15T03:54-05:00",
+  "checked": "2026-12-15T04:58-05:00",
   "mode": "action",
   "shipping": {
    "last": "2026-12-14T20:08-05:00",
-   "age_hours": 7.8,
+   "age_hours": 8.8,
    "ok": true,
    "summary": "Shipping run: nothing approved. Upkeep check passed (7:33 PM run ran on 8h-old data, but the 1:35 PM run was fresh, so the last three are not all failed). fix-e"
   },
@@ -1370,8 +1370,8 @@
     "name": "HQ data",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-15T01:06:38Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/49435154535"
+    "at": "2026-12-15T08:54:47Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/49501997255"
    },
    {
     "repo": "Creation",
@@ -1385,20 +1385,20 @@
    {
     "repo": "Perseverance",
     "business": "perseverance",
+    "name": "Agent",
+    "ok": true,
+    "conclusion": "success",
+    "at": "2026-12-15T09:46:08Z",
+    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/49511025716"
+   },
+   {
+    "repo": "Perseverance",
+    "business": "perseverance",
     "name": "Patterns",
     "ok": true,
     "conclusion": "success",
     "at": "2026-12-15T08:53:09Z",
     "url": "https://github.com/TeamComeback/Perseverance/actions/runs/49501698255"
-   },
-   {
-    "repo": "Perseverance",
-    "business": "perseverance",
-    "name": "Agent",
-    "ok": true,
-    "conclusion": "success",
-    "at": "2026-12-15T08:46:10Z",
-    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/49500478809"
    }
   ],
   "ok": true
