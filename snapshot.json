@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T08:29-05:00",
+ "updated": "2026-12-15T09:06-05:00",
  "businesses": {
   "curiosity": {
    "start": 1000.0,
@@ -680,7 +680,7 @@
   "ingenuity": {
    "generated": "2026-10-25T14:57:58Z",
    "data_through": "2026-09-27",
-   "age_days": 50.9,
+   "age_days": 51.0,
    "datasets": [
     {
      "label": "Batters \u00b7 season",
@@ -730,7 +730,7 @@
    "stage_note": "Feeds the day job search"
   },
   "perseverance": {
-   "updated": "2026-12-15T13:15:27Z",
+   "updated": "2026-12-15T14:00:36Z",
    "age_days": 0.0,
    "start": 100.0,
    "goal": 1000.0,
@@ -789,7 +789,7 @@
     "matchup_under": 0.3
    },
    "strategist_on": false,
-   "credits": 2133,
+   "credits": 2130,
    "credits_monthly": 20000,
    "per_scan": 0,
    "open_bets": [
@@ -1272,13 +1272,13 @@
   "low": 2
  },
  "health": {
-  "checked": "2026-12-15T08:29-05:00",
+  "checked": "2026-12-15T09:06-05:00",
   "mode": "action",
   "shipping": {
-   "last": "2026-12-14T20:08-05:00",
-   "age_hours": 12.4,
+   "last": "2026-12-15T09:08-05:00",
+   "age_hours": -0.0,
    "ok": true,
-   "summary": "Shipping run: nothing approved. Upkeep check passed (7:33 PM run ran on 8h-old data, but the 1:35 PM run was fresh, so the last three are not all failed). fix-e"
+   "summary": "Shipping run: nothing approved. Upkeep check passed (8:35 AM run ok on fresh data). fix-empty-jobs still waits on the CRON_TOKEN secret."
   },
   "feeds": [
    {
@@ -1367,6 +1367,15 @@
    {
     "repo": "Creation",
     "business": "jobs",
+    "name": "HQ data",
+    "ok": true,
+    "conclusion": "success",
+    "at": "2026-12-15T13:30:35Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/49551420651"
+   },
+   {
+    "repo": "Creation",
+    "business": "jobs",
     "name": "Job snapshot",
     "ok": true,
     "conclusion": "success",
@@ -1374,13 +1383,13 @@
     "url": "https://github.com/TeamComeback/Creation/actions/runs/49531644561"
    },
    {
-    "repo": "Creation",
-    "business": "jobs",
-    "name": "HQ data",
+    "repo": "Perseverance",
+    "business": "perseverance",
+    "name": "Agent",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-15T11:28:27Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/49529441720"
+    "at": "2026-12-15T14:01:26Z",
+    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/49557431079"
    },
    {
     "repo": "Perseverance",
@@ -1390,15 +1399,6 @@
     "conclusion": "success",
     "at": "2026-12-15T13:16:54Z",
     "url": "https://github.com/TeamComeback/Perseverance/actions/runs/49548738858"
-   },
-   {
-    "repo": "Perseverance",
-    "business": "perseverance",
-    "name": "Agent",
-    "ok": true,
-    "conclusion": "success",
-    "at": "2026-12-15T13:16:10Z",
-    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/49548626711"
    }
   ],
   "ok": true
