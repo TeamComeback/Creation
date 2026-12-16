@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T01:04-05:00",
+ "updated": "2026-12-16T01:48-05:00",
  "businesses": {
   "curiosity": {
    "start": 1000.0,
@@ -353,7 +353,7 @@
   "nfl": {
    "updated": "2026-12-16",
    "through_week": 14,
-   "age_days": 0.0,
+   "age_days": 0.1,
    "stake": 50.01,
    "payout": 1437.88,
    "slips": [
@@ -670,7 +670,7 @@
      "health": 75
     }
    ],
-   "efficiency": 78,
+   "efficiency": 77,
    "profitability": 56,
    "automation": "Partial: weekly stats entered by hand, site publishes from data.json",
    "stage": "Live bets",
@@ -679,7 +679,7 @@
   "ingenuity": {
    "generated": "2026-10-25T14:57:58Z",
    "data_through": "2026-09-27",
-   "age_days": 51.6,
+   "age_days": 51.7,
    "datasets": [
     {
      "label": "Batters \u00b7 season",
@@ -729,7 +729,7 @@
    "stage_note": "Feeds the day job search"
   },
   "perseverance": {
-   "updated": "2026-12-16T05:52:58Z",
+   "updated": "2026-12-16T06:38:04Z",
    "age_days": 0.0,
    "start": 100.0,
    "goal": 1000.0,
@@ -741,7 +741,7 @@
     "lost": 151,
     "push": 14,
     "roi": -0.1228,
-    "clv": 0.0077,
+    "clv": 0.008,
     "open": 5,
     "profit": -157.47,
     "staked": 1282.6
@@ -788,7 +788,7 @@
     "matchup_under": 0.3
    },
    "strategist_on": false,
-   "credits": 1530,
+   "credits": 1501,
    "credits_monthly": 20000,
    "per_scan": 150,
    "open_bets": [
@@ -1247,11 +1247,11 @@
   "low": 2
  },
  "health": {
-  "checked": "2026-12-16T01:04-05:00",
+  "checked": "2026-12-16T01:48-05:00",
   "mode": "action",
   "shipping": {
    "last": "2026-12-15T20:08-05:00",
-   "age_hours": 4.9,
+   "age_hours": 5.7,
    "ok": true,
    "summary": "Shipping run: nothing approved. Upkeep check passed (the 8:35 AM run was ok; the 7:34 PM run used 10.5h-old data, under the 14h limit, and the last three are no"
   },
@@ -1345,8 +1345,8 @@
     "name": "HQ data",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-16T05:57:33Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/49730632767"
+    "at": "2026-12-16T06:05:09Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/49731701240"
    },
    {
     "repo": "Creation",
@@ -1363,8 +1363,8 @@
     "name": "Agent",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-16T05:53:44Z",
-    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/49728996346"
+    "at": "2026-12-16T06:38:53Z",
+    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/49735396930"
    },
    {
     "repo": "Perseverance",
@@ -1372,8 +1372,8 @@
     "name": "Manual bets",
     "ok": true,
     "conclusion": "skipped",
-    "at": "2026-12-16T05:42:41Z",
-    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/49728654336"
+    "at": "2026-12-16T06:23:47Z",
+    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/49733896900"
    },
    {
     "repo": "Perseverance",
