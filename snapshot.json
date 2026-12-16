@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-16T09:06-05:00",
+ "updated": "2026-12-16T12:15-05:00",
  "businesses": {
   "curiosity": {
    "start": 1000.0,
    "goal": 10000.0,
-   "updated": "2026-12-15T15:35-05:00",
-   "age_days": 0.7,
+   "updated": "2026-12-16T12:06-05:00",
+   "age_days": 0.0,
    "pool_now": 1982.3,
    "pool_start": 2000.0,
    "pool_ret": -0.89,
-   "spy_ret": -10.41,
-   "edge": 9.52,
+   "spy_ret": -10.29,
+   "edge": 9.4,
    "leader": {
     "name": "Rapid Fire Trading",
     "equity": 1001.02,
@@ -22,18 +22,18 @@
     {
      "id": "trend",
      "name": "Trend Co.",
-     "equity": 596.91,
+     "equity": 578.91,
      "status": "active",
-     "progress_pct": 5.97,
-     "open": 0,
+     "progress_pct": 5.79,
+     "open": 1,
      "closed": 32,
      "win_rate": 15.6,
      "max_dd_pct": 58.8,
      "competing": false,
      "exhibition": true,
-     "risk_adj": -0.69,
-     "ret_pct": -40.31,
-     "note": "Passed DOV put: a 30-60 DTE ATM put on a $189 stock likely exceeds the $488 available, and raising the budget would break the normal-risk rule. Keep settled cash for a cleaner breakdown while crash radar is in the warning band."
+     "risk_adj": -0.72,
+     "ret_pct": -42.11,
+     "note": "CSTE is a stale sub-$0.16 breakdown (level 0.37 far above price) with likely illiquid puts, so passing again. Hold the STLA put to its 3.06 underlying stop and keep settled cash for a fresh breakdown that fits a normal premium budget."
     },
     {
      "id": "meanrev",
@@ -49,7 +49,7 @@
      "exhibition": false,
      "risk_adj": -0.3,
      "ret_pct": -1.87,
-     "note": "SPY is still 5.9% below its 200-day with crash radar at 65, so the no-new-risk gate holds. No positions are open (IWD and UPS already closed). Stay flat; re-check TRV, SPGI, and SCHD only after SPY closes back above its 200-day."
+     "note": "Gate holds: SPY is 6.3% below its 200-day with radar at 66, so I stay flat. MMM (0.77:1), ICE (0.59:1), and GWW (0.47:1) miss the 0.8:1 floor. AAPL, MAR, and GD sit outside Financials. TRV and SPGI wait for SPY to close back above its 200-d"
     },
     {
      "id": "volsell",
@@ -70,33 +70,33 @@
     {
      "id": "baseline",
      "name": "Index Booth (SPY)",
-     "equity": 895.85,
+     "equity": 897.06,
      "status": "active",
-     "progress_pct": 8.96,
+     "progress_pct": 8.97,
      "open": 3,
      "closed": 0,
      "win_rate": null,
-     "max_dd_pct": 10.8,
+     "max_dd_pct": 11.0,
      "competing": false,
      "exhibition": false,
-     "risk_adj": -0.96,
-     "ret_pct": -10.41,
+     "risk_adj": -0.94,
+     "ret_pct": -10.29,
      "note": ""
     },
     {
      "id": "monkey",
      "name": "Monkey Business",
-     "equity": 823.78,
+     "equity": 819.63,
      "status": "active",
-     "progress_pct": 8.24,
-     "open": 0,
+     "progress_pct": 8.2,
+     "open": 3,
      "closed": 16,
      "win_rate": 50.0,
      "max_dd_pct": 19.3,
      "competing": false,
      "exhibition": false,
-     "risk_adj": -0.91,
-     "ret_pct": -17.62,
+     "risk_adj": -0.93,
+     "ret_pct": -18.04,
      "note": ""
     },
     {
@@ -149,12 +149,6 @@
     }
    ],
    "curve": [
-    {
-     "date": "2026-11-03",
-     "racing": 2010.24,
-     "leader": 1003.56,
-     "spy": 975.23
-    },
     {
      "date": "2026-11-04",
      "racing": 2031.69,
@@ -328,24 +322,30 @@
      "racing": 1982.3,
      "leader": 1001.02,
      "spy": 895.85
+    },
+    {
+     "date": "2026-12-16",
+     "racing": 1982.3,
+     "leader": 1001.02,
+     "spy": 897.06
     }
    ],
    "health_ok": true,
    "health_bad": [],
    "regime": {
     "trend": "down",
-    "vs200": -5.9,
-    "radar": 65,
+    "vs200": -5.7,
+    "radar": 66,
     "tier": "warning"
    },
    "brain": "AI (claude-haiku-5-5)",
    "compliance": {
-    "approved": 1,
+    "approved": 6,
     "denied": 0,
     "last_denied": null
    },
-   "efficiency": 89,
-   "profitability": 98,
+   "efficiency": 100,
+   "profitability": 97,
    "automation": "Full: GitHub Actions trade, plan and recap on schedule",
    "stage": "Testing",
    "stage_note": "Paper money: proving a strategy before real capital"
@@ -353,7 +353,7 @@
   "nfl": {
    "updated": "2026-12-16",
    "through_week": 14,
-   "age_days": 0.4,
+   "age_days": 0.5,
    "stake": 50.01,
    "payout": 1437.88,
    "slips": [
@@ -670,7 +670,7 @@
      "health": 75
     }
    ],
-   "efficiency": 75,
+   "efficiency": 74,
    "profitability": 56,
    "automation": "Partial: weekly stats entered by hand, site publishes from data.json",
    "stage": "Live bets",
@@ -679,7 +679,7 @@
   "ingenuity": {
    "generated": "2026-10-25T14:57:58Z",
    "data_through": "2026-09-27",
-   "age_days": 52.0,
+   "age_days": 52.1,
    "datasets": [
     {
      "label": "Batters \u00b7 season",
@@ -729,7 +729,7 @@
    "stage_note": "Feeds the day job search"
   },
   "perseverance": {
-   "updated": "2026-12-16T14:00:33Z",
+   "updated": "2026-12-16T17:00:39Z",
    "age_days": 0.0,
    "start": 100.0,
    "goal": 1000.0,
@@ -788,9 +788,9 @@
     "matchup_under": 0.3
    },
    "strategist_on": false,
-   "credits": 1381,
+   "credits": 1317,
    "credits_monthly": 20000,
-   "per_scan": 0,
+   "per_scan": 5,
    "open_bets": [
     {
      "what": "Kiekko-Espoo -1.5",
@@ -929,42 +929,37 @@
    ],
    "journal": [
     {
-     "ts": "2026-12-16T08:54:09Z",
+     "ts": "2026-12-16T14:45:41Z",
+     "kind": "research",
+     "text": "Research refresh for Wed Dec 16: 13 games, 302 players projected, lineups for 13 games."
+    },
+    {
+     "ts": "2026-12-16T15:01:23Z",
      "kind": "props",
      "text": "NBA matchups: 13 games, strongest spots: Neemias Queta pra +17% vs WSH; Neemias Queta ra +16% vs WSH; Mitchell Robinson ra +15% vs WSH. Bought prop odds for WSH@BOS (pra, ra, ast, team totals), MIL@HOU (ra, ast, pra, team totals), NY@NO (ast, ra, team totals),"
     },
     {
-     "ts": "2026-12-16T09:10:45Z",
-     "kind": "scan",
-     "text": "No scan this run (allowance 0 credits, 1389 left this cycle)."
-    },
-    {
-     "ts": "2026-12-16T09:21:44Z",
+     "ts": "2026-12-16T15:15:47Z",
      "kind": "research",
-     "text": "Research refresh for Wed Dec 16: 13 games, 302 players projected, lineups for 13 games."
+     "text": "Research refresh for Wed Dec 16: 13 games, 300 players projected, lineups for 13 games."
     },
     {
-     "ts": "2026-12-16T10:12:35Z",
+     "ts": "2026-12-16T15:45:56Z",
      "kind": "research",
-     "text": "Research refresh for Wed Dec 16: 13 games, 302 players projected, lineups for 13 games."
+     "text": "Research refresh for Wed Dec 16: 13 games, 300 players projected, lineups for 13 games."
     },
     {
-     "ts": "2026-12-16T10:16:56Z",
-     "kind": "scan",
-     "text": "No scan this run (allowance 0 credits, 1387 left this cycle)."
-    },
-    {
-     "ts": "2026-12-16T12:52:26Z",
+     "ts": "2026-12-16T16:15:49Z",
      "kind": "research",
-     "text": "Research refresh for Wed Dec 16: 13 games, 302 players projected, lineups for 13 games."
+     "text": "Research refresh for Wed Dec 16: 13 games, 300 players projected, lineups for 13 games."
+    },
+    {
+     "ts": "2026-12-16T16:45:40Z",
+     "kind": "research",
+     "text": "Research refresh for Wed Dec 16: 13 games, 300 players projected, lineups for 13 games."
     }
    ],
    "curve": [
-    {
-     "ts": "2026-12-14T01:01:26Z",
-     "agent": 107.67,
-     "you": 125.1
-    },
     {
      "ts": "2026-12-14T01:10:29Z",
      "agent": 107.67,
@@ -1159,6 +1154,11 @@
      "ts": "2026-12-16T10:16:56Z",
      "agent": 98.52,
      "you": 125.1
+    },
+    {
+     "ts": "2026-12-16T15:01:23Z",
+     "agent": 98.52,
+     "you": 125.1
     }
    ],
    "runs": [
@@ -1224,7 +1224,7 @@
     "Premium package contents",
     "Burn Heart Cake price"
    ],
-   "age_days": 117.4,
+   "age_days": 117.6,
    "efficiency": 34,
    "profitability": 35,
    "automation": "Netlify forms take orders; site handed off for self-editing",
@@ -1234,7 +1234,7 @@
    "as_of": "2026-07-18",
    "stage": "Parked",
    "blocker": "Polygon.io key needs MacBook",
-   "age_days": 151.4,
+   "age_days": 151.6,
    "efficiency": 15,
    "profitability": 20,
    "automation": "None: never deployed",
@@ -1247,11 +1247,11 @@
   "low": 2
  },
  "health": {
-  "checked": "2026-12-16T09:06-05:00",
+  "checked": "2026-12-16T12:15-05:00",
   "mode": "action",
   "shipping": {
    "last": "2026-12-16T09:08-05:00",
-   "age_hours": -0.0,
+   "age_hours": 3.1,
    "ok": true,
    "summary": "Shipping run: nothing approved. Upkeep check failed: the last three upkeep runs (8:36 AM, 7:34 PM, 1:35 PM yesterday) all ran on stale data (7 to 10.5h old); ca"
   },
@@ -1300,8 +1300,8 @@
     "name": "Trading agent race",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-16T05:05:10Z",
-    "url": "https://github.com/TeamComeback/Curiosity/actions/runs/49723403912"
+    "at": "2026-12-16T17:05:43Z",
+    "url": "https://github.com/TeamComeback/Curiosity/actions/runs/49789033421"
    },
    {
     "repo": "Fantasy-Tracker",
@@ -1342,6 +1342,15 @@
    {
     "repo": "Creation",
     "business": "jobs",
+    "name": "HQ data",
+    "ok": true,
+    "conclusion": "success",
+    "at": "2026-12-16T14:06:44Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/49815245715"
+   },
+   {
+    "repo": "Creation",
+    "business": "jobs",
     "name": "Job snapshot",
     "ok": true,
     "conclusion": "success",
@@ -1349,22 +1358,22 @@
     "url": "https://github.com/TeamComeback/Creation/actions/runs/49741149170"
    },
    {
-    "repo": "Creation",
-    "business": "jobs",
-    "name": "HQ data",
-    "ok": true,
-    "conclusion": "success",
-    "at": "2026-12-16T06:48:53Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/49738047127"
-   },
-   {
     "repo": "Perseverance",
     "business": "perseverance",
     "name": "Agent",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-16T14:01:48Z",
-    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/49814071717"
+    "at": "2026-12-16T17:01:54Z",
+    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/49853341611"
+   },
+   {
+    "repo": "Perseverance",
+    "business": "perseverance",
+    "name": "Manual bets",
+    "ok": true,
+    "conclusion": "skipped",
+    "at": "2026-12-16T16:25:10Z",
+    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/49845679064"
    }
   ],
   "ok": true
