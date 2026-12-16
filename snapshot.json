@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T00:57-05:00",
+ "updated": "2026-12-16T01:04-05:00",
  "businesses": {
   "curiosity": {
    "start": 1000.0,
@@ -1247,11 +1247,11 @@
   "low": 2
  },
  "health": {
-  "checked": "2026-12-16T00:57-05:00",
+  "checked": "2026-12-16T01:04-05:00",
   "mode": "action",
   "shipping": {
    "last": "2026-12-15T20:08-05:00",
-   "age_hours": 4.8,
+   "age_hours": 4.9,
    "ok": true,
    "summary": "Shipping run: nothing approved. Upkeep check passed (the 8:35 AM run was ok; the 7:34 PM run used 10.5h-old data, under the 14h limit, and the last three are no"
   },
@@ -1345,8 +1345,8 @@
     "name": "HQ data",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-16T05:51:58Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/49729831577"
+    "at": "2026-12-16T05:57:33Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/49730632767"
    },
    {
     "repo": "Creation",
