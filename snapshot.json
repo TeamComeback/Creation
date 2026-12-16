@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-15T20:06-05:00",
+ "updated": "2026-12-16T00:11-05:00",
  "businesses": {
   "curiosity": {
    "start": 1000.0,
    "goal": 10000.0,
    "updated": "2026-12-15T15:35-05:00",
-   "age_days": 0.2,
+   "age_days": 0.4,
    "pool_now": 1982.3,
    "pool_start": 2000.0,
    "pool_ret": -0.89,
@@ -344,16 +344,16 @@
     "denied": 0,
     "last_denied": null
    },
-   "efficiency": 96,
+   "efficiency": 94,
    "profitability": 98,
    "automation": "Full: GitHub Actions trade, plan and recap on schedule",
    "stage": "Testing",
    "stage_note": "Paper money: proving a strategy before real capital"
   },
   "nfl": {
-   "updated": "2026-12-08",
-   "through_week": 13,
-   "age_days": 7.8,
+   "updated": "2026-12-16",
+   "through_week": 14,
+   "age_days": 0.0,
    "stake": 50.01,
    "payout": 1437.88,
    "slips": [
@@ -371,11 +371,11 @@
        "stat": "receiving yards",
        "line": 925.5,
        "dir": "over",
-       "cur": 676,
-       "played": 8,
-       "rem": 5,
-       "rate": 84.5,
-       "need": 49.9,
+       "cur": 731,
+       "played": 9,
+       "rem": 4,
+       "rate": 81.22,
+       "need": 48.62,
        "inj": "",
        "state": "ahead",
        "settled": null
@@ -388,11 +388,11 @@
        "stat": "passing touchdowns",
        "line": 25.5,
        "dir": "over",
-       "cur": 8,
-       "played": 11,
-       "rem": 5,
-       "rate": 0.73,
-       "need": 3.5,
+       "cur": 11,
+       "played": 12,
+       "rem": 4,
+       "rate": 0.92,
+       "need": 3.62,
        "inj": "",
        "state": "out of reach",
        "settled": null
@@ -405,13 +405,13 @@
        "stat": "receiving yards",
        "line": 825.5,
        "dir": "over",
-       "cur": 491,
-       "played": 10,
-       "rem": 5,
-       "rate": 49.1,
-       "need": 66.9,
+       "cur": 589,
+       "played": 11,
+       "rem": 4,
+       "rate": 53.55,
+       "need": 59.12,
        "inj": "",
-       "state": "behind",
+       "state": "on pace",
        "settled": null
       },
       {
@@ -422,11 +422,11 @@
        "stat": "receiving touchdowns",
        "line": 5.5,
        "dir": "over",
-       "cur": 4,
-       "played": 11,
-       "rem": 5,
-       "rate": 0.36,
-       "need": 0.3,
+       "cur": 5,
+       "played": 12,
+       "rem": 4,
+       "rate": 0.42,
+       "need": 0.12,
        "inj": "",
        "state": "ahead",
        "settled": null
@@ -434,10 +434,9 @@
      ],
      "alive": true,
      "weak": [
-      "Justin Herbert",
-      "DJ Moore"
+      "Justin Herbert"
      ],
-     "health": 50
+     "health": 75
     },
     {
      "key": "new",
@@ -454,12 +453,12 @@
        "line": 6.5,
        "dir": "over",
        "cur": 4,
-       "played": 10,
-       "rem": 5,
-       "rate": 0.4,
-       "need": 0.5,
+       "played": 11,
+       "rem": 4,
+       "rate": 0.36,
+       "need": 0.62,
        "inj": "Q",
-       "state": "behind",
+       "state": "far behind",
        "settled": null
       },
       {
@@ -487,11 +486,11 @@
        "stat": "receptions",
        "line": 65.5,
        "dir": "over",
-       "cur": 43,
-       "played": 12,
-       "rem": 5,
-       "rate": 3.58,
-       "need": 4.5,
+       "cur": 46,
+       "played": 13,
+       "rem": 4,
+       "rate": 3.54,
+       "need": 4.88,
        "inj": "",
        "state": "behind",
        "settled": null
@@ -504,11 +503,11 @@
        "stat": "receiving touchdowns",
        "line": 5.5,
        "dir": "over",
-       "cur": 1,
-       "played": 11,
-       "rem": 5,
-       "rate": 0.09,
-       "need": 0.9,
+       "cur": 2,
+       "played": 12,
+       "rem": 4,
+       "rate": 0.17,
+       "need": 0.88,
        "inj": "",
        "state": "out of reach",
        "settled": null
@@ -538,11 +537,11 @@
        "stat": "receiving yards",
        "line": 924.5,
        "dir": "over",
-       "cur": 495,
-       "played": 12,
-       "rem": 5,
-       "rate": 41.25,
-       "need": 85.9,
+       "cur": 552,
+       "played": 13,
+       "rem": 4,
+       "rate": 42.46,
+       "need": 93.12,
        "inj": "",
        "state": "far behind",
        "settled": null
@@ -573,9 +572,9 @@
        "dir": "over",
        "cur": 1,
        "played": 6,
-       "rem": 5,
+       "rem": 4,
        "rate": 0.17,
-       "need": -0.1,
+       "need": -0.12,
        "inj": "IR",
        "state": "won",
        "settled": "win*"
@@ -588,11 +587,11 @@
        "stat": "passing yards",
        "line": 0.5,
        "dir": "over",
-       "cur": 11,
-       "played": 12,
-       "rem": 5,
-       "rate": 0.92,
-       "need": -2.1,
+       "cur": 21,
+       "played": 13,
+       "rem": 4,
+       "rate": 1.62,
+       "need": -5.12,
        "inj": "",
        "state": "won",
        "settled": "win*"
@@ -606,10 +605,10 @@
        "line": 11.5,
        "dir": "over",
        "cur": 0,
-       "played": 11,
-       "rem": 5,
+       "played": 12,
+       "rem": 4,
        "rate": 0.0,
-       "need": 2.3,
+       "need": 2.88,
        "inj": "",
        "state": "needs a play",
        "settled": null
@@ -622,13 +621,13 @@
        "stat": "rushing yards",
        "line": 54.5,
        "dir": "over",
-       "cur": 38,
-       "played": 11,
-       "rem": 5,
-       "rate": 3.45,
-       "need": 3.3,
+       "cur": 42,
+       "played": 12,
+       "rem": 4,
+       "rate": 3.5,
+       "need": 3.12,
        "inj": "",
-       "state": "on pace",
+       "state": "ahead",
        "settled": null
       },
       {
@@ -671,8 +670,8 @@
      "health": 75
     }
    ],
-   "efficiency": 44,
-   "profitability": 47,
+   "efficiency": 78,
+   "profitability": 56,
    "automation": "Partial: weekly stats entered by hand, site publishes from data.json",
    "stage": "Live bets",
    "stage_note": "Real money on three PrizePicks slips"
@@ -680,7 +679,7 @@
   "ingenuity": {
    "generated": "2026-10-25T14:57:58Z",
    "data_through": "2026-09-27",
-   "age_days": 51.4,
+   "age_days": 51.6,
    "datasets": [
     {
      "label": "Batters \u00b7 season",
@@ -730,22 +729,22 @@
    "stage_note": "Feeds the day job search"
   },
   "perseverance": {
-   "updated": "2026-12-16T01:01:14Z",
+   "updated": "2026-12-16T04:53:08Z",
    "age_days": 0.0,
    "start": 100.0,
    "goal": 1000.0,
    "run": 3,
    "agent": {
-    "equity": 113.52,
-    "bets": 231,
+    "equity": 98.52,
+    "bets": 234,
     "won": 69,
-    "lost": 148,
+    "lost": 151,
     "push": 14,
-    "roi": -0.1124,
+    "roi": -0.1228,
     "clv": 0.0077,
-    "open": 7,
-    "profit": -142.47,
-    "staked": 1267.6
+    "open": 4,
+    "profit": -157.47,
+    "staked": 1282.6
    },
    "you": {
     "equity": 125.1,
@@ -780,8 +779,8 @@
     "matchup_under"
    ],
    "weights": {
-    "value_fav": 1.13,
-    "value_dog": 1.032,
+    "value_fav": 1.074,
+    "value_dog": 0.958,
     "longshot": 0.855,
     "arb": 1.098,
     "parlay_ev": 1.0,
@@ -789,9 +788,9 @@
     "matchup_under": 0.3
    },
    "strategist_on": false,
-   "credits": 1776,
+   "credits": 1562,
    "credits_monthly": 20000,
-   "per_scan": 9,
+   "per_scan": 0,
    "open_bets": [
     {
      "what": "Kiekko-Espoo -1.5",
@@ -804,18 +803,6 @@
      "playbook": "value_dog",
      "ev": 0.0236,
      "start": "2026-12-14T16:30:00Z"
-    },
-    {
-     "what": "Los Angeles Kings -1.5",
-     "odds": 225,
-     "book": "betrivers",
-     "game": "Los Angeles Kings @ Detroit Red Wings",
-     "stake": 5.0,
-     "profit": null,
-     "status": "open",
-     "playbook": "value_dog",
-     "ev": 0.0622,
-     "start": "2026-12-16T00:40:00Z"
     },
     {
      "what": "KalPa -1.5",
@@ -842,18 +829,6 @@
      "start": "2026-12-15T16:30:00Z"
     },
     {
-     "what": "Northern Kentucky Norse",
-     "odds": 280,
-     "book": "polymarket_us",
-     "game": "Northern Kentucky Norse @ East Tennessee St Buccaneers",
-     "stake": 5.0,
-     "profit": null,
-     "status": "open",
-     "playbook": "value_dog",
-     "ev": 0.0522,
-     "start": "2026-12-16T00:00:00Z"
-    },
-    {
      "what": "Pelicans",
      "odds": 145,
      "book": "draftkings",
@@ -864,21 +839,33 @@
      "playbook": "value_dog",
      "ev": 0.0349,
      "start": "2026-12-16T16:30:00Z"
-    },
+    }
+   ],
+   "recent": [
     {
      "what": "Milwaukee Panthers +4.5",
      "odds": 100,
      "book": "espnbet",
      "game": "Milwaukee Panthers @ Arkansas-Little Rock Trojans",
      "stake": 5.0,
-     "profit": null,
-     "status": "open",
+     "profit": -5.0,
+     "status": "lost",
      "playbook": "value_fav",
      "ev": 0.0209,
      "start": "2026-12-16T01:00:00Z"
-    }
-   ],
-   "recent": [
+    },
+    {
+     "what": "Northern Kentucky Norse",
+     "odds": 280,
+     "book": "polymarket_us",
+     "game": "Northern Kentucky Norse @ East Tennessee St Buccaneers",
+     "stake": 5.0,
+     "profit": -5.0,
+     "status": "lost",
+     "playbook": "value_dog",
+     "ev": 0.0522,
+     "start": "2026-12-16T00:00:00Z"
+    },
     {
      "what": "Danny Wolf Over 1.5",
      "odds": -128,
@@ -890,6 +877,18 @@
      "playbook": "matchup_over",
      "ev": 0.0341,
      "start": "2026-12-15T00:10:00Z"
+    },
+    {
+     "what": "Los Angeles Kings -1.5",
+     "odds": 225,
+     "book": "betrivers",
+     "game": "Los Angeles Kings @ Detroit Red Wings",
+     "stake": 5.0,
+     "profit": -5.0,
+     "status": "lost",
+     "playbook": "value_dog",
+     "ev": 0.0622,
+     "start": "2026-12-16T00:40:00Z"
     },
     {
      "what": "Memphis Grizzlies",
@@ -914,92 +913,41 @@
      "playbook": "value_fav",
      "ev": 0.0455,
      "start": "2026-12-15T01:30:00Z"
-    },
-    {
-     "what": "Braga",
-     "odds": 600,
-     "book": "fanduel",
-     "game": "Braga @ Benfica",
-     "stake": 5.0,
-     "profit": -5.0,
-     "status": "lost",
-     "playbook": "longshot",
-     "ev": 0.0629,
-     "start": "2026-12-14T20:15:00Z"
-    },
-    {
-     "what": "Cal Baptist Lancers +3.5",
-     "odds": -105,
-     "book": "espnbet",
-     "game": "Cal Baptist Lancers @ UC Davis Aggies",
-     "stake": 5.0,
-     "profit": -5.0,
-     "status": "lost",
-     "playbook": "value_fav",
-     "ev": 0.0134,
-     "start": "2026-12-15T02:00:00Z"
-    },
-    {
-     "what": "Arizona St Sun Devils",
-     "odds": 110,
-     "book": "williamhill_us",
-     "game": "Arizona St Sun Devils @ Oregon St Beavers",
-     "stake": 5.0,
-     "profit": -5.0,
-     "status": "lost",
-     "playbook": "value_dog",
-     "ev": 0.03,
-     "start": "2026-12-15T03:00:00Z"
     }
    ],
    "journal": [
     {
-     "ts": "2026-12-15T21:30:38Z",
-     "kind": "research",
-     "text": "Research refresh for Tue Dec 15: 2 games, 49 players projected, lineups for 2 games."
+     "ts": "2026-12-16T03:38:34Z",
+     "kind": "result",
+     "text": "LOST -$5.00: Northern Kentucky Norse @ +280 (Polymarket) \u2014 LOST: Northern Kentucky Norse lost by 18 [blowout, lost-closing-line, underdog-lost]"
     },
     {
-     "ts": "2026-12-15T23:00:46Z",
-     "kind": "research",
-     "text": "Research refresh for Tue Dec 15: 2 games, 49 players projected, lineups for 2 games."
+     "ts": "2026-12-16T03:38:34Z",
+     "kind": "result",
+     "text": "LOST -$5.00: Milwaukee Panthers +4.5 @ +100 (theScore Bet) \u2014 LOST: Milwaukee Panthers +4.5: missed by 10.5 [beat-closing-line]"
     },
     {
-     "ts": "2026-12-15T23:31:15Z",
-     "kind": "research",
-     "text": "Research refresh for Tue Dec 15: 2 games, 49 players projected, lineups for 2 games."
-    },
-    {
-     "ts": "2026-12-16T00:16:00Z",
+     "ts": "2026-12-16T03:38:40Z",
      "kind": "props",
-     "text": "NBA matchups: 1 games, strongest spots: Sam Merrill pra -7% vs SA; Stephon Castle ast +7% vs CLE; Devin Vassell tpm +5% vs CLE. Bought prop odds for SA@CLE (pra, ast, tpm, team totals) (6 credits). Nothing cleared the bar."
+     "text": "NBA matchups: 1 games, strongest spots: DeMar DeRozan ra -8% vs POR; Christian Braun pra -7% vs POR; Deni Avdija ast +8% vs DEN. No credits to price props this run (allowance 130). "
     },
     {
-     "ts": "2026-12-16T00:30:58Z",
-     "kind": "props",
-     "text": "NBA matchups: 1 games, strongest spots: Sam Merrill pra -7% vs SA; Stephon Castle ast +7% vs CLE; Devin Vassell tpm +5% vs CLE. Bought prop odds for SA@CLE (pra, ast, tpm, team totals) (6 credits). Nothing cleared the bar."
+     "ts": "2026-12-16T04:24:31Z",
+     "kind": "result",
+     "text": "LOST -$5.00: Los Angeles Kings -1.5 @ +225 (BetRivers) \u2014 LOST: Los Angeles Kings -1.5: missed by 4.5 [lost-closing-line]"
     },
     {
-     "ts": "2026-12-16T01:00:49Z",
-     "kind": "research",
-     "text": "Research refresh for Tue Dec 15: 2 games, 49 players projected, lineups for 2 games."
+     "ts": "2026-12-16T04:35:43Z",
+     "kind": "focus",
+     "text": "Prop prices start from the market; the model moves them in pts, reb, tpm (walk-forward test, 18,387 graded props)."
+    },
+    {
+     "ts": "2026-12-16T04:35:47Z",
+     "kind": "daily",
+     "text": "Day close \u2014 equity $98.52 (run #3), 69-151-14, ROI -12.3%, CLV +0.8%."
     }
    ],
    "curve": [
-    {
-     "ts": "2026-12-13T15:01:42Z",
-     "agent": 112.35,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-12-13T18:01:03Z",
-     "agent": 112.35,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-12-13T18:30:25Z",
-     "agent": 112.35,
-     "you": 125.1
-    },
     {
      "ts": "2026-12-13T19:04:57Z",
      "agent": 112.35,
@@ -1184,6 +1132,21 @@
      "ts": "2026-12-16T00:30:58Z",
      "agent": 113.52,
      "you": 125.1
+    },
+    {
+     "ts": "2026-12-16T03:23:36Z",
+     "agent": 113.52,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-12-16T03:38:40Z",
+     "agent": 103.52,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-12-16T04:35:47Z",
+     "agent": 98.52,
+     "you": 125.1
     }
    ],
    "runs": [
@@ -1218,7 +1181,7 @@
     }
    ],
    "efficiency": 95,
-   "profitability": 28,
+   "profitability": 25,
    "automation": "Full: GitHub Actions scan 3x daily, grade overnight and self-tune; your bets log through GitHub issues",
    "stage": "Testing",
    "stage_note": "Paper money: racing $100 to $1,000"
@@ -1249,7 +1212,7 @@
     "Premium package contents",
     "Burn Heart Cake price"
    ],
-   "age_days": 116.9,
+   "age_days": 117.0,
    "efficiency": 34,
    "profitability": 35,
    "automation": "Netlify forms take orders; site handed off for self-editing",
@@ -1259,7 +1222,7 @@
    "as_of": "2026-07-18",
    "stage": "Parked",
    "blocker": "Polygon.io key needs MacBook",
-   "age_days": 150.9,
+   "age_days": 151.0,
    "efficiency": 15,
    "profitability": 20,
    "automation": "None: never deployed",
@@ -1272,11 +1235,11 @@
   "low": 2
  },
  "health": {
-  "checked": "2026-12-15T20:06-05:00",
+  "checked": "2026-12-16T00:11-05:00",
   "mode": "action",
   "shipping": {
    "last": "2026-12-15T20:08-05:00",
-   "age_hours": -0.0,
+   "age_hours": 4.1,
    "ok": true,
    "summary": "Shipping run: nothing approved. Upkeep check passed (the 8:35 AM run was ok; the 7:34 PM run used 10.5h-old data, under the 14h limit, and the last three are no"
   },
@@ -1324,9 +1287,18 @@
     "business": "curiosity",
     "name": "Trading agent race",
     "ok": true,
-    "conclusion": "cancelled",
-    "at": "2026-12-15T21:40:42Z",
-    "url": "https://github.com/TeamComeback/Curiosity/actions/runs/49628772462"
+    "conclusion": "success",
+    "at": "2026-12-16T05:05:10Z",
+    "url": "https://github.com/TeamComeback/Curiosity/actions/runs/49723403912"
+   },
+   {
+    "repo": "Fantasy-Tracker",
+    "business": "nfl",
+    "name": "Auto-fill weekly stats",
+    "ok": true,
+    "conclusion": "success",
+    "at": "2026-12-16T05:00:20Z",
+    "url": "https://github.com/TeamComeback/Fantasy-Tracker/actions/runs/49722740228"
    },
    {
     "repo": "Fantasy-Tracker",
@@ -1338,22 +1310,13 @@
     "url": "https://github.com/TeamComeback/Fantasy-Tracker/actions/runs/49586176761"
    },
    {
-    "repo": "Fantasy-Tracker",
-    "business": "nfl",
-    "name": "Auto-fill weekly stats",
-    "ok": true,
-    "conclusion": "success",
-    "at": "2026-12-12T04:08:57Z",
-    "url": "https://github.com/TeamComeback/Fantasy-Tracker/actions/runs/48929069018"
-   },
-   {
     "repo": "Ingenuity",
     "business": "ingenuity",
     "name": "Refresh stats",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-15T08:40:09Z",
-    "url": "https://github.com/TeamComeback/Ingenuity/actions/runs/49499589269"
+    "at": "2026-12-16T05:01:40Z",
+    "url": "https://github.com/TeamComeback/Ingenuity/actions/runs/49722946896"
    },
    {
     "repo": "Ingenuity",
@@ -1370,8 +1333,8 @@
     "name": "HQ data",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-15T14:06:47Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/49558593873"
+    "at": "2026-12-16T01:06:52Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/49689604977"
    },
    {
     "repo": "Creation",
@@ -1385,11 +1348,20 @@
    {
     "repo": "Perseverance",
     "business": "perseverance",
+    "name": "Manual bets",
+    "ok": true,
+    "conclusion": "cancelled",
+    "at": "2026-12-16T05:10:25Z",
+    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/49724035198"
+   },
+   {
+    "repo": "Perseverance",
+    "business": "perseverance",
     "name": "Agent",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-16T01:02:03Z",
-    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/49688702075"
+    "at": "2026-12-16T05:12:10Z",
+    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/49722758941"
    }
   ],
   "ok": true
