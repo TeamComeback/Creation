@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-17T00:53-05:00",
+ "updated": "2026-12-17T02:48-05:00",
  "businesses": {
   "curiosity": {
    "start": 1000.0,
    "goal": 10000.0,
    "updated": "2026-12-16T15:35-05:00",
-   "age_days": 0.4,
+   "age_days": 0.5,
    "pool_now": 1982.3,
    "pool_start": 2000.0,
    "pool_ret": -0.89,
@@ -344,7 +344,7 @@
     "denied": 0,
     "last_denied": null
    },
-   "efficiency": 94,
+   "efficiency": 92,
    "profitability": 95,
    "automation": "Full: GitHub Actions trade, plan and recap on schedule",
    "stage": "Testing",
@@ -353,7 +353,7 @@
   "nfl": {
    "updated": "2026-12-16",
    "through_week": 14,
-   "age_days": 1.0,
+   "age_days": 1.1,
    "stake": 50.01,
    "payout": 1437.88,
    "slips": [
@@ -670,7 +670,7 @@
      "health": 75
     }
    ],
-   "efficiency": 71,
+   "efficiency": 70,
    "profitability": 56,
    "automation": "Partial: weekly stats entered by hand, site publishes from data.json",
    "stage": "Live bets",
@@ -679,7 +679,7 @@
   "ingenuity": {
    "generated": "2026-10-25T14:57:58Z",
    "data_through": "2026-09-27",
-   "age_days": 52.6,
+   "age_days": 52.7,
    "datasets": [
     {
      "label": "Batters \u00b7 season",
@@ -729,7 +729,7 @@
    "stage_note": "Feeds the day job search"
   },
   "perseverance": {
-   "updated": "2026-12-17T05:45:23Z",
+   "updated": "2026-12-17T07:46:16Z",
    "age_days": 0.0,
    "start": 100.0,
    "goal": 1000.0,
@@ -788,7 +788,7 @@
     "matchup_under": 0.3
    },
    "strategist_on": false,
-   "credits": 642,
+   "credits": 639,
    "credits_monthly": 20000,
    "per_scan": 0,
    "open_bets": [
@@ -929,11 +929,6 @@
    ],
    "journal": [
     {
-     "ts": "2026-12-17T01:53:34Z",
-     "kind": "props",
-     "text": "NBA matchups: 1 games, strongest spots: Jaden McDaniels ast -7% vs LAL; Jaden McDaniels ra -7% vs LAL; Matisse Thybulle ra -7% vs MIN. Bought prop odds for LAL@MIN (ast, ra, pra, tpm, team totals) (7 credits). Nothing cleared the bar."
-    },
-    {
      "ts": "2026-12-17T02:09:51Z",
      "kind": "props",
      "text": "NBA matchups: 1 games, strongest spots: Jaden McDaniels ast -7% vs LAL; Jaden McDaniels ra -7% vs LAL; Matisse Thybulle ra -7% vs MIN. Bought prop odds for LAL@MIN (ast, ra, pra, tpm, team totals) (7 credits). Nothing cleared the bar."
@@ -955,6 +950,11 @@
     },
     {
      "ts": "2026-12-17T05:08:45Z",
+     "kind": "research",
+     "text": "Research refresh for Thu Dec 17: 3 games, 70 players projected, lineups for 13 games."
+    },
+    {
+     "ts": "2026-12-17T07:44:46Z",
      "kind": "research",
      "text": "Research refresh for Thu Dec 17: 3 games, 70 players projected, lineups for 13 games."
     }
@@ -1224,7 +1224,7 @@
     "Premium package contents",
     "Burn Heart Cake price"
    ],
-   "age_days": 118.1,
+   "age_days": 118.2,
    "efficiency": 34,
    "profitability": 35,
    "automation": "Netlify forms take orders; site handed off for self-editing",
@@ -1234,7 +1234,7 @@
    "as_of": "2026-07-18",
    "stage": "Parked",
    "blocker": "Polygon.io key needs MacBook",
-   "age_days": 152.1,
+   "age_days": 152.2,
    "efficiency": 15,
    "profitability": 20,
    "automation": "None: never deployed",
@@ -1247,11 +1247,11 @@
   "low": 2
  },
  "health": {
-  "checked": "2026-12-17T00:53-05:00",
+  "checked": "2026-12-17T02:48-05:00",
   "mode": "action",
   "shipping": {
    "last": "2026-12-16T20:08-05:00",
-   "age_hours": 4.8,
+   "age_hours": 6.7,
    "ok": true,
    "summary": "Shipping run: nothing approved. Upkeep check passed (7:34 PM run ok on fresh data). fix-empty-jobs still waits on the CRON_TOKEN secret."
   },
@@ -1300,8 +1300,8 @@
     "name": "Trading agent race",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-17T01:49:36Z",
-    "url": "https://github.com/TeamComeback/Curiosity/actions/runs/49953938256"
+    "at": "2026-12-17T05:56:20Z",
+    "url": "https://github.com/TeamComeback/Curiosity/actions/runs/49987653960"
    },
    {
     "repo": "Fantasy-Tracker",
@@ -1342,6 +1342,15 @@
    {
     "repo": "Creation",
     "business": "jobs",
+    "name": "HQ data",
+    "ok": true,
+    "conclusion": "success",
+    "at": "2026-12-17T05:54:32Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/49987334005"
+   },
+   {
+    "repo": "Creation",
+    "business": "jobs",
     "name": "Job snapshot",
     "ok": true,
     "conclusion": "success",
@@ -1349,22 +1358,13 @@
     "url": "https://github.com/TeamComeback/Creation/actions/runs/49968272882"
    },
    {
-    "repo": "Creation",
-    "business": "jobs",
-    "name": "HQ data",
-    "ok": true,
-    "conclusion": "success",
-    "at": "2026-12-17T03:29:05Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/49967903708"
-   },
-   {
     "repo": "Perseverance",
     "business": "perseverance",
     "name": "Agent",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-17T05:46:16Z",
-    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/49986192789"
+    "at": "2026-12-17T07:47:07Z",
+    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/50003514026"
    },
    {
     "repo": "Perseverance",
