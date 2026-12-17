@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-17T11:06-05:00",
+ "updated": "2026-12-17T12:19-05:00",
  "businesses": {
   "curiosity": {
    "start": 1000.0,
    "goal": 10000.0,
-   "updated": "2026-12-17T10:55-05:00",
+   "updated": "2026-12-17T12:15-05:00",
    "age_days": 0.0,
-   "pool_now": 1982.49,
+   "pool_now": 1982.71,
    "pool_start": 2000.0,
-   "pool_ret": -0.88,
-   "spy_ret": -7.85,
-   "edge": 6.97,
+   "pool_ret": -0.86,
+   "spy_ret": -7.48,
+   "edge": 6.62,
    "leader": {
     "name": "Rapid Fire Trading",
-    "equity": 1001.21,
-    "ret_pct": 0.12,
+    "equity": 1001.43,
+    "ret_pct": 0.14,
     "progress_pct": 10.01,
     "days_to_goal": null
    },
@@ -22,18 +22,18 @@
     {
      "id": "trend",
      "name": "Trend Co.",
-     "equity": 581.91,
+     "equity": 574.91,
      "status": "active",
-     "progress_pct": 5.82,
+     "progress_pct": 5.75,
      "open": 1,
      "closed": 32,
      "win_rate": 15.6,
      "max_dd_pct": 58.8,
      "competing": false,
      "exhibition": true,
-     "risk_adj": -0.71,
-     "ret_pct": -41.81,
-     "note": "LEN was blocked at a $59.69 budget, so I'm trying CARR with a larger $180 premium budget instead of resubmitting the same order; keep to one new breakdown put at a time while crash radar is in the warning zone."
+     "risk_adj": -0.72,
+     "ret_pct": -42.51,
+     "note": "Crash radar is in the warning zone with one open put (STLA), so I'm taking only one new breakdown put and keeping the rest of settled cash for later setups."
     },
     {
      "id": "meanrev",
@@ -49,7 +49,7 @@
      "exhibition": false,
      "risk_adj": -0.3,
      "ret_pct": -1.87,
-     "note": "Stay flat: SPY is 3.2% below its 200-day with radar at 56 (warning). Every candidate fails the 0.8:1 reward-to-risk floor on live prices (COR ~0.64, AAPL ~0.40, WMT ~0.57, XLP ~0.40, CL ~0.51, KO ~0.30). Wait for a clean washout that clears"
+     "note": "Stay flat. At 12:05 every candidate fails the 0.8:1 floor on live prices (HLT ~0.58, ICE ~0.64, COR ~0.66, WMT ~0.56, CL ~0.43, KO ~0.29), and SPY is still below its 200-day with radar at 55. Wait for a clean washout that clears 0.8:1 or th"
     },
     {
      "id": "volsell",
@@ -70,33 +70,33 @@
     {
      "id": "baseline",
      "name": "Index Booth (SPY)",
-     "equity": 921.49,
+     "equity": 925.22,
      "status": "active",
-     "progress_pct": 9.21,
+     "progress_pct": 9.25,
      "open": 3,
      "closed": 0,
      "win_rate": null,
      "max_dd_pct": 11.0,
      "competing": false,
      "exhibition": false,
-     "risk_adj": -0.71,
-     "ret_pct": -7.85,
+     "risk_adj": -0.68,
+     "ret_pct": -7.48,
      "note": ""
     },
     {
      "id": "monkey",
      "name": "Monkey Business",
-     "equity": 845.71,
+     "equity": 847.42,
      "status": "active",
-     "progress_pct": 8.46,
+     "progress_pct": 8.47,
      "open": 4,
      "closed": 16,
      "win_rate": 50.0,
      "max_dd_pct": 19.3,
      "competing": false,
      "exhibition": false,
-     "risk_adj": -0.8,
-     "ret_pct": -15.43,
+     "risk_adj": -0.79,
+     "ret_pct": -15.26,
      "note": ""
     },
     {
@@ -118,17 +118,17 @@
     {
      "id": "scalper",
      "name": "Rapid Fire Trading",
-     "equity": 1001.21,
+     "equity": 1001.43,
      "status": "active",
      "progress_pct": 10.01,
      "open": 0,
-     "closed": 116,
-     "win_rate": 46.6,
+     "closed": 117,
+     "win_rate": 47.0,
      "max_dd_pct": 1.0,
      "competing": true,
      "exhibition": false,
-     "risk_adj": 0.02,
-     "ret_pct": 0.12,
+     "risk_adj": 0.03,
+     "ret_pct": 0.14,
      "note": "[weekly] [weekly] No retune at 15 closed trades. Stop slippage persists (-0.31% to -0.46% vs a 0.3% setting), and the two weakest entries were near VWAP (+0.03% and +0.06%) and both lost. Rel volume of 1.9x or more showed 3 wins in 4 trades"
     },
     {
@@ -325,27 +325,27 @@
     },
     {
      "date": "2026-12-17",
-     "racing": 1982.49,
-     "leader": 1001.21,
-     "spy": 921.49
+     "racing": 1982.71,
+     "leader": 1001.43,
+     "spy": 925.22
     }
    ],
    "health_ok": true,
    "health_bad": [],
    "regime": {
     "trend": "down",
-    "vs200": -3.2,
-    "radar": 56,
+    "vs200": -2.6,
+    "radar": 55,
     "tier": "warning"
    },
    "brain": "AI (claude-haiku-5-5)",
    "compliance": {
-    "approved": 2,
+    "approved": 3,
     "denied": 0,
     "last_denied": null
    },
    "efficiency": 100,
-   "profitability": 85,
+   "profitability": 83,
    "automation": "Full: GitHub Actions trade, plan and recap on schedule",
    "stage": "Testing",
    "stage_note": "Paper money: proving a strategy before real capital"
@@ -679,7 +679,7 @@
   "ingenuity": {
    "generated": "2026-10-25T14:57:58Z",
    "data_through": "2026-09-27",
-   "age_days": 53.0,
+   "age_days": 53.1,
    "datasets": [
     {
      "label": "Batters \u00b7 season",
@@ -729,7 +729,7 @@
    "stage_note": "Feeds the day job search"
   },
   "perseverance": {
-   "updated": "2026-12-17T16:01:03Z",
+   "updated": "2026-12-17T17:15:28Z",
    "age_days": 0.0,
    "start": 100.0,
    "goal": 1000.0,
@@ -929,16 +929,6 @@
    ],
    "journal": [
     {
-     "ts": "2026-12-17T15:01:07Z",
-     "kind": "props",
-     "text": "NBA matchups: 3 games, strongest spots: Donovan Clingan ra +10% vs IND; Nikola Jokic ast +9% vs ATL; Nikola Jokic ra +9% vs ATL. No credits to price props this run (allowance 0). "
-    },
-    {
-     "ts": "2026-12-17T15:30:46Z",
-     "kind": "research",
-     "text": "Research refresh for Thu Dec 17: 3 games, 68 players projected, lineups for 3 games."
-    },
-    {
      "ts": "2026-12-17T15:58:43Z",
      "kind": "focus",
      "text": "Prop prices start from the market; the model moves them in pts, reb, tpm (walk-forward test, 19,453 graded props)."
@@ -955,6 +945,16 @@
     },
     {
      "ts": "2026-12-17T16:00:42Z",
+     "kind": "research",
+     "text": "Research refresh for Thu Dec 17: 3 games, 68 players projected, lineups for 3 games."
+    },
+    {
+     "ts": "2026-12-17T16:30:50Z",
+     "kind": "research",
+     "text": "Research refresh for Thu Dec 17: 3 games, 68 players projected, lineups for 3 games."
+    },
+    {
+     "ts": "2026-12-17T17:00:58Z",
      "kind": "research",
      "text": "Research refresh for Thu Dec 17: 3 games, 68 players projected, lineups for 3 games."
     }
@@ -1224,7 +1224,7 @@
     "Premium package contents",
     "Burn Heart Cake price"
    ],
-   "age_days": 118.5,
+   "age_days": 118.6,
    "efficiency": 33,
    "profitability": 35,
    "automation": "Netlify forms take orders; site handed off for self-editing",
@@ -1234,7 +1234,7 @@
    "as_of": "2026-07-18",
    "stage": "Parked",
    "blocker": "Polygon.io key needs MacBook",
-   "age_days": 152.5,
+   "age_days": 152.6,
    "efficiency": 15,
    "profitability": 20,
    "automation": "None: never deployed",
@@ -1247,11 +1247,11 @@
   "low": 2
  },
  "health": {
-  "checked": "2026-12-17T11:06-05:00",
+  "checked": "2026-12-17T12:19-05:00",
   "mode": "action",
   "shipping": {
    "last": "2026-12-17T09:08-05:00",
-   "age_hours": 2.0,
+   "age_hours": 3.2,
    "ok": true,
    "summary": "Shipping run: nothing approved. Upkeep check passed (8:36 AM run ok on fresh data). fix-empty-jobs still waits on the CRON_TOKEN secret."
   },
@@ -1306,6 +1306,15 @@
    {
     "repo": "Fantasy-Tracker",
     "business": "nfl",
+    "name": "Auto-fill weekly stats",
+    "ok": true,
+    "conclusion": "success",
+    "at": "2026-12-17T17:12:20Z",
+    "url": "https://github.com/TeamComeback/Fantasy-Tracker/actions/runs/50110663475"
+   },
+   {
+    "repo": "Fantasy-Tracker",
+    "business": "nfl",
     "name": "Refresh injury tags",
     "ok": true,
     "conclusion": "success",
@@ -1313,22 +1322,13 @@
     "url": "https://github.com/TeamComeback/Fantasy-Tracker/actions/runs/49954765740"
    },
    {
-    "repo": "Fantasy-Tracker",
-    "business": "nfl",
-    "name": "Auto-fill weekly stats",
-    "ok": true,
-    "conclusion": "success",
-    "at": "2026-12-16T20:15:59Z",
-    "url": "https://github.com/TeamComeback/Fantasy-Tracker/actions/runs/49894658234"
-   },
-   {
     "repo": "Ingenuity",
     "business": "ingenuity",
     "name": "Refresh stats",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-16T20:17:36Z",
-    "url": "https://github.com/TeamComeback/Ingenuity/actions/runs/49895013858"
+    "at": "2026-12-17T17:13:32Z",
+    "url": "https://github.com/TeamComeback/Ingenuity/actions/runs/50110864834"
    },
    {
     "repo": "Ingenuity",
@@ -1345,8 +1345,8 @@
     "name": "HQ data",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-17T14:06:49Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/50071319810"
+    "at": "2026-12-17T16:06:50Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/50096169729"
    },
    {
     "repo": "Creation",
@@ -1360,11 +1360,29 @@
    {
     "repo": "Perseverance",
     "business": "perseverance",
+    "name": "Patterns",
+    "ok": true,
+    "conclusion": "success",
+    "at": "2026-12-17T17:18:44Z",
+    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/50111896450"
+   },
+   {
+    "repo": "Perseverance",
+    "business": "perseverance",
     "name": "Agent",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-17T16:02:00Z",
-    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/50095383707"
+    "at": "2026-12-17T17:16:21Z",
+    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/50111315014"
+   },
+   {
+    "repo": "Perseverance",
+    "business": "perseverance",
+    "name": "Manual bets",
+    "ok": true,
+    "conclusion": "success",
+    "at": "2026-12-17T16:50:39Z",
+    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/50105717156"
    },
    {
     "repo": "Perseverance",
