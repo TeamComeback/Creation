@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T08:06-05:00",
+ "updated": "2026-12-17T09:06-05:00",
  "businesses": {
   "curiosity": {
    "start": 1000.0,
@@ -353,7 +353,7 @@
   "nfl": {
    "updated": "2026-12-16",
    "through_week": 14,
-   "age_days": 1.3,
+   "age_days": 1.4,
    "stake": 50.01,
    "payout": 1437.88,
    "slips": [
@@ -670,7 +670,7 @@
      "health": 75
     }
    ],
-   "efficiency": 70,
+   "efficiency": 68,
    "profitability": 56,
    "automation": "Partial: weekly stats entered by hand, site publishes from data.json",
    "stage": "Live bets",
@@ -679,7 +679,7 @@
   "ingenuity": {
    "generated": "2026-10-25T14:57:58Z",
    "data_through": "2026-09-27",
-   "age_days": 52.9,
+   "age_days": 53.0,
    "datasets": [
     {
      "label": "Batters \u00b7 season",
@@ -729,7 +729,7 @@
    "stage_note": "Feeds the day job search"
   },
   "perseverance": {
-   "updated": "2026-12-17T13:00:32Z",
+   "updated": "2026-12-17T14:00:34Z",
    "age_days": 0.0,
    "start": 100.0,
    "goal": 1000.0,
@@ -1247,13 +1247,13 @@
   "low": 2
  },
  "health": {
-  "checked": "2026-12-17T08:06-05:00",
+  "checked": "2026-12-17T09:06-05:00",
   "mode": "action",
   "shipping": {
-   "last": "2026-12-16T20:08-05:00",
-   "age_hours": 12.0,
+   "last": "2026-12-17T09:08-05:00",
+   "age_hours": -0.0,
    "ok": true,
-   "summary": "Shipping run: nothing approved. Upkeep check passed (7:34 PM run ok on fresh data). fix-empty-jobs still waits on the CRON_TOKEN secret."
+   "summary": "Shipping run: nothing approved. Upkeep check passed (8:36 AM run ok on fresh data). fix-empty-jobs still waits on the CRON_TOKEN secret."
   },
   "feeds": [
    {
@@ -1345,8 +1345,8 @@
     "name": "HQ data",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-17T07:48:59Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/50003994514"
+    "at": "2026-12-17T13:07:27Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/50059910255"
    },
    {
     "repo": "Creation",
@@ -1363,8 +1363,8 @@
     "name": "Agent",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-17T13:01:22Z",
-    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/50058660005"
+    "at": "2026-12-17T14:01:28Z",
+    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/50070146211"
    }
   ],
   "ok": true
