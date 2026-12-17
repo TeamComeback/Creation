@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-16T22:28-05:00",
+ "updated": "2026-12-17T00:53-05:00",
  "businesses": {
   "curiosity": {
    "start": 1000.0,
    "goal": 10000.0,
    "updated": "2026-12-16T15:35-05:00",
-   "age_days": 0.3,
+   "age_days": 0.4,
    "pool_now": 1982.3,
    "pool_start": 2000.0,
    "pool_ret": -0.89,
@@ -344,7 +344,7 @@
     "denied": 0,
     "last_denied": null
    },
-   "efficiency": 95,
+   "efficiency": 94,
    "profitability": 95,
    "automation": "Full: GitHub Actions trade, plan and recap on schedule",
    "stage": "Testing",
@@ -353,7 +353,7 @@
   "nfl": {
    "updated": "2026-12-16",
    "through_week": 14,
-   "age_days": 0.9,
+   "age_days": 1.0,
    "stake": 50.01,
    "payout": 1437.88,
    "slips": [
@@ -670,7 +670,7 @@
      "health": 75
     }
    ],
-   "efficiency": 72,
+   "efficiency": 71,
    "profitability": 56,
    "automation": "Partial: weekly stats entered by hand, site publishes from data.json",
    "stage": "Live bets",
@@ -679,7 +679,7 @@
   "ingenuity": {
    "generated": "2026-10-25T14:57:58Z",
    "data_through": "2026-09-27",
-   "age_days": 52.5,
+   "age_days": 52.6,
    "datasets": [
     {
      "label": "Batters \u00b7 season",
@@ -729,22 +729,22 @@
    "stage_note": "Feeds the day job search"
   },
   "perseverance": {
-   "updated": "2026-12-17T03:24:28Z",
+   "updated": "2026-12-17T05:45:23Z",
    "age_days": 0.0,
    "start": 100.0,
    "goal": 1000.0,
    "run": 3,
    "agent": {
-    "equity": 98.52,
-    "bets": 234,
+    "equity": 93.52,
+    "bets": 235,
     "won": 69,
-    "lost": 151,
+    "lost": 152,
     "push": 14,
-    "roi": -0.1228,
-    "clv": 0.009,
+    "roi": -0.1262,
+    "clv": 0.0092,
     "open": 5,
-    "profit": -157.47,
-    "staked": 1282.6
+    "profit": -162.47,
+    "staked": 1287.6
    },
    "you": {
     "equity": 125.1,
@@ -781,16 +781,16 @@
    "weights": {
     "value_fav": 1.074,
     "value_dog": 0.958,
-    "longshot": 0.855,
+    "longshot": 0.844,
     "arb": 1.098,
     "parlay_ev": 1.0,
     "matchup_over": 0.867,
     "matchup_under": 0.3
    },
    "strategist_on": false,
-   "credits": 696,
+   "credits": 642,
    "credits_monthly": 20000,
-   "per_scan": 150,
+   "per_scan": 0,
    "open_bets": [
     {
      "what": "Kiekko-Espoo -1.5",
@@ -841,19 +841,31 @@
      "start": "2026-12-16T16:30:00Z"
     },
     {
+     "what": "Atlanta Hawks",
+     "odds": 192,
+     "book": "draftkings",
+     "game": "Atlanta Hawks @ Denver Nuggets",
+     "stake": 5.0,
+     "profit": null,
+     "status": "open",
+     "playbook": "value_dog",
+     "ev": 0.0176,
+     "start": "2026-12-18T02:10:00Z"
+    }
+   ],
+   "recent": [
+    {
      "what": "Norfolk St Spartans",
      "odds": 685,
      "book": "polymarket_us",
      "game": "Norfolk St Spartans @ Columbia Lions",
      "stake": 5.0,
-     "profit": null,
-     "status": "open",
+     "profit": -5.0,
+     "status": "lost",
      "playbook": "longshot",
      "ev": 0.0649,
      "start": "2026-12-16T23:00:00Z"
-    }
-   ],
-   "recent": [
+    },
     {
      "what": "Milwaukee Panthers +4.5",
      "odds": 100,
@@ -913,36 +925,9 @@
      "playbook": "value_dog",
      "ev": 0.0084,
      "start": "2026-12-15T01:10:00Z"
-    },
-    {
-     "what": "Winthrop Eagles +20.5",
-     "odds": 109,
-     "book": "kalshi",
-     "game": "Winthrop Eagles @ Wyoming Cowboys",
-     "stake": 5.0,
-     "profit": 5.46,
-     "status": "won",
-     "playbook": "value_fav",
-     "ev": 0.0455,
-     "start": "2026-12-15T01:30:00Z"
     }
    ],
    "journal": [
-    {
-     "ts": "2026-12-17T01:09:13Z",
-     "kind": "props",
-     "text": "NBA matchups: 1 games, strongest spots: Pete Nance ra -12% vs HOU; Tyler Herro ra -12% vs HOU; Pete Nance ast -12% vs HOU. Bought prop odds for MIL@HOU (ra, ast, pra, team totals) (6 credits). Nothing cleared the bar."
-    },
-    {
-     "ts": "2026-12-17T01:40:36Z",
-     "kind": "research",
-     "text": "Research refresh for Wed Dec 16: 13 games, 307 players projected, lineups for 13 games."
-    },
-    {
-     "ts": "2026-12-17T01:46:02Z",
-     "kind": "research",
-     "text": "Research refresh for Wed Dec 16: 13 games, 310 players projected, lineups for 13 games."
-    },
     {
      "ts": "2026-12-17T01:53:34Z",
      "kind": "props",
@@ -957,14 +942,24 @@
      "ts": "2026-12-17T03:15:03Z",
      "kind": "research",
      "text": "Research refresh for Wed Dec 16: 13 games, 313 players projected, lineups for 13 games."
+    },
+    {
+     "ts": "2026-12-17T03:28:02Z",
+     "kind": "result",
+     "text": "LOST -$5.00: Norfolk St Spartans @ +685 (Polymarket) \u2014 LOST: Norfolk St Spartans lost by 12 [beat-closing-line, underdog-lost]"
+    },
+    {
+     "ts": "2026-12-17T03:28:09Z",
+     "kind": "scan",
+     "text": "Scanned basketball_nba (2) for 7 credits. Placed 1: Atlanta Hawks @ +192 (DraftKings) Equity $93.52."
+    },
+    {
+     "ts": "2026-12-17T05:08:45Z",
+     "kind": "research",
+     "text": "Research refresh for Thu Dec 17: 3 games, 70 players projected, lineups for 13 games."
     }
    ],
    "curve": [
-    {
-     "ts": "2026-12-14T22:00:55Z",
-     "agent": 102.67,
-     "you": 125.1
-    },
     {
      "ts": "2026-12-14T23:01:16Z",
      "agent": 102.67,
@@ -1159,6 +1154,11 @@
      "ts": "2026-12-17T02:09:51Z",
      "agent": 98.52,
      "you": 125.1
+    },
+    {
+     "ts": "2026-12-17T03:28:09Z",
+     "agent": 93.52,
+     "you": 125.1
     }
    ],
    "runs": [
@@ -1224,7 +1224,7 @@
     "Premium package contents",
     "Burn Heart Cake price"
    ],
-   "age_days": 118.0,
+   "age_days": 118.1,
    "efficiency": 34,
    "profitability": 35,
    "automation": "Netlify forms take orders; site handed off for self-editing",
@@ -1234,7 +1234,7 @@
    "as_of": "2026-07-18",
    "stage": "Parked",
    "blocker": "Polygon.io key needs MacBook",
-   "age_days": 152.0,
+   "age_days": 152.1,
    "efficiency": 15,
    "profitability": 20,
    "automation": "None: never deployed",
@@ -1247,11 +1247,11 @@
   "low": 2
  },
  "health": {
-  "checked": "2026-12-16T22:28-05:00",
+  "checked": "2026-12-17T00:53-05:00",
   "mode": "action",
   "shipping": {
    "last": "2026-12-16T20:08-05:00",
-   "age_hours": 2.3,
+   "age_hours": 4.8,
    "ok": true,
    "summary": "Shipping run: nothing approved. Upkeep check passed (7:34 PM run ok on fresh data). fix-empty-jobs still waits on the CRON_TOKEN secret."
   },
@@ -1342,20 +1342,20 @@
    {
     "repo": "Creation",
     "business": "jobs",
-    "name": "HQ data",
+    "name": "Job snapshot",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-17T01:08:01Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/49947781917"
+    "at": "2026-12-17T03:31:16Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/49968272882"
    },
    {
     "repo": "Creation",
     "business": "jobs",
-    "name": "Job snapshot",
+    "name": "HQ data",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-16T22:20:54Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/49919489635"
+    "at": "2026-12-17T03:29:05Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/49967903708"
    },
    {
     "repo": "Perseverance",
@@ -1363,8 +1363,17 @@
     "name": "Agent",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-17T03:28:56Z",
-    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/49967772430"
+    "at": "2026-12-17T05:46:16Z",
+    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/49986192789"
+   },
+   {
+    "repo": "Perseverance",
+    "business": "perseverance",
+    "name": "Manual bets",
+    "ok": true,
+    "conclusion": "skipped",
+    "at": "2026-12-17T04:24:06Z",
+    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/49974776865"
    },
    {
     "repo": "Perseverance",
@@ -1372,8 +1381,8 @@
     "name": "Widget feed",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-17T03:23:10Z",
-    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/49967010112"
+    "at": "2026-12-17T04:20:23Z",
+    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/49974759083"
    }
   ],
   "ok": true
