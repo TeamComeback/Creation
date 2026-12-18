@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-17T20:06-05:00",
+ "updated": "2026-12-17T21:39-05:00",
  "businesses": {
   "curiosity": {
    "start": 1000.0,
    "goal": 10000.0,
    "updated": "2026-12-17T15:35-05:00",
-   "age_days": 0.2,
+   "age_days": 0.3,
    "pool_now": 1982.71,
    "pool_start": 2000.0,
    "pool_ret": -0.86,
@@ -344,7 +344,7 @@
     "denied": 0,
     "last_denied": null
    },
-   "efficiency": 96,
+   "efficiency": 95,
    "profitability": 81,
    "automation": "Full: GitHub Actions trade, plan and recap on schedule",
    "stage": "Testing",
@@ -353,7 +353,7 @@
   "nfl": {
    "updated": "2026-12-16",
    "through_week": 14,
-   "age_days": 1.8,
+   "age_days": 1.9,
    "stake": 50.01,
    "payout": 1437.88,
    "slips": [
@@ -679,7 +679,7 @@
   "ingenuity": {
    "generated": "2026-10-25T14:57:58Z",
    "data_through": "2026-09-27",
-   "age_days": 53.4,
+   "age_days": 53.5,
    "datasets": [
     {
      "label": "Batters \u00b7 season",
@@ -729,7 +729,7 @@
    "stage_note": "Feeds the day job search"
   },
   "perseverance": {
-   "updated": "2026-12-18T00:53:30Z",
+   "updated": "2026-12-18T02:38:27Z",
    "age_days": 0.0,
    "start": 100.0,
    "goal": 1000.0,
@@ -741,7 +741,7 @@
     "lost": 152,
     "push": 14,
     "roi": -0.1262,
-    "clv": 0.0092,
+    "clv": 0.0094,
     "open": 5,
     "profit": -162.47,
     "staked": 1287.6
@@ -788,7 +788,7 @@
     "matchup_under": 0.3
    },
    "strategist_on": false,
-   "credits": 95720,
+   "credits": 95507,
    "credits_monthly": 20000,
    "per_scan": 400,
    "open_bets": [
@@ -929,21 +929,6 @@
    ],
    "journal": [
     {
-     "ts": "2026-12-17T23:17:27Z",
-     "kind": "research",
-     "text": "Backtester (3982 credits): Agent's bets: 223 of 235 settled legs have a closing price; average CLV +0.9% (beating the close). Prop model side, 5832 lines: CLV -4.0% on average, positive on 6%; the market moved toward the model 57% of the time it moved (2714 li"
-    },
-    {
-     "ts": "2026-12-17T23:17:54Z",
-     "kind": "props",
-     "text": "NBA matchups: 2 games, strongest spots: Donovan Clingan ra +10% vs IND; Ja Morant pra +9% vs IND; Pascal Siakam tpm -7% vs POR. Bought prop odds for DAL@PHI (ast, ra, pra, tpm, team totals) (7 credits). Nothing cleared the bar."
-    },
-    {
-     "ts": "2026-12-17T23:30:12Z",
-     "kind": "scan",
-     "text": "Scanned basketball_nba (10), basketball_ncaab (37), soccer_italy_serie_a (2), basketball_wncaab (5), americanfootball_nfl (1), icehockey_nhl (16), basketball_euroleague (6), soccer_germany_bundesliga (1), mma_mixed_martial_arts (5), icehockey_pwhl (2), basketb"
-    },
-    {
      "ts": "2026-12-17T23:31:59Z",
      "kind": "props",
      "text": "NBA matchups: 2 games, strongest spots: Donovan Clingan ra +10% vs IND; Ja Morant pra +9% vs IND; Pascal Siakam tpm -7% vs POR. Bought prop odds for DAL@PHI (ast, ra, pra, tpm, team totals) (7 credits). Nothing cleared the bar."
@@ -957,19 +942,24 @@
      "ts": "2026-12-18T00:38:54Z",
      "kind": "props",
      "text": "NBA matchups: 1 games, strongest spots: Nikola Jokic ast +9% vs ATL; Nikola Jokic ra +9% vs ATL; Jamal Murray ast +7% vs ATL. Bought prop odds for ATL@DEN (ast, ra, pra, tpm, team totals) (7 credits). Nothing cleared the bar."
+    },
+    {
+     "ts": "2026-12-18T01:23:35Z",
+     "kind": "props",
+     "text": "NBA matchups: 1 games, strongest spots: Nikola Jokic ast +9% vs ATL; Nikola Jokic ra +9% vs ATL; Jamal Murray ast +7% vs ATL. Bought prop odds for ATL@DEN (ast, ra, pra, tpm, team totals) (7 credits). Nothing cleared the bar."
+    },
+    {
+     "ts": "2026-12-18T01:38:51Z",
+     "kind": "props",
+     "text": "NBA matchups: 1 games, strongest spots: Nikola Jokic ast +9% vs ATL; Nikola Jokic ra +9% vs ATL; Jamal Murray ast +7% vs ATL. Bought prop odds for ATL@DEN (ast, ra, pra, tpm, team totals) (7 credits). Nothing cleared the bar."
+    },
+    {
+     "ts": "2026-12-18T02:24:40Z",
+     "kind": "research",
+     "text": "Research refresh for Thu Dec 17: 3 games, 68 players projected, lineups for 3 games."
     }
    ],
    "curve": [
-    {
-     "ts": "2026-12-15T14:35:22Z",
-     "agent": 113.52,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-12-15T14:57:48Z",
-     "agent": 113.52,
-     "you": 125.1
-    },
     {
      "ts": "2026-12-15T15:00:56Z",
      "agent": 113.52,
@@ -1159,6 +1149,16 @@
      "ts": "2026-12-18T00:38:54Z",
      "agent": 93.52,
      "you": 125.1
+    },
+    {
+     "ts": "2026-12-18T01:23:35Z",
+     "agent": 93.52,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-12-18T01:38:51Z",
+     "agent": 93.52,
+     "you": 125.1
     }
    ],
    "runs": [
@@ -1247,11 +1247,11 @@
   "low": 2
  },
  "health": {
-  "checked": "2026-12-17T20:06-05:00",
+  "checked": "2026-12-17T21:39-05:00",
   "mode": "action",
   "shipping": {
    "last": "2026-12-17T20:08-05:00",
-   "age_hours": -0.0,
+   "age_hours": 1.5,
    "ok": true,
    "summary": "Shipping run: nothing approved. Upkeep check passed (6:38 PM run ok on fresh data). fix-empty-jobs still waits on the CRON_TOKEN secret."
   },
@@ -1299,9 +1299,9 @@
     "business": "curiosity",
     "name": "Trading agent race",
     "ok": true,
-    "conclusion": "cancelled",
-    "at": "2026-12-17T21:40:49Z",
-    "url": "https://github.com/TeamComeback/Curiosity/actions/runs/50160330401"
+    "conclusion": "success",
+    "at": "2026-12-18T01:33:18Z",
+    "url": "https://github.com/TeamComeback/Curiosity/actions/runs/50202018705"
    },
    {
     "repo": "Fantasy-Tracker",
@@ -1345,8 +1345,8 @@
     "name": "HQ data",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-18T01:02:15Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/50197560621"
+    "at": "2026-12-18T01:06:44Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/50198242358"
    },
    {
     "repo": "Creation",
@@ -1360,20 +1360,20 @@
    {
     "repo": "Perseverance",
     "business": "perseverance",
-    "name": "Agent",
+    "name": "Widget feed",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-18T00:54:23Z",
-    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/50195164764"
+    "at": "2026-12-18T02:34:40Z",
+    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/50210358603"
    },
    {
     "repo": "Perseverance",
     "business": "perseverance",
-    "name": "Manual bets",
+    "name": "Agent",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-17T22:30:12Z",
-    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/50173121298"
+    "at": "2026-12-18T02:39:21Z",
+    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/50209892553"
    }
   ],
   "ok": true
