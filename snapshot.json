@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T07:46-05:00",
+ "updated": "2026-12-18T09:06-05:00",
  "businesses": {
   "curiosity": {
    "start": 1000.0,
@@ -353,7 +353,7 @@
   "nfl": {
    "updated": "2026-12-16",
    "through_week": 14,
-   "age_days": 2.3,
+   "age_days": 2.4,
    "stake": 50.01,
    "payout": 1437.88,
    "slips": [
@@ -679,7 +679,7 @@
   "ingenuity": {
    "generated": "2026-10-25T14:57:58Z",
    "data_through": "2026-09-27",
-   "age_days": 53.9,
+   "age_days": 54.0,
    "datasets": [
     {
      "label": "Batters \u00b7 season",
@@ -729,7 +729,7 @@
    "stage_note": "Feeds the day job search"
   },
   "perseverance": {
-   "updated": "2026-12-18T12:45:32Z",
+   "updated": "2026-12-18T14:00:53Z",
    "age_days": 0.0,
    "start": 100.0,
    "goal": 1000.0,
@@ -788,9 +788,9 @@
     "matchup_under": 0.3
    },
    "strategist_on": false,
-   "credits": 94825,
+   "credits": 94750,
    "credits_monthly": 20000,
-   "per_scan": 287,
+   "per_scan": 193,
    "open_bets": [
     {
      "what": "Kiekko-Espoo -1.5",
@@ -1247,13 +1247,13 @@
   "low": 2
  },
  "health": {
-  "checked": "2026-12-18T07:46-05:00",
+  "checked": "2026-12-18T09:06-05:00",
   "mode": "action",
   "shipping": {
-   "last": "2026-12-17T20:08-05:00",
-   "age_hours": 11.6,
+   "last": "2026-12-18T09:08-05:00",
+   "age_hours": -0.0,
    "ok": true,
-   "summary": "Shipping run: nothing approved. Upkeep check passed (6:38 PM run ok on fresh data). fix-empty-jobs still waits on the CRON_TOKEN secret."
+   "summary": "Shipping run: nothing approved. Upkeep check passed (8:36 AM run ok on fresh data). fix-empty-jobs still waits on the CRON_TOKEN secret."
   },
   "feeds": [
    {
@@ -1342,6 +1342,15 @@
    {
     "repo": "Creation",
     "business": "jobs",
+    "name": "HQ data",
+    "ok": true,
+    "conclusion": "success",
+    "at": "2026-12-18T12:47:32Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/50298219293"
+   },
+   {
+    "repo": "Creation",
+    "business": "jobs",
     "name": "Job snapshot",
     "ok": true,
     "conclusion": "success",
@@ -1349,22 +1358,22 @@
     "url": "https://github.com/TeamComeback/Creation/actions/runs/50259524222"
    },
    {
-    "repo": "Creation",
-    "business": "jobs",
-    "name": "HQ data",
-    "ok": true,
-    "conclusion": "success",
-    "at": "2026-12-18T07:19:11Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/50247017255"
-   },
-   {
     "repo": "Perseverance",
     "business": "perseverance",
     "name": "Agent",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-18T12:46:09Z",
-    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/50298008577"
+    "at": "2026-12-18T14:02:03Z",
+    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/50310492145"
+   },
+   {
+    "repo": "Perseverance",
+    "business": "perseverance",
+    "name": "Manual bets",
+    "ok": true,
+    "conclusion": "skipped",
+    "at": "2026-12-18T12:57:39Z",
+    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/50299969102"
    },
    {
     "repo": "Perseverance",
