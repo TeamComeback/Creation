@@ -23,7 +23,7 @@
   "business": "nfl",
   "severity": "med",
   "title": "Justin Herbert is out of reach on Goat Whale",
-  "detail": "Producing 0.92/game, needs 3.62/game over 4 games for over 25.5 passing touchdowns.",
+  "detail": "Producing 1/game, needs 4.17/game over 3 games for over 25.5 passing touchdowns.",
   "action": "Watch usage and injury news. One more miss likely sinks this slip."
  },
  {
@@ -58,7 +58,7 @@
   "agent": "memory",
   "business": "screener",
   "severity": "low",
-  "title": "Stock screener has sat undeployed for 153 days",
+  "title": "Stock screener has sat undeployed for 154 days",
   "detail": "Curiosity's agents now scan a 7,000-symbol universe on their own, which covers most of what the screener was for.",
   "action": "Decide: deploy it, fold its charts into Curiosity, or archive it."
  }
