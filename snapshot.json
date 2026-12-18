@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-18T11:53-05:00",
+ "updated": "2026-12-18T12:38-05:00",
  "businesses": {
   "curiosity": {
    "start": 1000.0,
    "goal": 10000.0,
-   "updated": "2026-12-18T11:35-05:00",
+   "updated": "2026-12-18T12:36-05:00",
    "age_days": 0.0,
    "pool_now": 1982.71,
    "pool_start": 2000.0,
    "pool_ret": -0.86,
-   "spy_ret": -5.98,
-   "edge": 5.12,
+   "spy_ret": -5.92,
+   "edge": 5.06,
    "leader": {
     "name": "Rapid Fire Trading",
     "equity": 1001.43,
@@ -22,18 +22,18 @@
     {
      "id": "trend",
      "name": "Trend Co.",
-     "equity": 570.54,
+     "equity": 551.3,
      "status": "active",
-     "progress_pct": 5.71,
+     "progress_pct": 5.51,
      "open": 4,
      "closed": 32,
      "win_rate": 15.6,
-     "max_dd_pct": 58.8,
+     "max_dd_pct": 59.5,
      "competing": false,
      "exhibition": true,
-     "risk_adj": -0.73,
-     "ret_pct": -42.95,
-     "note": "Passed on TE: sub-$1 put unlikely to fit the 30-60 DTE budget, two breakdown puts are already open, and Broad market/other is my worst sector. Holding existing stops while SPY is in a downtrend and crash radar is at 46."
+     "risk_adj": -0.75,
+     "ret_pct": -44.87,
+     "note": "Passed on TE again: Broad market/other is my worst sector (-$221 over 11 trades), two breakdown puts are already open, and SPY is in a downtrend with crash radar at 46. Holding existing stops and waiting for a clean 3x-volume breakout in an"
     },
     {
      "id": "meanrev",
@@ -49,7 +49,7 @@
      "exhibition": false,
      "risk_adj": -0.3,
      "ret_pct": -1.87,
-     "note": "Stay flat: SPY is 1.2% below its 200-day with radar at 46 (warning). LLY is about 0.57:1 reward-to-risk, fails the 0.8:1 floor, and is Health Care, an avoid sector. SPDN is about 1.26:1 but is an inverse ETF in Broad market/other, an avoid "
+     "note": "Stay flat. SPY is below its 200-day (radar 46), so the gate is closed. LLY fails the 0.8:1 floor at about 0.57:1 and is Health Care, an avoid sector. SPDN and DOG clear the ratio but are inverse ETFs in Broad market/other, an avoid sector t"
     },
     {
      "id": "volsell",
@@ -70,9 +70,9 @@
     {
      "id": "baseline",
      "name": "Index Booth (SPY)",
-     "equity": 940.19,
+     "equity": 940.84,
      "status": "active",
-     "progress_pct": 9.4,
+     "progress_pct": 9.41,
      "open": 3,
      "closed": 0,
      "win_rate": null,
@@ -80,13 +80,13 @@
      "competing": false,
      "exhibition": false,
      "risk_adj": -0.54,
-     "ret_pct": -5.98,
+     "ret_pct": -5.92,
      "note": ""
     },
     {
      "id": "monkey",
      "name": "Monkey Business",
-     "equity": 853.91,
+     "equity": 854.36,
      "status": "active",
      "progress_pct": 8.54,
      "open": 3,
@@ -95,8 +95,8 @@
      "max_dd_pct": 19.3,
      "competing": false,
      "exhibition": false,
-     "risk_adj": -0.76,
-     "ret_pct": -14.61,
+     "risk_adj": -0.75,
+     "ret_pct": -14.56,
      "note": ""
     },
     {
@@ -327,14 +327,14 @@
      "date": "2026-12-18",
      "racing": 1982.71,
      "leader": 1001.43,
-     "spy": 940.19
+     "spy": 940.84
     }
    ],
    "health_ok": true,
    "health_bad": [],
    "regime": {
     "trend": "down",
-    "vs200": -1.2,
+    "vs200": -1.1,
     "radar": 46,
     "tier": "warning"
    },
@@ -345,7 +345,7 @@
     "last_denied": null
    },
    "efficiency": 100,
-   "profitability": 76,
+   "profitability": 75,
    "automation": "Full: GitHub Actions trade, plan and recap on schedule",
    "stage": "Testing",
    "stage_note": "Paper money: proving a strategy before real capital"
@@ -719,17 +719,16 @@
    "stage_note": "Offseason: model work before next season"
   },
   "jobs": {
-   "count": 0,
-   "top": [],
-   "efficiency": 35,
+   "error": "HTTP Error 503: Service Unavailable",
+   "efficiency": 20,
    "profitability": 0,
-   "automation": "Daily scan 10:45 AM from the GitHub snapshot job, which also saves matches to the repo so restarts don't lose them",
-   "last_scan_seen": null,
+   "count": null,
+   "automation": "Daily scan from the GitHub snapshot job (needs the CRON_TOKEN secret); Render free tier",
    "stage": "Pipeline",
    "stage_note": "Feeds the day job search"
   },
   "perseverance": {
-   "updated": "2026-12-18T16:45:33Z",
+   "updated": "2026-12-18T17:30:54Z",
    "age_days": 0.0,
    "start": 100.0,
    "goal": 1000.0,
@@ -788,7 +787,7 @@
     "matchup_under": 0.3
    },
    "strategist_on": false,
-   "credits": 94521,
+   "credits": 94465,
    "credits_monthly": 20000,
    "per_scan": 400,
    "open_bets": [
@@ -941,11 +940,6 @@
    ],
    "journal": [
     {
-     "ts": "2026-12-18T15:01:44Z",
-     "kind": "props",
-     "text": "NBA matchups: 12 games, strongest spots: Karl-Anthony Towns ra +17% vs WSH; Karl-Anthony Towns pra +16% vs WSH; Jalen Brunson ast +16% vs WSH. Bought prop odds for NY@WSH (ra, pra, ast, tpm, team totals), SAC@NO (ast, ra, pra, tpm, team totals), HOU@MEM (ra, t"
-    },
-    {
      "ts": "2026-12-18T15:30:47Z",
      "kind": "research",
      "text": "Research refresh for Fri Dec 18: 12 games, 285 players projected, lineups for 12 games."
@@ -967,6 +961,11 @@
     },
     {
      "ts": "2026-12-18T16:30:51Z",
+     "kind": "research",
+     "text": "Research refresh for Fri Dec 18: 12 games, 286 players projected, lineups for 12 games."
+    },
+    {
+     "ts": "2026-12-18T17:01:11Z",
      "kind": "research",
      "text": "Research refresh for Fri Dec 18: 12 games, 286 players projected, lineups for 12 games."
     }
@@ -1236,7 +1235,7 @@
     "Premium package contents",
     "Burn Heart Cake price"
    ],
-   "age_days": 119.5,
+   "age_days": 119.6,
    "efficiency": 33,
    "profitability": 35,
    "automation": "Netlify forms take orders; site handed off for self-editing",
@@ -1246,7 +1245,7 @@
    "as_of": "2026-07-18",
    "stage": "Parked",
    "blocker": "Polygon.io key needs MacBook",
-   "age_days": 153.5,
+   "age_days": 153.6,
    "efficiency": 15,
    "profitability": 20,
    "automation": "None: never deployed",
@@ -1259,11 +1258,11 @@
   "low": 2
  },
  "health": {
-  "checked": "2026-12-18T11:53-05:00",
+  "checked": "2026-12-18T12:38-05:00",
   "mode": "action",
   "shipping": {
    "last": "2026-12-18T09:08-05:00",
-   "age_hours": 2.8,
+   "age_hours": 3.5,
    "ok": true,
    "summary": "Shipping run: nothing approved. Upkeep check passed (8:36 AM run ok on fresh data). fix-empty-jobs still waits on the CRON_TOKEN secret."
   },
@@ -1288,9 +1287,9 @@
    },
    {
     "name": "Job board",
-    "ok": true,
-    "via": "web",
-    "error": ""
+    "ok": false,
+    "via": "none",
+    "error": "HTTP Error 503: Service Unavailable"
    },
    {
     "name": "Perseverance",
@@ -1311,9 +1310,9 @@
     "business": "curiosity",
     "name": "Trading agent race",
     "ok": true,
-    "conclusion": "success",
-    "at": "2026-12-18T05:27:52Z",
-    "url": "https://github.com/TeamComeback/Curiosity/actions/runs/50232365294"
+    "conclusion": "cancelled",
+    "at": "2026-12-18T17:35:45Z",
+    "url": "https://github.com/TeamComeback/Curiosity/actions/runs/50342387309"
    },
    {
     "repo": "Fantasy-Tracker",
@@ -1357,8 +1356,8 @@
     "name": "HQ data",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-18T14:27:50Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/50315326743"
+    "at": "2026-12-18T16:54:34Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/50343126947"
    },
    {
     "repo": "Creation",
@@ -1372,20 +1371,20 @@
    {
     "repo": "Perseverance",
     "business": "perseverance",
+    "name": "Agent",
+    "ok": true,
+    "conclusion": "success",
+    "at": "2026-12-18T17:31:39Z",
+    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/50350042581"
+   },
+   {
+    "repo": "Perseverance",
+    "business": "perseverance",
     "name": "Patterns",
     "ok": true,
     "conclusion": "success",
     "at": "2026-12-18T16:53:30Z",
     "url": "https://github.com/TeamComeback/Perseverance/actions/runs/50342931699"
-   },
-   {
-    "repo": "Perseverance",
-    "business": "perseverance",
-    "name": "Agent",
-    "ok": true,
-    "conclusion": "success",
-    "at": "2026-12-18T16:46:22Z",
-    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/50341512425"
    },
    {
     "repo": "Perseverance",
@@ -1406,6 +1405,6 @@
     "url": "https://github.com/TeamComeback/Perseverance/actions/runs/50336744812"
    }
   ],
-  "ok": true
+  "ok": false
  }
 }
