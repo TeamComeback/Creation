@@ -9,13 +9,13 @@
   "action": "Automate a closing-line grab 60-90 min before first pitch next season."
  },
  {
-  "id": "src-jobs",
-  "agent": "staleness",
+  "id": "empty-jobs",
+  "agent": "watchdog",
   "business": "jobs",
   "severity": "high",
-  "title": "Job board is unreachable",
-  "detail": "HTTP Error 503: Service Unavailable",
-  "action": "Open creation-lc6a.onrender.com to wake it, then check the Job snapshot run in GitHub Actions."
+  "title": "Job board is empty: no scan has run",
+  "detail": "The board only fills when something calls its scan. The outside scheduler (cron-job.org) stopped after Oct 26, so every match aged out of the 14-day window on Nov 9. The GitHub snapshot job can now run the scan itself every morning, but it needs the board's scan password.",
+  "action": "At a computer: copy CRON_TOKEN from Render (creation-lc6a, Environment) into GitHub: TeamComeback/Creation, Settings, Secrets and variables, Actions, New secret named CRON_TOKEN. Scans start the next morning."
  },
  {
   "id": "pace-herbert",
@@ -43,6 +43,24 @@
   "title": "Week 1 newsletter isn't built yet",
   "detail": "The draft was Oct 18 and the season is underway. The Dan storyline is ready to open with.",
   "action": "Publish issue 1 by Mon Oct 26."
+ },
+ {
+  "id": "wf-creation-hq-data",
+  "agent": "watchdog",
+  "business": "jobs",
+  "severity": "med",
+  "title": "Creation: the \"HQ data\" automation failed on its last run",
+  "detail": "Last run ended failure at 2026-12-18T20:08:16Z.",
+  "action": "Have the company agent read the failed run's log and repair it."
+ },
+ {
+  "id": "wf-creation-job-snapshot",
+  "agent": "watchdog",
+  "business": "jobs",
+  "severity": "med",
+  "title": "Creation: the \"Job snapshot\" automation failed on its last run",
+  "detail": "Last run ended failure at 2026-12-18T19:17:02Z.",
+  "action": "Have the company agent read the failed run's log and repair it."
  },
  {
   "id": "strategist-perseverance",

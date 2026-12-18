@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-18T13:55-05:00",
+ "updated": "2026-12-18T18:42-05:00",
  "businesses": {
   "curiosity": {
    "start": 1000.0,
    "goal": 10000.0,
-   "updated": "2026-12-18T13:35-05:00",
-   "age_days": 0.0,
+   "updated": "2026-12-18T15:36-05:00",
+   "age_days": 0.1,
    "pool_now": 1982.71,
    "pool_start": 2000.0,
    "pool_ret": -0.86,
-   "spy_ret": -6.02,
-   "edge": 5.16,
+   "spy_ret": -5.97,
+   "edge": 5.11,
    "leader": {
     "name": "Rapid Fire Trading",
     "equity": 1001.43,
@@ -22,18 +22,18 @@
     {
      "id": "trend",
      "name": "Trend Co.",
-     "equity": 559.74,
+     "equity": 547.05,
      "status": "active",
-     "progress_pct": 5.6,
+     "progress_pct": 5.47,
      "open": 4,
      "closed": 32,
      "win_rate": 15.6,
      "max_dd_pct": 59.5,
      "competing": false,
      "exhibition": true,
-     "risk_adj": -0.74,
-     "ret_pct": -44.03,
-     "note": "Passed on TE again: sub-$1 put unlikely to fit a 30-60 DTE budget, Broad market/other is my worst sector (-$221), and the 1.04 stop is about 50% above price. Holding existing stops while SPY is in a downtrend and crash radar is 46."
+     "risk_adj": -0.76,
+     "ret_pct": -45.3,
+     "note": "Passed on TE again: its only put doesn't fit the 30-60 DTE budget, Broad market/other is my worst sector (-$221), and SPY is in a downtrend with crash radar at 46. Holding existing stops and waiting for a 3x-volume breakout in an establishe"
     },
     {
      "id": "meanrev",
@@ -49,7 +49,7 @@
      "exhibition": false,
      "risk_adj": -0.3,
      "ret_pct": -1.87,
-     "note": "Stay flat: SPY is below its 200-day (radar 46), LLY fails the 0.8:1 floor (about 0.5:1) and is Health Care, an avoid sector. SPDN clears the ratio (about 1.26:1) but is an inverse ETF in the avoid Broad market/other sector, so it doesn't fi"
+     "note": "Stay flat: SPY is below its 200-day (radar 46, warning), LLY fails the 0.8:1 floor (about 0.46:1) and is Health Care, and SPDN is an inverse ETF in the avoid sector. Wait for the ICE/CME triggers."
     },
     {
      "id": "volsell",
@@ -70,7 +70,7 @@
     {
      "id": "baseline",
      "name": "Index Booth (SPY)",
-     "equity": 939.78,
+     "equity": 940.28,
      "status": "active",
      "progress_pct": 9.4,
      "open": 3,
@@ -79,40 +79,40 @@
      "max_dd_pct": 11.0,
      "competing": false,
      "exhibition": false,
-     "risk_adj": -0.55,
-     "ret_pct": -6.02,
+     "risk_adj": -0.54,
+     "ret_pct": -5.97,
      "note": ""
     },
     {
      "id": "monkey",
      "name": "Monkey Business",
-     "equity": 857.39,
+     "equity": 855.68,
      "status": "active",
-     "progress_pct": 8.57,
+     "progress_pct": 8.56,
      "open": 3,
      "closed": 17,
      "win_rate": 52.9,
      "max_dd_pct": 19.3,
      "competing": false,
      "exhibition": false,
-     "risk_adj": -0.74,
-     "ret_pct": -14.26,
+     "risk_adj": -0.75,
+     "ret_pct": -14.43,
      "note": ""
     },
     {
      "id": "blackswan",
      "name": "Black Swan & Co.",
-     "equity": -411.26,
+     "equity": -359.26,
      "status": "eliminated",
-     "progress_pct": -4.11,
+     "progress_pct": -3.59,
      "open": 1,
      "closed": 6,
      "win_rate": 16.7,
      "max_dd_pct": 141.1,
      "competing": false,
      "exhibition": true,
-     "risk_adj": -1.0,
-     "ret_pct": -141.13,
+     "risk_adj": -0.96,
+     "ret_pct": -135.93,
      "note": "Per-trade cap is now $61.91. Skip SH and TLT: SH would double the PSQ hedge and TLT costs more than the cap. If the ALNY spread is blocked for cost, the next step is a cheaper, narrower spread rather than a larger budget."
     },
     {
@@ -327,7 +327,7 @@
      "date": "2026-12-18",
      "racing": 1982.71,
      "leader": 1001.43,
-     "spy": 939.78
+     "spy": 940.28
     }
    ],
    "health_ok": true,
@@ -344,7 +344,7 @@
     "denied": 0,
     "last_denied": null
    },
-   "efficiency": 100,
+   "efficiency": 98,
    "profitability": 76,
    "automation": "Full: GitHub Actions trade, plan and recap on schedule",
    "stage": "Testing",
@@ -353,7 +353,7 @@
   "nfl": {
    "updated": "2026-12-18",
    "through_week": 15,
-   "age_days": 0.6,
+   "age_days": 0.8,
    "stake": 50.01,
    "payout": 1437.88,
    "slips": [
@@ -670,7 +670,7 @@
      "health": 75
     }
    ],
-   "efficiency": 74,
+   "efficiency": 72,
    "profitability": 56,
    "automation": "Partial: weekly stats entered by hand, site publishes from data.json",
    "stage": "Live bets",
@@ -679,7 +679,7 @@
   "ingenuity": {
    "generated": "2026-10-25T14:57:58Z",
    "data_through": "2026-09-27",
-   "age_days": 54.2,
+   "age_days": 54.4,
    "datasets": [
     {
      "label": "Batters \u00b7 season",
@@ -719,16 +719,17 @@
    "stage_note": "Offseason: model work before next season"
   },
   "jobs": {
-   "error": "HTTP Error 503: Service Unavailable",
-   "efficiency": 20,
+   "count": 0,
+   "top": [],
+   "efficiency": 35,
    "profitability": 0,
-   "count": null,
-   "automation": "Daily scan from the GitHub snapshot job (needs the CRON_TOKEN secret); Render free tier",
+   "automation": "Daily scan 10:45 AM from the GitHub snapshot job, which also saves matches to the repo so restarts don't lose them",
+   "last_scan_seen": null,
    "stage": "Pipeline",
    "stage_note": "Feeds the day job search"
   },
   "perseverance": {
-   "updated": "2026-12-18T18:45:30Z",
+   "updated": "2026-12-18T23:35:28Z",
    "age_days": 0.0,
    "start": 100.0,
    "goal": 1000.0,
@@ -787,7 +788,7 @@
     "matchup_under": 0.3
    },
    "strategist_on": false,
-   "credits": 94319,
+   "credits": 90141,
    "credits_monthly": 20000,
    "per_scan": 400,
    "open_bets": [
@@ -940,72 +941,37 @@
    ],
    "journal": [
     {
-     "ts": "2026-12-18T17:45:49Z",
-     "kind": "research",
-     "text": "Research refresh for Fri Dec 18: 12 games, 286 players projected, lineups for 12 games."
-    },
-    {
-     "ts": "2026-12-18T18:02:35Z",
-     "kind": "research",
-     "text": "Research refresh for Fri Dec 18: 12 games, 286 players projected, lineups for 12 games."
-    },
-    {
-     "ts": "2026-12-18T18:04:14Z",
-     "kind": "result",
-     "text": "PUSH $0.00: Kiekko-Espoo -1.5 @ +185 (BetRivers) \u2014 PUSH: Voided (no final score) [beat-closing-line, void]"
-    },
-    {
-     "ts": "2026-12-18T18:04:32Z",
+     "ts": "2026-12-18T23:03:05Z",
      "kind": "props",
-     "text": "NBA matchups: 12 games, strongest spots: Karl-Anthony Towns ra +17% vs WSH; Karl-Anthony Towns pra +16% vs WSH; Jalen Brunson ast +16% vs WSH. Bought prop odds for NY@WSH (ra, pra, ast, tpm, team totals), SAC@NO (ast, ra, pra, tpm, team totals), HOU@MEM (ra, t"
+     "text": "NBA matchups: 3 games, strongest spots: Mikel Brown Jr. ra -9% vs ORL; Sam Merrill ra -9% vs DET; Jaxson Hayes pra -8% vs BOS. Bought prop odds for UTAH@BOS (pra, ast, ra, tpm, team totals), CLE@DET (ra, ast, pra, tpm, team totals), ORL@BKN (ra, pra, ast, tpm,"
     },
     {
-     "ts": "2026-12-18T18:23:03Z",
+     "ts": "2026-12-18T23:15:57Z",
      "kind": "research",
-     "text": "Research refresh for Fri Dec 18: 12 games, 286 players projected, lineups for 12 games."
+     "text": "Research refresh for Fri Dec 18: 12 games, 290 players projected, lineups for 12 games."
     },
     {
-     "ts": "2026-12-18T18:30:49Z",
+     "ts": "2026-12-18T23:17:59Z",
+     "kind": "props",
+     "text": "NBA matchups: 3 games, strongest spots: Karl-Anthony Towns ra +17% vs WSH; Karl-Anthony Towns pra +16% vs WSH; Jalen Brunson ast +16% vs WSH. Bought prop odds for NY@WSH (ra, pra, ast, tpm, team totals), OKC@CHA (ra, pra, ast, tpm, team totals), GS@TOR (ra, as"
+    },
+    {
+     "ts": "2026-12-18T23:31:00Z",
      "kind": "research",
-     "text": "Research refresh for Fri Dec 18: 12 games, 286 players projected, lineups for 12 games."
+     "text": "Research refresh for Fri Dec 18: 12 games, 292 players projected, lineups for 12 games."
+    },
+    {
+     "ts": "2026-12-18T23:32:47Z",
+     "kind": "props",
+     "text": "NBA matchups: 9 games, strongest spots: Karl-Anthony Towns ra +17% vs WSH; Karl-Anthony Towns pra +16% vs WSH; Jalen Brunson ast +16% vs WSH. Bought prop odds for NY@WSH (ra, pra, ast, tpm, team totals), SAC@NO (ast, ra, pra, tpm, team totals), HOU@MEM (ra, tp"
+    },
+    {
+     "ts": "2026-12-18T23:35:28Z",
+     "kind": "scan",
+     "text": "Scanned basketball_nba (12), soccer_italy_serie_a (4), soccer_germany_bundesliga (5), basketball_ncaab (107), soccer_spain_la_liga (4), mma_mixed_martial_arts (29), americanfootball_nfl (2), icehockey_nhl (16), soccer_epl (5), soccer_efl_champ (11), soccer_ger"
     }
    ],
    "curve": [
-    {
-     "ts": "2026-12-16T00:30:58Z",
-     "agent": 113.52,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-12-16T03:23:36Z",
-     "agent": 113.52,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-12-16T03:38:40Z",
-     "agent": 103.52,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-12-16T04:35:47Z",
-     "agent": 98.52,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-12-16T05:08:14Z",
-     "agent": 98.52,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-12-16T07:21:07Z",
-     "agent": 98.52,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-12-16T08:54:09Z",
-     "agent": 98.52,
-     "you": 125.1
-    },
     {
      "ts": "2026-12-16T09:10:45Z",
      "agent": 98.52,
@@ -1170,6 +1136,41 @@
      "ts": "2026-12-18T18:04:32Z",
      "agent": 103.12,
      "you": 125.1
+    },
+    {
+     "ts": "2026-12-18T19:40:52Z",
+     "agent": 103.12,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-12-18T22:32:42Z",
+     "agent": 103.12,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-12-18T22:40:13Z",
+     "agent": 103.12,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-12-18T23:03:05Z",
+     "agent": 103.12,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-12-18T23:17:59Z",
+     "agent": 103.12,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-12-18T23:32:47Z",
+     "agent": 103.12,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-12-18T23:35:28Z",
+     "agent": 103.12,
+     "you": 125.1
     }
    ],
    "runs": [
@@ -1235,7 +1236,7 @@
     "Premium package contents",
     "Burn Heart Cake price"
    ],
-   "age_days": 119.6,
+   "age_days": 119.8,
    "efficiency": 33,
    "profitability": 35,
    "automation": "Netlify forms take orders; site handed off for self-editing",
@@ -1245,7 +1246,7 @@
    "as_of": "2026-07-18",
    "stage": "Parked",
    "blocker": "Polygon.io key needs MacBook",
-   "age_days": 153.6,
+   "age_days": 153.8,
    "efficiency": 15,
    "profitability": 20,
    "automation": "None: never deployed",
@@ -1254,15 +1255,15 @@
  },
  "counts": {
   "high": 2,
-  "med": 3,
+  "med": 5,
   "low": 2
  },
  "health": {
-  "checked": "2026-12-18T13:55-05:00",
+  "checked": "2026-12-18T18:42-05:00",
   "mode": "action",
   "shipping": {
    "last": "2026-12-18T09:08-05:00",
-   "age_hours": 4.8,
+   "age_hours": 9.6,
    "ok": true,
    "summary": "Shipping run: nothing approved. Upkeep check passed (8:36 AM run ok on fresh data). fix-empty-jobs still waits on the CRON_TOKEN secret."
   },
@@ -1287,9 +1288,9 @@
    },
    {
     "name": "Job board",
-    "ok": false,
-    "via": "none",
-    "error": "HTTP Error 503: Service Unavailable"
+    "ok": true,
+    "via": "web",
+    "error": ""
    },
    {
     "name": "Perseverance",
@@ -1310,9 +1311,9 @@
     "business": "curiosity",
     "name": "Trading agent race",
     "ok": true,
-    "conclusion": "cancelled",
-    "at": "2026-12-18T17:35:45Z",
-    "url": "https://github.com/TeamComeback/Curiosity/actions/runs/50342387309"
+    "conclusion": "success",
+    "at": "2026-12-18T22:31:09Z",
+    "url": "https://github.com/TeamComeback/Curiosity/actions/runs/50389642141"
    },
    {
     "repo": "Fantasy-Tracker",
@@ -1354,19 +1355,19 @@
     "repo": "Creation",
     "business": "jobs",
     "name": "HQ data",
-    "ok": true,
-    "conclusion": "success",
-    "at": "2026-12-18T17:50:31Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/50353749857"
+    "ok": false,
+    "conclusion": "failure",
+    "at": "2026-12-18T20:08:16Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/50378471883"
    },
    {
     "repo": "Creation",
     "business": "jobs",
     "name": "Job snapshot",
-    "ok": true,
-    "conclusion": "success",
-    "at": "2026-12-18T08:45:01Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/50259524222"
+    "ok": false,
+    "conclusion": "failure",
+    "at": "2026-12-18T19:17:02Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/50369214382"
    },
    {
     "repo": "Perseverance",
@@ -1374,26 +1375,8 @@
     "name": "Agent",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-18T18:46:18Z",
-    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/50363853332"
-   },
-   {
-    "repo": "Perseverance",
-    "business": "perseverance",
-    "name": "Patterns",
-    "ok": true,
-    "conclusion": "success",
-    "at": "2026-12-18T16:53:30Z",
-    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/50342931699"
-   },
-   {
-    "repo": "Perseverance",
-    "business": "perseverance",
-    "name": "Manual bets",
-    "ok": true,
-    "conclusion": "skipped",
-    "at": "2026-12-18T16:20:24Z",
-    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/50336758422"
+    "at": "2026-12-18T23:42:57Z",
+    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/50412301662"
    },
    {
     "repo": "Perseverance",
@@ -1401,8 +1384,8 @@
     "name": "Widget feed",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-18T16:21:28Z",
-    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/50336744812"
+    "at": "2026-12-18T22:55:34Z",
+    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/50405642206"
    }
   ],
   "ok": false
