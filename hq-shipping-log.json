@@ -599,6 +599,16 @@
       "note": "No code change: the 4-day void already works and nothing is stuck. The earlier stuck bets voided on time (KooKoo on Dec 1 at 18:00Z, 4 days and 1.5 hours after its Nov 27 start; Teraji vs Amador on Dec 3 at 11:28Z, 1.5 hours after its 4-day mark). The three bets in the item are not a week old: Sport +1.5 and Lukko -1.5 started Dec 2 at 16:30Z, so they pass 4 days at 16:30Z today and void on the next grading cycle after that (stake back, paper money only). Francis Waitai started Dec 4 at 10:00Z and voids after 10:00Z on Dec 8. The void check runs on every grading pass and the scores call costs 2 credits per sport, so credit use is unchanged. Betting rules and the $5 minimum are untouched; whether to keep betting Liiga and boxing stays with you (q12).",
       "owner_action": "None for this item. q12 still waits on you: keep betting Liiga and boxing, which can only ever void, or drop them.",
       "at": "2026-12-06T09:20-05:00"
+    },
+    {
+      "id": "fix-wf-creation-hq-data",
+      "status": "shipped",
+      "repo": "TeamComeback/Creation",
+      "link": "https://github.com/TeamComeback/Creation/actions/runs/50378471883",
+      "commit": "",
+      "note": "No code change. The failed run (schedule, Dec 18, 20:07Z) failed at the very first step, actions/checkout, before the collector or the publish step ran, so the cause is on GitHub's side, not the job-board 503 and not a git conflict on hq-data. The next scheduled runs (23:42Z and 00:54Z) both succeeded and snapshots kept publishing, so a retry guard would not have changed anything. A one-off failure with nothing to fix; the hq-data dispatch at the end of this run also confirms the workflow starts.",
+      "owner_action": "None.",
+      "at": "2026-12-18T20:10-05:00"
     }
   ],
   "runs": [
@@ -1525,6 +1535,15 @@
       "tokens": 8000,
       "by_company": {
         "hq": 8000
+      }
+    },
+    {
+      "id": "r20261219T0105ship",
+      "time": "2026-12-18T20:10-05:00",
+      "summary": "Shipping run: closed fix-wf-creation-hq-data with no code change (the Dec 18 failed run died at the checkout step on GitHub's side; the next two scheduled runs passed). Upkeep check passed (7:58 PM run ok on fresh data). fix-empty-jobs still waits on the CRON_TOKEN secret.",
+      "tokens": 10000,
+      "by_company": {
+        "hq": 10000
       }
     }
   ]
