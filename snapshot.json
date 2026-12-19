@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T19:55-05:00",
+ "updated": "2026-12-18T20:06-05:00",
  "businesses": {
   "curiosity": {
    "start": 1000.0,
@@ -729,7 +729,7 @@
    "stage_note": "Feeds the day job search"
   },
   "perseverance": {
-   "updated": "2026-12-19T00:38:36Z",
+   "updated": "2026-12-19T00:54:26Z",
    "age_days": 0.0,
    "start": 100.0,
    "goal": 1000.0,
@@ -741,7 +741,7 @@
     "lost": 152,
     "push": 15,
     "roi": -0.1178,
-    "clv": 0.0095,
+    "clv": 0.0101,
     "open": 6,
     "profit": -152.87,
     "staked": 1297.6
@@ -788,7 +788,7 @@
     "matchup_under": 0.3
    },
    "strategist_on": false,
-   "credits": 89964,
+   "credits": 89902,
    "credits_monthly": 20000,
    "per_scan": 400,
    "open_bets": [
@@ -941,11 +941,6 @@
    ],
    "journal": [
     {
-     "ts": "2026-12-18T23:35:28Z",
-     "kind": "scan",
-     "text": "Scanned basketball_nba (12), soccer_italy_serie_a (4), soccer_germany_bundesliga (5), basketball_ncaab (107), soccer_spain_la_liga (4), mma_mixed_martial_arts (29), americanfootball_nfl (2), icehockey_nhl (16), soccer_epl (5), soccer_efl_champ (11), soccer_ger"
-    },
-    {
      "ts": "2026-12-18T23:45:50Z",
      "kind": "research",
      "text": "Research refresh for Fri Dec 18: 12 games, 294 players projected, lineups for 12 games."
@@ -969,6 +964,11 @@
      "ts": "2026-12-19T00:03:50Z",
      "kind": "props",
      "text": "NBA matchups: 3 games, strongest spots: Mikel Brown Jr. ra -9% vs ORL; Sam Merrill ra -9% vs DET; Jaxson Hayes pra -8% vs BOS. Bought prop odds for UTAH@BOS (pra, ast, ra, tpm, team totals), CLE@DET (ra, ast, pra, tpm, team totals), ORL@BKN (ra, pra, ast, tpm,"
+    },
+    {
+     "ts": "2026-12-19T00:53:51Z",
+     "kind": "research",
+     "text": "Research refresh for Fri Dec 18: 12 games, 292 players projected, lineups for 12 games."
     }
    ],
    "curve": [
@@ -1259,13 +1259,13 @@
   "low": 2
  },
  "health": {
-  "checked": "2026-12-18T19:55-05:00",
+  "checked": "2026-12-18T20:06-05:00",
   "mode": "action",
   "shipping": {
-   "last": "2026-12-18T09:08-05:00",
-   "age_hours": 10.8,
+   "last": "2026-12-18T20:10-05:00",
+   "age_hours": -0.1,
    "ok": true,
-   "summary": "Shipping run: nothing approved. Upkeep check passed (8:36 AM run ok on fresh data). fix-empty-jobs still waits on the CRON_TOKEN secret."
+   "summary": "Shipping run: closed fix-wf-creation-hq-data with no code change (the Dec 18 failed run died at the checkout step on GitHub's side; the next two scheduled runs "
   },
   "feeds": [
    {
@@ -1354,20 +1354,20 @@
    {
     "repo": "Creation",
     "business": "jobs",
+    "name": "HQ data",
+    "ok": true,
+    "conclusion": "success",
+    "at": "2026-12-19T00:55:37Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/50421538562"
+   },
+   {
+    "repo": "Creation",
+    "business": "jobs",
     "name": "Job snapshot",
     "ok": true,
     "conclusion": "success",
     "at": "2026-12-18T23:53:20Z",
     "url": "https://github.com/TeamComeback/Creation/actions/runs/50413782746"
-   },
-   {
-    "repo": "Creation",
-    "business": "jobs",
-    "name": "HQ data",
-    "ok": true,
-    "conclusion": "success",
-    "at": "2026-12-18T23:43:18Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/50412404350"
    },
    {
     "repo": "Perseverance",
