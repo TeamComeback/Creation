@@ -45,24 +45,6 @@
   "action": "Publish issue 1 by Mon Oct 26."
  },
  {
-  "id": "wf-creation-hq-data",
-  "agent": "watchdog",
-  "business": "jobs",
-  "severity": "med",
-  "title": "Creation: the \"HQ data\" automation failed on its last run",
-  "detail": "Last run ended failure at 2026-12-18T20:08:16Z.",
-  "action": "Have the company agent read the failed run's log and repair it."
- },
- {
-  "id": "wf-creation-job-snapshot",
-  "agent": "watchdog",
-  "business": "jobs",
-  "severity": "med",
-  "title": "Creation: the \"Job snapshot\" automation failed on its last run",
-  "detail": "Last run ended failure at 2026-12-18T19:17:02Z.",
-  "action": "Have the company agent read the failed run's log and repair it."
- },
- {
   "id": "strategist-perseverance",
   "agent": "efficiency",
   "business": "perseverance",
