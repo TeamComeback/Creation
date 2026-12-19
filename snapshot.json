@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T12:06-05:00",
+ "updated": "2026-12-19T12:15-05:00",
  "businesses": {
   "curiosity": {
    "start": 1000.0,
@@ -1236,7 +1236,7 @@
     "Premium package contents",
     "Burn Heart Cake price"
    ],
-   "age_days": 120.5,
+   "age_days": 120.6,
    "efficiency": 33,
    "profitability": 35,
    "automation": "Netlify forms take orders; site handed off for self-editing",
@@ -1246,7 +1246,7 @@
    "as_of": "2026-07-18",
    "stage": "Parked",
    "blocker": "Polygon.io key needs MacBook",
-   "age_days": 154.5,
+   "age_days": 154.6,
    "efficiency": 15,
    "profitability": 20,
    "automation": "None: never deployed",
@@ -1259,11 +1259,11 @@
   "low": 2
  },
  "health": {
-  "checked": "2026-12-19T12:06-05:00",
+  "checked": "2026-12-19T12:15-05:00",
   "mode": "action",
   "shipping": {
    "last": "2026-12-18T20:10-05:00",
-   "age_hours": 15.9,
+   "age_hours": 16.1,
    "ok": false,
    "summary": "Shipping run: closed fix-wf-creation-hq-data with no code change (the Dec 18 failed run died at the checkout step on GitHub's side; the next two scheduled runs "
   },
@@ -1357,8 +1357,8 @@
     "name": "HQ data",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-19T16:55:25Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/50513824551"
+    "at": "2026-12-19T17:06:14Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/50515024538"
    },
    {
     "repo": "Creation",
