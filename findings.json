@@ -22,7 +22,7 @@
   "agent": "watchdog",
   "business": "hq",
   "severity": "high",
-  "title": "No shipping run in 17 hours",
+  "title": "No shipping run in 19 hours",
   "detail": "Approved changes are built by a twice-daily run in the HQ setup chat. It has missed at least one slot, so anything you approve will sit until it resumes.",
   "action": "Open the HQ setup chat and send: resume shipping"
  },
@@ -40,8 +40,8 @@
   "agent": "settlement",
   "business": "perseverance",
   "severity": "med",
-  "title": "3 paper bets should be graded by now",
-  "detail": "Games started more than 2 days ago but the bets are still open: KalPa -1.5; KooKoo +1.5; Pelicans.",
+  "title": "1 paper bet should be graded by now",
+  "detail": "Games started more than 2 days ago but the bets are still open: Pelicans.",
   "action": "Check the overnight grading run; bets void automatically after 4 days with no final score."
  },
  {

@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-19T12:56-05:00",
+ "updated": "2026-12-19T15:28-05:00",
  "businesses": {
   "curiosity": {
    "start": 1000.0,
    "goal": 10000.0,
    "updated": "2026-12-18T15:36-05:00",
-   "age_days": 0.9,
+   "age_days": 1.0,
    "pool_now": 1982.71,
    "pool_start": 2000.0,
    "pool_ret": -0.86,
@@ -353,7 +353,7 @@
   "nfl": {
    "updated": "2026-12-18",
    "through_week": 15,
-   "age_days": 1.5,
+   "age_days": 1.6,
    "stake": 50.01,
    "payout": 1437.88,
    "slips": [
@@ -679,7 +679,7 @@
   "ingenuity": {
    "generated": "2026-10-25T14:57:58Z",
    "data_through": "2026-09-27",
-   "age_days": 55.1,
+   "age_days": 55.2,
    "datasets": [
     {
      "label": "Batters \u00b7 season",
@@ -729,22 +729,22 @@
    "stage_note": "Feeds the day job search"
   },
   "perseverance": {
-   "updated": "2026-12-19T17:54:41Z",
+   "updated": "2026-12-19T20:15:47Z",
    "age_days": 0.0,
    "start": 100.0,
    "goal": 1000.0,
    "run": 3,
    "agent": {
     "equity": 102.72,
-    "bets": 240,
+    "bets": 242,
     "won": 71,
     "lost": 153,
-    "push": 16,
-    "roi": -0.1168,
-    "clv": 0.0102,
+    "push": 18,
+    "roi": -0.1146,
+    "clv": 0.0104,
     "open": 6,
     "profit": -153.27,
-    "staked": 1312.6
+    "staked": 1337.53
    },
    "you": {
     "equity": 125.1,
@@ -782,40 +782,16 @@
     "value_fav": 1.074,
     "value_dog": 1.029,
     "longshot": 0.844,
-    "arb": 1.098,
+    "arb": 1.09,
     "parlay_ev": 1.0,
     "matchup_over": 0.9,
     "matchup_under": 0.3
    },
    "strategist_on": false,
-   "credits": 84898,
+   "credits": 84715,
    "credits_monthly": 20000,
    "per_scan": 400,
    "open_bets": [
-    {
-     "what": "KalPa -1.5",
-     "odds": 170,
-     "book": "betrivers",
-     "game": "KalPa @ KooKoo",
-     "stake": 9.35,
-     "profit": null,
-     "status": "open",
-     "playbook": "arb",
-     "ev": 0.0123,
-     "start": "2026-12-15T16:30:00Z"
-    },
-    {
-     "what": "KooKoo +1.5",
-     "odds": -161,
-     "book": "draftkings",
-     "game": "KalPa @ KooKoo",
-     "stake": 15.58,
-     "profit": null,
-     "status": "open",
-     "playbook": "arb",
-     "ev": 0.0123,
-     "start": "2026-12-15T16:30:00Z"
-    },
     {
      "what": "Pelicans",
      "odds": 145,
@@ -863,6 +839,30 @@
      "playbook": "value_dog",
      "ev": 0.0111,
      "start": "2026-12-20T12:30:00Z"
+    },
+    {
+     "what": "Buffalo Sabres",
+     "odds": -125,
+     "book": "betrivers",
+     "game": "Los Angeles Kings @ Buffalo Sabres",
+     "stake": 12.73,
+     "profit": null,
+     "status": "open",
+     "playbook": "arb",
+     "ev": 0.0225,
+     "start": "2026-12-20T23:10:00Z"
+    },
+    {
+     "what": "Los Angeles Kings",
+     "odds": 137,
+     "book": "williamhill_us",
+     "game": "Los Angeles Kings @ Buffalo Sabres",
+     "stake": 9.67,
+     "profit": null,
+     "status": "open",
+     "playbook": "arb",
+     "ev": 0.0225,
+     "start": "2026-12-20T23:10:00Z"
     }
    ],
    "recent": [
@@ -941,52 +941,37 @@
    ],
    "journal": [
     {
-     "ts": "2026-12-19T15:47:00Z",
-     "kind": "research",
-     "text": "Research refresh for Sat Dec 19: 4 games, 85 players projected, lineups for 4 games."
+     "ts": "2026-12-19T18:01:14Z",
+     "kind": "props",
+     "text": "NBA matchups: 4 games, strongest spots: Donovan Clingan ra -11% vs CHA; Corey Kispert ra -8% vs ORL; Grayson Allen ra -8% vs POR. Bought prop odds for LAL@DEN (ra, ast, pra, tpm, team totals), ORL@ATL (ra, pra, ast, tpm, team totals), CHI@DAL (ast, pra, ra, tp"
     },
     {
-     "ts": "2026-12-19T16:15:45Z",
-     "kind": "research",
-     "text": "Research refresh for Sat Dec 19: 4 games, 85 players projected, lineups for 4 games."
+     "ts": "2026-12-19T18:30:35Z",
+     "kind": "scan",
+     "text": "Scout: americanfootball_nfl (14), soccer_italy_serie_a (6), soccer_spain_la_liga (6), basketball_nba (4), basketball_ncaab (70), soccer_germany_bundesliga (3), mma_mixed_martial_arts (17), icehockey_nhl (16), soccer_epl (4), soccer_france_coupe_de_france (8), "
     },
     {
-     "ts": "2026-12-19T16:45:41Z",
+     "ts": "2026-12-19T19:01:32Z",
      "kind": "research",
-     "text": "Research refresh for Sat Dec 19: 4 games, 85 players projected, lineups for 4 games."
+     "text": "Research refresh for Sat Dec 19: 4 games, 87 players projected, lineups for 4 games."
     },
     {
-     "ts": "2026-12-19T17:15:45Z",
-     "kind": "research",
-     "text": "Research refresh for Sat Dec 19: 4 games, 85 players projected, lineups for 4 games."
+     "ts": "2026-12-19T19:04:42Z",
+     "kind": "scan",
+     "text": "Scanned americanfootball_nfl (14), soccer_italy_serie_a (6), basketball_ncaab (58), soccer_spain_la_liga (6), basketball_nba (4), soccer_germany_bundesliga (3), mma_mixed_martial_arts (15), icehockey_nhl (16), soccer_epl (4), basketball_wncaab (6), boxing_boxi"
     },
     {
-     "ts": "2026-12-19T17:45:41Z",
+     "ts": "2026-12-19T19:45:51Z",
      "kind": "research",
-     "text": "Research refresh for Sat Dec 19: 4 games, 85 players projected, lineups for 4 games."
+     "text": "Research refresh for Sat Dec 19: 4 games, 88 players projected, lineups for 4 games."
     },
     {
-     "ts": "2026-12-19T17:54:06Z",
+     "ts": "2026-12-19T20:00:50Z",
      "kind": "research",
-     "text": "Research refresh for Sat Dec 19: 4 games, 85 players projected, lineups for 4 games."
+     "text": "Research refresh for Sat Dec 19: 4 games, 88 players projected, lineups for 4 games."
     }
    ],
    "curve": [
-    {
-     "ts": "2026-12-16T23:32:17Z",
-     "agent": 98.52,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-12-16T23:48:23Z",
-     "agent": 98.52,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-12-17T00:01:01Z",
-     "agent": 98.52,
-     "you": 125.1
-    },
     {
      "ts": "2026-12-17T00:26:38Z",
      "agent": 98.52,
@@ -1171,6 +1156,21 @@
      "ts": "2026-12-19T15:15:29Z",
      "agent": 102.72,
      "you": 125.1
+    },
+    {
+     "ts": "2026-12-19T18:01:14Z",
+     "agent": 102.72,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-12-19T18:30:35Z",
+     "agent": 102.72,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-12-19T19:04:42Z",
+     "agent": 102.72,
+     "you": 125.1
     }
    ],
    "runs": [
@@ -1236,7 +1236,7 @@
     "Premium package contents",
     "Burn Heart Cake price"
    ],
-   "age_days": 120.6,
+   "age_days": 120.7,
    "efficiency": 33,
    "profitability": 35,
    "automation": "Netlify forms take orders; site handed off for self-editing",
@@ -1246,7 +1246,7 @@
    "as_of": "2026-07-18",
    "stage": "Parked",
    "blocker": "Polygon.io key needs MacBook",
-   "age_days": 154.6,
+   "age_days": 154.7,
    "efficiency": 15,
    "profitability": 20,
    "automation": "None: never deployed",
@@ -1259,11 +1259,11 @@
   "low": 2
  },
  "health": {
-  "checked": "2026-12-19T12:56-05:00",
+  "checked": "2026-12-19T15:28-05:00",
   "mode": "action",
   "shipping": {
    "last": "2026-12-18T20:10-05:00",
-   "age_hours": 16.8,
+   "age_hours": 19.3,
    "ok": false,
    "summary": "Shipping run: closed fix-wf-creation-hq-data with no code change (the Dec 18 failed run died at the checkout step on GitHub's side; the next two scheduled runs "
   },
@@ -1354,20 +1354,20 @@
    {
     "repo": "Creation",
     "business": "jobs",
-    "name": "HQ data",
+    "name": "Job snapshot",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-19T17:15:12Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/50515979105"
+    "at": "2026-12-19T18:48:19Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/50525706084"
    },
    {
     "repo": "Creation",
     "business": "jobs",
-    "name": "Job snapshot",
+    "name": "HQ data",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-19T08:33:40Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/50465808523"
+    "at": "2026-12-19T17:57:15Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/50520282762"
    },
    {
     "repo": "Perseverance",
@@ -1375,8 +1375,8 @@
     "name": "Agent",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-19T17:55:42Z",
-    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/50520011209"
+    "at": "2026-12-19T20:16:33Z",
+    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/50534597811"
    },
    {
     "repo": "Perseverance",
@@ -1384,8 +1384,8 @@
     "name": "Patterns",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-19T16:00:47Z",
-    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/50508156596"
+    "at": "2026-12-19T20:12:29Z",
+    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/50534218506"
    }
   ],
   "ok": false
