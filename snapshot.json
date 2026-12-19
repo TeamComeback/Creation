@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T00:14-05:00",
+ "updated": "2026-12-19T02:01-05:00",
  "businesses": {
   "curiosity": {
    "start": 1000.0,
@@ -353,7 +353,7 @@
   "nfl": {
    "updated": "2026-12-18",
    "through_week": 15,
-   "age_days": 1.0,
+   "age_days": 1.1,
    "stake": 50.01,
    "payout": 1437.88,
    "slips": [
@@ -670,7 +670,7 @@
      "health": 75
     }
    ],
-   "efficiency": 71,
+   "efficiency": 70,
    "profitability": 56,
    "automation": "Partial: weekly stats entered by hand, site publishes from data.json",
    "stage": "Live bets",
@@ -679,7 +679,7 @@
   "ingenuity": {
    "generated": "2026-10-25T14:57:58Z",
    "data_through": "2026-09-27",
-   "age_days": 54.6,
+   "age_days": 54.7,
    "datasets": [
     {
      "label": "Batters \u00b7 season",
@@ -729,7 +729,7 @@
    "stage_note": "Feeds the day job search"
   },
   "perseverance": {
-   "updated": "2026-12-19T05:02:18Z",
+   "updated": "2026-12-19T06:56:32Z",
    "age_days": 0.0,
    "start": 100.0,
    "goal": 1000.0,
@@ -788,7 +788,7 @@
     "matchup_under": 0.3
    },
    "strategist_on": false,
-   "credits": 89600,
+   "credits": 89475,
    "credits_monthly": 20000,
    "per_scan": 400,
    "open_bets": [
@@ -941,11 +941,6 @@
    ],
    "journal": [
     {
-     "ts": "2026-12-19T00:01:14Z",
-     "kind": "research",
-     "text": "Research refresh for Fri Dec 18: 12 games, 293 players projected, lineups for 12 games."
-    },
-    {
      "ts": "2026-12-19T00:03:50Z",
      "kind": "props",
      "text": "NBA matchups: 3 games, strongest spots: Mikel Brown Jr. ra -9% vs ORL; Sam Merrill ra -9% vs DET; Jaxson Hayes pra -8% vs BOS. Bought prop odds for UTAH@BOS (pra, ast, ra, tpm, team totals), CLE@DET (ra, ast, pra, tpm, team totals), ORL@BKN (ra, pra, ast, tpm,"
@@ -969,6 +964,11 @@
      "ts": "2026-12-19T05:01:47Z",
      "kind": "research",
      "text": "Research refresh for Sat Dec 19: 4 games, 89 players projected, lineups for 12 games."
+    },
+    {
+     "ts": "2026-12-19T06:56:09Z",
+     "kind": "research",
+     "text": "Research refresh for Sat Dec 19: 4 games, 86 players projected, lineups for 12 games."
     }
    ],
    "curve": [
@@ -1259,11 +1259,11 @@
   "low": 2
  },
  "health": {
-  "checked": "2026-12-19T00:14-05:00",
+  "checked": "2026-12-19T02:01-05:00",
   "mode": "action",
   "shipping": {
    "last": "2026-12-18T20:10-05:00",
-   "age_hours": 4.1,
+   "age_hours": 5.9,
    "ok": true,
    "summary": "Shipping run: closed fix-wf-creation-hq-data with no code change (the Dec 18 failed run died at the checkout step on GitHub's side; the next two scheduled runs "
   },
@@ -1357,8 +1357,8 @@
     "name": "HQ data",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-19T02:33:04Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/50432216858"
+    "at": "2026-12-19T05:15:03Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/50447688015"
    },
    {
     "repo": "Creation",
@@ -1375,8 +1375,8 @@
     "name": "Agent",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-19T05:03:07Z",
-    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/50446348222"
+    "at": "2026-12-19T07:01:32Z",
+    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/50457345494"
    },
    {
     "repo": "Perseverance",
