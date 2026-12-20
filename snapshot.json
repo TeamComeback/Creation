@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-20T12:28-05:00",
+ "updated": "2026-12-20T14:37-05:00",
  "businesses": {
   "curiosity": {
    "start": 1000.0,
    "goal": 10000.0,
    "updated": "2026-12-18T15:36-05:00",
-   "age_days": 1.9,
+   "age_days": 2.0,
    "pool_now": 1982.71,
    "pool_start": 2000.0,
    "pool_ret": -0.86,
@@ -344,7 +344,7 @@
     "denied": 0,
     "last_denied": null
    },
-   "efficiency": 76,
+   "efficiency": 75,
    "profitability": 76,
    "automation": "Full: GitHub Actions trade, plan and recap on schedule",
    "stage": "Testing",
@@ -353,7 +353,7 @@
   "nfl": {
    "updated": "2026-12-18",
    "through_week": 15,
-   "age_days": 2.5,
+   "age_days": 2.6,
    "stake": 50.01,
    "payout": 1437.88,
    "slips": [
@@ -670,7 +670,7 @@
      "health": 75
     }
    ],
-   "efficiency": 63,
+   "efficiency": 62,
    "profitability": 56,
    "automation": "Partial: weekly stats entered by hand, site publishes from data.json",
    "stage": "Live bets",
@@ -679,7 +679,7 @@
   "ingenuity": {
    "generated": "2026-10-25T14:57:58Z",
    "data_through": "2026-09-27",
-   "age_days": 56.1,
+   "age_days": 56.2,
    "datasets": [
     {
      "label": "Batters \u00b7 season",
@@ -729,22 +729,22 @@
    "stage_note": "Feeds the day job search"
   },
   "perseverance": {
-   "updated": "2026-12-20T17:16:30Z",
+   "updated": "2026-12-20T19:32:14Z",
    "age_days": 0.0,
    "start": 100.0,
    "goal": 1000.0,
    "run": 3,
    "agent": {
-    "equity": 109.97,
-    "bets": 244,
-    "won": 72,
+    "equity": 115.67,
+    "bets": 246,
+    "won": 73,
     "lost": 154,
-    "push": 18,
-    "roi": -0.1084,
-    "clv": 0.0105,
+    "push": 19,
+    "roi": -0.1034,
+    "clv": 0.0103,
     "open": 7,
-    "profit": -146.02,
-    "staked": 1347.53
+    "profit": -140.32,
+    "staked": 1357.53
    },
    "you": {
     "equity": 125.1,
@@ -780,7 +780,7 @@
    ],
    "weights": {
     "value_fav": 1.074,
-    "value_dog": 1.079,
+    "value_dog": 1.111,
     "longshot": 0.844,
     "arb": 1.09,
     "parlay_ev": 1.0,
@@ -788,22 +788,10 @@
     "matchup_under": 0.3
    },
    "strategist_on": false,
-   "credits": 81659,
+   "credits": 81421,
    "credits_monthly": 20000,
    "per_scan": 400,
    "open_bets": [
-    {
-     "what": "Pelicans",
-     "odds": 145,
-     "book": "draftkings",
-     "game": "Pelicans @ HIFK",
-     "stake": 5.0,
-     "profit": null,
-     "status": "open",
-     "playbook": "value_dog",
-     "ev": 0.0349,
-     "start": "2026-12-16T16:30:00Z"
-    },
     {
      "what": "Granada CF",
      "odds": 685,
@@ -815,18 +803,6 @@
      "playbook": "longshot",
      "ev": 0.0946,
      "start": "2026-12-20T20:00:00Z"
-    },
-    {
-     "what": "Under 2.5",
-     "odds": 114,
-     "book": "betrivers",
-     "game": "Greuther F\u00fcrth @ SV Darmstadt 98",
-     "stake": 5.0,
-     "profit": null,
-     "status": "open",
-     "playbook": "value_dog",
-     "ev": 0.0111,
-     "start": "2026-12-20T12:30:00Z"
     },
     {
      "what": "Buffalo Sabres",
@@ -875,6 +851,30 @@
      "playbook": "value_dog",
      "ev": 0.0641,
      "start": "2026-12-21T01:10:00Z"
+    },
+    {
+     "what": "Jerami Grant Over 1.5",
+     "odds": 120,
+     "book": "betmgm",
+     "game": "Phoenix Suns @ Memphis Grizzlies",
+     "stake": 5.0,
+     "profit": null,
+     "status": "open",
+     "playbook": "matchup_over",
+     "ev": 0.0316,
+     "start": "2026-12-20T21:10:00Z"
+    },
+    {
+     "what": "Utah Jazz",
+     "odds": 255,
+     "book": "betrivers",
+     "game": "Utah Jazz @ Cleveland Cavaliers",
+     "stake": 5.0,
+     "profit": null,
+     "status": "open",
+     "playbook": "value_dog",
+     "ev": 0.0081,
+     "start": "2026-12-20T23:10:00Z"
     }
    ],
    "recent": [
@@ -889,6 +889,18 @@
      "playbook": "value_dog",
      "ev": 0.0887,
      "start": "2026-12-20T03:00:00Z"
+    },
+    {
+     "what": "Under 2.5",
+     "odds": 114,
+     "book": "betrivers",
+     "game": "Greuther F\u00fcrth @ SV Darmstadt 98",
+     "stake": 5.0,
+     "profit": 5.7,
+     "status": "won",
+     "playbook": "value_dog",
+     "ev": 0.0111,
+     "start": "2026-12-20T12:30:00Z"
     },
     {
      "what": "Under 2.5",
@@ -937,88 +949,41 @@
      "playbook": "matchup_over",
      "ev": 0.0711,
      "start": "2026-12-19T01:10:00Z"
-    },
-    {
-     "what": "Atlanta Hawks",
-     "odds": 192,
-     "book": "draftkings",
-     "game": "Atlanta Hawks @ Denver Nuggets",
-     "stake": 5.0,
-     "profit": 9.6,
-     "status": "won",
-     "playbook": "value_dog",
-     "ev": 0.0176,
-     "start": "2026-12-18T02:10:00Z"
     }
    ],
    "journal": [
     {
-     "ts": "2026-12-20T15:28:48Z",
-     "kind": "daily",
-     "text": "Day close \u2014 equity $109.97 (run #3), 72-154-18, ROI -10.8%, CLV +1.1%."
+     "ts": "2026-12-20T18:47:02Z",
+     "kind": "research",
+     "text": "Research refresh for Sun Dec 20: 10 games, 244 players projected, lineups for 10 games."
     },
     {
-     "ts": "2026-12-20T15:30:16Z",
+     "ts": "2026-12-20T19:03:13Z",
+     "kind": "research",
+     "text": "Research refresh for Sun Dec 20: 10 games, 245 players projected, lineups for 10 games."
+    },
+    {
+     "ts": "2026-12-20T19:05:33Z",
+     "kind": "props",
+     "text": "NBA matchups: 1 games, strongest spots: RJ Barrett ra -10% vs HOU; Jamison Battle pra -10% vs HOU; Allen Graves ra -10% vs HOU. Bought prop odds for HOU@TOR (ra, pra, ast, tpm, team totals) (5 credits). Nothing cleared the bar."
+    },
+    {
+     "ts": "2026-12-20T19:15:19Z",
      "kind": "scan",
-     "text": "Scout: basketball_nba (10), americanfootball_nfl (13), soccer_italy_serie_a (2), soccer_germany_bundesliga (2), soccer_spain_la_liga (4), icehockey_nhl (8), soccer_epl (2), soccer_saudi_arabia_pro_league (2), americanfootball_ncaaf (2) for 22 credits. Placed 1"
+     "text": "Scanned basketball_nba (10), americanfootball_nfl (5), basketball_ncaab (19), icehockey_nhl (12), soccer_italy_serie_a (1), soccer_spain_la_liga (2), soccer_epl (1), icehockey_ahl (7), americanfootball_ncaaf (2), soccer_saudi_arabia_pro_league (2) for 26 credi"
     },
     {
-     "ts": "2026-12-20T15:30:30Z",
-     "kind": "research",
-     "text": "Research refresh for Sun Dec 20: 10 games, 244 players projected, lineups for 10 games."
+     "ts": "2026-12-20T19:17:13Z",
+     "kind": "props",
+     "text": "NBA matchups: 1 games, strongest spots: Day'Ron Sharpe ra +15% vs WSH; Day'Ron Sharpe pra +13% vs WSH; Danny Wolf ra +12% vs WSH. Bought prop odds for WSH@BKN (ra, pra, ast, tpm, team totals) (5 credits). Nothing cleared the bar."
     },
     {
-     "ts": "2026-12-20T16:15:44Z",
-     "kind": "research",
-     "text": "Research refresh for Sun Dec 20: 10 games, 244 players projected, lineups for 10 games."
-    },
-    {
-     "ts": "2026-12-20T16:46:01Z",
-     "kind": "research",
-     "text": "Research refresh for Sun Dec 20: 10 games, 244 players projected, lineups for 10 games."
-    },
-    {
-     "ts": "2026-12-20T17:15:36Z",
-     "kind": "research",
-     "text": "Research refresh for Sun Dec 20: 10 games, 243 players projected, lineups for 10 games."
+     "ts": "2026-12-20T19:31:17Z",
+     "kind": "props",
+     "text": "NBA matchups: 2 games, strongest spots: Day'Ron Sharpe ra +15% vs WSH; Day'Ron Sharpe pra +13% vs WSH; Danny Wolf ra +12% vs WSH. Bought prop odds for WSH@BKN (ra, pra, ast, tpm, team totals), PHX@MEM (tpm, pra, ast, ra, team totals) (10 credits). Nothing clea"
     }
    ],
    "curve": [
-    {
-     "ts": "2026-12-17T23:17:54Z",
-     "agent": 93.52,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-12-17T23:30:12Z",
-     "agent": 93.52,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-12-17T23:31:59Z",
-     "agent": 93.52,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-12-18T00:38:54Z",
-     "agent": 93.52,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-12-18T01:23:35Z",
-     "agent": 93.52,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-12-18T01:38:51Z",
-     "agent": 93.52,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-12-18T02:40:09Z",
-     "agent": 93.52,
-     "you": 125.1
-    },
     {
      "ts": "2026-12-18T15:01:44Z",
      "agent": 103.12,
@@ -1183,6 +1148,41 @@
      "ts": "2026-12-20T15:30:16Z",
      "agent": 109.97,
      "you": 125.1
+    },
+    {
+     "ts": "2026-12-20T18:03:59Z",
+     "agent": 115.67,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-12-20T18:15:34Z",
+     "agent": 115.67,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-12-20T18:32:01Z",
+     "agent": 115.67,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-12-20T19:05:33Z",
+     "agent": 115.67,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-12-20T19:15:19Z",
+     "agent": 115.67,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-12-20T19:17:13Z",
+     "agent": 115.67,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-12-20T19:31:17Z",
+     "agent": 115.67,
+     "you": 125.1
     }
    ],
    "runs": [
@@ -1217,7 +1217,7 @@
     }
    ],
    "efficiency": 95,
-   "profitability": 28,
+   "profitability": 29,
    "automation": "Full: GitHub Actions scan 3x daily, grade overnight and self-tune; your bets log through GitHub issues",
    "stage": "Testing",
    "stage_note": "Paper money: racing $100 to $1,000"
@@ -1248,7 +1248,7 @@
     "Premium package contents",
     "Burn Heart Cake price"
    ],
-   "age_days": 121.6,
+   "age_days": 121.7,
    "efficiency": 33,
    "profitability": 35,
    "automation": "Netlify forms take orders; site handed off for self-editing",
@@ -1258,7 +1258,7 @@
    "as_of": "2026-07-18",
    "stage": "Parked",
    "blocker": "Polygon.io key needs MacBook",
-   "age_days": 155.6,
+   "age_days": 155.7,
    "efficiency": 15,
    "profitability": 20,
    "automation": "None: never deployed",
@@ -1267,15 +1267,15 @@
  },
  "counts": {
   "high": 3,
-  "med": 3,
+  "med": 2,
   "low": 2
  },
  "health": {
-  "checked": "2026-12-20T12:28-05:00",
+  "checked": "2026-12-20T14:37-05:00",
   "mode": "action",
   "shipping": {
    "last": "2026-12-18T20:10-05:00",
-   "age_hours": 40.3,
+   "age_hours": 42.5,
    "ok": false,
    "summary": "Shipping run: closed fix-wf-creation-hq-data with no code change (the Dec 18 failed run died at the checkout step on GitHub's side; the next two scheduled runs "
   },
@@ -1333,8 +1333,8 @@
     "name": "Refresh injury tags",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-19T00:53:28Z",
-    "url": "https://github.com/TeamComeback/Fantasy-Tracker/actions/runs/50421337448"
+    "at": "2026-12-20T17:54:39Z",
+    "url": "https://github.com/TeamComeback/Fantasy-Tracker/actions/runs/50659572796"
    },
    {
     "repo": "Fantasy-Tracker",
@@ -1366,38 +1366,20 @@
    {
     "repo": "Creation",
     "business": "jobs",
-    "name": "HQ data",
+    "name": "Job snapshot",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-20T17:11:04Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/50654868467"
+    "at": "2026-12-20T18:49:24Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/50665433971"
    },
    {
     "repo": "Creation",
     "business": "jobs",
-    "name": "Job snapshot",
+    "name": "HQ data",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-20T08:44:20Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/50603390951"
-   },
-   {
-    "repo": "Perseverance",
-    "business": "perseverance",
-    "name": "Agent",
-    "ok": true,
-    "conclusion": "success",
-    "at": "2026-12-20T17:17:10Z",
-    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/50655371307"
-   },
-   {
-    "repo": "Perseverance",
-    "business": "perseverance",
-    "name": "Widget feed",
-    "ok": true,
-    "conclusion": "success",
-    "at": "2026-12-20T17:00:39Z",
-    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/50653696804"
+    "at": "2026-12-20T17:29:11Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/50656828104"
    },
    {
     "repo": "Perseverance",
@@ -1405,8 +1387,26 @@
     "name": "Patterns",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-20T16:19:03Z",
-    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/50649111090"
+    "at": "2026-12-20T19:34:02Z",
+    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/50670064030"
+   },
+   {
+    "repo": "Perseverance",
+    "business": "perseverance",
+    "name": "Agent",
+    "ok": true,
+    "conclusion": "success",
+    "at": "2026-12-20T19:33:08Z",
+    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/50669858417"
+   },
+   {
+    "repo": "Perseverance",
+    "business": "perseverance",
+    "name": "Widget feed",
+    "ok": true,
+    "conclusion": "success",
+    "at": "2026-12-20T19:05:26Z",
+    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/50667054999"
    }
   ],
   "ok": false

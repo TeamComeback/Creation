@@ -22,7 +22,7 @@
   "agent": "watchdog",
   "business": "hq",
   "severity": "high",
-  "title": "No shipping run in 40 hours",
+  "title": "No shipping run in 42 hours",
   "detail": "Approved changes are built by a twice-daily run in the HQ setup chat. It has missed at least one slot, so anything you approve will sit until it resumes.",
   "action": "Open the HQ setup chat and send: resume shipping"
  },
@@ -34,15 +34,6 @@
   "title": "Justin Herbert is out of reach on Goat Whale",
   "detail": "Producing 1/game, needs 4.17/game over 3 games for over 25.5 passing touchdowns.",
   "action": "Watch usage and injury news. One more miss likely sinks this slip."
- },
- {
-  "id": "ungraded-perseverance",
-  "agent": "settlement",
-  "business": "perseverance",
-  "severity": "med",
-  "title": "1 paper bet should be graded by now",
-  "detail": "Games started more than 2 days ago but the bets are still open: Pelicans.",
-  "action": "Check the overnight grading run; bets void automatically after 4 days with no final score."
  },
  {
   "id": "bdl-issue1",
