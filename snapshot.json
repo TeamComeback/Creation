@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T10:28-05:00",
+ "updated": "2026-12-20T11:17-05:00",
  "businesses": {
   "curiosity": {
    "start": 1000.0,
@@ -353,7 +353,7 @@
   "nfl": {
    "updated": "2026-12-18",
    "through_week": 15,
-   "age_days": 2.4,
+   "age_days": 2.5,
    "stake": 50.01,
    "payout": 1437.88,
    "slips": [
@@ -670,7 +670,7 @@
      "health": 75
     }
    ],
-   "efficiency": 64,
+   "efficiency": 63,
    "profitability": 56,
    "automation": "Partial: weekly stats entered by hand, site publishes from data.json",
    "stage": "Live bets",
@@ -679,7 +679,7 @@
   "ingenuity": {
    "generated": "2026-10-25T14:57:58Z",
    "data_through": "2026-09-27",
-   "age_days": 56.0,
+   "age_days": 56.1,
    "datasets": [
     {
      "label": "Batters \u00b7 season",
@@ -729,7 +729,7 @@
    "stage_note": "Feeds the day job search"
   },
   "perseverance": {
-   "updated": "2026-12-20T15:02:06Z",
+   "updated": "2026-12-20T16:00:35Z",
    "age_days": 0.0,
    "start": 100.0,
    "goal": 1000.0,
@@ -741,8 +741,8 @@
     "lost": 154,
     "push": 18,
     "roi": -0.1084,
-    "clv": 0.0106,
-    "open": 6,
+    "clv": 0.0108,
+    "open": 7,
     "profit": -146.02,
     "staked": 1347.53
    },
@@ -788,7 +788,7 @@
     "matchup_under": 0.3
    },
    "strategist_on": false,
-   "credits": 81789,
+   "credits": 81731,
    "credits_monthly": 20000,
    "per_scan": 400,
    "open_bets": [
@@ -863,6 +863,18 @@
      "playbook": "matchup_over",
      "ev": 0.0323,
      "start": "2026-12-21T00:10:00Z"
+    },
+    {
+     "what": "Detroit Pistons",
+     "odds": 290,
+     "book": "fanduel",
+     "game": "Detroit Pistons @ Boston Celtics",
+     "stake": 5.0,
+     "profit": null,
+     "status": "open",
+     "playbook": "value_dog",
+     "ev": 0.0641,
+     "start": "2026-12-21T01:10:00Z"
     }
    ],
    "recent": [
@@ -941,47 +953,37 @@
    ],
    "journal": [
     {
-     "ts": "2026-12-20T11:15:40Z",
-     "kind": "research",
-     "text": "Research refresh for Sun Dec 20: 10 games, 243 players projected, lineups for 10 games."
-    },
-    {
-     "ts": "2026-12-20T12:01:15Z",
-     "kind": "research",
-     "text": "Backtester (1558 credits): Agent's bets: 230 of 243 settled legs have a closing price; average CLV +1.0% (beating the close). Prop model side, 6506 lines: CLV -3.9% on average, positive on 6%; the market moved toward the model 57% of the time it moved (3059 li"
-    },
-    {
-     "ts": "2026-12-20T14:16:02Z",
-     "kind": "research",
-     "text": "Research refresh for Sun Dec 20: 10 games, 244 players projected, lineups for 10 games."
-    },
-    {
-     "ts": "2026-12-20T14:42:07Z",
-     "kind": "research",
-     "text": "Backtester (30 credits): Agent's bets: 230 of 243 settled legs have a closing price; average CLV +1.0% (beating the close). Prop model side, 6506 lines: CLV -3.9% on average, positive on 6%; the market moved toward the model 57% of the time it moved (3059 line"
-    },
-    {
-     "ts": "2026-12-20T15:01:04Z",
-     "kind": "result",
-     "text": "WON +$12.25: San Diego St Aztecs @ +245 (BetRivers) \u2014 WON: San Diego St Aztecs won by 1 [beat-closing-line, narrow-win, upset-hit]"
-    },
-    {
      "ts": "2026-12-20T15:01:14Z",
      "kind": "props",
      "text": "NBA matchups: 10 games, strongest spots: Stephon Castle ast +16% vs NO; Day'Ron Sharpe ra +15% vs WSH; Day'Ron Sharpe pra +13% vs WSH. Bought prop odds for WSH@BKN (ra, pra, ast, tpm, team totals), HOU@TOR (ra, pra, ast, tpm, team totals), SAC@MIA (ast, ra, pr"
+    },
+    {
+     "ts": "2026-12-20T15:28:42Z",
+     "kind": "focus",
+     "text": "Prop prices start from the market; the model moves them in pts, tpm (walk-forward test, 20,836 graded props)."
+    },
+    {
+     "ts": "2026-12-20T15:28:47Z",
+     "kind": "adapt",
+     "text": "Learning loop: TPM raw projections ran +0.6% vs actual over 3900 player-games: level x0.995 (was x1.000)."
+    },
+    {
+     "ts": "2026-12-20T15:28:48Z",
+     "kind": "daily",
+     "text": "Day close \u2014 equity $109.97 (run #3), 72-154-18, ROI -10.8%, CLV +1.1%."
+    },
+    {
+     "ts": "2026-12-20T15:30:16Z",
+     "kind": "scan",
+     "text": "Scout: basketball_nba (10), americanfootball_nfl (13), soccer_italy_serie_a (2), soccer_germany_bundesliga (2), soccer_spain_la_liga (4), icehockey_nhl (8), soccer_epl (2), soccer_saudi_arabia_pro_league (2), americanfootball_ncaaf (2) for 22 credits. Placed 1"
+    },
+    {
+     "ts": "2026-12-20T15:30:30Z",
+     "kind": "research",
+     "text": "Research refresh for Sun Dec 20: 10 games, 244 players projected, lineups for 10 games."
     }
    ],
    "curve": [
-    {
-     "ts": "2026-12-17T19:40:55Z",
-     "agent": 93.52,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-12-17T22:41:18Z",
-     "agent": 93.52,
-     "you": 125.1
-    },
     {
      "ts": "2026-12-17T23:17:54Z",
      "agent": 93.52,
@@ -1171,6 +1173,16 @@
      "ts": "2026-12-20T15:01:14Z",
      "agent": 109.97,
      "you": 125.1
+    },
+    {
+     "ts": "2026-12-20T15:28:48Z",
+     "agent": 109.97,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-12-20T15:30:16Z",
+     "agent": 109.97,
+     "you": 125.1
     }
    ],
    "runs": [
@@ -1259,11 +1271,11 @@
   "low": 2
  },
  "health": {
-  "checked": "2026-12-20T10:28-05:00",
+  "checked": "2026-12-20T11:17-05:00",
   "mode": "action",
   "shipping": {
    "last": "2026-12-18T20:10-05:00",
-   "age_hours": 38.3,
+   "age_hours": 39.1,
    "ok": false,
    "summary": "Shipping run: closed fix-wf-creation-hq-data with no code change (the Dec 18 failed run died at the checkout step on GitHub's side; the next two scheduled runs "
   },
@@ -1339,8 +1351,8 @@
     "name": "Refresh stats",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-19T15:54:24Z",
-    "url": "https://github.com/TeamComeback/Ingenuity/actions/runs/50507610569"
+    "at": "2026-12-20T16:09:13Z",
+    "url": "https://github.com/TeamComeback/Ingenuity/actions/runs/50648287933"
    },
    {
     "repo": "Ingenuity",
@@ -1357,8 +1369,8 @@
     "name": "HQ data",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-20T14:34:00Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/50638013434"
+    "at": "2026-12-20T15:28:52Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/50643857325"
    },
    {
     "repo": "Creation",
@@ -1375,8 +1387,17 @@
     "name": "Agent",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-20T15:02:51Z",
-    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/50640842230"
+    "at": "2026-12-20T16:01:29Z",
+    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/50647325398"
+   },
+   {
+    "repo": "Perseverance",
+    "business": "perseverance",
+    "name": "Widget feed",
+    "ok": true,
+    "conclusion": "success",
+    "at": "2026-12-20T15:42:42Z",
+    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/50645398049"
    }
   ],
   "ok": false
