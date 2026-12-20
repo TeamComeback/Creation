@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T21:16-05:00",
+ "updated": "2026-12-19T21:25-05:00",
  "businesses": {
   "curiosity": {
    "start": 1000.0,
@@ -729,7 +729,7 @@
    "stage_note": "Feeds the day job search"
   },
   "perseverance": {
-   "updated": "2026-12-20T02:14:39Z",
+   "updated": "2026-12-20T02:23:44Z",
    "age_days": 0.0,
    "start": 100.0,
    "goal": 1000.0,
@@ -788,7 +788,7 @@
     "matchup_under": 0.3
    },
    "strategist_on": false,
-   "credits": 84101,
+   "credits": 84068,
    "credits_monthly": 20000,
    "per_scan": 400,
    "open_bets": [
@@ -1259,11 +1259,11 @@
   "low": 2
  },
  "health": {
-  "checked": "2026-12-19T21:16-05:00",
+  "checked": "2026-12-19T21:25-05:00",
   "mode": "action",
   "shipping": {
    "last": "2026-12-18T20:10-05:00",
-   "age_hours": 25.1,
+   "age_hours": 25.3,
    "ok": false,
    "summary": "Shipping run: closed fix-wf-creation-hq-data with no code change (the Dec 18 failed run died at the checkout step on GitHub's side; the next two scheduled runs "
   },
@@ -1354,20 +1354,20 @@
    {
     "repo": "Creation",
     "business": "jobs",
-    "name": "HQ data",
+    "name": "Job snapshot",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-20T00:59:15Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/50562260679"
+    "at": "2026-12-20T02:21:40Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/50569891441"
    },
    {
     "repo": "Creation",
     "business": "jobs",
-    "name": "Job snapshot",
+    "name": "HQ data",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-19T23:30:37Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/50553958762"
+    "at": "2026-12-20T02:16:47Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/50569396048"
    },
    {
     "repo": "Perseverance",
@@ -1375,8 +1375,8 @@
     "name": "Agent",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-20T02:15:25Z",
-    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/50569174863"
+    "at": "2026-12-20T02:24:29Z",
+    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/50569302792"
    },
    {
     "repo": "Perseverance",
