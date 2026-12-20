@@ -22,7 +22,7 @@
   "agent": "watchdog",
   "business": "hq",
   "severity": "high",
-  "title": "No shipping run in 37 hours",
+  "title": "No shipping run in 38 hours",
   "detail": "Approved changes are built by a twice-daily run in the HQ setup chat. It has missed at least one slot, so anything you approve will sit until it resumes.",
   "action": "Open the HQ setup chat and send: resume shipping"
  },
@@ -67,7 +67,7 @@
   "agent": "memory",
   "business": "screener",
   "severity": "low",
-  "title": "Stock screener has sat undeployed for 155 days",
+  "title": "Stock screener has sat undeployed for 156 days",
   "detail": "Curiosity's agents now scan a 7,000-symbol universe on their own, which covers most of what the screener was for.",
   "action": "Decide: deploy it, fold its charts into Curiosity, or archive it."
  }
