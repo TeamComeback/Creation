@@ -9,20 +9,20 @@
   "action": "Automate a closing-line grab 60-90 min before first pitch next season."
  },
  {
-  "id": "src-jobs",
-  "agent": "staleness",
+  "id": "empty-jobs",
+  "agent": "watchdog",
   "business": "jobs",
   "severity": "high",
-  "title": "Job board is unreachable",
-  "detail": "The read operation timed out",
-  "action": "Open creation-lc6a.onrender.com to wake it, then check the Job snapshot run in GitHub Actions."
+  "title": "Job board is empty: no scan has run",
+  "detail": "The board only fills when something calls its scan. The outside scheduler (cron-job.org) stopped after Oct 26, so every match aged out of the 14-day window on Nov 9. The GitHub snapshot job can now run the scan itself every morning, but it needs the board's scan password.",
+  "action": "At a computer: copy CRON_TOKEN from Render (creation-lc6a, Environment) into GitHub: TeamComeback/Creation, Settings, Secrets and variables, Actions, New secret named CRON_TOKEN. Scans start the next morning."
  },
  {
   "id": "hq-shipping-stalled",
   "agent": "watchdog",
   "business": "hq",
   "severity": "high",
-  "title": "No shipping run in 31 hours",
+  "title": "No shipping run in 33 hours",
   "detail": "Approved changes are built by a twice-daily run in the HQ setup chat. It has missed at least one slot, so anything you approve will sit until it resumes.",
   "action": "Open the HQ setup chat and send: resume shipping"
  },
