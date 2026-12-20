@@ -22,7 +22,7 @@
   "agent": "watchdog",
   "business": "hq",
   "severity": "high",
-  "title": "No shipping run in 21 hours",
+  "title": "No shipping run in 24 hours",
   "detail": "Approved changes are built by a twice-daily run in the HQ setup chat. It has missed at least one slot, so anything you approve will sit until it resumes.",
   "action": "Open the HQ setup chat and send: resume shipping"
  },
