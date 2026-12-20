@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T14:37-05:00",
+ "updated": "2026-12-20T15:05-05:00",
  "businesses": {
   "curiosity": {
    "start": 1000.0,
@@ -729,7 +729,7 @@
    "stage_note": "Feeds the day job search"
   },
   "perseverance": {
-   "updated": "2026-12-20T19:32:14Z",
+   "updated": "2026-12-20T20:02:30Z",
    "age_days": 0.0,
    "start": 100.0,
    "goal": 1000.0,
@@ -741,7 +741,7 @@
     "lost": 154,
     "push": 19,
     "roi": -0.1034,
-    "clv": 0.0103,
+    "clv": 0.0102,
     "open": 7,
     "profit": -140.32,
     "staked": 1357.53
@@ -788,7 +788,7 @@
     "matchup_under": 0.3
    },
    "strategist_on": false,
-   "credits": 81421,
+   "credits": 81391,
    "credits_monthly": 20000,
    "per_scan": 400,
    "open_bets": [
@@ -953,16 +953,6 @@
    ],
    "journal": [
     {
-     "ts": "2026-12-20T18:47:02Z",
-     "kind": "research",
-     "text": "Research refresh for Sun Dec 20: 10 games, 244 players projected, lineups for 10 games."
-    },
-    {
-     "ts": "2026-12-20T19:03:13Z",
-     "kind": "research",
-     "text": "Research refresh for Sun Dec 20: 10 games, 245 players projected, lineups for 10 games."
-    },
-    {
      "ts": "2026-12-20T19:05:33Z",
      "kind": "props",
      "text": "NBA matchups: 1 games, strongest spots: RJ Barrett ra -10% vs HOU; Jamison Battle pra -10% vs HOU; Allen Graves ra -10% vs HOU. Bought prop odds for HOU@TOR (ra, pra, ast, tpm, team totals) (5 credits). Nothing cleared the bar."
@@ -981,19 +971,19 @@
      "ts": "2026-12-20T19:31:17Z",
      "kind": "props",
      "text": "NBA matchups: 2 games, strongest spots: Day'Ron Sharpe ra +15% vs WSH; Day'Ron Sharpe pra +13% vs WSH; Danny Wolf ra +12% vs WSH. Bought prop odds for WSH@BKN (ra, pra, ast, tpm, team totals), PHX@MEM (tpm, pra, ast, ra, team totals) (10 credits). Nothing clea"
+    },
+    {
+     "ts": "2026-12-20T19:46:14Z",
+     "kind": "props",
+     "text": "NBA matchups: 1 games, strongest spots: RJ Barrett ra -10% vs HOU; Jamison Battle pra -10% vs HOU; Allen Graves ra -10% vs HOU. Bought prop odds for HOU@TOR (ra, pra, ast, tpm, team totals) (5 credits). Nothing cleared the bar."
+    },
+    {
+     "ts": "2026-12-20T20:01:21Z",
+     "kind": "props",
+     "text": "NBA matchups: 1 games, strongest spots: RJ Barrett ra -10% vs HOU; Jamison Battle pra -10% vs HOU; Allen Graves ra -10% vs HOU. Bought prop odds for HOU@TOR (ra, pra, ast, tpm, team totals) (5 credits). Nothing cleared the bar."
     }
    ],
    "curve": [
-    {
-     "ts": "2026-12-18T15:01:44Z",
-     "agent": 103.12,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-12-18T15:55:53Z",
-     "agent": 103.12,
-     "you": 125.1
-    },
     {
      "ts": "2026-12-18T18:04:32Z",
      "agent": 103.12,
@@ -1183,6 +1173,16 @@
      "ts": "2026-12-20T19:31:17Z",
      "agent": 115.67,
      "you": 125.1
+    },
+    {
+     "ts": "2026-12-20T19:46:14Z",
+     "agent": 115.67,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-12-20T20:01:21Z",
+     "agent": 115.67,
+     "you": 125.1
     }
    ],
    "runs": [
@@ -1271,11 +1271,11 @@
   "low": 2
  },
  "health": {
-  "checked": "2026-12-20T14:37-05:00",
+  "checked": "2026-12-20T15:05-05:00",
   "mode": "action",
   "shipping": {
    "last": "2026-12-18T20:10-05:00",
-   "age_hours": 42.5,
+   "age_hours": 42.9,
    "ok": false,
    "summary": "Shipping run: closed fix-wf-creation-hq-data with no code change (the Dec 18 failed run died at the checkout step on GitHub's side; the next two scheduled runs "
   },
@@ -1366,6 +1366,15 @@
    {
     "repo": "Creation",
     "business": "jobs",
+    "name": "HQ data",
+    "ok": true,
+    "conclusion": "success",
+    "at": "2026-12-20T19:38:19Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/50670649999"
+   },
+   {
+    "repo": "Creation",
+    "business": "jobs",
     "name": "Job snapshot",
     "ok": true,
     "conclusion": "success",
@@ -1373,13 +1382,13 @@
     "url": "https://github.com/TeamComeback/Creation/actions/runs/50665433971"
    },
    {
-    "repo": "Creation",
-    "business": "jobs",
-    "name": "HQ data",
+    "repo": "Perseverance",
+    "business": "perseverance",
+    "name": "Agent",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-20T17:29:11Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/50656828104"
+    "at": "2026-12-20T20:04:00Z",
+    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/50672950663"
    },
    {
     "repo": "Perseverance",
@@ -1389,15 +1398,6 @@
     "conclusion": "success",
     "at": "2026-12-20T19:34:02Z",
     "url": "https://github.com/TeamComeback/Perseverance/actions/runs/50670064030"
-   },
-   {
-    "repo": "Perseverance",
-    "business": "perseverance",
-    "name": "Agent",
-    "ok": true,
-    "conclusion": "success",
-    "at": "2026-12-20T19:33:08Z",
-    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/50669858417"
    },
    {
     "repo": "Perseverance",
