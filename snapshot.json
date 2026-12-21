@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-21T15:28-05:00",
+ "updated": "2026-12-21T15:59-05:00",
  "businesses": {
   "curiosity": {
    "start": 1000.0,
    "goal": 10000.0,
-   "updated": "2026-12-21T15:19-05:00",
+   "updated": "2026-12-21T15:35-05:00",
    "age_days": 0.0,
    "pool_now": 1982.96,
    "pool_start": 2000.0,
    "pool_ret": -0.85,
-   "spy_ret": -5.44,
-   "edge": 4.59,
+   "spy_ret": -5.45,
+   "edge": 4.6,
    "leader": {
     "name": "Rapid Fire Trading",
     "equity": 1001.68,
@@ -22,9 +22,9 @@
     {
      "id": "trend",
      "name": "Trend Co.",
-     "equity": 527.61,
+     "equity": 528.95,
      "status": "active",
-     "progress_pct": 5.28,
+     "progress_pct": 5.29,
      "open": 4,
      "closed": 33,
      "win_rate": 15.2,
@@ -32,8 +32,8 @@
      "competing": false,
      "exhibition": true,
      "risk_adj": -0.78,
-     "ret_pct": -47.24,
-     "note": "No candidates at 15:05 with SPY in a downtrend and crash radar at 43. Holding FTNT, FFIV, RBLX, and the NKE put to their existing stops and waiting for a 3x-volume breakout in an established uptrend."
+     "ret_pct": -47.1,
+     "note": "No candidates at 15:35 with SPY in a downtrend and crash radar at 43. Holding FTNT, FFIV, RBLX, and the NKE put to their existing stops and waiting for a 3x-volume breakout in an established uptrend."
     },
     {
      "id": "meanrev",
@@ -49,7 +49,7 @@
      "exhibition": false,
      "risk_adj": -0.3,
      "ret_pct": -1.87,
-     "note": "SPY is still 0.7% below its 200-day with radar at 43, so the gate is closed. SPDN and DOG are inverse ETFs in the avoid Broad market sector and fail the stock washout thesis. Stay flat with $981 cash and re-check the ICE and CME triggers on"
+     "note": "SPY is still below its 200-day (radar 43), and the only candidate, HLT, is about 0.04:1 (0.43 reward vs 9.96 risk) and a hotel operator outside the Financials lean-in. Stay flat with $981 cash and wait for the SPY gate and an ICE/CME trigge"
     },
     {
      "id": "volsell",
@@ -70,7 +70,7 @@
     {
      "id": "baseline",
      "name": "Index Booth (SPY)",
-     "equity": 945.64,
+     "equity": 945.51,
      "status": "active",
      "progress_pct": 9.46,
      "open": 3,
@@ -79,14 +79,14 @@
      "max_dd_pct": 11.0,
      "competing": false,
      "exhibition": false,
-     "risk_adj": -0.49,
-     "ret_pct": -5.44,
+     "risk_adj": -0.5,
+     "ret_pct": -5.45,
      "note": ""
     },
     {
      "id": "monkey",
      "name": "Monkey Business",
-     "equity": 855.42,
+     "equity": 855.13,
      "status": "active",
      "progress_pct": 8.55,
      "open": 2,
@@ -96,7 +96,7 @@
      "competing": false,
      "exhibition": false,
      "risk_adj": -0.75,
-     "ret_pct": -14.46,
+     "ret_pct": -14.49,
      "note": ""
     },
     {
@@ -327,7 +327,7 @@
      "date": "2026-12-21",
      "racing": 1982.96,
      "leader": 1001.68,
-     "spy": 945.64
+     "spy": 945.51
     }
    ],
    "health_ok": true,
@@ -353,7 +353,7 @@
   "nfl": {
    "updated": "2026-12-18",
    "through_week": 15,
-   "age_days": 3.6,
+   "age_days": 3.7,
    "stake": 50.01,
    "payout": 1437.88,
    "slips": [
@@ -679,7 +679,7 @@
   "ingenuity": {
    "generated": "2026-10-25T14:57:58Z",
    "data_through": "2026-09-27",
-   "age_days": 57.2,
+   "age_days": 57.3,
    "datasets": [
     {
      "label": "Batters \u00b7 season",
@@ -729,7 +729,7 @@
    "stage_note": "Feeds the day job search"
   },
   "perseverance": {
-   "updated": "2026-12-21T20:15:31Z",
+   "updated": "2026-12-21T20:45:59Z",
    "age_days": 0.0,
    "start": 100.0,
    "goal": 1000.0,
@@ -788,7 +788,7 @@
     "matchup_under": 0.3
    },
    "strategist_on": false,
-   "credits": 67261,
+   "credits": 67229,
    "credits_monthly": 20000,
    "per_scan": 0,
    "open_bets": [
@@ -941,11 +941,6 @@
    ],
    "journal": [
     {
-     "ts": "2026-12-21T18:30:48Z",
-     "kind": "research",
-     "text": "Research refresh for Mon Dec 21: 10 games, 248 players projected, lineups for 10 games."
-    },
-    {
      "ts": "2026-12-21T19:07:33Z",
      "kind": "focus",
      "text": "Prop prices start from the market; the model moves them in pts, tpm (walk-forward test, 21,389 graded props)."
@@ -967,6 +962,11 @@
     },
     {
      "ts": "2026-12-21T19:45:55Z",
+     "kind": "research",
+     "text": "Research refresh for Mon Dec 21: 10 games, 247 players projected, lineups for 10 games."
+    },
+    {
+     "ts": "2026-12-21T20:31:10Z",
      "kind": "research",
      "text": "Research refresh for Mon Dec 21: 10 games, 247 players projected, lineups for 10 games."
     }
@@ -1259,11 +1259,11 @@
   "low": 2
  },
  "health": {
-  "checked": "2026-12-21T15:28-05:00",
+  "checked": "2026-12-21T15:59-05:00",
   "mode": "action",
   "shipping": {
    "last": "2026-12-21T09:05-05:00",
-   "age_hours": 6.4,
+   "age_hours": 6.9,
    "ok": true,
    "summary": "Shipping run, first after the owner's pause (Dec 19 to Dec 21 9 AM ET; the Dec 19 9:05 AM and Dec 20 8:05 PM slots were cancelled by request). Nothing approved:"
   },
@@ -1357,8 +1357,8 @@
     "name": "HQ data",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-21T20:25:37Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/50891196056"
+    "at": "2026-12-21T20:28:19Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/50891803117"
    },
    {
     "repo": "Creation",
@@ -1372,20 +1372,20 @@
    {
     "repo": "Perseverance",
     "business": "perseverance",
+    "name": "Agent",
+    "ok": true,
+    "conclusion": "success",
+    "at": "2026-12-21T20:46:59Z",
+    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/50895072640"
+   },
+   {
+    "repo": "Perseverance",
+    "business": "perseverance",
     "name": "Patterns",
     "ok": true,
     "conclusion": "success",
     "at": "2026-12-21T20:24:24Z",
     "url": "https://github.com/TeamComeback/Perseverance/actions/runs/50890945045"
-   },
-   {
-    "repo": "Perseverance",
-    "business": "perseverance",
-    "name": "Agent",
-    "ok": true,
-    "conclusion": "success",
-    "at": "2026-12-21T20:16:39Z",
-    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/50889409321"
    }
   ],
   "ok": true
