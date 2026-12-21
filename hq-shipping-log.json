@@ -1549,7 +1549,7 @@
     {
       "id": "r20261221T1405ship",
       "time": "2026-12-21T09:05-05:00",
-      "summary": "Shipping run, first after the owner's pause (Dec 19 to Dec 21 9 AM ET; the Dec 19 9:05 AM and Dec 20 8:05 PM slots were cancelled by request). Nothing approved: the backlog holds only fix-empty-jobs, blocked on the CRON_TOKEN secret. Upkeep check passed (Dec 21 8:40 AM, Dec 20 8:40 PM... newest runs ok on fresh data). Chain restored: 01:05Z Dec 22 and 14:05Z Dec 22 queued.",
+      "summary": "Shipping run, first after the owner's pause (Dec 19 to Dec 21 9 AM ET; the Dec 19 9:05 AM and Dec 20 8:05 PM slots were cancelled by request). Nothing approved: the backlog holds only fix-empty-jobs, blocked on the CRON_TOKEN secret. Upkeep check passed (newest upkeep runs Dec 21 8:40 AM and Dec 20 7:36 PM, both ok on fresh data). Chain restored: 01:05Z and 14:05Z Dec 22 queued.",
       "tokens": 8000,
       "by_company": {
         "hq": 8000
