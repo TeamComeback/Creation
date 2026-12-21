@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-20T21:33-05:00",
+ "updated": "2026-12-20T21:43-05:00",
  "businesses": {
   "curiosity": {
    "start": 1000.0,
    "goal": 10000.0,
    "updated": "2026-12-18T15:36-05:00",
-   "age_days": 2.2,
+   "age_days": 2.3,
    "pool_now": 1982.71,
    "pool_start": 2000.0,
    "pool_ret": -0.86,
@@ -344,7 +344,7 @@
     "denied": 0,
     "last_denied": null
    },
-   "efficiency": 74,
+   "efficiency": 72,
    "profitability": 76,
    "automation": "Full: GitHub Actions trade, plan and recap on schedule",
    "stage": "Testing",
@@ -729,22 +729,22 @@
    "stage_note": "Feeds the day job search"
   },
   "perseverance": {
-   "updated": "2026-12-21T02:24:40Z",
+   "updated": "2026-12-21T02:41:25Z",
    "age_days": 0.0,
    "start": 100.0,
    "goal": 1000.0,
    "run": 3,
    "agent": {
-    "equity": 105.67,
-    "bets": 248,
-    "won": 73,
-    "lost": 156,
+    "equity": 101.18,
+    "bets": 251,
+    "won": 74,
+    "lost": 158,
     "push": 19,
-    "roi": -0.1099,
-    "clv": 0.0101,
-    "open": 7,
-    "profit": -150.32,
-    "staked": 1367.53
+    "roi": -0.111,
+    "clv": 0.0102,
+    "open": 6,
+    "profit": -154.81,
+    "staked": 1394.93
    },
    "you": {
     "equity": 125.1,
@@ -780,42 +780,18 @@
    ],
    "weights": {
     "value_fav": 1.074,
-    "value_dog": 1.111,
+    "value_dog": 1.078,
     "longshot": 0.821,
-    "arb": 1.09,
+    "arb": 1.092,
     "parlay_ev": 1.0,
     "matchup_over": 0.853,
     "matchup_under": 0.3
    },
    "strategist_on": false,
-   "credits": 80755,
+   "credits": 80724,
    "credits_monthly": 20000,
    "per_scan": 400,
    "open_bets": [
-    {
-     "what": "Buffalo Sabres",
-     "odds": -125,
-     "book": "betrivers",
-     "game": "Los Angeles Kings @ Buffalo Sabres",
-     "stake": 12.73,
-     "profit": null,
-     "status": "open",
-     "playbook": "arb",
-     "ev": 0.0225,
-     "start": "2026-12-20T23:10:00Z"
-    },
-    {
-     "what": "Los Angeles Kings",
-     "odds": 137,
-     "book": "williamhill_us",
-     "game": "Los Angeles Kings @ Buffalo Sabres",
-     "stake": 9.67,
-     "profit": null,
-     "status": "open",
-     "playbook": "arb",
-     "ev": 0.0225,
-     "start": "2026-12-20T23:10:00Z"
-    },
     {
      "what": "Kenrich Williams Over 1.5",
      "odds": -105,
@@ -841,18 +817,6 @@
      "start": "2026-12-21T01:10:00Z"
     },
     {
-     "what": "Utah Jazz",
-     "odds": 255,
-     "book": "betrivers",
-     "game": "Utah Jazz @ Cleveland Cavaliers",
-     "stake": 5.0,
-     "profit": null,
-     "status": "open",
-     "playbook": "value_dog",
-     "ev": 0.0081,
-     "start": "2026-12-20T23:10:00Z"
-    },
-    {
      "what": "Baylor Scheierman Over 1.5",
      "odds": 125,
      "book": "fanatics",
@@ -875,9 +839,45 @@
      "playbook": "value_dog",
      "ev": 0.0557,
      "start": "2026-12-21T23:30:00Z"
+    },
+    {
+     "what": "Austin Peay Governors",
+     "odds": -179,
+     "book": "betrivers",
+     "game": "Lipscomb Bisons @ Austin Peay Governors",
+     "stake": 14.37,
+     "profit": null,
+     "status": "open",
+     "playbook": "arb",
+     "ev": 0.0141,
+     "start": "2026-12-22T01:00:00Z"
+    },
+    {
+     "what": "Lipscomb Bisons",
+     "odds": 190,
+     "book": "fanatics",
+     "game": "Lipscomb Bisons @ Austin Peay Governors",
+     "stake": 7.73,
+     "profit": null,
+     "status": "open",
+     "playbook": "arb",
+     "ev": 0.0141,
+     "start": "2026-12-22T01:00:00Z"
     }
    ],
    "recent": [
+    {
+     "what": "Utah Jazz",
+     "odds": 255,
+     "book": "betrivers",
+     "game": "Utah Jazz @ Cleveland Cavaliers",
+     "stake": 5.0,
+     "profit": -5.0,
+     "status": "lost",
+     "playbook": "value_dog",
+     "ev": 0.0081,
+     "start": "2026-12-20T23:10:00Z"
+    },
     {
      "what": "Jerami Grant Over 1.5",
      "odds": 120,
@@ -903,6 +903,30 @@
      "start": "2026-12-20T03:00:00Z"
     },
     {
+     "what": "Los Angeles Kings",
+     "odds": 137,
+     "book": "williamhill_us",
+     "game": "Los Angeles Kings @ Buffalo Sabres",
+     "stake": 9.67,
+     "profit": -9.67,
+     "status": "lost",
+     "playbook": "arb",
+     "ev": 0.0225,
+     "start": "2026-12-20T23:10:00Z"
+    },
+    {
+     "what": "Buffalo Sabres",
+     "odds": -125,
+     "book": "betrivers",
+     "game": "Los Angeles Kings @ Buffalo Sabres",
+     "stake": 12.73,
+     "profit": 10.18,
+     "status": "won",
+     "playbook": "arb",
+     "ev": 0.0225,
+     "start": "2026-12-20T23:10:00Z"
+    },
+    {
      "what": "Under 2.5",
      "odds": 114,
      "book": "betrivers",
@@ -913,87 +937,41 @@
      "playbook": "value_dog",
      "ev": 0.0111,
      "start": "2026-12-20T12:30:00Z"
-    },
-    {
-     "what": "Under 2.5",
-     "odds": 130,
-     "book": "betrivers",
-     "game": "1. FC Magdeburg @ VfL Bochum",
-     "stake": 5.0,
-     "profit": -5.0,
-     "status": "lost",
-     "playbook": "value_dog",
-     "ev": 0.0214,
-     "start": "2026-12-19T19:30:00Z"
-    },
-    {
-     "what": "Granada CF",
-     "odds": 685,
-     "book": "kalshi",
-     "game": "Granada CF @ CD Castell\u00f3n",
-     "stake": 5.0,
-     "profit": -5.0,
-     "status": "lost",
-     "playbook": "longshot",
-     "ev": 0.0946,
-     "start": "2026-12-20T20:00:00Z"
-    },
-    {
-     "what": "Brice Sensabaugh Over 1.5",
-     "odds": -109,
-     "book": "betrivers",
-     "game": "Utah Jazz @ Boston Celtics",
-     "stake": 5.0,
-     "profit": 4.6,
-     "status": "won",
-     "playbook": "matchup_over",
-     "ev": 0.0553,
-     "start": "2026-12-19T00:40:00Z"
     }
    ],
    "journal": [
     {
-     "ts": "2026-12-21T00:39:01Z",
-     "kind": "props",
-     "text": "NBA matchups: 2 games, strongest spots: Hugo Gonzalez pra -10% vs DET; Hugo Gonzalez ra -9% vs DET; Baylor Scheierman ast -9% vs DET. Bought prop odds for DET@BOS (pra, ra, ast, tpm, team totals), GS@MIL (pra, ra, ast, tpm, team totals) (10 credits). Nothing c"
-    },
-    {
-     "ts": "2026-12-21T01:39:01Z",
-     "kind": "result",
-     "text": "LOST -$5.00: Jerami Grant Over 1.5 @ +120 (BetMGM) \u2014 LOST: 1 threes vs Over 1.5 [beat-closing-line, matchup-read-right, near-miss, ordinary-variance]"
-    },
-    {
-     "ts": "2026-12-21T01:39:11Z",
-     "kind": "props",
-     "text": "NBA matchups: 1 games, strongest spots: Darius Garland ast +11% vs IND; Darius Garland pra +11% vs IND; Brook Lopez ra +10% vs IND. Bought prop odds for IND@LAC (ast, pra, ra, tpm, team totals) (5 credits). Nothing cleared the bar."
-    },
-    {
-     "ts": "2026-12-21T02:01:49Z",
-     "kind": "research",
-     "text": "Research refresh for Sun Dec 20: 10 games, 248 players projected, lineups for 10 games."
-    },
-    {
-     "ts": "2026-12-21T02:24:03Z",
-     "kind": "scan",
-     "text": "Scout: basketball_ncaab (47), basketball_nba (3), americanfootball_nfl (1), icehockey_nhl (5), soccer_spain_la_liga (1), soccer_epl (1), americanfootball_ncaaf (2), soccer_spain_segunda_division (1) for 21 credits. Placed 1: GW Revolutionaries @ +374 (Kalshi)."
-    },
-    {
      "ts": "2026-12-21T02:24:31Z",
      "kind": "props",
      "text": "NBA matchups: 1 games, strongest spots: Darius Garland ast +11% vs IND; Darius Garland pra +11% vs IND; Brook Lopez ra +10% vs IND. Bought prop odds for IND@LAC (ast, pra, ra, tpm, team totals) (5 credits). Nothing cleared the bar."
+    },
+    {
+     "ts": "2026-12-21T02:39:14Z",
+     "kind": "props",
+     "text": "NBA matchups: 1 games, strongest spots: Darius Garland ast +12% vs IND; Darius Garland pra +12% vs IND; Brook Lopez ra +10% vs IND. Bought prop odds for IND@LAC (ast, pra, ra, tpm, team totals) (5 credits). Nothing cleared the bar."
+    },
+    {
+     "ts": "2026-12-21T02:41:21Z",
+     "kind": "result",
+     "text": "LOST -$5.00: Utah Jazz @ +255 (BetRivers) \u2014 LOST: Utah Jazz lost by 4 [lost-closing-line, underdog-lost]"
+    },
+    {
+     "ts": "2026-12-21T02:41:21Z",
+     "kind": "result",
+     "text": "WON +$10.18: Buffalo Sabres @ -125 (BetRivers) \u2014 WON: Buffalo Sabres won by 3 [beat-closing-line]"
+    },
+    {
+     "ts": "2026-12-21T02:41:21Z",
+     "kind": "result",
+     "text": "LOST -$9.67: Los Angeles Kings @ +137 (Caesars) \u2014 LOST: Los Angeles Kings lost by 3 [beat-closing-line, underdog-lost]"
+    },
+    {
+     "ts": "2026-12-21T02:41:25Z",
+     "kind": "scan",
+     "text": "Scanned basketball_ncaab (47), basketball_nba (4), americanfootball_nfl (1), soccer_spain_la_liga (1), icehockey_nhl (5), soccer_epl (1), americanfootball_ncaaf (2) for 23 credits. Placed 2: Austin Peay Governors @ -179 (BetRivers); Lipscomb Bisons @ +190 (Fan"
     }
    ],
    "curve": [
-    {
-     "ts": "2026-12-19T15:07:08Z",
-     "agent": 102.72,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-12-19T15:08:15Z",
-     "agent": 102.72,
-     "you": 125.1
-    },
     {
      "ts": "2026-12-19T15:08:54Z",
      "agent": 102.72,
@@ -1183,6 +1161,16 @@
      "ts": "2026-12-21T02:24:31Z",
      "agent": 105.67,
      "you": 125.1
+    },
+    {
+     "ts": "2026-12-21T02:39:14Z",
+     "agent": 105.67,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-12-21T02:41:25Z",
+     "agent": 101.18,
+     "you": 125.1
     }
    ],
    "runs": [
@@ -1271,11 +1259,11 @@
   "low": 2
  },
  "health": {
-  "checked": "2026-12-20T21:33-05:00",
+  "checked": "2026-12-20T21:43-05:00",
   "mode": "action",
   "shipping": {
    "last": "2026-12-18T20:10-05:00",
-   "age_hours": 49.4,
+   "age_hours": 49.6,
    "ok": false,
    "summary": "Shipping run: closed fix-wf-creation-hq-data with no code change (the Dec 18 failed run died at the checkout step on GitHub's side; the next two scheduled runs "
   },
@@ -1366,6 +1354,15 @@
    {
     "repo": "Creation",
     "business": "jobs",
+    "name": "HQ data",
+    "ok": true,
+    "conclusion": "success",
+    "at": "2026-12-21T02:33:56Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/50715057986"
+   },
+   {
+    "repo": "Creation",
+    "business": "jobs",
     "name": "Job snapshot",
     "ok": true,
     "conclusion": "success",
@@ -1373,22 +1370,13 @@
     "url": "https://github.com/TeamComeback/Creation/actions/runs/50696937803"
    },
    {
-    "repo": "Creation",
-    "business": "jobs",
-    "name": "HQ data",
-    "ok": true,
-    "conclusion": "success",
-    "at": "2026-12-20T23:35:25Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/50695458016"
-   },
-   {
     "repo": "Perseverance",
     "business": "perseverance",
     "name": "Agent",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-21T02:25:28Z",
-    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/50712953534"
+    "at": "2026-12-21T02:42:20Z",
+    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/50714741590"
    },
    {
     "repo": "Perseverance",
