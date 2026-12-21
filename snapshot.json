@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-21T16:15-05:00",
+ "updated": "2026-12-21T18:01-05:00",
  "businesses": {
   "curiosity": {
    "start": 1000.0,
    "goal": 10000.0,
    "updated": "2026-12-21T15:35-05:00",
-   "age_days": 0.0,
+   "age_days": 0.1,
    "pool_now": 1982.96,
    "pool_start": 2000.0,
    "pool_ret": -0.85,
@@ -344,7 +344,7 @@
     "denied": 0,
     "last_denied": null
    },
-   "efficiency": 100,
+   "efficiency": 98,
    "profitability": 73,
    "automation": "Full: GitHub Actions trade, plan and recap on schedule",
    "stage": "Testing",
@@ -353,7 +353,7 @@
   "nfl": {
    "updated": "2026-12-18",
    "through_week": 15,
-   "age_days": 3.7,
+   "age_days": 3.8,
    "stake": 50.01,
    "payout": 1437.88,
    "slips": [
@@ -670,7 +670,7 @@
      "health": 75
     }
    ],
-   "efficiency": 58,
+   "efficiency": 57,
    "profitability": 56,
    "automation": "Partial: weekly stats entered by hand, site publishes from data.json",
    "stage": "Live bets",
@@ -729,7 +729,7 @@
    "stage_note": "Feeds the day job search"
   },
   "perseverance": {
-   "updated": "2026-12-21T21:02:12Z",
+   "updated": "2026-12-21T22:45:28Z",
    "age_days": 0.0,
    "start": 100.0,
    "goal": 1000.0,
@@ -741,7 +741,7 @@
     "lost": 160,
     "push": 19,
     "roi": -0.1135,
-    "clv": 0.0123,
+    "clv": 0.0122,
     "open": 6,
     "profit": -160.06,
     "staked": 1409.93
@@ -788,7 +788,7 @@
     "matchup_under": 0.3
    },
    "strategist_on": false,
-   "credits": 67217,
+   "credits": 67076,
    "credits_monthly": 20000,
    "per_scan": 0,
    "open_bets": [
@@ -941,26 +941,6 @@
    ],
    "journal": [
     {
-     "ts": "2026-12-21T19:07:38Z",
-     "kind": "adapt",
-     "text": "Learning loop: REB raw projections ran +5.2% vs actual over 3849 player-games: level x0.957 (was x0.948); RA raw projections ran +4.7% vs actual over 3849 player-games: level x0.961 (was x0.954); starter minutes (raw) were off by +2.0 on average over 2016 play"
-    },
-    {
-     "ts": "2026-12-21T19:07:39Z",
-     "kind": "daily",
-     "text": "Day close \u2014 equity $95.93 (run #3), 75-160-19, ROI -11.3%, CLV +1.4%."
-    },
-    {
-     "ts": "2026-12-21T19:15:50Z",
-     "kind": "research",
-     "text": "Research refresh for Mon Dec 21: 10 games, 248 players projected, lineups for 10 games."
-    },
-    {
-     "ts": "2026-12-21T19:45:55Z",
-     "kind": "research",
-     "text": "Research refresh for Mon Dec 21: 10 games, 247 players projected, lineups for 10 games."
-    },
-    {
      "ts": "2026-12-21T20:31:10Z",
      "kind": "research",
      "text": "Research refresh for Mon Dec 21: 10 games, 247 players projected, lineups for 10 games."
@@ -969,19 +949,29 @@
      "ts": "2026-12-21T21:00:57Z",
      "kind": "research",
      "text": "Research refresh for Mon Dec 21: 10 games, 244 players projected, lineups for 10 games."
+    },
+    {
+     "ts": "2026-12-21T21:45:45Z",
+     "kind": "research",
+     "text": "Research refresh for Mon Dec 21: 10 games, 243 players projected, lineups for 10 games."
+    },
+    {
+     "ts": "2026-12-21T21:50:38Z",
+     "kind": "research",
+     "text": "Research refresh for Mon Dec 21: 10 games, 243 players projected, lineups for 10 games."
+    },
+    {
+     "ts": "2026-12-21T22:30:35Z",
+     "kind": "scan",
+     "text": "Scanned basketball_nba (10), basketball_ncaab (83), icehockey_nhl (15), americanfootball_nfl (1), americanfootball_ncaaf (3) for 15 credits. Nothing cleared the bar. Equity $95.93."
+    },
+    {
+     "ts": "2026-12-21T22:32:21Z",
+     "kind": "props",
+     "text": "NBA matchups: 3 games, strongest spots: Sam Merrill ra -13% vs NY; Sam Merrill ast -12% vs NY; Jarrett Allen pra -12% vs NY. Bought prop odds for NY@CLE (ra, ast, pra, tpm, team totals), SAC@ORL (ast, pra, ra, tpm, team totals), PHI@CHA (ra, pra, tpm, ast, tea"
     }
    ],
    "curve": [
-    {
-     "ts": "2026-12-19T19:04:42Z",
-     "agent": 102.72,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-12-19T21:30:48Z",
-     "agent": 102.72,
-     "you": 125.1
-    },
     {
      "ts": "2026-12-19T21:55:21Z",
      "agent": 102.72,
@@ -1171,6 +1161,16 @@
      "ts": "2026-12-21T19:07:39Z",
      "agent": 95.93,
      "you": 125.1
+    },
+    {
+     "ts": "2026-12-21T22:30:35Z",
+     "agent": 95.93,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-12-21T22:32:21Z",
+     "agent": 95.93,
+     "you": 125.1
     }
    ],
    "runs": [
@@ -1236,7 +1236,7 @@
     "Premium package contents",
     "Burn Heart Cake price"
    ],
-   "age_days": 122.7,
+   "age_days": 122.8,
    "efficiency": 33,
    "profitability": 35,
    "automation": "Netlify forms take orders; site handed off for self-editing",
@@ -1246,7 +1246,7 @@
    "as_of": "2026-07-18",
    "stage": "Parked",
    "blocker": "Polygon.io key needs MacBook",
-   "age_days": 156.7,
+   "age_days": 156.8,
    "efficiency": 15,
    "profitability": 20,
    "automation": "None: never deployed",
@@ -1259,11 +1259,11 @@
   "low": 2
  },
  "health": {
-  "checked": "2026-12-21T16:15-05:00",
+  "checked": "2026-12-21T18:01-05:00",
   "mode": "action",
   "shipping": {
    "last": "2026-12-21T09:05-05:00",
-   "age_hours": 7.2,
+   "age_hours": 8.9,
    "ok": true,
    "summary": "Shipping run, first after the owner's pause (Dec 19 to Dec 21 9 AM ET; the Dec 19 9:05 AM and Dec 20 8:05 PM slots were cancelled by request). Nothing approved:"
   },
@@ -1311,9 +1311,9 @@
     "business": "curiosity",
     "name": "Trading agent race",
     "ok": true,
-    "conclusion": "success",
-    "at": "2026-12-21T17:35:47Z",
-    "url": "https://github.com/TeamComeback/Curiosity/actions/runs/50798497384"
+    "conclusion": "cancelled",
+    "at": "2026-12-21T21:40:43Z",
+    "url": "https://github.com/TeamComeback/Curiosity/actions/runs/50890076930"
    },
    {
     "repo": "Fantasy-Tracker",
@@ -1354,20 +1354,20 @@
    {
     "repo": "Creation",
     "business": "jobs",
-    "name": "HQ data",
+    "name": "Job snapshot",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-21T21:00:14Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/50897738848"
+    "at": "2026-12-21T22:14:14Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/50911851628"
    },
    {
     "repo": "Creation",
     "business": "jobs",
-    "name": "Job snapshot",
+    "name": "HQ data",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-21T09:39:27Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/50771913892"
+    "at": "2026-12-21T21:16:20Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/50900892259"
    },
    {
     "repo": "Perseverance",
@@ -1375,8 +1375,17 @@
     "name": "Agent",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-21T21:03:22Z",
-    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/50897910906"
+    "at": "2026-12-21T22:46:36Z",
+    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/50917662122"
+   },
+   {
+    "repo": "Perseverance",
+    "business": "perseverance",
+    "name": "Widget feed",
+    "ok": true,
+    "conclusion": "success",
+    "at": "2026-12-21T22:32:12Z",
+    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/50914995910"
    },
    {
     "repo": "Perseverance",
