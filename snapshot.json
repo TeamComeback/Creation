@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-21T15:24-05:00",
+ "updated": "2026-12-21T15:28-05:00",
  "businesses": {
   "curiosity": {
    "start": 1000.0,
    "goal": 10000.0,
-   "updated": "2026-12-21T15:05-05:00",
+   "updated": "2026-12-21T15:19-05:00",
    "age_days": 0.0,
-   "pool_now": 1983.03,
+   "pool_now": 1982.96,
    "pool_start": 2000.0,
    "pool_ret": -0.85,
-   "spy_ret": -5.49,
-   "edge": 4.64,
+   "spy_ret": -5.44,
+   "edge": 4.59,
    "leader": {
     "name": "Rapid Fire Trading",
-    "equity": 1001.75,
+    "equity": 1001.68,
     "ret_pct": 0.17,
     "progress_pct": 10.02,
     "days_to_goal": null
@@ -22,9 +22,9 @@
     {
      "id": "trend",
      "name": "Trend Co.",
-     "equity": 527.0,
+     "equity": 527.61,
      "status": "active",
-     "progress_pct": 5.27,
+     "progress_pct": 5.28,
      "open": 4,
      "closed": 33,
      "win_rate": 15.2,
@@ -32,7 +32,7 @@
      "competing": false,
      "exhibition": true,
      "risk_adj": -0.78,
-     "ret_pct": -47.3,
+     "ret_pct": -47.24,
      "note": "No candidates at 15:05 with SPY in a downtrend and crash radar at 43. Holding FTNT, FFIV, RBLX, and the NKE put to their existing stops and waiting for a 3x-volume breakout in an established uptrend."
     },
     {
@@ -70,23 +70,23 @@
     {
      "id": "baseline",
      "name": "Index Booth (SPY)",
-     "equity": 945.09,
+     "equity": 945.64,
      "status": "active",
-     "progress_pct": 9.45,
+     "progress_pct": 9.46,
      "open": 3,
      "closed": 0,
      "win_rate": null,
      "max_dd_pct": 11.0,
      "competing": false,
      "exhibition": false,
-     "risk_adj": -0.5,
-     "ret_pct": -5.49,
+     "risk_adj": -0.49,
+     "ret_pct": -5.44,
      "note": ""
     },
     {
      "id": "monkey",
      "name": "Monkey Business",
-     "equity": 855.13,
+     "equity": 855.42,
      "status": "active",
      "progress_pct": 8.55,
      "open": 2,
@@ -96,7 +96,7 @@
      "competing": false,
      "exhibition": false,
      "risk_adj": -0.75,
-     "ret_pct": -14.49,
+     "ret_pct": -14.46,
      "note": ""
     },
     {
@@ -118,12 +118,12 @@
     {
      "id": "scalper",
      "name": "Rapid Fire Trading",
-     "equity": 1001.75,
+     "equity": 1001.68,
      "status": "active",
      "progress_pct": 10.02,
-     "open": 1,
-     "closed": 119,
-     "win_rate": 47.9,
+     "open": 0,
+     "closed": 120,
+     "win_rate": 47.5,
      "max_dd_pct": 1.0,
      "competing": true,
      "exhibition": false,
@@ -325,9 +325,9 @@
     },
     {
      "date": "2026-12-21",
-     "racing": 1983.03,
-     "leader": 1001.75,
-     "spy": 945.09
+     "racing": 1982.96,
+     "leader": 1001.68,
+     "spy": 945.64
     }
    ],
    "health_ok": true,
@@ -1259,11 +1259,11 @@
   "low": 2
  },
  "health": {
-  "checked": "2026-12-21T15:24-05:00",
+  "checked": "2026-12-21T15:28-05:00",
   "mode": "action",
   "shipping": {
    "last": "2026-12-21T09:05-05:00",
-   "age_hours": 6.3,
+   "age_hours": 6.4,
    "ok": true,
    "summary": "Shipping run, first after the owner's pause (Dec 19 to Dec 21 9 AM ET; the Dec 19 9:05 AM and Dec 20 8:05 PM slots were cancelled by request). Nothing approved:"
   },
@@ -1357,8 +1357,8 @@
     "name": "HQ data",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-21T15:24:41Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/50833359953"
+    "at": "2026-12-21T20:25:37Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/50891196056"
    },
    {
     "repo": "Creation",
