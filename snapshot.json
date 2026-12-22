@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-22T05:51-05:00",
+ "updated": "2026-12-22T09:06-05:00",
  "businesses": {
   "curiosity": {
    "start": 1000.0,
    "goal": 10000.0,
    "updated": "2026-12-21T15:35-05:00",
-   "age_days": 0.6,
+   "age_days": 0.7,
    "pool_now": 1982.96,
    "pool_start": 2000.0,
    "pool_ret": -0.85,
@@ -344,7 +344,7 @@
     "denied": 0,
     "last_denied": null
    },
-   "efficiency": 90,
+   "efficiency": 89,
    "profitability": 73,
    "automation": "Full: GitHub Actions trade, plan and recap on schedule",
    "stage": "Testing",
@@ -353,7 +353,7 @@
   "nfl": {
    "updated": "2026-12-18",
    "through_week": 15,
-   "age_days": 4.2,
+   "age_days": 4.4,
    "stake": 50.01,
    "payout": 1437.88,
    "slips": [
@@ -670,7 +670,7 @@
      "health": 75
     }
    ],
-   "efficiency": 56,
+   "efficiency": 54,
    "profitability": 56,
    "automation": "Partial: weekly stats entered by hand, site publishes from data.json",
    "stage": "Live bets",
@@ -679,7 +679,7 @@
   "ingenuity": {
    "generated": "2026-10-25T14:57:58Z",
    "data_through": "2026-09-27",
-   "age_days": 57.8,
+   "age_days": 58.0,
    "datasets": [
     {
      "label": "Batters \u00b7 season",
@@ -729,7 +729,7 @@
    "stage_note": "Feeds the day job search"
   },
   "perseverance": {
-   "updated": "2026-12-22T10:45:27Z",
+   "updated": "2026-12-22T14:00:58Z",
    "age_days": 0.0,
    "start": 100.0,
    "goal": 1000.0,
@@ -741,7 +741,7 @@
     "lost": 161,
     "push": 19,
     "roi": -0.0989,
-    "clv": 0.0123,
+    "clv": 0.0124,
     "open": 7,
     "profit": -140.92,
     "staked": 1424.93
@@ -788,7 +788,7 @@
     "matchup_under": 0.3
    },
    "strategist_on": false,
-   "credits": 53824,
+   "credits": 53742,
    "credits_monthly": 20000,
    "per_scan": 0,
    "open_bets": [
@@ -955,11 +955,6 @@
     {
      "ts": "2026-12-22T04:10:48Z",
      "kind": "result",
-     "text": "WON +$5.46: Orlando Magic team total Over 114.5 @ +109 (Polymarket) \u2014 WON: Orlando Magic 136 vs team total Over 114.5 [beat-closing-line, blowout]"
-    },
-    {
-     "ts": "2026-12-22T04:10:48Z",
-     "kind": "result",
      "text": "LOST -$5.00: Milwaukee Bucks @ +700 (BetRivers) \u2014 LOST: Milwaukee Bucks lost by 15 [beat-closing-line, underdog-lost]"
     },
     {
@@ -981,6 +976,11 @@
      "ts": "2026-12-22T08:30:44Z",
      "kind": "research",
      "text": "Backtester (602 credits): Agent's bets: 244 of 257 settled legs have a closing price; average CLV +1.2% (beating the close). Prop model side, 7244 lines: CLV -3.9% on average, positive on 7%; the market moved toward the model 57% of the time it moved (3355 lin"
+    },
+    {
+     "ts": "2026-12-22T11:45:42Z",
+     "kind": "research",
+     "text": "Research refresh for Tue Dec 22: 3 games, 70 players projected, lineups for 3 games."
     }
    ],
    "curve": [
@@ -1248,7 +1248,7 @@
     "Premium package contents",
     "Burn Heart Cake price"
    ],
-   "age_days": 123.3,
+   "age_days": 123.4,
    "efficiency": 33,
    "profitability": 35,
    "automation": "Netlify forms take orders; site handed off for self-editing",
@@ -1258,7 +1258,7 @@
    "as_of": "2026-07-18",
    "stage": "Parked",
    "blocker": "Polygon.io key needs MacBook",
-   "age_days": 157.3,
+   "age_days": 157.4,
    "efficiency": 15,
    "profitability": 20,
    "automation": "None: never deployed",
@@ -1271,13 +1271,13 @@
   "low": 2
  },
  "health": {
-  "checked": "2026-12-22T05:51-05:00",
+  "checked": "2026-12-22T09:06-05:00",
   "mode": "action",
   "shipping": {
-   "last": "2026-12-21T20:08-05:00",
-   "age_hours": 9.7,
+   "last": "2026-12-22T09:08-05:00",
+   "age_hours": -0.0,
    "ok": true,
-   "summary": "Shipping run: nothing approved (backlog holds only fix-empty-jobs, blocked on the CRON_TOKEN secret). Upkeep check passed (newest upkeep 1:36 PM Dec 21 was 3.2h"
+   "summary": "Shipping run: nothing approved (backlog holds only fix-empty-jobs, blocked on the CRON_TOKEN secret). Upkeep check passed (8:38 AM run ok on fresh data). Chain "
   },
   "feeds": [
    {
@@ -1369,8 +1369,8 @@
     "name": "HQ data",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-22T06:45:24Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/50993186630"
+    "at": "2026-12-22T10:52:09Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/51038592919"
    },
    {
     "repo": "Creation",
@@ -1387,8 +1387,17 @@
     "name": "Agent",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-22T10:46:40Z",
-    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/51037479925"
+    "at": "2026-12-22T14:02:04Z",
+    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/51076220352"
+   },
+   {
+    "repo": "Perseverance",
+    "business": "perseverance",
+    "name": "Widget feed",
+    "ok": true,
+    "conclusion": "success",
+    "at": "2026-12-22T12:53:23Z",
+    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/51062148667"
    }
   ],
   "ok": true
