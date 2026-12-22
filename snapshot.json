@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T14:08-05:00",
+ "updated": "2026-12-22T14:35-05:00",
  "businesses": {
   "curiosity": {
    "start": 1000.0,
@@ -731,7 +731,7 @@
    "stage_note": "Feeds the day job search"
   },
   "perseverance": {
-   "updated": "2026-12-22T19:00:40Z",
+   "updated": "2026-12-22T19:30:37Z",
    "age_days": 0.0,
    "start": 100.0,
    "goal": 1000.0,
@@ -790,7 +790,7 @@
     "matchup_under": 0.3
    },
    "strategist_on": false,
-   "credits": 53529,
+   "credits": 53512,
    "credits_monthly": 20000,
    "per_scan": 0,
    "open_bets": [
@@ -1285,11 +1285,11 @@
   "low": 2
  },
  "health": {
-  "checked": "2026-12-22T14:08-05:00",
+  "checked": "2026-12-22T14:35-05:00",
   "mode": "action",
   "shipping": {
    "last": "2026-12-22T09:08-05:00",
-   "age_hours": 5.0,
+   "age_hours": 5.5,
    "ok": true,
    "summary": "Shipping run: nothing approved (backlog holds only fix-empty-jobs, blocked on the CRON_TOKEN secret). Upkeep check passed (8:38 AM run ok on fresh data). Chain "
   },
@@ -1383,8 +1383,8 @@
     "name": "HQ data",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-22T18:19:50Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/51134334330"
+    "at": "2026-12-22T19:09:20Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/51144961298"
    },
    {
     "repo": "Creation",
@@ -1401,8 +1401,8 @@
     "name": "Agent",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-22T19:01:52Z",
-    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/51143108842"
+    "at": "2026-12-22T19:31:45Z",
+    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/51149608411"
    },
    {
     "repo": "Perseverance",
