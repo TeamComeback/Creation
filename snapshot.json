@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-22T09:06-05:00",
+ "updated": "2026-12-22T10:53-05:00",
  "businesses": {
   "curiosity": {
    "start": 1000.0,
    "goal": 10000.0,
-   "updated": "2026-12-21T15:35-05:00",
-   "age_days": 0.7,
+   "updated": "2026-12-22T10:40-05:00",
+   "age_days": 0.0,
    "pool_now": 1982.96,
    "pool_start": 2000.0,
    "pool_ret": -0.85,
-   "spy_ret": -5.45,
-   "edge": 4.6,
+   "spy_ret": -5.82,
+   "edge": 4.97,
    "leader": {
     "name": "Rapid Fire Trading",
     "equity": 1001.68,
@@ -22,18 +22,18 @@
     {
      "id": "trend",
      "name": "Trend Co.",
-     "equity": 528.95,
+     "equity": 531.33,
      "status": "active",
-     "progress_pct": 5.29,
+     "progress_pct": 5.31,
      "open": 4,
      "closed": 33,
      "win_rate": 15.2,
      "max_dd_pct": 60.7,
      "competing": false,
      "exhibition": true,
-     "risk_adj": -0.78,
-     "ret_pct": -47.1,
-     "note": "No candidates at 15:35 with SPY in a downtrend and crash radar at 43. Holding FTNT, FFIV, RBLX, and the NKE put to their existing stops and waiting for a 3x-volume breakout in an established uptrend."
+     "risk_adj": -0.77,
+     "ret_pct": -46.87,
+     "note": "Passed on NSTR: a sub-$1 breakdown with the stop 129% above price (0.63 vs 0.275) is unpriceable risk, and Broad market/other is my worst sector. Holding FTNT, FFIV, RBLX, and the NKE put to their automatic stops; waiting for a 3x-volume br"
     },
     {
      "id": "meanrev",
@@ -49,7 +49,7 @@
      "exhibition": false,
      "risk_adj": -0.3,
      "ret_pct": -1.87,
-     "note": "SPY is still below its 200-day (radar 43), and the only candidate, HLT, is about 0.04:1 (0.43 reward vs 9.96 risk) and a hotel operator outside the Financials lean-in. Stay flat with $981 cash and wait for the SPY gate and an ICE/CME trigge"
+     "note": "SPY is still 1.1% below its 200-day, so the gate stays closed. INDA fails on sector (Broad market/other is avoided) and reward-to-risk (about 0.68:1, under the 0.8:1 floor). Stay flat and wait for SPY to close above its 200-day, then check "
     },
     {
      "id": "volsell",
@@ -70,49 +70,49 @@
     {
      "id": "baseline",
      "name": "Index Booth (SPY)",
-     "equity": 945.51,
+     "equity": 941.8,
      "status": "active",
-     "progress_pct": 9.46,
+     "progress_pct": 9.42,
      "open": 3,
      "closed": 0,
      "win_rate": null,
      "max_dd_pct": 11.0,
      "competing": false,
      "exhibition": false,
-     "risk_adj": -0.5,
-     "ret_pct": -5.45,
+     "risk_adj": -0.53,
+     "ret_pct": -5.82,
      "note": ""
     },
     {
      "id": "monkey",
      "name": "Monkey Business",
-     "equity": 855.13,
+     "equity": 843.57,
      "status": "active",
-     "progress_pct": 8.55,
-     "open": 2,
-     "closed": 18,
-     "win_rate": 55.6,
+     "progress_pct": 8.44,
+     "open": 1,
+     "closed": 20,
+     "win_rate": 55.0,
      "max_dd_pct": 19.3,
      "competing": false,
      "exhibition": false,
-     "risk_adj": -0.75,
-     "ret_pct": -14.49,
+     "risk_adj": -0.81,
+     "ret_pct": -15.64,
      "note": ""
     },
     {
      "id": "blackswan",
      "name": "Black Swan & Co.",
-     "equity": -411.26,
+     "equity": -397.26,
      "status": "eliminated",
-     "progress_pct": -4.11,
+     "progress_pct": -3.97,
      "open": 1,
      "closed": 6,
      "win_rate": 16.7,
      "max_dd_pct": 141.1,
      "competing": false,
      "exhibition": true,
-     "risk_adj": -1.0,
-     "ret_pct": -141.13,
+     "risk_adj": -0.99,
+     "ret_pct": -139.73,
      "note": "Per-trade cap is now $61.91. Skip SH and TLT: SH would double the PSQ hedge and TLT costs more than the cap. If the ALNY spread is blocked for cost, the next step is a cheaper, narrower spread rather than a larger budget."
     },
     {
@@ -121,7 +121,7 @@
      "equity": 1001.68,
      "status": "active",
      "progress_pct": 10.02,
-     "open": 0,
+     "open": 1,
      "closed": 120,
      "win_rate": 47.5,
      "max_dd_pct": 1.0,
@@ -149,12 +149,6 @@
     }
    ],
    "curve": [
-    {
-     "date": "2026-11-09",
-     "racing": 2002.31,
-     "leader": 1002.03,
-     "spy": 976.26
-    },
     {
      "date": "2026-11-10",
      "racing": 1998.93,
@@ -328,24 +322,30 @@
      "racing": 1982.96,
      "leader": 1001.68,
      "spy": 945.51
+    },
+    {
+     "date": "2026-12-22",
+     "racing": 1982.96,
+     "leader": 1001.68,
+     "spy": 941.8
     }
    ],
    "health_ok": true,
    "health_bad": [],
    "regime": {
     "trend": "down",
-    "vs200": -0.7,
-    "radar": 43,
-    "tier": "warning"
+    "vs200": -1.1,
+    "radar": 38,
+    "tier": "calm"
    },
    "brain": "AI (claude-haiku-5-5)",
    "compliance": {
-    "approved": 4,
+    "approved": 2,
     "denied": 0,
     "last_denied": null
    },
-   "efficiency": 89,
-   "profitability": 73,
+   "efficiency": 100,
+   "profitability": 75,
    "automation": "Full: GitHub Actions trade, plan and recap on schedule",
    "stage": "Testing",
    "stage_note": "Paper money: proving a strategy before real capital"
@@ -353,7 +353,7 @@
   "nfl": {
    "updated": "2026-12-18",
    "through_week": 15,
-   "age_days": 4.4,
+   "age_days": 4.5,
    "stake": 50.01,
    "payout": 1437.88,
    "slips": [
@@ -729,22 +729,22 @@
    "stage_note": "Feeds the day job search"
   },
   "perseverance": {
-   "updated": "2026-12-22T14:00:58Z",
+   "updated": "2026-12-22T15:45:33Z",
    "age_days": 0.0,
    "start": 100.0,
    "goal": 1000.0,
    "run": 3,
    "agent": {
-    "equity": 115.07,
-    "bets": 257,
-    "won": 77,
-    "lost": 161,
-    "push": 19,
-    "roi": -0.0989,
-    "clv": 0.0124,
-    "open": 7,
-    "profit": -140.92,
-    "staked": 1424.93
+    "equity": 110.39,
+    "bets": 261,
+    "won": 78,
+    "lost": 163,
+    "push": 20,
+    "roi": -0.0999,
+    "clv": 0.0125,
+    "open": 9,
+    "profit": -145.6,
+    "staked": 1457.03
    },
    "you": {
     "equity": 125.1,
@@ -780,78 +780,18 @@
    ],
    "weights": {
     "value_fav": 1.074,
-    "value_dog": 1.185,
+    "value_dog": 1.155,
     "longshot": 0.814,
     "arb": 1.092,
     "parlay_ev": 1.0,
-    "matchup_over": 0.85,
+    "matchup_over": 0.854,
     "matchup_under": 0.3
    },
    "strategist_on": false,
-   "credits": 53742,
+   "credits": 53630,
    "credits_monthly": 20000,
    "per_scan": 0,
    "open_bets": [
-    {
-     "what": "Austin Peay Governors",
-     "odds": -179,
-     "book": "betrivers",
-     "game": "Lipscomb Bisons @ Austin Peay Governors",
-     "stake": 14.37,
-     "profit": null,
-     "status": "open",
-     "playbook": "arb",
-     "ev": 0.0141,
-     "start": "2026-12-22T01:00:00Z"
-    },
-    {
-     "what": "Lipscomb Bisons",
-     "odds": 190,
-     "book": "fanatics",
-     "game": "Lipscomb Bisons @ Austin Peay Governors",
-     "stake": 7.73,
-     "profit": null,
-     "status": "open",
-     "playbook": "arb",
-     "ev": 0.0141,
-     "start": "2026-12-22T01:00:00Z"
-    },
-    {
-     "what": "Bones Hyland Over 2.5",
-     "odds": 142,
-     "book": "fanduel",
-     "game": "Phoenix Suns @ Minnesota Timberwolves",
-     "stake": 5.0,
-     "profit": null,
-     "status": "open",
-     "playbook": "matchup_over",
-     "ev": 0.0671,
-     "start": "2026-12-22T01:10:00Z"
-    },
-    {
-     "what": "Los Angeles Clippers",
-     "odds": 360,
-     "book": "betrivers",
-     "game": "Denver Nuggets @ Los Angeles Clippers",
-     "stake": 5.0,
-     "profit": null,
-     "status": "open",
-     "playbook": "value_dog",
-     "ev": 0.0112,
-     "start": "2026-12-22T03:40:00Z"
-    },
-    {
-     "what": "St Louis Blues",
-     "odds": 220,
-     "book": "betmgm",
-     "game": "St Louis Blues @ Tampa Bay Lightning",
-     "stake": 5.0,
-     "profit": null,
-     "status": "open",
-     "playbook": "value_dog",
-     "ev": 0.0302,
-     "start": "2026-12-23T00:12:00Z"
-    },
     {
      "what": "Tulane Green Wave",
      "odds": 440,
@@ -875,9 +815,93 @@
      "playbook": "longshot",
      "ev": 0.1325,
      "start": "2026-12-23T01:00:00Z"
+    },
+    {
+     "what": "Coastal Carolina Chanticleers",
+     "odds": 300,
+     "book": "hardrockbet",
+     "game": "Coastal Carolina Chanticleers @ William & Mary Tribe",
+     "stake": 5.0,
+     "profit": null,
+     "status": "open",
+     "playbook": "value_dog",
+     "ev": 0.0688,
+     "start": "2026-12-22T17:00:00Z"
+    },
+    {
+     "what": "Tenn-Martin Skyhawks",
+     "odds": 425,
+     "book": "hardrockbet",
+     "game": "Tenn-Martin Skyhawks @ Davidson Wildcats",
+     "stake": 5.0,
+     "profit": null,
+     "status": "open",
+     "playbook": "value_dog",
+     "ev": 0.0563,
+     "start": "2026-12-22T19:00:00Z"
+    },
+    {
+     "what": "Arizona State Sun Devils",
+     "odds": 321,
+     "book": "polymarket_us",
+     "game": "Arizona State Sun Devils @ Washington Huskies",
+     "stake": 5.0,
+     "profit": null,
+     "status": "open",
+     "playbook": "value_dog",
+     "ev": 0.0509,
+     "start": "2026-12-23T01:30:00Z"
+    },
+    {
+     "what": "New York Islanders -1.5",
+     "odds": 229,
+     "book": "kalshi",
+     "game": "Boston Bruins @ New York Islanders",
+     "stake": 5.0,
+     "profit": null,
+     "status": "open",
+     "playbook": "value_dog",
+     "ev": 0.0457,
+     "start": "2026-12-23T00:08:00Z"
+    },
+    {
+     "what": "Buffalo Bulls",
+     "odds": 265,
+     "book": "betrivers",
+     "game": "Buffalo Bulls @ Rhode Island Rams",
+     "stake": 5.0,
+     "profit": null,
+     "status": "open",
+     "playbook": "value_dog",
+     "ev": 0.0413,
+     "start": "2026-12-22T23:00:00Z"
+    },
+    {
+     "what": "CSU Bakersfield Roadrunners",
+     "odds": 380,
+     "book": "betrivers",
+     "game": "CSU Bakersfield Roadrunners @ San Diego Toreros",
+     "stake": 5.0,
+     "profit": null,
+     "status": "open",
+     "playbook": "value_dog",
+     "ev": 0.0334,
+     "start": "2026-12-22T21:00:00Z"
     }
    ],
    "recent": [
+    {
+     "what": "Los Angeles Clippers",
+     "odds": 360,
+     "book": "betrivers",
+     "game": "Denver Nuggets @ Los Angeles Clippers",
+     "stake": 5.0,
+     "profit": -5.0,
+     "status": "lost",
+     "playbook": "value_dog",
+     "ev": 0.0112,
+     "start": "2026-12-22T03:40:00Z"
+    },
     {
      "what": "Milwaukee Bucks",
      "odds": 700,
@@ -903,97 +927,75 @@
      "start": "2026-12-22T00:10:00Z"
     },
     {
-     "what": "GW Revolutionaries",
-     "odds": 374,
-     "book": "kalshi",
-     "game": "GW Revolutionaries @ Utah State Aggies",
+     "what": "Bones Hyland Over 2.5",
+     "odds": 142,
+     "book": "fanduel",
+     "game": "Phoenix Suns @ Minnesota Timberwolves",
      "stake": 5.0,
-     "profit": 18.68,
-     "status": "won",
-     "playbook": "value_dog",
-     "ev": 0.0557,
-     "start": "2026-12-21T23:30:00Z"
+     "profit": 0.0,
+     "status": "push",
+     "playbook": "matchup_over",
+     "ev": 0.0671,
+     "start": "2026-12-22T01:10:00Z"
     },
     {
-     "what": "Baylor Scheierman Over 1.5",
-     "odds": 125,
+     "what": "Lipscomb Bisons",
+     "odds": 190,
      "book": "fanatics",
-     "game": "Detroit Pistons @ Boston Celtics",
-     "stake": 5.0,
-     "profit": -5.0,
+     "game": "Lipscomb Bisons @ Austin Peay Governors",
+     "stake": 7.73,
+     "profit": -7.73,
      "status": "lost",
-     "playbook": "matchup_over",
-     "ev": 0.0352,
-     "start": "2026-12-21T01:10:00Z"
+     "playbook": "arb",
+     "ev": 0.0141,
+     "start": "2026-12-22T01:00:00Z"
     },
     {
-     "what": "Utah Jazz",
-     "odds": 255,
+     "what": "Austin Peay Governors",
+     "odds": -179,
      "book": "betrivers",
-     "game": "Utah Jazz @ Cleveland Cavaliers",
-     "stake": 5.0,
-     "profit": -5.0,
-     "status": "lost",
-     "playbook": "value_dog",
-     "ev": 0.0081,
-     "start": "2026-12-20T23:10:00Z"
-    },
-    {
-     "what": "Jerami Grant Over 1.5",
-     "odds": 120,
-     "book": "betmgm",
-     "game": "Phoenix Suns @ Memphis Grizzlies",
-     "stake": 5.0,
-     "profit": -5.0,
-     "status": "lost",
-     "playbook": "matchup_over",
-     "ev": 0.0316,
-     "start": "2026-12-20T21:10:00Z"
+     "game": "Lipscomb Bisons @ Austin Peay Governors",
+     "stake": 14.37,
+     "profit": 8.05,
+     "status": "won",
+     "playbook": "arb",
+     "ev": 0.0141,
+     "start": "2026-12-22T01:00:00Z"
     }
    ],
    "journal": [
     {
-     "ts": "2026-12-22T04:10:48Z",
+     "ts": "2026-12-22T15:01:18Z",
      "kind": "result",
-     "text": "LOST -$5.00: Milwaukee Bucks @ +700 (BetRivers) \u2014 LOST: Milwaukee Bucks lost by 15 [beat-closing-line, underdog-lost]"
+     "text": "PUSH $0.00: Bones Hyland Over 2.5 @ +142 (FanDuel) \u2014 PUSH: Player did not play: voided [dnp-void]"
     },
     {
-     "ts": "2026-12-22T04:10:54Z",
+     "ts": "2026-12-22T15:01:18Z",
+     "kind": "result",
+     "text": "LOST -$5.00: Los Angeles Clippers @ +360 (BetRivers) \u2014 LOST: Los Angeles Clippers lost by 38 [beat-closing-line, blowout, underdog-lost]"
+    },
+    {
+     "ts": "2026-12-22T15:01:18Z",
+     "kind": "result",
+     "text": "WON +$8.05: Austin Peay Governors @ -179 (BetRivers) \u2014 WON: Austin Peay Governors won by 8 [beat-closing-line]"
+    },
+    {
+     "ts": "2026-12-22T15:01:18Z",
+     "kind": "result",
+     "text": "LOST -$7.73: Lipscomb Bisons @ +190 (Fanatics) \u2014 LOST: Lipscomb Bisons lost by 8 [beat-closing-line, underdog-lost]"
+    },
+    {
+     "ts": "2026-12-22T15:01:27Z",
+     "kind": "props",
+     "text": "NBA matchups: 3 games, strongest spots: Jakob Poeltl ra +15% vs WSH; Immanuel Quickley ast +14% vs WSH; Jamal Shead ast +13% vs WSH. Bought prop odds for TOR@WSH (ra, ast, pra, tpm, team totals), DET@OKC (ra, ast, tpm, pra, team totals), DAL@GS (ast, ra, tpm, "
+    },
+    {
+     "ts": "2026-12-22T15:15:34Z",
      "kind": "scan",
-     "text": "Scanned basketball_ncaab (75), icehockey_nhl (11), americanfootball_ncaaf (3) for 11 credits. Placed 2: Tulane Green Wave @ +440 (BetRivers); St. Thomas (MN) Tommies @ +525 (BetRivers) Equity $115.07."
-    },
-    {
-     "ts": "2026-12-22T05:09:14Z",
-     "kind": "research",
-     "text": "Research refresh for Tue Dec 22: 3 games, 72 players projected, lineups for 10 games."
-    },
-    {
-     "ts": "2026-12-22T07:57:11Z",
-     "kind": "research",
-     "text": "Research refresh for Tue Dec 22: 3 games, 72 players projected, lineups for 10 games."
-    },
-    {
-     "ts": "2026-12-22T08:30:44Z",
-     "kind": "research",
-     "text": "Backtester (602 credits): Agent's bets: 244 of 257 settled legs have a closing price; average CLV +1.2% (beating the close). Prop model side, 7244 lines: CLV -3.9% on average, positive on 7%; the market moved toward the model 57% of the time it moved (3355 lin"
-    },
-    {
-     "ts": "2026-12-22T11:45:42Z",
-     "kind": "research",
-     "text": "Research refresh for Tue Dec 22: 3 games, 70 players projected, lineups for 3 games."
+     "text": "Scout: basketball_ncaab (75), icehockey_nhl (11), americanfootball_ncaaf (7) for 9 credits. Placed 6: Coastal Carolina Chanticleers @ +300 (Hard Rock Bet); Tenn-Martin Skyhawks @ +425 (Hard Rock Bet); Arizona State Sun Devils @ +321 (Polymarket); New York Isla"
     }
    ],
    "curve": [
-    {
-     "ts": "2026-12-20T18:32:01Z",
-     "agent": 115.67,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-12-20T19:05:33Z",
-     "agent": 115.67,
-     "you": 125.1
-    },
     {
      "ts": "2026-12-20T19:15:19Z",
      "agent": 115.67,
@@ -1183,6 +1185,16 @@
      "ts": "2026-12-22T04:10:54Z",
      "agent": 115.07,
      "you": 125.1
+    },
+    {
+     "ts": "2026-12-22T15:01:27Z",
+     "agent": 110.39,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-12-22T15:15:34Z",
+     "agent": 110.39,
+     "you": 125.1
     }
    ],
    "runs": [
@@ -1248,7 +1260,7 @@
     "Premium package contents",
     "Burn Heart Cake price"
    ],
-   "age_days": 123.4,
+   "age_days": 123.5,
    "efficiency": 33,
    "profitability": 35,
    "automation": "Netlify forms take orders; site handed off for self-editing",
@@ -1258,7 +1270,7 @@
    "as_of": "2026-07-18",
    "stage": "Parked",
    "blocker": "Polygon.io key needs MacBook",
-   "age_days": 157.4,
+   "age_days": 157.5,
    "efficiency": 15,
    "profitability": 20,
    "automation": "None: never deployed",
@@ -1271,11 +1283,11 @@
   "low": 2
  },
  "health": {
-  "checked": "2026-12-22T09:06-05:00",
+  "checked": "2026-12-22T10:53-05:00",
   "mode": "action",
   "shipping": {
    "last": "2026-12-22T09:08-05:00",
-   "age_hours": -0.0,
+   "age_hours": 1.8,
    "ok": true,
    "summary": "Shipping run: nothing approved (backlog holds only fix-empty-jobs, blocked on the CRON_TOKEN secret). Upkeep check passed (8:38 AM run ok on fresh data). Chain "
   },
@@ -1369,8 +1381,8 @@
     "name": "HQ data",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-22T10:52:09Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/51038592919"
+    "at": "2026-12-22T14:06:50Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/51077432644"
    },
    {
     "repo": "Creation",
@@ -1387,8 +1399,8 @@
     "name": "Agent",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-22T14:02:04Z",
-    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/51076220352"
+    "at": "2026-12-22T15:46:43Z",
+    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/51099827846"
    },
    {
     "repo": "Perseverance",
@@ -1396,8 +1408,8 @@
     "name": "Widget feed",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-22T12:53:23Z",
-    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/51062148667"
+    "at": "2026-12-22T14:50:48Z",
+    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/51087166880"
    }
   ],
   "ok": true
