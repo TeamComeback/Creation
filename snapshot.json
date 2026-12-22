@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-21T20:06-05:00",
+ "updated": "2026-12-21T21:53-05:00",
  "businesses": {
   "curiosity": {
    "start": 1000.0,
    "goal": 10000.0,
    "updated": "2026-12-21T15:35-05:00",
-   "age_days": 0.2,
+   "age_days": 0.3,
    "pool_now": 1982.96,
    "pool_start": 2000.0,
    "pool_ret": -0.85,
@@ -344,7 +344,7 @@
     "denied": 0,
     "last_denied": null
    },
-   "efficiency": 96,
+   "efficiency": 95,
    "profitability": 73,
    "automation": "Full: GitHub Actions trade, plan and recap on schedule",
    "stage": "Testing",
@@ -353,7 +353,7 @@
   "nfl": {
    "updated": "2026-12-18",
    "through_week": 15,
-   "age_days": 3.8,
+   "age_days": 3.9,
    "stake": 50.01,
    "payout": 1437.88,
    "slips": [
@@ -670,7 +670,7 @@
      "health": 75
     }
    ],
-   "efficiency": 57,
+   "efficiency": 56,
    "profitability": 56,
    "automation": "Partial: weekly stats entered by hand, site publishes from data.json",
    "stage": "Live bets",
@@ -679,7 +679,7 @@
   "ingenuity": {
    "generated": "2026-10-25T14:57:58Z",
    "data_through": "2026-09-27",
-   "age_days": 57.4,
+   "age_days": 57.5,
    "datasets": [
     {
      "label": "Batters \u00b7 season",
@@ -729,7 +729,7 @@
    "stage_note": "Feeds the day job search"
   },
   "perseverance": {
-   "updated": "2026-12-22T00:53:44Z",
+   "updated": "2026-12-22T02:39:41Z",
    "age_days": 0.0,
    "start": 100.0,
    "goal": 1000.0,
@@ -741,7 +741,7 @@
     "lost": 160,
     "push": 19,
     "roi": -0.1135,
-    "clv": 0.0118,
+    "clv": 0.0117,
     "open": 6,
     "profit": -160.06,
     "staked": 1409.93
@@ -788,7 +788,7 @@
     "matchup_under": 0.3
    },
    "strategist_on": false,
-   "credits": 66791,
+   "credits": 66652,
    "credits_monthly": 20000,
    "per_scan": 400,
    "open_bets": [
@@ -941,57 +941,37 @@
    ],
    "journal": [
     {
-     "ts": "2026-12-21T23:16:52Z",
+     "ts": "2026-12-22T01:39:35Z",
+     "kind": "props",
+     "text": "NBA matchups: 1 games, strongest spots: Luka Doncic pra +11% vs IND; Luka Doncic ast +10% vs IND; Luka Doncic ra +9% vs IND. Bought prop odds for IND@LAL (pra, ast, ra, tpm, team totals) (5 credits). Nothing cleared the bar."
+    },
+    {
+     "ts": "2026-12-22T02:09:27Z",
+     "kind": "props",
+     "text": "NBA matchups: 1 games, strongest spots: Kobe Sanders ra -6% vs DEN; Brandon Ingram pra +4% vs DEN; Gradey Dick ra -4% vs DEN. Bought prop odds for DEN@LAC (ra, pra, tpm, ast, team totals) (5 credits). Nothing cleared the bar."
+    },
+    {
+     "ts": "2026-12-22T02:15:41Z",
      "kind": "research",
-     "text": "Research refresh for Mon Dec 21: 10 games, 242 players projected, lineups for 10 games."
+     "text": "Research refresh for Mon Dec 21: 10 games, 244 players projected, lineups for 10 games."
     },
     {
-     "ts": "2026-12-21T23:19:07Z",
+     "ts": "2026-12-22T02:24:58Z",
      "kind": "props",
-     "text": "NBA matchups: 3 games, strongest spots: Sam Merrill ra -13% vs NY; Sam Merrill ast -12% vs NY; Jarrett Allen pra -12% vs NY. Bought prop odds for NY@CLE (ra, ast, pra, tpm, team totals), SAC@ORL (ast, pra, ra, tpm, team totals), PHI@CHA (ra, pra, tpm, ast, tea"
+     "text": "NBA matchups: 1 games, strongest spots: Luka Doncic pra +11% vs IND; Luka Doncic ast +10% vs IND; Luka Doncic ra +9% vs IND. Bought prop odds for IND@LAL (pra, ast, ra, tpm, team totals) (5 credits). Nothing cleared the bar."
     },
     {
-     "ts": "2026-12-21T23:31:31Z",
-     "kind": "props",
-     "text": "NBA matchups: 6 games, strongest spots: Sam Merrill ra -13% vs NY; Cam Spencer ast +14% vs NO; Sam Merrill ast -12% vs NY. Bought prop odds for NY@CLE (ra, ast, pra, tpm, team totals), MEM@NO (ast, ra, pra, tpm, team totals), MIL@SA (ra, ast, pra, tpm, team to"
-    },
-    {
-     "ts": "2026-12-21T23:46:16Z",
-     "kind": "props",
-     "text": "NBA matchups: 2 games, strongest spots: Davion Mitchell ast +12% vs CHI; Jordan Poole ra -11% vs POR; Giannis Antetokounmpo ast +10% vs CHI. Bought prop odds for CHI@MIA (ast, pra, ra, tpm, team totals) (5 credits). Nothing cleared the bar."
-    },
-    {
-     "ts": "2026-12-22T00:01:16Z",
-     "kind": "props",
-     "text": "NBA matchups: 2 games, strongest spots: Davion Mitchell ast +12% vs CHI; Jordan Poole ra -11% vs POR; Giannis Antetokounmpo ast +10% vs CHI. Bought prop odds for CHI@MIA (ast, pra, ra, tpm, team totals) (5 credits). Nothing cleared the bar."
-    },
-    {
-     "ts": "2026-12-22T00:15:48Z",
+     "ts": "2026-12-22T02:26:54Z",
      "kind": "research",
-     "text": "Research refresh for Mon Dec 21: 10 games, 242 players projected, lineups for 10 games."
+     "text": "Research refresh for Mon Dec 21: 10 games, 244 players projected, lineups for 10 games."
+    },
+    {
+     "ts": "2026-12-22T02:39:25Z",
+     "kind": "props",
+     "text": "NBA matchups: 1 games, strongest spots: Luka Doncic pra +11% vs IND; Luka Doncic ast +10% vs IND; Luka Doncic ra +9% vs IND. Bought prop odds for IND@LAL (pra, ast, ra, tpm, team totals) (5 credits). Nothing cleared the bar."
     }
    ],
    "curve": [
-    {
-     "ts": "2026-12-19T23:53:17Z",
-     "agent": 97.72,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-12-20T00:23:34Z",
-     "agent": 97.72,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-12-20T00:38:43Z",
-     "agent": 97.72,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-12-20T02:14:39Z",
-     "agent": 97.72,
-     "you": 125.1
-    },
     {
      "ts": "2026-12-20T15:01:14Z",
      "agent": 109.97,
@@ -1171,6 +1151,26 @@
      "ts": "2026-12-22T00:01:16Z",
      "agent": 95.93,
      "you": 125.1
+    },
+    {
+     "ts": "2026-12-22T01:39:35Z",
+     "agent": 95.93,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-12-22T02:09:27Z",
+     "agent": 95.93,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-12-22T02:24:58Z",
+     "agent": 95.93,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-12-22T02:39:25Z",
+     "agent": 95.93,
+     "you": 125.1
     }
    ],
    "runs": [
@@ -1236,7 +1236,7 @@
     "Premium package contents",
     "Burn Heart Cake price"
    ],
-   "age_days": 122.9,
+   "age_days": 123.0,
    "efficiency": 33,
    "profitability": 35,
    "automation": "Netlify forms take orders; site handed off for self-editing",
@@ -1246,7 +1246,7 @@
    "as_of": "2026-07-18",
    "stage": "Parked",
    "blocker": "Polygon.io key needs MacBook",
-   "age_days": 156.9,
+   "age_days": 157.0,
    "efficiency": 15,
    "profitability": 20,
    "automation": "None: never deployed",
@@ -1259,11 +1259,11 @@
   "low": 2
  },
  "health": {
-  "checked": "2026-12-21T20:06-05:00",
+  "checked": "2026-12-21T21:53-05:00",
   "mode": "action",
   "shipping": {
    "last": "2026-12-21T20:08-05:00",
-   "age_hours": -0.0,
+   "age_hours": 1.8,
    "ok": true,
    "summary": "Shipping run: nothing approved (backlog holds only fix-empty-jobs, blocked on the CRON_TOKEN secret). Upkeep check passed (newest upkeep 1:36 PM Dec 21 was 3.2h"
   },
@@ -1311,9 +1311,9 @@
     "business": "curiosity",
     "name": "Trading agent race",
     "ok": true,
-    "conclusion": "cancelled",
-    "at": "2026-12-21T21:40:43Z",
-    "url": "https://github.com/TeamComeback/Curiosity/actions/runs/50890076930"
+    "conclusion": "success",
+    "at": "2026-12-22T02:14:40Z",
+    "url": "https://github.com/TeamComeback/Curiosity/actions/runs/50951965947"
    },
    {
     "repo": "Fantasy-Tracker",
@@ -1357,8 +1357,8 @@
     "name": "HQ data",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-21T23:02:19Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/50920532456"
+    "at": "2026-12-22T01:06:37Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/50941348564"
    },
    {
     "repo": "Creation",
@@ -1375,8 +1375,8 @@
     "name": "Agent",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-22T00:54:39Z",
-    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/50938060607"
+    "at": "2026-12-22T02:40:46Z",
+    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/50954537753"
    },
    {
     "repo": "Perseverance",
@@ -1395,15 +1395,6 @@
     "conclusion": "skipped",
     "at": "2026-12-22T00:26:22Z",
     "url": "https://github.com/TeamComeback/Perseverance/actions/runs/50934110095"
-   },
-   {
-    "repo": "Perseverance",
-    "business": "perseverance",
-    "name": "Patterns",
-    "ok": true,
-    "conclusion": "success",
-    "at": "2026-12-21T23:35:14Z",
-    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/50925662404"
    }
   ],
   "ok": true
