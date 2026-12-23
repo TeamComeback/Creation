@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-23T09:06-05:00",
+ "updated": "2026-12-23T11:53-05:00",
  "businesses": {
   "curiosity": {
    "start": 1000.0,
    "goal": 10000.0,
-   "updated": "2026-12-22T15:35-05:00",
-   "age_days": 0.7,
-   "pool_now": 1982.61,
+   "updated": "2026-12-23T11:35-05:00",
+   "age_days": 0.0,
+   "pool_now": 1982.09,
    "pool_start": 2000.0,
-   "pool_ret": -0.87,
-   "spy_ret": -5.85,
-   "edge": 4.98,
+   "pool_ret": -0.9,
+   "spy_ret": -5.6,
+   "edge": 4.7,
    "leader": {
     "name": "Rapid Fire Trading",
-    "equity": 1001.33,
-    "ret_pct": 0.13,
+    "equity": 1000.81,
+    "ret_pct": 0.08,
     "progress_pct": 10.01,
     "days_to_goal": null
    },
@@ -22,18 +22,18 @@
     {
      "id": "trend",
      "name": "Trend Co.",
-     "equity": 523.08,
+     "equity": 521.94,
      "status": "active",
-     "progress_pct": 5.23,
-     "open": 4,
-     "closed": 33,
-     "win_rate": 15.2,
+     "progress_pct": 5.22,
+     "open": 3,
+     "closed": 34,
+     "win_rate": 14.7,
      "max_dd_pct": 61.1,
      "competing": false,
      "exhibition": true,
      "risk_adj": -0.78,
-     "ret_pct": -47.69,
-     "note": "JAAA's 50.47 stop sits 0.1% from the price, so it can't be sized. Hold FTNT, FFIV, RBLX, and the NKE put to their stops and wait for a 3x-volume breakout with a stop at least 2 ATR away."
+     "ret_pct": -47.81,
+     "note": "Passed on BNDX: its 47.27 stop is under 1% from the 46.91 price, and Broad market/other is my worst sector (-$261 over 12 trades). Holding FTNT, FFIV, and RBLX to their stops; waiting for a 3x-volume breakout in an established uptrend with "
     },
     {
      "id": "meanrev",
@@ -49,7 +49,7 @@
      "exhibition": false,
      "risk_adj": -0.3,
      "ret_pct": -1.87,
-     "note": "Gate still closed: SPY is 1.1% below its 200-day and INDA fails on sector and reward-to-risk (about 0.55:1 vs the 0.8:1 floor). Stay flat with $981.28 and wait for SPY to close above its 200-day before checking the ICE/CME/HAS triggers."
+     "note": "Stay flat with $981.28 settled cash. INDA fails the 0.8:1 reward-to-risk floor (about 0.58:1: 0.45 reward vs 0.77 risk), sits in the avoided Broad market sector, and SPY is still below its 200-day. Wait for the trend gate to open, then chec"
     },
     {
      "id": "volsell",
@@ -70,33 +70,33 @@
     {
      "id": "baseline",
      "name": "Index Booth (SPY)",
-     "equity": 941.53,
+     "equity": 943.95,
      "status": "active",
-     "progress_pct": 9.42,
+     "progress_pct": 9.44,
      "open": 3,
      "closed": 0,
      "win_rate": null,
      "max_dd_pct": 11.0,
      "competing": false,
      "exhibition": false,
-     "risk_adj": -0.53,
-     "ret_pct": -5.85,
+     "risk_adj": -0.51,
+     "ret_pct": -5.6,
      "note": ""
     },
     {
      "id": "monkey",
      "name": "Monkey Business",
-     "equity": 844.29,
+     "equity": 845.93,
      "status": "active",
-     "progress_pct": 8.44,
-     "open": 1,
+     "progress_pct": 8.46,
+     "open": 2,
      "closed": 20,
      "win_rate": 55.0,
      "max_dd_pct": 19.3,
      "competing": false,
      "exhibition": false,
-     "risk_adj": -0.81,
-     "ret_pct": -15.57,
+     "risk_adj": -0.8,
+     "ret_pct": -15.41,
      "note": ""
     },
     {
@@ -118,17 +118,17 @@
     {
      "id": "scalper",
      "name": "Rapid Fire Trading",
-     "equity": 1001.33,
+     "equity": 1000.81,
      "status": "active",
      "progress_pct": 10.01,
-     "open": 0,
-     "closed": 121,
-     "win_rate": 47.1,
+     "open": 1,
+     "closed": 122,
+     "win_rate": 46.7,
      "max_dd_pct": 1.0,
      "competing": true,
      "exhibition": false,
-     "risk_adj": 0.03,
-     "ret_pct": 0.13,
+     "risk_adj": 0.02,
+     "ret_pct": 0.08,
      "note": "[weekly] [weekly] No retune at 18 closed trades (4 this week, all wins, +$1.93). The one real target hit was ANT, which had a tighter 0.5% target, and the three time-limit exits made only 0.05-0.19%, so the 0.4% target and 45 min hold look "
     },
     {
@@ -149,12 +149,6 @@
     }
    ],
    "curve": [
-    {
-     "date": "2026-11-10",
-     "racing": 1998.93,
-     "leader": 1000.74,
-     "spy": 969.22
-    },
     {
      "date": "2026-11-11",
      "racing": 1996.91,
@@ -328,24 +322,30 @@
      "racing": 1982.61,
      "leader": 1001.33,
      "spy": 941.53
+    },
+    {
+     "date": "2026-12-23",
+     "racing": 1982.09,
+     "leader": 1000.81,
+     "spy": 943.95
     }
    ],
    "health_ok": true,
    "health_bad": [],
    "regime": {
     "trend": "down",
-    "vs200": -1.1,
-    "radar": 37,
+    "vs200": -0.9,
+    "radar": 35,
     "tier": "calm"
    },
    "brain": "AI (claude-haiku-5-5)",
    "compliance": {
-    "approved": 2,
+    "approved": 3,
     "denied": 0,
     "last_denied": null
    },
-   "efficiency": 89,
-   "profitability": 75,
+   "efficiency": 100,
+   "profitability": 74,
    "automation": "Full: GitHub Actions trade, plan and recap on schedule",
    "stage": "Testing",
    "stage_note": "Paper money: proving a strategy before real capital"
@@ -353,7 +353,7 @@
   "nfl": {
    "updated": "2026-12-22",
    "through_week": 15,
-   "age_days": 1.4,
+   "age_days": 1.5,
    "stake": 50.01,
    "payout": 1437.88,
    "slips": [
@@ -681,7 +681,7 @@
   "ingenuity": {
    "generated": "2026-10-25T14:57:58Z",
    "data_through": "2026-09-27",
-   "age_days": 59.0,
+   "age_days": 59.1,
    "datasets": [
     {
      "label": "Batters \u00b7 season",
@@ -731,7 +731,7 @@
    "stage_note": "Feeds the day job search"
   },
   "perseverance": {
-   "updated": "2026-12-23T14:00:41Z",
+   "updated": "2026-12-23T16:48:10Z",
    "age_days": 0.0,
    "start": 100.0,
    "goal": 1000.0,
@@ -743,7 +743,7 @@
     "lost": 172,
     "push": 21,
     "roi": -0.1109,
-    "clv": 0.0137,
+    "clv": 0.0149,
     "open": 7,
     "profit": -168.17,
     "staked": 1517.03
@@ -790,7 +790,7 @@
     "matchup_under": 0.3
    },
    "strategist_on": false,
-   "credits": 40516,
+   "credits": 40284,
    "credits_monthly": 20000,
    "per_scan": 0,
    "open_bets": [
@@ -955,47 +955,37 @@
    ],
    "journal": [
     {
-     "ts": "2026-12-23T12:02:27Z",
-     "kind": "result",
-     "text": "LOST -$5.00: St. Thomas (MN) Tommies @ +525 (BetRivers) \u2014 LOST: St. Thomas (MN) Tommies lost by 13 [beat-closing-line, underdog-lost]"
+     "ts": "2026-12-23T15:15:52Z",
+     "kind": "research",
+     "text": "Research refresh for Wed Dec 23: 15 games, 361 players projected, lineups for 15 games."
     },
     {
-     "ts": "2026-12-23T12:02:27Z",
-     "kind": "result",
-     "text": "LOST -$5.00: Creighton Bluejays @ +180 (BetRivers) \u2014 LOST: Creighton Bluejays lost by 6 [beat-closing-line, underdog-lost]"
+     "ts": "2026-12-23T15:46:03Z",
+     "kind": "research",
+     "text": "Research refresh for Wed Dec 23: 15 games, 361 players projected, lineups for 15 games."
     },
     {
-     "ts": "2026-12-23T12:20:04Z",
+     "ts": "2026-12-23T16:15:54Z",
+     "kind": "research",
+     "text": "Research refresh for Wed Dec 23: 15 games, 361 players projected, lineups for 15 games."
+    },
+    {
+     "ts": "2026-12-23T16:44:10Z",
      "kind": "focus",
      "text": "Prop prices start from the market; the model moves them in tpm (walk-forward test, 21,167 graded props)."
     },
     {
-     "ts": "2026-12-23T12:20:10Z",
-     "kind": "adapt",
-     "text": "Learning loop: REB raw projections ran +5.6% vs actual over 3839 player-games: level x0.954 (was x0.957); TPM raw projections ran +0.4% vs actual over 3839 player-games: level x0.996 (was x0.991)."
-    },
-    {
-     "ts": "2026-12-23T12:20:11Z",
+     "ts": "2026-12-23T16:44:13Z",
      "kind": "daily",
-     "text": "Day close \u2014 equity $87.82 (run #3), 80-172-21, ROI -11.1%, CLV +1.3%."
+     "text": "Day close \u2014 equity $87.82 (run #3), 80-172-21, ROI -11.1%, CLV +1.5%."
     },
     {
-     "ts": "2026-12-23T12:24:54Z",
-     "kind": "scan",
-     "text": "Scout: basketball_wncaab (4), basketball_nbl (1), soccer_greece_super_league (1) for 8 credits. Placed 2: Xavier Musketeers @ +390 (FanDuel); Providence Friars @ +490 (FanDuel). Equity $87.82."
+     "ts": "2026-12-23T16:46:40Z",
+     "kind": "research",
+     "text": "Research refresh for Wed Dec 23: 15 games, 361 players projected, lineups for 15 games."
     }
    ],
    "curve": [
-    {
-     "ts": "2026-12-21T02:24:03Z",
-     "agent": 105.67,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-12-21T02:24:31Z",
-     "agent": 105.67,
-     "you": 125.1
-    },
     {
      "ts": "2026-12-21T02:39:14Z",
      "agent": 105.67,
@@ -1185,6 +1175,16 @@
      "ts": "2026-12-23T12:24:54Z",
      "agent": 87.82,
      "you": 125.1
+    },
+    {
+     "ts": "2026-12-23T15:01:49Z",
+     "agent": 87.82,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-12-23T16:44:13Z",
+     "agent": 87.82,
+     "you": 125.1
     }
    ],
    "runs": [
@@ -1250,7 +1250,7 @@
     "Premium package contents",
     "Burn Heart Cake price"
    ],
-   "age_days": 124.4,
+   "age_days": 124.5,
    "efficiency": 33,
    "profitability": 35,
    "automation": "Netlify forms take orders; site handed off for self-editing",
@@ -1260,7 +1260,7 @@
    "as_of": "2026-07-18",
    "stage": "Parked",
    "blocker": "Polygon.io key needs MacBook",
-   "age_days": 158.4,
+   "age_days": 158.5,
    "efficiency": 15,
    "profitability": 20,
    "automation": "None: never deployed",
@@ -1273,11 +1273,11 @@
   "low": 2
  },
  "health": {
-  "checked": "2026-12-23T09:06-05:00",
+  "checked": "2026-12-23T11:53-05:00",
   "mode": "action",
   "shipping": {
    "last": "2026-12-23T09:06-05:00",
-   "age_hours": 0.0,
+   "age_hours": 2.8,
    "ok": true,
    "summary": "Shipping run: nothing approved (backlog holds only fix-empty-jobs, blocked on the CRON_TOKEN secret). Upkeep check passed (newest upkeep run 8:36 AM Dec 23 was "
   },
@@ -1371,8 +1371,8 @@
     "name": "HQ data",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-23T11:30:01Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/51321135005"
+    "at": "2026-12-23T14:06:35Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/51351444690"
    },
    {
     "repo": "Creation",
