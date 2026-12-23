@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T20:06-05:00",
+ "updated": "2026-12-22T21:21-05:00",
  "businesses": {
   "curiosity": {
    "start": 1000.0,
@@ -353,7 +353,7 @@
   "nfl": {
    "updated": "2026-12-22",
    "through_week": 15,
-   "age_days": 0.8,
+   "age_days": 0.9,
    "stake": 50.01,
    "payout": 1437.88,
    "slips": [
@@ -681,7 +681,7 @@
   "ingenuity": {
    "generated": "2026-10-25T14:57:58Z",
    "data_through": "2026-09-27",
-   "age_days": 58.4,
+   "age_days": 58.5,
    "datasets": [
     {
      "label": "Batters \u00b7 season",
@@ -731,22 +731,22 @@
    "stage_note": "Feeds the day job search"
   },
   "perseverance": {
-   "updated": "2026-12-23T00:55:54Z",
+   "updated": "2026-12-23T02:09:09Z",
    "age_days": 0.0,
    "start": 100.0,
    "goal": 1000.0,
    "run": 3,
    "agent": {
-    "equity": 95.39,
-    "bets": 264,
+    "equity": 80.39,
+    "bets": 267,
     "won": 78,
-    "lost": 166,
+    "lost": 169,
     "push": 20,
-    "roi": -0.1091,
-    "clv": 0.0134,
-    "open": 8,
-    "profit": -160.6,
-    "staked": 1472.03
+    "roi": -0.1181,
+    "clv": 0.0133,
+    "open": 6,
+    "profit": -175.6,
+    "staked": 1487.03
    },
    "you": {
     "equity": 125.1,
@@ -782,7 +782,7 @@
    ],
    "weights": {
     "value_fav": 1.074,
-    "value_dog": 1.082,
+    "value_dog": 1.0,
     "longshot": 0.814,
     "arb": 1.092,
     "parlay_ev": 1.0,
@@ -790,7 +790,7 @@
     "matchup_under": 0.3
    },
    "strategist_on": false,
-   "credits": 53197,
+   "credits": 53031,
    "credits_monthly": 20000,
    "per_scan": 400,
    "open_bets": [
@@ -843,42 +843,6 @@
      "start": "2026-12-23T00:08:00Z"
     },
     {
-     "what": "Buffalo Bulls",
-     "odds": 265,
-     "book": "betrivers",
-     "game": "Buffalo Bulls @ Rhode Island Rams",
-     "stake": 5.0,
-     "profit": null,
-     "status": "open",
-     "playbook": "value_dog",
-     "ev": 0.0413,
-     "start": "2026-12-22T23:00:00Z"
-    },
-    {
-     "what": "CSU Bakersfield Roadrunners",
-     "odds": 380,
-     "book": "betrivers",
-     "game": "CSU Bakersfield Roadrunners @ San Diego Toreros",
-     "stake": 5.0,
-     "profit": null,
-     "status": "open",
-     "playbook": "value_dog",
-     "ev": 0.0334,
-     "start": "2026-12-22T21:00:00Z"
-    },
-    {
-     "what": "Toledo Rockets",
-     "odds": 410,
-     "book": "betrivers",
-     "game": "Toledo Rockets @ Georgia Southern Eagles",
-     "stake": 5.0,
-     "profit": null,
-     "status": "open",
-     "playbook": "value_dog",
-     "ev": 0.0831,
-     "start": "2026-12-22T22:00:00Z"
-    },
-    {
      "what": "Creighton Bluejays",
      "odds": 180,
      "book": "betrivers",
@@ -889,9 +853,57 @@
      "playbook": "value_dog",
      "ev": 0.0416,
      "start": "2026-12-23T01:30:00Z"
+    },
+    {
+     "what": "De'Anthony Melton Over 2.5",
+     "odds": 145,
+     "book": "betmgm",
+     "game": "Dallas Mavericks @ Golden State Warriors",
+     "stake": 5.0,
+     "profit": null,
+     "status": "open",
+     "playbook": "matchup_over",
+     "ev": 0.047,
+     "start": "2026-12-23T03:40:00Z"
     }
    ],
    "recent": [
+    {
+     "what": "Toledo Rockets",
+     "odds": 410,
+     "book": "betrivers",
+     "game": "Toledo Rockets @ Georgia Southern Eagles",
+     "stake": 5.0,
+     "profit": -5.0,
+     "status": "lost",
+     "playbook": "value_dog",
+     "ev": 0.0831,
+     "start": "2026-12-22T22:00:00Z"
+    },
+    {
+     "what": "CSU Bakersfield Roadrunners",
+     "odds": 380,
+     "book": "betrivers",
+     "game": "CSU Bakersfield Roadrunners @ San Diego Toreros",
+     "stake": 5.0,
+     "profit": -5.0,
+     "status": "lost",
+     "playbook": "value_dog",
+     "ev": 0.0334,
+     "start": "2026-12-22T21:00:00Z"
+    },
+    {
+     "what": "Buffalo Bulls",
+     "odds": 265,
+     "book": "betrivers",
+     "game": "Buffalo Bulls @ Rhode Island Rams",
+     "stake": 5.0,
+     "profit": -5.0,
+     "status": "lost",
+     "playbook": "value_dog",
+     "ev": 0.0413,
+     "start": "2026-12-22T23:00:00Z"
+    },
     {
      "what": "Tenn-Martin Skyhawks",
      "odds": 425,
@@ -927,82 +939,41 @@
      "playbook": "value_dog",
      "ev": 0.1115,
      "start": "2026-12-22T17:00:00Z"
-    },
-    {
-     "what": "Los Angeles Clippers",
-     "odds": 360,
-     "book": "betrivers",
-     "game": "Denver Nuggets @ Los Angeles Clippers",
-     "stake": 5.0,
-     "profit": -5.0,
-     "status": "lost",
-     "playbook": "value_dog",
-     "ev": 0.0112,
-     "start": "2026-12-22T03:40:00Z"
-    },
-    {
-     "what": "Milwaukee Bucks",
-     "odds": 700,
-     "book": "betrivers",
-     "game": "Milwaukee Bucks @ San Antonio Spurs",
-     "stake": 5.0,
-     "profit": -5.0,
-     "status": "lost",
-     "playbook": "longshot",
-     "ev": 0.0433,
-     "start": "2026-12-22T01:10:00Z"
-    },
-    {
-     "what": "Over 114.5",
-     "odds": 109,
-     "book": "polymarket_us",
-     "game": "Sacramento Kings @ Orlando Magic",
-     "stake": 5.0,
-     "profit": 5.46,
-     "status": "won",
-     "playbook": "value_dog",
-     "ev": 0.0442,
-     "start": "2026-12-22T00:10:00Z"
     }
    ],
    "journal": [
     {
-     "ts": "2026-12-22T22:46:13Z",
-     "kind": "research",
-     "text": "Research refresh for Tue Dec 22: 3 games, 72 players projected, lineups for 3 games."
-    },
-    {
-     "ts": "2026-12-22T23:15:57Z",
-     "kind": "research",
-     "text": "Research refresh for Tue Dec 22: 3 games, 72 players projected, lineups for 3 games."
-    },
-    {
-     "ts": "2026-12-22T23:17:10Z",
-     "kind": "props",
-     "text": "NBA matchups: 1 games, strongest spots: Immanuel Quickley ast +14% vs WSH; Jamal Shead ast +13% vs WSH; RJ Barrett pra +12% vs WSH. Bought prop odds for TOR@WSH (ast, pra, ra, tpm, team totals) (5 credits). Nothing cleared the bar."
-    },
-    {
-     "ts": "2026-12-22T23:31:23Z",
-     "kind": "props",
-     "text": "NBA matchups: 2 games, strongest spots: Immanuel Quickley ast +14% vs WSH; Jamal Shead ast +13% vs WSH; RJ Barrett pra +12% vs WSH. Bought prop odds for TOR@WSH (ast, pra, ra, tpm, team totals), DET@OKC (ra, ast, tpm, pra, team totals) (10 credits). Nothing cl"
-    },
-    {
-     "ts": "2026-12-23T00:25:04Z",
-     "kind": "scan",
-     "text": "Scanned basketball_nba (9), basketball_ncaab (32), icehockey_nhl (5), americanfootball_ncaaf (5) for 12 credits. Nothing cleared the bar. Equity $95.39."
-    },
-    {
      "ts": "2026-12-23T00:55:00Z",
      "kind": "research",
      "text": "Research refresh for Tue Dec 22: 3 games, 72 players projected, lineups for 3 games."
+    },
+    {
+     "ts": "2026-12-23T01:38:39Z",
+     "kind": "research",
+     "text": "Research refresh for Tue Dec 22: 3 games, 72 players projected, lineups for 3 games."
+    },
+    {
+     "ts": "2026-12-23T02:08:54Z",
+     "kind": "result",
+     "text": "LOST -$5.00: Toledo Rockets @ +410 (BetRivers) \u2014 LOST: Toledo Rockets lost by 8 [lost-closing-line, underdog-lost]"
+    },
+    {
+     "ts": "2026-12-23T02:08:54Z",
+     "kind": "result",
+     "text": "LOST -$5.00: Buffalo Bulls @ +265 (BetRivers) \u2014 LOST: Buffalo Bulls lost by 8 [beat-closing-line, underdog-lost]"
+    },
+    {
+     "ts": "2026-12-23T02:08:54Z",
+     "kind": "result",
+     "text": "LOST -$5.00: CSU Bakersfield Roadrunners @ +380 (BetRivers) \u2014 LOST: CSU Bakersfield Roadrunners lost by 4 [lost-closing-line, underdog-lost]"
+    },
+    {
+     "ts": "2026-12-23T02:09:01Z",
+     "kind": "props",
+     "text": "NBA matchups: 1 games, strongest spots: Cooper Flagg ast +9% vs GS; Santi Aldama ast +7% vs GS; Brandin Podziemski ast +7% vs DAL. Bought prop odds for DAL@GS (ast, ra, tpm, pra, team totals) (9 credits). Placed 1: De'Anthony Melton Over 2.5 @ +145 (BetMGM)"
     }
    ],
    "curve": [
-    {
-     "ts": "2026-12-20T22:26:33Z",
-     "agent": 115.67,
-     "you": 125.1
-    },
     {
      "ts": "2026-12-20T22:40:34Z",
      "agent": 115.67,
@@ -1197,6 +1168,11 @@
      "ts": "2026-12-23T00:25:04Z",
      "agent": 95.39,
      "you": 125.1
+    },
+    {
+     "ts": "2026-12-23T02:09:01Z",
+     "agent": 80.39,
+     "you": 125.1
     }
    ],
    "runs": [
@@ -1231,7 +1207,7 @@
     }
    ],
    "efficiency": 95,
-   "profitability": 28,
+   "profitability": 26,
    "automation": "Full: GitHub Actions scan 3x daily, grade overnight and self-tune; your bets log through GitHub issues",
    "stage": "Testing",
    "stage_note": "Paper money: racing $100 to $1,000"
@@ -1285,11 +1261,11 @@
   "low": 2
  },
  "health": {
-  "checked": "2026-12-22T20:06-05:00",
+  "checked": "2026-12-22T21:21-05:00",
   "mode": "action",
   "shipping": {
    "last": "2026-12-22T20:06-05:00",
-   "age_hours": 0.0,
+   "age_hours": 1.3,
    "ok": true,
    "summary": "Shipping run: nothing approved (backlog holds only fix-empty-jobs, blocked on the CRON_TOKEN secret). Upkeep check passed (newest upkeep run 7:37 PM Dec 22 was "
   },
@@ -1337,9 +1313,9 @@
     "business": "curiosity",
     "name": "Trading agent race",
     "ok": true,
-    "conclusion": "cancelled",
-    "at": "2026-12-22T21:40:44Z",
-    "url": "https://github.com/TeamComeback/Curiosity/actions/runs/51130429513"
+    "conclusion": "success",
+    "at": "2026-12-23T01:11:01Z",
+    "url": "https://github.com/TeamComeback/Curiosity/actions/runs/51195994960"
    },
    {
     "repo": "Fantasy-Tracker",
@@ -1380,6 +1356,15 @@
    {
     "repo": "Creation",
     "business": "jobs",
+    "name": "HQ data",
+    "ok": true,
+    "conclusion": "success",
+    "at": "2026-12-23T01:07:02Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/51214975618"
+   },
+   {
+    "repo": "Creation",
+    "business": "jobs",
     "name": "Job snapshot",
     "ok": true,
     "conclusion": "success",
@@ -1387,22 +1372,13 @@
     "url": "https://github.com/TeamComeback/Creation/actions/runs/51211288802"
    },
    {
-    "repo": "Creation",
-    "business": "jobs",
-    "name": "HQ data",
-    "ok": true,
-    "conclusion": "success",
-    "at": "2026-12-22T23:58:59Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/51203093330"
-   },
-   {
     "repo": "Perseverance",
     "business": "perseverance",
     "name": "Agent",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-23T00:57:11Z",
-    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/51211883815"
+    "at": "2026-12-23T02:10:11Z",
+    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/51223766685"
    }
   ],
   "ok": true
