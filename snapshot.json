@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-23T06:29-05:00",
+ "updated": "2026-12-23T09:06-05:00",
  "businesses": {
   "curiosity": {
    "start": 1000.0,
    "goal": 10000.0,
    "updated": "2026-12-22T15:35-05:00",
-   "age_days": 0.6,
+   "age_days": 0.7,
    "pool_now": 1982.61,
    "pool_start": 2000.0,
    "pool_ret": -0.87,
@@ -344,7 +344,7 @@
     "denied": 0,
     "last_denied": null
    },
-   "efficiency": 90,
+   "efficiency": 89,
    "profitability": 75,
    "automation": "Full: GitHub Actions trade, plan and recap on schedule",
    "stage": "Testing",
@@ -353,7 +353,7 @@
   "nfl": {
    "updated": "2026-12-22",
    "through_week": 15,
-   "age_days": 1.3,
+   "age_days": 1.4,
    "stake": 50.01,
    "payout": 1437.88,
    "slips": [
@@ -672,7 +672,7 @@
      "health": 58
     }
    ],
-   "efficiency": 70,
+   "efficiency": 68,
    "profitability": 50,
    "automation": "Partial: weekly stats entered by hand, site publishes from data.json",
    "stage": "Live bets",
@@ -681,7 +681,7 @@
   "ingenuity": {
    "generated": "2026-10-25T14:57:58Z",
    "data_through": "2026-09-27",
-   "age_days": 58.9,
+   "age_days": 59.0,
    "datasets": [
     {
      "label": "Batters \u00b7 season",
@@ -731,22 +731,22 @@
    "stage_note": "Feeds the day job search"
   },
   "perseverance": {
-   "updated": "2026-12-23T11:15:31Z",
+   "updated": "2026-12-23T14:00:41Z",
    "age_days": 0.0,
    "start": 100.0,
    "goal": 1000.0,
    "run": 3,
    "agent": {
-    "equity": 102.82,
-    "bets": 269,
+    "equity": 87.82,
+    "bets": 273,
     "won": 80,
-    "lost": 169,
-    "push": 20,
-    "roi": -0.1023,
-    "clv": 0.0133,
-    "open": 9,
-    "profit": -153.17,
-    "staked": 1497.03
+    "lost": 172,
+    "push": 21,
+    "roi": -0.1109,
+    "clv": 0.0137,
+    "open": 7,
+    "profit": -168.17,
+    "staked": 1517.03
    },
    "you": {
     "equity": 125.1,
@@ -782,54 +782,18 @@
    ],
    "weights": {
     "value_fav": 1.074,
-    "value_dog": 1.113,
-    "longshot": 0.814,
+    "value_dog": 1.063,
+    "longshot": 0.801,
     "arb": 1.092,
     "parlay_ev": 1.0,
-    "matchup_over": 0.854,
+    "matchup_over": 0.857,
     "matchup_under": 0.3
    },
    "strategist_on": false,
-   "credits": 40588,
+   "credits": 40516,
    "credits_monthly": 20000,
    "per_scan": 0,
    "open_bets": [
-    {
-     "what": "Arizona State Sun Devils",
-     "odds": 321,
-     "book": "polymarket_us",
-     "game": "Arizona State Sun Devils @ Washington Huskies",
-     "stake": 5.0,
-     "profit": null,
-     "status": "open",
-     "playbook": "value_dog",
-     "ev": 0.0509,
-     "start": "2026-12-23T01:30:00Z"
-    },
-    {
-     "what": "Creighton Bluejays",
-     "odds": 180,
-     "book": "betrivers",
-     "game": "Creighton Bluejays @ Xavier Musketeers",
-     "stake": 5.0,
-     "profit": null,
-     "status": "open",
-     "playbook": "value_dog",
-     "ev": 0.0416,
-     "start": "2026-12-23T01:30:00Z"
-    },
-    {
-     "what": "De'Anthony Melton Over 2.5",
-     "odds": 145,
-     "book": "betmgm",
-     "game": "Dallas Mavericks @ Golden State Warriors",
-     "stake": 5.0,
-     "profit": null,
-     "status": "open",
-     "playbook": "matchup_over",
-     "ev": 0.047,
-     "start": "2026-12-23T03:40:00Z"
-    },
     {
      "what": "Utah Jazz",
      "odds": 270,
@@ -889,9 +853,57 @@
      "playbook": "value_dog",
      "ev": 0.013,
      "start": "2026-12-24T03:10:00Z"
+    },
+    {
+     "what": "Xavier Musketeers",
+     "odds": 390,
+     "book": "fanduel",
+     "game": "Xavier Musketeers @ Seton Hall Pirates",
+     "stake": 5.0,
+     "profit": null,
+     "status": "open",
+     "playbook": "value_dog",
+     "ev": 0.0517,
+     "start": "2026-12-23T17:00:00Z"
+    },
+    {
+     "what": "Providence Friars",
+     "odds": 490,
+     "book": "fanduel",
+     "game": "Providence Friars @ Georgetown Hoyas",
+     "stake": 5.0,
+     "profit": null,
+     "status": "open",
+     "playbook": "longshot",
+     "ev": 0.0311,
+     "start": "2026-12-23T17:00:00Z"
     }
    ],
    "recent": [
+    {
+     "what": "De'Anthony Melton Over 2.5",
+     "odds": 145,
+     "book": "betmgm",
+     "game": "Dallas Mavericks @ Golden State Warriors",
+     "stake": 5.0,
+     "profit": 0.0,
+     "status": "push",
+     "playbook": "matchup_over",
+     "ev": 0.047,
+     "start": "2026-12-23T03:40:00Z"
+    },
+    {
+     "what": "Creighton Bluejays",
+     "odds": 180,
+     "book": "betrivers",
+     "game": "Creighton Bluejays @ Xavier Musketeers",
+     "stake": 5.0,
+     "profit": -5.0,
+     "status": "lost",
+     "playbook": "value_dog",
+     "ev": 0.0416,
+     "start": "2026-12-23T01:30:00Z"
+    },
     {
      "what": "Toledo Rockets",
      "odds": 410,
@@ -939,75 +951,41 @@
      "playbook": "value_dog",
      "ev": 0.0457,
      "start": "2026-12-23T00:08:00Z"
-    },
-    {
-     "what": "Tenn-Martin Skyhawks",
-     "odds": 425,
-     "book": "hardrockbet",
-     "game": "Tenn-Martin Skyhawks @ Davidson Wildcats",
-     "stake": 5.0,
-     "profit": -5.0,
-     "status": "lost",
-     "playbook": "value_dog",
-     "ev": 0.0563,
-     "start": "2026-12-22T19:00:00Z"
-    },
-    {
-     "what": "Coastal Carolina Chanticleers",
-     "odds": 300,
-     "book": "hardrockbet",
-     "game": "Coastal Carolina Chanticleers @ William & Mary Tribe",
-     "stake": 5.0,
-     "profit": -5.0,
-     "status": "lost",
-     "playbook": "value_dog",
-     "ev": 0.0688,
-     "start": "2026-12-22T17:00:00Z"
     }
    ],
    "journal": [
     {
-     "ts": "2026-12-23T03:40:15Z",
+     "ts": "2026-12-23T12:02:27Z",
      "kind": "result",
-     "text": "WON +$11.00: St Louis Blues @ +220 (BetMGM) \u2014 WON: St Louis Blues won by 1 [beat-closing-line, narrow-win, upset-hit]"
+     "text": "LOST -$5.00: St. Thomas (MN) Tommies @ +525 (BetRivers) \u2014 LOST: St. Thomas (MN) Tommies lost by 13 [beat-closing-line, underdog-lost]"
     },
     {
-     "ts": "2026-12-23T03:40:15Z",
+     "ts": "2026-12-23T12:02:27Z",
      "kind": "result",
-     "text": "WON +$11.43: New York Islanders -1.5 @ +229 (Kalshi) \u2014 WON: New York Islanders -1.5: covered by 1.5 [lost-closing-line]"
+     "text": "LOST -$5.00: Creighton Bluejays @ +180 (BetRivers) \u2014 LOST: Creighton Bluejays lost by 6 [beat-closing-line, underdog-lost]"
     },
     {
-     "ts": "2026-12-23T03:40:18Z",
+     "ts": "2026-12-23T12:20:04Z",
+     "kind": "focus",
+     "text": "Prop prices start from the market; the model moves them in tpm (walk-forward test, 21,167 graded props)."
+    },
+    {
+     "ts": "2026-12-23T12:20:10Z",
+     "kind": "adapt",
+     "text": "Learning loop: REB raw projections ran +5.6% vs actual over 3839 player-games: level x0.954 (was x0.957); TPM raw projections ran +0.4% vs actual over 3839 player-games: level x0.996 (was x0.991)."
+    },
+    {
+     "ts": "2026-12-23T12:20:11Z",
+     "kind": "daily",
+     "text": "Day close \u2014 equity $87.82 (run #3), 80-172-21, ROI -11.1%, CLV +1.3%."
+    },
+    {
+     "ts": "2026-12-23T12:24:54Z",
      "kind": "scan",
-     "text": "Scanned basketball_nba (12), basketball_ncaab (10), americanfootball_ncaaf (4) for 11 credits. Placed 4: Butler Bulldogs @ +310 (FanDuel); Washington Wizards @ +260 (FanDuel); Milwaukee Bucks @ +380 (FanDuel); Denver Nuggets @ +165 (theScore Bet) Equity $102.8"
-    },
-    {
-     "ts": "2026-12-23T04:45:38Z",
-     "kind": "research",
-     "text": "Backtester (212 credits): Agent's bets: 255 of 269 settled legs have a closing price; average CLV +1.2% (beating the close). Prop model side, 7285 lines: CLV -3.9% on average, positive on 7%; the market moved toward the model 57% of the time it moved (3362 lin"
-    },
-    {
-     "ts": "2026-12-23T05:39:57Z",
-     "kind": "research",
-     "text": "Research refresh for Wed Dec 23: 15 games, 373 players projected, lineups for 3 games."
-    },
-    {
-     "ts": "2026-12-23T07:49:55Z",
-     "kind": "research",
-     "text": "Research refresh for Wed Dec 23: 15 games, 374 players projected, lineups for 3 games."
+     "text": "Scout: basketball_wncaab (4), basketball_nbl (1), soccer_greece_super_league (1) for 8 credits. Placed 2: Xavier Musketeers @ +390 (FanDuel); Providence Friars @ +490 (FanDuel). Equity $87.82."
     }
    ],
    "curve": [
-    {
-     "ts": "2026-12-21T00:39:01Z",
-     "agent": 110.67,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-12-21T01:39:11Z",
-     "agent": 105.67,
-     "you": 125.1
-    },
     {
      "ts": "2026-12-21T02:24:03Z",
      "agent": 105.67,
@@ -1197,6 +1175,16 @@
      "ts": "2026-12-23T03:40:18Z",
      "agent": 102.82,
      "you": 125.1
+    },
+    {
+     "ts": "2026-12-23T12:20:11Z",
+     "agent": 87.82,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-12-23T12:24:54Z",
+     "agent": 87.82,
+     "you": 125.1
     }
    ],
    "runs": [
@@ -1231,7 +1219,7 @@
     }
    ],
    "efficiency": 95,
-   "profitability": 30,
+   "profitability": 28,
    "automation": "Full: GitHub Actions scan 3x daily, grade overnight and self-tune; your bets log through GitHub issues",
    "stage": "Testing",
    "stage_note": "Paper money: racing $100 to $1,000"
@@ -1262,7 +1250,7 @@
     "Premium package contents",
     "Burn Heart Cake price"
    ],
-   "age_days": 124.3,
+   "age_days": 124.4,
    "efficiency": 33,
    "profitability": 35,
    "automation": "Netlify forms take orders; site handed off for self-editing",
@@ -1272,7 +1260,7 @@
    "as_of": "2026-07-18",
    "stage": "Parked",
    "blocker": "Polygon.io key needs MacBook",
-   "age_days": 158.3,
+   "age_days": 158.4,
    "efficiency": 15,
    "profitability": 20,
    "automation": "None: never deployed",
@@ -1285,13 +1273,13 @@
   "low": 2
  },
  "health": {
-  "checked": "2026-12-23T06:29-05:00",
+  "checked": "2026-12-23T09:06-05:00",
   "mode": "action",
   "shipping": {
-   "last": "2026-12-22T20:06-05:00",
-   "age_hours": 10.4,
+   "last": "2026-12-23T09:06-05:00",
+   "age_hours": 0.0,
    "ok": true,
-   "summary": "Shipping run: nothing approved (backlog holds only fix-empty-jobs, blocked on the CRON_TOKEN secret). Upkeep check passed (newest upkeep run 7:37 PM Dec 22 was "
+   "summary": "Shipping run: nothing approved (backlog holds only fix-empty-jobs, blocked on the CRON_TOKEN secret). Upkeep check passed (newest upkeep run 8:36 AM Dec 23 was "
   },
   "feeds": [
    {
@@ -1380,6 +1368,15 @@
    {
     "repo": "Creation",
     "business": "jobs",
+    "name": "HQ data",
+    "ok": true,
+    "conclusion": "success",
+    "at": "2026-12-23T11:30:01Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/51321135005"
+   },
+   {
+    "repo": "Creation",
+    "business": "jobs",
     "name": "Job snapshot",
     "ok": true,
     "conclusion": "success",
@@ -1387,22 +1384,10 @@
     "url": "https://github.com/TeamComeback/Creation/actions/runs/51293424788"
    },
    {
-    "repo": "Creation",
-    "business": "jobs",
-    "name": "HQ data",
-    "ok": true,
-    "conclusion": "success",
-    "at": "2026-12-23T07:55:17Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/51280655469"
-   },
-   {
     "repo": "Perseverance",
     "business": "perseverance",
-    "name": "Agent",
-    "ok": true,
-    "conclusion": "success",
-    "at": "2026-12-23T11:16:27Z",
-    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/51318494581"
+    "name": "(could not check)",
+    "ok": null
    }
   ],
   "ok": true
