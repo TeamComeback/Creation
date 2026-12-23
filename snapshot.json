@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-23T11:53-05:00",
+ "updated": "2026-12-23T13:09-05:00",
  "businesses": {
   "curiosity": {
    "start": 1000.0,
    "goal": 10000.0,
-   "updated": "2026-12-23T11:35-05:00",
+   "updated": "2026-12-23T13:05-05:00",
    "age_days": 0.0,
-   "pool_now": 1982.09,
+   "pool_now": 1982.01,
    "pool_start": 2000.0,
    "pool_ret": -0.9,
-   "spy_ret": -5.6,
-   "edge": 4.7,
+   "spy_ret": -5.38,
+   "edge": 4.48,
    "leader": {
     "name": "Rapid Fire Trading",
-    "equity": 1000.81,
-    "ret_pct": 0.08,
+    "equity": 1000.73,
+    "ret_pct": 0.07,
     "progress_pct": 10.01,
     "days_to_goal": null
    },
@@ -22,9 +22,9 @@
     {
      "id": "trend",
      "name": "Trend Co.",
-     "equity": 521.94,
+     "equity": 521.36,
      "status": "active",
-     "progress_pct": 5.22,
+     "progress_pct": 5.21,
      "open": 3,
      "closed": 34,
      "win_rate": 14.7,
@@ -32,8 +32,8 @@
      "competing": false,
      "exhibition": true,
      "risk_adj": -0.78,
-     "ret_pct": -47.81,
-     "note": "Passed on BNDX: its 47.27 stop is under 1% from the 46.91 price, and Broad market/other is my worst sector (-$261 over 12 trades). Holding FTNT, FFIV, and RBLX to their stops; waiting for a 3x-volume breakout in an established uptrend with "
+     "ret_pct": -47.86,
+     "note": "No candidates and SPY is in a downtrend (crash radar 34). Holding FTNT, FFIV, and RBLX to their existing stops and keeping settled cash for a 3x-volume breakout in an established uptrend."
     },
     {
      "id": "meanrev",
@@ -49,7 +49,7 @@
      "exhibition": false,
      "risk_adj": -0.3,
      "ret_pct": -1.87,
-     "note": "Stay flat with $981.28 settled cash. INDA fails the 0.8:1 reward-to-risk floor (about 0.58:1: 0.45 reward vs 0.77 risk), sits in the avoided Broad market sector, and SPY is still below its 200-day. Wait for the trend gate to open, then chec"
+     "note": "Stay flat while SPY is below its 200-day. INDA fails here: reward-to-risk is about 0.63:1 (0.49 reward vs 0.78 risk) against the 0.8:1 floor, and Broad market/other is an avoided sector. Re-check ICE, CME and HAS triggers only after the tre"
     },
     {
      "id": "volsell",
@@ -70,25 +70,25 @@
     {
      "id": "baseline",
      "name": "Index Booth (SPY)",
-     "equity": 943.95,
+     "equity": 946.24,
      "status": "active",
-     "progress_pct": 9.44,
+     "progress_pct": 9.46,
      "open": 3,
      "closed": 0,
      "win_rate": null,
      "max_dd_pct": 11.0,
      "competing": false,
      "exhibition": false,
-     "risk_adj": -0.51,
-     "ret_pct": -5.6,
+     "risk_adj": -0.49,
+     "ret_pct": -5.38,
      "note": ""
     },
     {
      "id": "monkey",
      "name": "Monkey Business",
-     "equity": 845.93,
+     "equity": 845.39,
      "status": "active",
-     "progress_pct": 8.46,
+     "progress_pct": 8.45,
      "open": 2,
      "closed": 20,
      "win_rate": 55.0,
@@ -96,7 +96,7 @@
      "competing": false,
      "exhibition": false,
      "risk_adj": -0.8,
-     "ret_pct": -15.41,
+     "ret_pct": -15.46,
      "note": ""
     },
     {
@@ -118,17 +118,17 @@
     {
      "id": "scalper",
      "name": "Rapid Fire Trading",
-     "equity": 1000.81,
+     "equity": 1000.73,
      "status": "active",
      "progress_pct": 10.01,
-     "open": 1,
-     "closed": 122,
-     "win_rate": 46.7,
+     "open": 0,
+     "closed": 124,
+     "win_rate": 46.0,
      "max_dd_pct": 1.0,
      "competing": true,
      "exhibition": false,
-     "risk_adj": 0.02,
-     "ret_pct": 0.08,
+     "risk_adj": 0.01,
+     "ret_pct": 0.07,
      "note": "[weekly] [weekly] No retune at 18 closed trades (4 this week, all wins, +$1.93). The one real target hit was ANT, which had a tighter 0.5% target, and the three time-limit exits made only 0.05-0.19%, so the 0.4% target and 45 min hold look "
     },
     {
@@ -325,27 +325,27 @@
     },
     {
      "date": "2026-12-23",
-     "racing": 1982.09,
-     "leader": 1000.81,
-     "spy": 943.95
+     "racing": 1982.01,
+     "leader": 1000.73,
+     "spy": 946.24
     }
    ],
    "health_ok": true,
    "health_bad": [],
    "regime": {
     "trend": "down",
-    "vs200": -0.9,
-    "radar": 35,
+    "vs200": -0.7,
+    "radar": 34,
     "tier": "calm"
    },
    "brain": "AI (claude-haiku-5-5)",
    "compliance": {
-    "approved": 3,
+    "approved": 4,
     "denied": 0,
     "last_denied": null
    },
    "efficiency": 100,
-   "profitability": 74,
+   "profitability": 72,
    "automation": "Full: GitHub Actions trade, plan and recap on schedule",
    "stage": "Testing",
    "stage_note": "Paper money: proving a strategy before real capital"
@@ -731,7 +731,7 @@
    "stage_note": "Feeds the day job search"
   },
   "perseverance": {
-   "updated": "2026-12-23T16:48:10Z",
+   "updated": "2026-12-23T18:02:45Z",
    "age_days": 0.0,
    "start": 100.0,
    "goal": 1000.0,
@@ -743,7 +743,7 @@
     "lost": 172,
     "push": 21,
     "roi": -0.1109,
-    "clv": 0.0149,
+    "clv": 0.0144,
     "open": 7,
     "profit": -168.17,
     "staked": 1517.03
@@ -790,7 +790,7 @@
     "matchup_under": 0.3
    },
    "strategist_on": false,
-   "credits": 40284,
+   "credits": 40184,
    "credits_monthly": 20000,
    "per_scan": 0,
    "open_bets": [
@@ -955,21 +955,6 @@
    ],
    "journal": [
     {
-     "ts": "2026-12-23T15:15:52Z",
-     "kind": "research",
-     "text": "Research refresh for Wed Dec 23: 15 games, 361 players projected, lineups for 15 games."
-    },
-    {
-     "ts": "2026-12-23T15:46:03Z",
-     "kind": "research",
-     "text": "Research refresh for Wed Dec 23: 15 games, 361 players projected, lineups for 15 games."
-    },
-    {
-     "ts": "2026-12-23T16:15:54Z",
-     "kind": "research",
-     "text": "Research refresh for Wed Dec 23: 15 games, 361 players projected, lineups for 15 games."
-    },
-    {
      "ts": "2026-12-23T16:44:10Z",
      "kind": "focus",
      "text": "Prop prices start from the market; the model moves them in tpm (walk-forward test, 21,167 graded props)."
@@ -983,14 +968,24 @@
      "ts": "2026-12-23T16:46:40Z",
      "kind": "research",
      "text": "Research refresh for Wed Dec 23: 15 games, 361 players projected, lineups for 15 games."
+    },
+    {
+     "ts": "2026-12-23T17:16:11Z",
+     "kind": "research",
+     "text": "Research refresh for Wed Dec 23: 15 games, 361 players projected, lineups for 15 games."
+    },
+    {
+     "ts": "2026-12-23T17:46:19Z",
+     "kind": "research",
+     "text": "Research refresh for Wed Dec 23: 15 games, 362 players projected, lineups for 15 games."
+    },
+    {
+     "ts": "2026-12-23T18:01:23Z",
+     "kind": "props",
+     "text": "NBA matchups: 15 games, strongest spots: Evan Mobley ra +18% vs WSH; Jarrett Allen ra +17% vs WSH; Evan Mobley pra +16% vs WSH. Bought prop odds for CLE@WSH (ra, pra, ast, tpm, team totals), CHI@MIA (ast, ra, pra, tpm, team totals), HOU@PHI (ast, ra, pra, tpm,"
     }
    ],
    "curve": [
-    {
-     "ts": "2026-12-21T02:39:14Z",
-     "agent": 105.67,
-     "you": 125.1
-    },
     {
      "ts": "2026-12-21T02:41:25Z",
      "agent": 101.18,
@@ -1185,6 +1180,11 @@
      "ts": "2026-12-23T16:44:13Z",
      "agent": 87.82,
      "you": 125.1
+    },
+    {
+     "ts": "2026-12-23T18:01:23Z",
+     "agent": 87.82,
+     "you": 125.1
     }
    ],
    "runs": [
@@ -1250,7 +1250,7 @@
     "Premium package contents",
     "Burn Heart Cake price"
    ],
-   "age_days": 124.5,
+   "age_days": 124.6,
    "efficiency": 33,
    "profitability": 35,
    "automation": "Netlify forms take orders; site handed off for self-editing",
@@ -1260,7 +1260,7 @@
    "as_of": "2026-07-18",
    "stage": "Parked",
    "blocker": "Polygon.io key needs MacBook",
-   "age_days": 158.5,
+   "age_days": 158.6,
    "efficiency": 15,
    "profitability": 20,
    "automation": "None: never deployed",
@@ -1273,11 +1273,11 @@
   "low": 2
  },
  "health": {
-  "checked": "2026-12-23T11:53-05:00",
+  "checked": "2026-12-23T13:09-05:00",
   "mode": "action",
   "shipping": {
    "last": "2026-12-23T09:06-05:00",
-   "age_hours": 2.8,
+   "age_hours": 4.1,
    "ok": true,
    "summary": "Shipping run: nothing approved (backlog holds only fix-empty-jobs, blocked on the CRON_TOKEN secret). Upkeep check passed (newest upkeep run 8:36 AM Dec 23 was "
   },
@@ -1326,8 +1326,8 @@
     "name": "Trading agent race",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-23T06:04:57Z",
-    "url": "https://github.com/TeamComeback/Curiosity/actions/runs/51262146866"
+    "at": "2026-12-23T17:35:43Z",
+    "url": "https://github.com/TeamComeback/Curiosity/actions/runs/51329865957"
    },
    {
     "repo": "Fantasy-Tracker",
@@ -1335,8 +1335,8 @@
     "name": "Auto-fill weekly stats",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-22T17:57:25Z",
-    "url": "https://github.com/TeamComeback/Fantasy-Tracker/actions/runs/51129475103"
+    "at": "2026-12-23T17:52:57Z",
+    "url": "https://github.com/TeamComeback/Fantasy-Tracker/actions/runs/51399575650"
    },
    {
     "repo": "Fantasy-Tracker",
@@ -1353,8 +1353,8 @@
     "name": "Refresh stats",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-22T17:58:15Z",
-    "url": "https://github.com/TeamComeback/Ingenuity/actions/runs/51129658076"
+    "at": "2026-12-23T17:54:12Z",
+    "url": "https://github.com/TeamComeback/Ingenuity/actions/runs/51399841922"
    },
    {
     "repo": "Ingenuity",
@@ -1371,8 +1371,8 @@
     "name": "HQ data",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-23T14:06:35Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/51351444690"
+    "at": "2026-12-23T16:54:22Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/51387250701"
    },
    {
     "repo": "Creation",
