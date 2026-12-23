@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-22T22:34-05:00",
+ "updated": "2026-12-23T02:54-05:00",
  "businesses": {
   "curiosity": {
    "start": 1000.0,
    "goal": 10000.0,
    "updated": "2026-12-22T15:35-05:00",
-   "age_days": 0.3,
+   "age_days": 0.5,
    "pool_now": 1982.61,
    "pool_start": 2000.0,
    "pool_ret": -0.87,
@@ -344,7 +344,7 @@
     "denied": 0,
     "last_denied": null
    },
-   "efficiency": 95,
+   "efficiency": 92,
    "profitability": 75,
    "automation": "Full: GitHub Actions trade, plan and recap on schedule",
    "stage": "Testing",
@@ -353,7 +353,7 @@
   "nfl": {
    "updated": "2026-12-22",
    "through_week": 15,
-   "age_days": 0.9,
+   "age_days": 1.1,
    "stake": 50.01,
    "payout": 1437.88,
    "slips": [
@@ -672,7 +672,7 @@
      "health": 58
     }
    ],
-   "efficiency": 72,
+   "efficiency": 70,
    "profitability": 50,
    "automation": "Partial: weekly stats entered by hand, site publishes from data.json",
    "stage": "Live bets",
@@ -681,7 +681,7 @@
   "ingenuity": {
    "generated": "2026-10-25T14:57:58Z",
    "data_through": "2026-09-27",
-   "age_days": 58.5,
+   "age_days": 58.7,
    "datasets": [
     {
      "label": "Batters \u00b7 season",
@@ -731,22 +731,22 @@
    "stage_note": "Feeds the day job search"
   },
   "perseverance": {
-   "updated": "2026-12-23T03:25:47Z",
+   "updated": "2026-12-23T07:51:30Z",
    "age_days": 0.0,
    "start": 100.0,
    "goal": 1000.0,
    "run": 3,
    "agent": {
-    "equity": 80.39,
-    "bets": 267,
-    "won": 78,
+    "equity": 102.82,
+    "bets": 269,
+    "won": 80,
     "lost": 169,
     "push": 20,
-    "roi": -0.1181,
+    "roi": -0.1023,
     "clv": 0.0133,
-    "open": 7,
-    "profit": -175.6,
-    "staked": 1487.03
+    "open": 9,
+    "profit": -153.17,
+    "staked": 1497.03
    },
    "you": {
     "equity": 125.1,
@@ -782,7 +782,7 @@
    ],
    "weights": {
     "value_fav": 1.074,
-    "value_dog": 1.0,
+    "value_dog": 1.113,
     "longshot": 0.814,
     "arb": 1.092,
     "parlay_ev": 1.0,
@@ -790,34 +790,10 @@
     "matchup_under": 0.3
    },
    "strategist_on": false,
-   "credits": 52959,
+   "credits": 40670,
    "credits_monthly": 20000,
-   "per_scan": 400,
+   "per_scan": 0,
    "open_bets": [
-    {
-     "what": "St Louis Blues",
-     "odds": 220,
-     "book": "betmgm",
-     "game": "St Louis Blues @ Tampa Bay Lightning",
-     "stake": 5.0,
-     "profit": null,
-     "status": "open",
-     "playbook": "value_dog",
-     "ev": 0.0302,
-     "start": "2026-12-23T00:12:00Z"
-    },
-    {
-     "what": "St. Thomas (MN) Tommies",
-     "odds": 525,
-     "book": "betrivers",
-     "game": "St. Thomas (MN) Tommies @ Stanford Cardinal",
-     "stake": 5.0,
-     "profit": null,
-     "status": "open",
-     "playbook": "longshot",
-     "ev": 0.1325,
-     "start": "2026-12-23T01:00:00Z"
-    },
     {
      "what": "Arizona State Sun Devils",
      "odds": 321,
@@ -829,18 +805,6 @@
      "playbook": "value_dog",
      "ev": 0.0509,
      "start": "2026-12-23T01:30:00Z"
-    },
-    {
-     "what": "New York Islanders -1.5",
-     "odds": 229,
-     "book": "kalshi",
-     "game": "Boston Bruins @ New York Islanders",
-     "stake": 5.0,
-     "profit": null,
-     "status": "open",
-     "playbook": "value_dog",
-     "ev": 0.0457,
-     "start": "2026-12-23T00:08:00Z"
     },
     {
      "what": "Creighton Bluejays",
@@ -877,6 +841,54 @@
      "playbook": "value_dog",
      "ev": 0.0652,
      "start": "2026-12-24T00:40:00Z"
+    },
+    {
+     "what": "Butler Bulldogs",
+     "odds": 310,
+     "book": "fanduel",
+     "game": "Marquette Golden Eagles @ Butler Bulldogs",
+     "stake": 5.0,
+     "profit": null,
+     "status": "open",
+     "playbook": "value_dog",
+     "ev": 0.0565,
+     "start": "2026-12-23T23:00:00Z"
+    },
+    {
+     "what": "Washington Wizards",
+     "odds": 260,
+     "book": "fanduel",
+     "game": "Cleveland Cavaliers @ Washington Wizards",
+     "stake": 5.0,
+     "profit": null,
+     "status": "open",
+     "playbook": "value_dog",
+     "ev": 0.0304,
+     "start": "2026-12-24T00:10:00Z"
+    },
+    {
+     "what": "Milwaukee Bucks",
+     "odds": 380,
+     "book": "fanduel",
+     "game": "Minnesota Timberwolves @ Milwaukee Bucks",
+     "stake": 5.0,
+     "profit": null,
+     "status": "open",
+     "playbook": "value_dog",
+     "ev": 0.0265,
+     "start": "2026-12-24T01:10:00Z"
+    },
+    {
+     "what": "Denver Nuggets",
+     "odds": 165,
+     "book": "espnbet",
+     "game": "Denver Nuggets @ Los Angeles Lakers",
+     "stake": 5.0,
+     "profit": null,
+     "status": "open",
+     "playbook": "value_dog",
+     "ev": 0.013,
+     "start": "2026-12-24T03:10:00Z"
     }
    ],
    "recent": [
@@ -917,6 +929,18 @@
      "start": "2026-12-22T23:00:00Z"
     },
     {
+     "what": "New York Islanders -1.5",
+     "odds": 229,
+     "book": "kalshi",
+     "game": "Boston Bruins @ New York Islanders",
+     "stake": 5.0,
+     "profit": 11.43,
+     "status": "won",
+     "playbook": "value_dog",
+     "ev": 0.0457,
+     "start": "2026-12-23T00:08:00Z"
+    },
+    {
      "what": "Tenn-Martin Skyhawks",
      "odds": 425,
      "book": "hardrockbet",
@@ -939,58 +963,41 @@
      "playbook": "value_dog",
      "ev": 0.0688,
      "start": "2026-12-22T17:00:00Z"
-    },
-    {
-     "what": "Tulane Green Wave",
-     "odds": 440,
-     "book": "betrivers",
-     "game": "Western Kentucky Hilltoppers @ Tulane Green Wave",
-     "stake": 5.0,
-     "profit": -5.0,
-     "status": "lost",
-     "playbook": "value_dog",
-     "ev": 0.1115,
-     "start": "2026-12-22T17:00:00Z"
     }
    ],
    "journal": [
     {
-     "ts": "2026-12-23T02:09:01Z",
-     "kind": "props",
-     "text": "NBA matchups: 1 games, strongest spots: Cooper Flagg ast +9% vs GS; Santi Aldama ast +7% vs GS; Brandin Podziemski ast +7% vs DAL. Bought prop odds for DAL@GS (ast, ra, tpm, pra, team totals) (9 credits). Placed 1: De'Anthony Melton Over 2.5 @ +145 (BetMGM)"
+     "ts": "2026-12-23T03:40:15Z",
+     "kind": "result",
+     "text": "WON +$11.00: St Louis Blues @ +220 (BetMGM) \u2014 WON: St Louis Blues won by 1 [beat-closing-line, narrow-win, upset-hit]"
     },
     {
-     "ts": "2026-12-23T02:23:29Z",
+     "ts": "2026-12-23T03:40:15Z",
+     "kind": "result",
+     "text": "WON +$11.43: New York Islanders -1.5 @ +229 (Kalshi) \u2014 WON: New York Islanders -1.5: covered by 1.5 [lost-closing-line]"
+    },
+    {
+     "ts": "2026-12-23T03:40:18Z",
      "kind": "scan",
-     "text": "Scout: basketball_ncaab (16), basketball_nba (10), icehockey_nhl (2), americanfootball_ncaaf (4), basketball_euroleague (5) for 15 credits. Placed 1: Utah Jazz @ +270 (BetRivers). Equity $80.39."
+     "text": "Scanned basketball_nba (12), basketball_ncaab (10), americanfootball_ncaaf (4) for 11 credits. Placed 4: Butler Bulldogs @ +310 (FanDuel); Washington Wizards @ +260 (FanDuel); Milwaukee Bucks @ +380 (FanDuel); Denver Nuggets @ +165 (theScore Bet) Equity $102.8"
     },
     {
-     "ts": "2026-12-23T02:30:43Z",
+     "ts": "2026-12-23T04:45:38Z",
      "kind": "research",
-     "text": "Research refresh for Tue Dec 22: 3 games, 72 players projected, lineups for 3 games."
+     "text": "Backtester (212 credits): Agent's bets: 255 of 269 settled legs have a closing price; average CLV +1.2% (beating the close). Prop model side, 7285 lines: CLV -3.9% on average, positive on 7%; the market moved toward the model 57% of the time it moved (3362 lin"
     },
     {
-     "ts": "2026-12-23T02:53:57Z",
-     "kind": "props",
-     "text": "NBA matchups: 1 games, strongest spots: Cooper Flagg ast +9% vs GS; Santi Aldama ast +7% vs GS; Brandin Podziemski ast +7% vs DAL. Bought prop odds for DAL@GS (ast, ra, pra, tpm, team totals) (5 credits). Nothing cleared the bar."
-    },
-    {
-     "ts": "2026-12-23T03:09:08Z",
-     "kind": "props",
-     "text": "NBA matchups: 1 games, strongest spots: Cooper Flagg ast +9% vs GS; Santi Aldama ast +7% vs GS; Brandin Podziemski ast +7% vs DAL. Bought prop odds for DAL@GS (ast, ra, pra, tpm, team totals) (5 credits). Nothing cleared the bar."
-    },
-    {
-     "ts": "2026-12-23T03:25:00Z",
+     "ts": "2026-12-23T05:39:57Z",
      "kind": "research",
-     "text": "Research refresh for Tue Dec 22: 3 games, 73 players projected, lineups for 3 games."
+     "text": "Research refresh for Wed Dec 23: 15 games, 373 players projected, lineups for 3 games."
+    },
+    {
+     "ts": "2026-12-23T07:49:55Z",
+     "kind": "research",
+     "text": "Research refresh for Wed Dec 23: 15 games, 374 players projected, lineups for 3 games."
     }
    ],
    "curve": [
-    {
-     "ts": "2026-12-21T00:25:13Z",
-     "agent": 110.67,
-     "you": 125.1
-    },
     {
      "ts": "2026-12-21T00:39:01Z",
      "agent": 110.67,
@@ -1185,6 +1192,11 @@
      "ts": "2026-12-23T03:09:08Z",
      "agent": 80.39,
      "you": 125.1
+    },
+    {
+     "ts": "2026-12-23T03:40:18Z",
+     "agent": 102.82,
+     "you": 125.1
     }
    ],
    "runs": [
@@ -1219,7 +1231,7 @@
     }
    ],
    "efficiency": 95,
-   "profitability": 26,
+   "profitability": 30,
    "automation": "Full: GitHub Actions scan 3x daily, grade overnight and self-tune; your bets log through GitHub issues",
    "stage": "Testing",
    "stage_note": "Paper money: racing $100 to $1,000"
@@ -1250,7 +1262,7 @@
     "Premium package contents",
     "Burn Heart Cake price"
    ],
-   "age_days": 124.0,
+   "age_days": 124.2,
    "efficiency": 33,
    "profitability": 35,
    "automation": "Netlify forms take orders; site handed off for self-editing",
@@ -1260,7 +1272,7 @@
    "as_of": "2026-07-18",
    "stage": "Parked",
    "blocker": "Polygon.io key needs MacBook",
-   "age_days": 158.0,
+   "age_days": 158.2,
    "efficiency": 15,
    "profitability": 20,
    "automation": "None: never deployed",
@@ -1273,11 +1285,11 @@
   "low": 2
  },
  "health": {
-  "checked": "2026-12-22T22:34-05:00",
+  "checked": "2026-12-23T02:54-05:00",
   "mode": "action",
   "shipping": {
    "last": "2026-12-22T20:06-05:00",
-   "age_hours": 2.5,
+   "age_hours": 6.8,
    "ok": true,
    "summary": "Shipping run: nothing approved (backlog holds only fix-empty-jobs, blocked on the CRON_TOKEN secret). Upkeep check passed (newest upkeep run 7:37 PM Dec 22 was "
   },
@@ -1326,8 +1338,8 @@
     "name": "Trading agent race",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-23T03:26:22Z",
-    "url": "https://github.com/TeamComeback/Curiosity/actions/runs/51237507613"
+    "at": "2026-12-23T06:04:57Z",
+    "url": "https://github.com/TeamComeback/Curiosity/actions/runs/51262146866"
    },
    {
     "repo": "Fantasy-Tracker",
@@ -1371,8 +1383,8 @@
     "name": "HQ data",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-23T02:22:26Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/51227275221"
+    "at": "2026-12-23T03:35:25Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/51238915463"
    },
    {
     "repo": "Creation",
@@ -1389,8 +1401,8 @@
     "name": "Agent",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-23T03:26:58Z",
-    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/51236397699"
+    "at": "2026-12-23T07:52:26Z",
+    "url": "https://github.com/TeamComeback/Perseverance/actions/runs/51279747393"
    }
   ],
   "ok": true
