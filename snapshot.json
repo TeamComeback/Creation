@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-23T20:05-05:00",
+ "updated": "2026-12-23T22:38-05:00",
  "businesses": {
   "curiosity": {
    "start": 1000.0,
    "goal": 10000.0,
    "updated": "2026-12-23T15:35-05:00",
-   "age_days": 0.2,
+   "age_days": 0.3,
    "pool_now": 1982.01,
    "pool_start": 2000.0,
    "pool_ret": -0.9,
@@ -344,7 +344,7 @@
     "denied": 0,
     "last_denied": null
    },
-   "efficiency": 96,
+   "efficiency": 95,
    "profitability": 71,
    "automation": "Full: GitHub Actions trade, plan and recap on schedule",
    "stage": "Testing",
@@ -353,7 +353,7 @@
   "nfl": {
    "updated": "2026-12-22",
    "through_week": 15,
-   "age_days": 1.8,
+   "age_days": 1.9,
    "stake": 50.01,
    "payout": 1437.88,
    "slips": [
@@ -376,7 +376,7 @@
        "rem": 3,
        "rate": 84.1,
        "need": 28.17,
-       "inj": "",
+       "inj": "Q",
        "state": "ahead",
        "settled": null
       },
@@ -681,7 +681,7 @@
   "ingenuity": {
    "generated": "2026-10-25T14:57:58Z",
    "data_through": "2026-09-27",
-   "age_days": 59.4,
+   "age_days": 59.5,
    "datasets": [
     {
      "label": "Batters \u00b7 season",
@@ -731,22 +731,22 @@
    "stage_note": "Feeds the day job search"
   },
   "perseverance": {
-   "updated": "2026-12-24T00:58:19Z",
+   "updated": "2026-12-24T03:26:30Z",
    "age_days": 0.0,
    "start": 100.0,
    "goal": 1000.0,
    "run": 3,
    "agent": {
-    "equity": 102.32,
-    "bets": 275,
+    "equity": 97.32,
+    "bets": 276,
     "won": 81,
-    "lost": 173,
+    "lost": 174,
     "push": 21,
-    "roi": -0.1006,
-    "clv": 0.0129,
-    "open": 9,
-    "profit": -153.67,
-    "staked": 1527.03
+    "roi": -0.1036,
+    "clv": 0.0131,
+    "open": 8,
+    "profit": -158.67,
+    "staked": 1532.03
    },
    "you": {
     "equity": 125.1,
@@ -782,7 +782,7 @@
    ],
    "weights": {
     "value_fav": 1.074,
-    "value_dog": 1.162,
+    "value_dog": 1.139,
     "longshot": 0.78,
     "arb": 1.092,
     "parlay_ev": 1.0,
@@ -790,21 +790,21 @@
     "matchup_under": 0.3
    },
    "strategist_on": false,
-   "credits": 39698,
+   "credits": 39435,
    "credits_monthly": 20000,
    "per_scan": 400,
    "open_bets": [
     {
-     "what": "Butler Bulldogs",
-     "odds": 310,
-     "book": "fanduel",
-     "game": "Marquette Golden Eagles @ Butler Bulldogs",
+     "what": "Utah Jazz",
+     "odds": 270,
+     "book": "betrivers",
+     "game": "Utah Jazz @ New York Knicks",
      "stake": 5.0,
      "profit": null,
      "status": "open",
      "playbook": "value_dog",
-     "ev": 0.0565,
-     "start": "2026-12-23T23:00:00Z"
+     "ev": 0.0652,
+     "start": "2026-12-24T00:40:00Z"
     },
     {
      "what": "Washington Wizards",
@@ -917,6 +917,18 @@
      "start": "2026-12-23T17:00:00Z"
     },
     {
+     "what": "Butler Bulldogs",
+     "odds": 310,
+     "book": "fanduel",
+     "game": "Marquette Golden Eagles @ Butler Bulldogs",
+     "stake": 5.0,
+     "profit": -5.0,
+     "status": "lost",
+     "playbook": "value_dog",
+     "ev": 0.0565,
+     "start": "2026-12-23T23:00:00Z"
+    },
+    {
      "what": "De'Anthony Melton Over 2.5",
      "odds": 145,
      "book": "betmgm",
@@ -951,78 +963,41 @@
      "playbook": "value_dog",
      "ev": 0.0831,
      "start": "2026-12-22T22:00:00Z"
-    },
-    {
-     "what": "CSU Bakersfield Roadrunners",
-     "odds": 380,
-     "book": "betrivers",
-     "game": "CSU Bakersfield Roadrunners @ San Diego Toreros",
-     "stake": 5.0,
-     "profit": -5.0,
-     "status": "lost",
-     "playbook": "value_dog",
-     "ev": 0.0334,
-     "start": "2026-12-22T21:00:00Z"
     }
    ],
    "journal": [
     {
-     "ts": "2026-12-23T23:49:49Z",
+     "ts": "2026-12-24T02:09:58Z",
      "kind": "props",
-     "text": "NBA matchups: 5 games, strongest spots: Dean Wade ast -11% vs HOU; Davion Mitchell ast +12% vs CHI; Josh Giddey ast +12% vs MIA. Bought prop odds for CHI@MIA (ast, ra, pra, tpm, team totals), HOU@PHI (ast, ra, pra, tpm, team totals), UTAH@NY (pra, ra, ast, tpm"
+     "text": "NBA matchups: 1 games, strongest spots: Brandon Ingram ast +7% vs GS; Darius Garland ast +6% vs GS; Aaron Gordon ast +6% vs GS. Bought prop odds for GS@LAC (ast, tpm, ra, pra, team totals) (5 credits). Nothing cleared the bar."
     },
     {
-     "ts": "2026-12-24T00:00:55Z",
+     "ts": "2026-12-24T02:45:55Z",
      "kind": "research",
-     "text": "Research refresh for Wed Dec 23: 15 games, 365 players projected, lineups for 15 games."
+     "text": "Research refresh for Wed Dec 23: 15 games, 370 players projected, lineups for 15 games."
     },
     {
-     "ts": "2026-12-24T00:03:12Z",
+     "ts": "2026-12-24T02:55:41Z",
+     "kind": "result",
+     "text": "LOST -$5.00: Butler Bulldogs @ +310 (FanDuel) \u2014 LOST: Butler Bulldogs lost by 3 [beat-closing-line, near-miss, underdog-lost]"
+    },
+    {
+     "ts": "2026-12-24T02:55:56Z",
      "kind": "props",
-     "text": "NBA matchups: 5 games, strongest spots: Dean Wade ast -11% vs HOU; Davion Mitchell ast +12% vs CHI; Josh Giddey ast +12% vs MIA. Bought prop odds for CHI@MIA (ast, ra, pra, tpm, team totals), HOU@PHI (ast, ra, pra, tpm, team totals), UTAH@NY (pra, ra, ast, tpm"
+     "text": "NBA matchups: 1 games, strongest spots: Brandon Ingram ast +7% vs GS; Darius Garland ast +6% vs GS; Aaron Gordon ast +6% vs GS. Bought prop odds for GS@LAC (ast, tpm, ra, pra, team totals) (7 credits). Nothing cleared the bar."
     },
     {
-     "ts": "2026-12-24T00:10:00Z",
-     "kind": "scan",
-     "text": "Scanned basketball_nba (15), americanfootball_nfl (1), basketball_ncaab (2), americanfootball_ncaaf (4), icehockey_pwhl (1), cricket_big_bash (1) for 18 credits. Nothing cleared the bar. Equity $102.32."
-    },
-    {
-     "ts": "2026-12-24T00:39:02Z",
+     "ts": "2026-12-24T03:09:23Z",
      "kind": "props",
-     "text": "NBA matchups: 1 games, strongest spots: Devin Booker ast +11% vs IND; Dejounte Murray ast +11% vs IND; Devin Booker pra +11% vs IND. Bought prop odds for IND@PHX (ast, pra, ra, tpm, team totals) (5 credits). Nothing cleared the bar."
+     "text": "NBA matchups: 1 games, strongest spots: Brandon Ingram ast +7% vs GS; Darius Garland ast +7% vs GS; Aaron Gordon ast +6% vs GS. Bought prop odds for GS@LAC (ast, tpm, ra, pra, team totals) (5 credits). Nothing cleared the bar."
     },
     {
-     "ts": "2026-12-24T00:56:36Z",
+     "ts": "2026-12-24T03:15:09Z",
      "kind": "research",
-     "text": "Research refresh for Wed Dec 23: 15 games, 366 players projected, lineups for 15 games."
+     "text": "Research refresh for Wed Dec 23: 15 games, 370 players projected, lineups for 15 games."
     }
    ],
    "curve": [
-    {
-     "ts": "2026-12-21T23:31:31Z",
-     "agent": 95.93,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-12-21T23:46:16Z",
-     "agent": 95.93,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-12-22T00:01:16Z",
-     "agent": 95.93,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-12-22T01:39:35Z",
-     "agent": 95.93,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-12-22T02:09:27Z",
-     "agent": 95.93,
-     "you": 125.1
-    },
     {
      "ts": "2026-12-22T02:24:58Z",
      "agent": 95.93,
@@ -1197,6 +1172,31 @@
      "ts": "2026-12-24T00:39:02Z",
      "agent": 102.32,
      "you": 125.1
+    },
+    {
+     "ts": "2026-12-24T01:26:22Z",
+     "agent": 102.32,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-12-24T01:39:35Z",
+     "agent": 102.32,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-12-24T02:09:58Z",
+     "agent": 102.32,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-12-24T02:55:56Z",
+     "agent": 97.32,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-12-24T03:09:23Z",
+     "agent": 97.32,
+     "you": 125.1
     }
    ],
    "runs": [
@@ -1231,7 +1231,7 @@
     }
    ],
    "efficiency": 95,
-   "profitability": 30,
+   "profitability": 29,
    "automation": "Full: GitHub Actions scan 3x daily, grade overnight and self-tune; your bets log through GitHub issues",
    "stage": "Testing",
    "stage_note": "Paper money: racing $100 to $1,000"
@@ -1262,7 +1262,7 @@
     "Premium package contents",
     "Burn Heart Cake price"
    ],
-   "age_days": 124.9,
+   "age_days": 125.0,
    "efficiency": 33,
    "profitability": 35,
    "automation": "Netlify forms take orders; site handed off for self-editing",
@@ -1272,7 +1272,7 @@
    "as_of": "2026-07-18",
    "stage": "Parked",
    "blocker": "Polygon.io key needs MacBook",
-   "age_days": 158.9,
+   "age_days": 159.0,
    "efficiency": 15,
    "profitability": 20,
    "automation": "None: never deployed",
@@ -1285,11 +1285,11 @@
   "low": 2
  },
  "health": {
-  "checked": "2026-12-23T20:05-05:00",
+  "checked": "2026-12-23T22:38-05:00",
   "mode": "action",
   "shipping": {
    "last": "2026-12-23T20:06-05:00",
-   "age_hours": -0.0,
+   "age_hours": 2.5,
    "ok": true,
    "summary": "Shipping run: nothing approved (backlog holds only fix-empty-jobs, blocked on the CRON_TOKEN secret). Upkeep check passed (newest upkeep run 7:35 PM Dec 23 was "
   },
@@ -1337,9 +1337,18 @@
     "business": "curiosity",
     "name": "Trading agent race",
     "ok": true,
-    "conclusion": "cancelled",
-    "at": "2026-12-23T21:40:38Z",
-    "url": "https://github.com/TeamComeback/Curiosity/actions/runs/51400560548"
+    "conclusion": "success",
+    "at": "2026-12-24T03:27:46Z",
+    "url": "https://github.com/TeamComeback/Curiosity/actions/runs/51500489502"
+   },
+   {
+    "repo": "Fantasy-Tracker",
+    "business": "nfl",
+    "name": "Refresh injury tags",
+    "ok": true,
+    "conclusion": "success",
+    "at": "2026-12-24T01:54:17Z",
+    "url": "https://github.com/TeamComeback/Fantasy-Tracker/actions/runs/51486544220"
    },
    {
     "repo": "Fantasy-Tracker",
@@ -1349,15 +1358,6 @@
     "conclusion": "success",
     "at": "2026-12-23T17:52:57Z",
     "url": "https://github.com/TeamComeback/Fantasy-Tracker/actions/runs/51399575650"
-   },
-   {
-    "repo": "Fantasy-Tracker",
-    "business": "nfl",
-    "name": "Refresh injury tags",
-    "ok": true,
-    "conclusion": "success",
-    "at": "2026-12-22T03:29:18Z",
-    "url": "https://github.com/TeamComeback/Fantasy-Tracker/actions/runs/50963475003"
    },
    {
     "repo": "Ingenuity",
@@ -1380,20 +1380,20 @@
    {
     "repo": "Creation",
     "business": "jobs",
+    "name": "HQ data",
+    "ok": true,
+    "conclusion": "success",
+    "at": "2026-12-24T01:06:30Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/51479138617"
+   },
+   {
+    "repo": "Creation",
+    "business": "jobs",
     "name": "Job snapshot",
     "ok": true,
     "conclusion": "success",
     "at": "2026-12-24T00:48:04Z",
     "url": "https://github.com/TeamComeback/Creation/actions/runs/51476221297"
-   },
-   {
-    "repo": "Creation",
-    "business": "jobs",
-    "name": "HQ data",
-    "ok": true,
-    "conclusion": "success",
-    "at": "2026-12-24T00:23:29Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/51472341446"
    },
    {
     "repo": "Perseverance",
