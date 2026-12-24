@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-24T09:06-05:00",
+ "updated": "2026-12-24T12:16-05:00",
  "businesses": {
   "curiosity": {
    "start": 1000.0,
    "goal": 10000.0,
-   "updated": "2026-12-23T15:35-05:00",
-   "age_days": 0.7,
-   "pool_now": 1982.01,
+   "updated": "2026-12-24T12:06-05:00",
+   "age_days": 0.0,
+   "pool_now": 1980.73,
    "pool_start": 2000.0,
-   "pool_ret": -0.9,
-   "spy_ret": -5.17,
-   "edge": 4.27,
+   "pool_ret": -0.96,
+   "spy_ret": -4.24,
+   "edge": 3.28,
    "leader": {
     "name": "Rapid Fire Trading",
-    "equity": 1000.73,
-    "ret_pct": 0.07,
-    "progress_pct": 10.01,
+    "equity": 999.45,
+    "ret_pct": -0.05,
+    "progress_pct": 9.99,
     "days_to_goal": null
    },
    "agents": [
     {
      "id": "trend",
      "name": "Trend Co.",
-     "equity": 521.47,
+     "equity": 523.76,
      "status": "active",
-     "progress_pct": 5.21,
+     "progress_pct": 5.24,
      "open": 3,
      "closed": 34,
      "win_rate": 14.7,
@@ -32,8 +32,8 @@
      "competing": false,
      "exhibition": true,
      "risk_adj": -0.78,
-     "ret_pct": -47.85,
-     "note": "No candidates and SPY is in a downtrend (crash radar 33). Holding FTNT, FFIV, and RBLX to their existing stops and keeping settled cash for a 3x-volume breakout in an established uptrend."
+     "ret_pct": -47.62,
+     "note": "No candidates and no 3x-volume breakout in an established uptrend. Holding FTNT, FFIV, and RBLX to their existing stops and keeping settled cash ready."
     },
     {
      "id": "meanrev",
@@ -49,7 +49,7 @@
      "exhibition": false,
      "risk_adj": -0.3,
      "ret_pct": -1.87,
-     "note": "Stay flat. SPY is still below its 200-day (trend gate closed), INDA's reward-to-risk is about 0.56:1 against the 0.8:1 floor, and Broad market/other is an avoided sector. Re-check ICE, CME, and HAS only after SPY closes above its 200-day."
+     "note": "Stay flat with $981.28 settled cash. INDA is 0.63:1 reward-to-risk (under the 0.8:1 floor) and Broad market is an avoided sector. Re-check ICE, CME and HAS at live prices only when their triggers fire with SPY above its 200-day."
     },
     {
      "id": "volsell",
@@ -70,65 +70,65 @@
     {
      "id": "baseline",
      "name": "Index Booth (SPY)",
-     "equity": 948.31,
+     "equity": 957.57,
      "status": "active",
-     "progress_pct": 9.48,
+     "progress_pct": 9.58,
      "open": 3,
      "closed": 0,
      "win_rate": null,
      "max_dd_pct": 11.0,
      "competing": false,
      "exhibition": false,
-     "risk_adj": -0.47,
-     "ret_pct": -5.17,
+     "risk_adj": -0.39,
+     "ret_pct": -4.24,
      "note": ""
     },
     {
      "id": "monkey",
      "name": "Monkey Business",
-     "equity": 844.88,
+     "equity": 846.91,
      "status": "active",
-     "progress_pct": 8.45,
+     "progress_pct": 8.47,
      "open": 2,
      "closed": 20,
      "win_rate": 55.0,
      "max_dd_pct": 19.3,
      "competing": false,
      "exhibition": false,
-     "risk_adj": -0.8,
-     "ret_pct": -15.51,
+     "risk_adj": -0.79,
+     "ret_pct": -15.31,
      "note": ""
     },
     {
      "id": "blackswan",
      "name": "Black Swan & Co.",
-     "equity": -411.26,
+     "equity": -303.26,
      "status": "eliminated",
-     "progress_pct": -4.11,
+     "progress_pct": -3.03,
      "open": 1,
      "closed": 6,
      "win_rate": 16.7,
      "max_dd_pct": 141.1,
      "competing": false,
      "exhibition": true,
-     "risk_adj": -1.0,
-     "ret_pct": -141.13,
+     "risk_adj": -0.92,
+     "ret_pct": -130.33,
      "note": "Per-trade cap is now $61.91. Skip SH and TLT: SH would double the PSQ hedge and TLT costs more than the cap. If the ALNY spread is blocked for cost, the next step is a cheaper, narrower spread rather than a larger budget."
     },
     {
      "id": "scalper",
      "name": "Rapid Fire Trading",
-     "equity": 1000.73,
+     "equity": 999.45,
      "status": "active",
-     "progress_pct": 10.01,
+     "progress_pct": 9.99,
      "open": 0,
-     "closed": 124,
-     "win_rate": 46.0,
+     "closed": 128,
+     "win_rate": 46.1,
      "max_dd_pct": 1.0,
      "competing": true,
      "exhibition": false,
-     "risk_adj": 0.01,
-     "ret_pct": 0.07,
+     "risk_adj": -0.01,
+     "ret_pct": -0.05,
      "note": "[weekly] [weekly] No retune at 18 closed trades (4 this week, all wins, +$1.93). The one real target hit was ANT, which had a tighter 0.5% target, and the three time-limit exits made only 0.05-0.19%, so the 0.4% target and 45 min hold look "
     },
     {
@@ -149,12 +149,6 @@
     }
    ],
    "curve": [
-    {
-     "date": "2026-11-11",
-     "racing": 1996.91,
-     "leader": 1000.78,
-     "spy": 983.41
-    },
     {
      "date": "2026-11-12",
      "racing": 1996.47,
@@ -328,14 +322,20 @@
      "racing": 1982.01,
      "leader": 1000.73,
      "spy": 948.31
+    },
+    {
+     "date": "2026-12-24",
+     "racing": 1980.73,
+     "leader": 999.45,
+     "spy": 957.57
     }
    ],
    "health_ok": true,
    "health_bad": [],
    "regime": {
-    "trend": "down",
-    "vs200": -0.4,
-    "radar": 33,
+    "trend": "up",
+    "vs200": 0.5,
+    "radar": 19,
     "tier": "calm"
    },
    "brain": "AI (claude-haiku-5-5)",
@@ -344,8 +344,8 @@
     "denied": 0,
     "last_denied": null
    },
-   "efficiency": 89,
-   "profitability": 71,
+   "efficiency": 100,
+   "profitability": 66,
    "automation": "Full: GitHub Actions trade, plan and recap on schedule",
    "stage": "Testing",
    "stage_note": "Paper money: proving a strategy before real capital"
@@ -353,7 +353,7 @@
   "nfl": {
    "updated": "2026-12-22",
    "through_week": 15,
-   "age_days": 2.4,
+   "age_days": 2.5,
    "stake": 50.01,
    "payout": 1437.88,
    "slips": [
@@ -672,7 +672,7 @@
      "health": 58
     }
    ],
-   "efficiency": 64,
+   "efficiency": 63,
    "profitability": 50,
    "automation": "Partial: weekly stats entered by hand, site publishes from data.json",
    "stage": "Live bets",
@@ -681,7 +681,7 @@
   "ingenuity": {
    "generated": "2026-10-25T14:57:58Z",
    "data_through": "2026-09-27",
-   "age_days": 60.0,
+   "age_days": 60.1,
    "datasets": [
     {
      "label": "Batters \u00b7 season",
@@ -731,7 +731,7 @@
    "stage_note": "Feeds the day job search"
   },
   "perseverance": {
-   "updated": "2026-12-24T14:00:38Z",
+   "updated": "2026-12-24T17:00:45Z",
    "age_days": 0.0,
    "start": 100.0,
    "goal": 1000.0,
@@ -743,8 +743,8 @@
     "lost": 179,
     "push": 21,
     "roi": -0.0936,
-    "clv": 0.0127,
-    "open": 4,
+    "clv": 0.0126,
+    "open": 6,
     "profit": -147.17,
     "staked": 1572.03
    },
@@ -790,7 +790,7 @@
     "matchup_under": 0.3
    },
    "strategist_on": false,
-   "credits": 27160,
+   "credits": 27124,
    "credits_monthly": 20000,
    "per_scan": 0,
    "open_bets": [
@@ -841,6 +841,30 @@
      "playbook": "value_dog",
      "ev": 0.0141,
      "start": "2026-12-25T22:00:00Z"
+    },
+    {
+     "what": "Denver Nuggets",
+     "odds": -137,
+     "book": "draftkings",
+     "game": "Denver Nuggets @ Golden State Warriors",
+     "stake": 13.81,
+     "profit": null,
+     "status": "open",
+     "playbook": "arb",
+     "ev": 0.0053,
+     "start": "2026-12-26T03:30:00Z"
+    },
+    {
+     "what": "Golden State Warriors",
+     "odds": 140,
+     "book": "williamhill_us",
+     "game": "Denver Nuggets @ Golden State Warriors",
+     "stake": 9.95,
+     "profit": null,
+     "status": "open",
+     "playbook": "arb",
+     "ev": 0.0053,
+     "start": "2026-12-26T03:30:00Z"
     }
    ],
    "recent": [
@@ -919,21 +943,6 @@
    ],
    "journal": [
     {
-     "ts": "2026-12-24T12:17:51Z",
-     "kind": "result",
-     "text": "WON +$8.25: Denver Nuggets @ +165 (theScore Bet) \u2014 WON: Denver Nuggets won by 22 [beat-closing-line, blowout, upset-hit]"
-    },
-    {
-     "ts": "2026-12-24T12:17:51Z",
-     "kind": "result",
-     "text": "LOST -$5.00: Phoenix Suns -2.5 @ +105 (Caesars) \u2014 LOST: Phoenix Suns -2.5: missed by 31.5 [beat-closing-line, blowout]"
-    },
-    {
-     "ts": "2026-12-24T12:17:51Z",
-     "kind": "result",
-     "text": "LOST -$5.00: Seton Hall Pirates @ +290 (theScore Bet) \u2014 LOST: Seton Hall Pirates lost by 7 [lost-closing-line, underdog-lost]"
-    },
-    {
      "ts": "2026-12-24T12:29:52Z",
      "kind": "focus",
      "text": "Prop prices start from the market; the model moves them in tpm (walk-forward test, 21,784 graded props)."
@@ -947,19 +956,24 @@
      "ts": "2026-12-24T12:29:57Z",
      "kind": "daily",
      "text": "Day close \u2014 equity $108.82 (run #3), 84-179-21, ROI -9.4%, CLV +1.3%."
+    },
+    {
+     "ts": "2026-12-24T16:15:35Z",
+     "kind": "scan",
+     "text": "Scout: basketball_nba (5) for 3 credits. Placed 2: Denver Nuggets @ -137 (DraftKings); Golden State Warriors @ +140 (Caesars). Equity $108.82."
+    },
+    {
+     "ts": "2026-12-24T16:37:28Z",
+     "kind": "focus",
+     "text": "Prop prices start from the market; the model moves them in tpm (walk-forward test, 21,784 graded props)."
+    },
+    {
+     "ts": "2026-12-24T16:37:32Z",
+     "kind": "daily",
+     "text": "Day close \u2014 equity $108.82 (run #3), 84-179-21, ROI -9.4%, CLV +1.3%."
     }
    ],
    "curve": [
-    {
-     "ts": "2026-12-22T03:38:17Z",
-     "agent": 114.61,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-12-22T04:10:54Z",
-     "agent": 115.07,
-     "you": 125.1
-    },
     {
      "ts": "2026-12-22T15:01:27Z",
      "agent": 110.39,
@@ -1149,6 +1163,16 @@
      "ts": "2026-12-24T12:29:57Z",
      "agent": 108.82,
      "you": 125.1
+    },
+    {
+     "ts": "2026-12-24T16:15:35Z",
+     "agent": 108.82,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-12-24T16:37:32Z",
+     "agent": 108.82,
+     "you": 125.1
     }
    ],
    "runs": [
@@ -1214,8 +1238,8 @@
     "Premium package contents",
     "Burn Heart Cake price"
    ],
-   "age_days": 125.4,
-   "efficiency": 33,
+   "age_days": 125.6,
+   "efficiency": 32,
    "profitability": 35,
    "automation": "Netlify forms take orders; site handed off for self-editing",
    "stage_note": "Runs on Square's website; parked by you Nov 13 until there's a plan for automating sales"
@@ -1224,7 +1248,7 @@
    "as_of": "2026-07-18",
    "stage": "Parked",
    "blocker": "Polygon.io key needs MacBook",
-   "age_days": 159.4,
+   "age_days": 159.6,
    "efficiency": 15,
    "profitability": 20,
    "automation": "None: never deployed",
@@ -1237,11 +1261,11 @@
   "low": 2
  },
  "health": {
-  "checked": "2026-12-24T09:06-05:00",
+  "checked": "2026-12-24T12:16-05:00",
   "mode": "action",
   "shipping": {
    "last": "2026-12-24T09:06-05:00",
-   "age_hours": 0.0,
+   "age_hours": 3.2,
    "ok": true,
    "summary": "Shipping run: nothing approved (backlog holds only fix-empty-jobs, blocked on the CRON_TOKEN secret). Upkeep check passed (newest upkeep run 8:37 AM Dec 24 was "
   },
@@ -1335,8 +1359,8 @@
     "name": "HQ data",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-24T10:59:14Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/51570577194"
+    "at": "2026-12-24T14:07:48Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/51600939132"
    },
    {
     "repo": "Creation",
