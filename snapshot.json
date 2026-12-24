@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T19:22-05:00",
+ "updated": "2026-12-23T20:05-05:00",
  "businesses": {
   "curiosity": {
    "start": 1000.0,
@@ -731,7 +731,7 @@
    "stage_note": "Feeds the day job search"
   },
   "perseverance": {
-   "updated": "2026-12-24T00:10:00Z",
+   "updated": "2026-12-24T00:58:19Z",
    "age_days": 0.0,
    "start": 100.0,
    "goal": 1000.0,
@@ -790,7 +790,7 @@
     "matchup_under": 0.3
    },
    "strategist_on": false,
-   "credits": 39844,
+   "credits": 39698,
    "credits_monthly": 20000,
    "per_scan": 400,
    "open_bets": [
@@ -967,16 +967,6 @@
    ],
    "journal": [
     {
-     "ts": "2026-12-23T23:31:39Z",
-     "kind": "props",
-     "text": "NBA matchups: 6 games, strongest spots: Evan Mobley ra +18% vs WSH; Jarrett Allen ra +17% vs WSH; Evan Mobley pra +16% vs WSH. Bought prop odds for CLE@WSH (ra, pra, ast, tpm, team totals), MIN@MIL (ast, pra, ra, tpm, team totals), CHA@ORL (ra, ast, pra, tpm, "
-    },
-    {
-     "ts": "2026-12-23T23:46:32Z",
-     "kind": "research",
-     "text": "Research refresh for Wed Dec 23: 15 games, 365 players projected, lineups for 15 games."
-    },
-    {
      "ts": "2026-12-23T23:49:49Z",
      "kind": "props",
      "text": "NBA matchups: 5 games, strongest spots: Dean Wade ast -11% vs HOU; Davion Mitchell ast +12% vs CHI; Josh Giddey ast +12% vs MIA. Bought prop odds for CHI@MIA (ast, ra, pra, tpm, team totals), HOU@PHI (ast, ra, pra, tpm, team totals), UTAH@NY (pra, ra, ast, tpm"
@@ -995,14 +985,19 @@
      "ts": "2026-12-24T00:10:00Z",
      "kind": "scan",
      "text": "Scanned basketball_nba (15), americanfootball_nfl (1), basketball_ncaab (2), americanfootball_ncaaf (4), icehockey_pwhl (1), cricket_big_bash (1) for 18 credits. Nothing cleared the bar. Equity $102.32."
+    },
+    {
+     "ts": "2026-12-24T00:39:02Z",
+     "kind": "props",
+     "text": "NBA matchups: 1 games, strongest spots: Devin Booker ast +11% vs IND; Dejounte Murray ast +11% vs IND; Devin Booker pra +11% vs IND. Bought prop odds for IND@PHX (ast, pra, ra, tpm, team totals) (5 credits). Nothing cleared the bar."
+    },
+    {
+     "ts": "2026-12-24T00:56:36Z",
+     "kind": "research",
+     "text": "Research refresh for Wed Dec 23: 15 games, 366 players projected, lineups for 15 games."
     }
    ],
    "curve": [
-    {
-     "ts": "2026-12-21T23:19:07Z",
-     "agent": 95.93,
-     "you": 125.1
-    },
     {
      "ts": "2026-12-21T23:31:31Z",
      "agent": 95.93,
@@ -1197,6 +1192,11 @@
      "ts": "2026-12-24T00:10:00Z",
      "agent": 102.32,
      "you": 125.1
+    },
+    {
+     "ts": "2026-12-24T00:39:02Z",
+     "agent": 102.32,
+     "you": 125.1
     }
    ],
    "runs": [
@@ -1262,7 +1262,7 @@
     "Premium package contents",
     "Burn Heart Cake price"
    ],
-   "age_days": 124.8,
+   "age_days": 124.9,
    "efficiency": 33,
    "profitability": 35,
    "automation": "Netlify forms take orders; site handed off for self-editing",
@@ -1272,7 +1272,7 @@
    "as_of": "2026-07-18",
    "stage": "Parked",
    "blocker": "Polygon.io key needs MacBook",
-   "age_days": 158.8,
+   "age_days": 158.9,
    "efficiency": 15,
    "profitability": 20,
    "automation": "None: never deployed",
@@ -1285,13 +1285,13 @@
   "low": 2
  },
  "health": {
-  "checked": "2026-12-23T19:22-05:00",
+  "checked": "2026-12-23T20:05-05:00",
   "mode": "action",
   "shipping": {
-   "last": "2026-12-23T09:06-05:00",
-   "age_hours": 10.3,
+   "last": "2026-12-23T20:06-05:00",
+   "age_hours": -0.0,
    "ok": true,
-   "summary": "Shipping run: nothing approved (backlog holds only fix-empty-jobs, blocked on the CRON_TOKEN secret). Upkeep check passed (newest upkeep run 8:36 AM Dec 23 was "
+   "summary": "Shipping run: nothing approved (backlog holds only fix-empty-jobs, blocked on the CRON_TOKEN secret). Upkeep check passed (newest upkeep run 7:35 PM Dec 23 was "
   },
   "feeds": [
    {
@@ -1380,20 +1380,20 @@
    {
     "repo": "Creation",
     "business": "jobs",
-    "name": "HQ data",
+    "name": "Job snapshot",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-23T22:17:24Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/51451220147"
+    "at": "2026-12-24T00:48:04Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/51476221297"
    },
    {
     "repo": "Creation",
     "business": "jobs",
-    "name": "Job snapshot",
+    "name": "HQ data",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-23T20:11:18Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/51427427570"
+    "at": "2026-12-24T00:23:29Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/51472341446"
    },
    {
     "repo": "Perseverance",
