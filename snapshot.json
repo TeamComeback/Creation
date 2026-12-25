@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-25T08:48-05:00",
+ "updated": "2026-12-25T09:06-05:00",
  "businesses": {
   "curiosity": {
    "start": 1000.0,
    "goal": 10000.0,
    "updated": "2026-12-24T12:38-05:00",
-   "age_days": 0.8,
+   "age_days": 0.9,
    "pool_now": 1980.73,
    "pool_start": 2000.0,
    "pool_ret": -0.96,
@@ -344,7 +344,7 @@
     "denied": 0,
     "last_denied": null
    },
-   "efficiency": 88,
+   "efficiency": 86,
    "profitability": 67,
    "automation": "Full: GitHub Actions trade, plan and recap on schedule",
    "stage": "Testing",
@@ -731,7 +731,7 @@
    "stage_note": "Feeds the day job search"
   },
   "perseverance": {
-   "updated": "2026-12-25T13:45:37Z",
+   "updated": "2026-12-25T14:00:39Z",
    "age_days": 0.0,
    "start": 100.0,
    "goal": 1000.0,
@@ -743,7 +743,7 @@
     "lost": 179,
     "push": 21,
     "roi": -0.0936,
-    "clv": 0.013,
+    "clv": 0.0131,
     "open": 7,
     "profit": -147.17,
     "staked": 1572.03
@@ -790,7 +790,7 @@
     "matchup_under": 0.3
    },
    "strategist_on": false,
-   "credits": 21850,
+   "credits": 21828,
    "credits_monthly": 20000,
    "per_scan": 0,
    "open_bets": [
@@ -1273,13 +1273,13 @@
   "low": 2
  },
  "health": {
-  "checked": "2026-12-25T08:48-05:00",
+  "checked": "2026-12-25T09:06-05:00",
   "mode": "action",
   "shipping": {
-   "last": "2026-12-24T20:06-05:00",
-   "age_hours": 12.7,
+   "last": "2026-12-25T09:06-05:00",
+   "age_hours": 0.0,
    "ok": true,
-   "summary": "Shipping run: nothing approved (backlog holds only fix-empty-jobs, blocked on the CRON_TOKEN secret). Upkeep check passed (newest upkeep run 7:35 PM Dec 24 was "
+   "summary": "Shipping run: nothing approved (backlog holds only fix-empty-jobs, blocked on the CRON_TOKEN secret). Upkeep check passed by the runbook rule (newest upkeep run"
   },
   "feeds": [
    {
@@ -1368,20 +1368,20 @@
    {
     "repo": "Creation",
     "business": "jobs",
+    "name": "HQ data",
+    "ok": true,
+    "conclusion": "success",
+    "at": "2026-12-25T13:49:00Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/51794833312"
+   },
+   {
+    "repo": "Creation",
+    "business": "jobs",
     "name": "Job snapshot",
     "ok": true,
     "conclusion": "success",
     "at": "2026-12-25T09:29:44Z",
     "url": "https://github.com/TeamComeback/Creation/actions/runs/51763131556"
-   },
-   {
-    "repo": "Creation",
-    "business": "jobs",
-    "name": "HQ data",
-    "ok": true,
-    "conclusion": "success",
-    "at": "2026-12-25T08:10:53Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/51752951258"
    },
    {
     "repo": "Perseverance",
