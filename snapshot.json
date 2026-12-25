@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T18:48-05:00",
+ "updated": "2026-12-24T20:06-05:00",
  "businesses": {
   "curiosity": {
    "start": 1000.0,
@@ -731,7 +731,7 @@
    "stage_note": "Feeds the day job search"
   },
   "perseverance": {
-   "updated": "2026-12-24T23:45:31Z",
+   "updated": "2026-12-25T01:00:54Z",
    "age_days": 0.0,
    "start": 100.0,
    "goal": 1000.0,
@@ -743,7 +743,7 @@
     "lost": 179,
     "push": 21,
     "roi": -0.0936,
-    "clv": 0.0123,
+    "clv": 0.0121,
     "open": 7,
     "profit": -147.17,
     "staked": 1572.03
@@ -790,7 +790,7 @@
     "matchup_under": 0.3
    },
    "strategist_on": false,
-   "credits": 26392,
+   "credits": 26365,
    "credits_monthly": 20000,
    "per_scan": 0,
    "open_bets": [
@@ -955,16 +955,6 @@
    ],
    "journal": [
     {
-     "ts": "2026-12-24T17:15:33Z",
-     "kind": "scan",
-     "text": "Scout: basketball_nba (5) for 3 credits. Placed 1: Oklahoma City Thunder +5.5 @ +101 (Kalshi). Equity $108.82."
-    },
-    {
-     "ts": "2026-12-24T17:57:52Z",
-     "kind": "research",
-     "text": "Research refresh for Fri Dec 25: 5 games, 125 players projected, lineups for 0 games."
-    },
-    {
      "ts": "2026-12-24T19:40:05Z",
      "kind": "research",
      "text": "Research refresh for Fri Dec 25: 5 games, 124 players projected, lineups for 0 games."
@@ -983,14 +973,19 @@
      "ts": "2026-12-24T23:22:24Z",
      "kind": "props",
      "text": "NBA matchups: 5 games, strongest spots: Jayson Tatum ra +11% vs MIA; Devin Vassell ast -10% vs NY; Carter Bryant ra -10% vs NY. Bought prop odds for SA@NY (ast, ra, pra, tpm, team totals), MIA@BOS (ra, ast, pra, tpm, team totals), PHI@LAL (ast, ra, tpm, pra, t"
+    },
+    {
+     "ts": "2026-12-25T00:02:27Z",
+     "kind": "scan",
+     "text": "Scanned basketball_nba (5), americanfootball_nfl (4), cricket_big_bash (2), basketball_nbl (2) for 12 credits. Nothing cleared the bar. Equity $108.82."
+    },
+    {
+     "ts": "2026-12-25T00:53:21Z",
+     "kind": "research",
+     "text": "Research refresh for Fri Dec 25: 5 games, 123 players projected, lineups for 0 games."
     }
    ],
    "curve": [
-    {
-     "ts": "2026-12-22T18:01:19Z",
-     "agent": 110.39,
-     "you": 125.1
-    },
     {
      "ts": "2026-12-22T20:48:02Z",
      "agent": 100.39,
@@ -1185,6 +1180,11 @@
      "ts": "2026-12-24T23:22:24Z",
      "agent": 108.82,
      "you": 125.1
+    },
+    {
+     "ts": "2026-12-25T00:02:27Z",
+     "agent": 108.82,
+     "you": 125.1
     }
    ],
    "runs": [
@@ -1250,7 +1250,7 @@
     "Premium package contents",
     "Burn Heart Cake price"
    ],
-   "age_days": 125.8,
+   "age_days": 125.9,
    "efficiency": 32,
    "profitability": 35,
    "automation": "Netlify forms take orders; site handed off for self-editing",
@@ -1260,7 +1260,7 @@
    "as_of": "2026-07-18",
    "stage": "Parked",
    "blocker": "Polygon.io key needs MacBook",
-   "age_days": 159.8,
+   "age_days": 159.9,
    "efficiency": 15,
    "profitability": 20,
    "automation": "None: never deployed",
@@ -1273,13 +1273,13 @@
   "low": 2
  },
  "health": {
-  "checked": "2026-12-24T18:48-05:00",
+  "checked": "2026-12-24T20:06-05:00",
   "mode": "action",
   "shipping": {
-   "last": "2026-12-24T09:06-05:00",
-   "age_hours": 9.7,
+   "last": "2026-12-24T20:06-05:00",
+   "age_hours": 0.0,
    "ok": true,
-   "summary": "Shipping run: nothing approved (backlog holds only fix-empty-jobs, blocked on the CRON_TOKEN secret). Upkeep check passed (newest upkeep run 8:37 AM Dec 24 was "
+   "summary": "Shipping run: nothing approved (backlog holds only fix-empty-jobs, blocked on the CRON_TOKEN secret). Upkeep check passed (newest upkeep run 7:35 PM Dec 24 was "
   },
   "feeds": [
    {
@@ -1368,20 +1368,20 @@
    {
     "repo": "Creation",
     "business": "jobs",
-    "name": "HQ data",
+    "name": "Job snapshot",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-24T22:56:32Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/51682047136"
+    "at": "2026-12-25T00:44:56Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/51696176678"
    },
    {
     "repo": "Creation",
     "business": "jobs",
-    "name": "Job snapshot",
+    "name": "HQ data",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-24T20:14:49Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/51659571592"
+    "at": "2026-12-24T23:48:46Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/51688876112"
    },
    {
     "repo": "Perseverance",
