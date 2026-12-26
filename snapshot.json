@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-25T22:25-05:00",
+ "updated": "2026-12-26T00:54-05:00",
  "businesses": {
   "curiosity": {
    "start": 1000.0,
    "goal": 10000.0,
    "updated": "2026-12-24T12:38-05:00",
-   "age_days": 1.4,
+   "age_days": 1.5,
    "pool_now": 1980.73,
    "pool_start": 2000.0,
    "pool_ret": -0.96,
@@ -344,7 +344,7 @@
     "denied": 0,
     "last_denied": null
    },
-   "efficiency": 81,
+   "efficiency": 80,
    "profitability": 67,
    "automation": "Full: GitHub Actions trade, plan and recap on schedule",
    "stage": "Testing",
@@ -353,7 +353,7 @@
   "nfl": {
    "updated": "2026-12-22",
    "through_week": 15,
-   "age_days": 3.9,
+   "age_days": 4.0,
    "stake": 50.01,
    "payout": 1437.88,
    "slips": [
@@ -681,7 +681,7 @@
   "ingenuity": {
    "generated": "2026-10-25T14:57:58Z",
    "data_through": "2026-09-27",
-   "age_days": 61.5,
+   "age_days": 61.6,
    "datasets": [
     {
      "label": "Batters \u00b7 season",
@@ -731,7 +731,7 @@
    "stage_note": "Feeds the day job search"
   },
   "perseverance": {
-   "updated": "2026-12-26T03:10:54Z",
+   "updated": "2026-12-26T05:38:11Z",
    "age_days": 0.0,
    "start": 100.0,
    "goal": 1000.0,
@@ -790,7 +790,7 @@
     "matchup_under": 0.3
    },
    "strategist_on": false,
-   "credits": 18620,
+   "credits": 18387,
    "credits_monthly": 20000,
    "per_scan": 400,
    "open_bets": [
@@ -943,11 +943,6 @@
    ],
    "journal": [
     {
-     "ts": "2026-12-26T02:09:16Z",
-     "kind": "props",
-     "text": "NBA matchups: 1 games, strongest spots: Yaxel Lendeborg ast +9% vs DEN; Yaxel Lendeborg ra +7% vs DEN; Jamal Murray ast +6% vs GS. Bought prop odds for DEN@GS (ast, ra, pra, tpm, team totals) (9 credits). Nothing cleared the bar."
-    },
-    {
      "ts": "2026-12-26T02:23:22Z",
      "kind": "scan",
      "text": "Scout: basketball_nba (8) for 3 credits. Placed 1: Washington Wizards @ +200 (FanDuel). Equity $100.82."
@@ -971,6 +966,11 @@
      "ts": "2026-12-26T03:10:33Z",
      "kind": "props",
      "text": "NBA matchups: 1 games, strongest spots: Yaxel Lendeborg ast +9% vs DEN; Yaxel Lendeborg ra +7% vs DEN; Jamal Murray ast +6% vs GS. Bought prop odds for DEN@GS (ast, ra, pra, tpm, team totals) (5 credits). Nothing cleared the bar."
+    },
+    {
+     "ts": "2026-12-26T05:03:48Z",
+     "kind": "research",
+     "text": "Research refresh for Sat Dec 26: 8 games, 192 players projected, lineups for 5 games."
     }
    ],
    "curve": [
@@ -1238,7 +1238,7 @@
     "Premium package contents",
     "Burn Heart Cake price"
    ],
-   "age_days": 127.0,
+   "age_days": 127.1,
    "efficiency": 32,
    "profitability": 35,
    "automation": "Netlify forms take orders; site handed off for self-editing",
@@ -1248,7 +1248,7 @@
    "as_of": "2026-07-18",
    "stage": "Parked",
    "blocker": "Polygon.io key needs MacBook",
-   "age_days": 161.0,
+   "age_days": 161.1,
    "efficiency": 15,
    "profitability": 20,
    "automation": "None: never deployed",
@@ -1261,11 +1261,11 @@
   "low": 2
  },
  "health": {
-  "checked": "2026-12-25T22:25-05:00",
+  "checked": "2026-12-26T00:54-05:00",
   "mode": "action",
   "shipping": {
    "last": "2026-12-25T20:06-05:00",
-   "age_hours": 2.3,
+   "age_hours": 4.8,
    "ok": true,
    "summary": "Shipping run: nothing approved (backlog holds only fix-empty-jobs, blocked on the CRON_TOKEN secret). Upkeep check passed (newest upkeep run 7:35 PM Dec 25 was "
   },
@@ -1359,8 +1359,8 @@
     "name": "HQ data",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-26T03:18:28Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/51889315015"
+    "at": "2026-12-26T03:25:48Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/51890158389"
    },
    {
     "repo": "Creation",
