@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T22:17-05:00",
+ "updated": "2026-12-25T22:25-05:00",
  "businesses": {
   "curiosity": {
    "start": 1000.0,
@@ -1261,11 +1261,11 @@
   "low": 2
  },
  "health": {
-  "checked": "2026-12-25T22:17-05:00",
+  "checked": "2026-12-25T22:25-05:00",
   "mode": "action",
   "shipping": {
    "last": "2026-12-25T20:06-05:00",
-   "age_hours": 2.2,
+   "age_hours": 2.3,
    "ok": true,
    "summary": "Shipping run: nothing approved (backlog holds only fix-empty-jobs, blocked on the CRON_TOKEN secret). Upkeep check passed (newest upkeep run 7:35 PM Dec 25 was "
   },
@@ -1359,8 +1359,8 @@
     "name": "HQ data",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-26T01:06:55Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/51875099409"
+    "at": "2026-12-26T03:18:28Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/51889315015"
    },
    {
     "repo": "Creation",
