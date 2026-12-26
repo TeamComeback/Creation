@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T18:59-05:00",
+ "updated": "2026-12-25T20:06-05:00",
  "businesses": {
   "curiosity": {
    "start": 1000.0,
@@ -731,7 +731,7 @@
    "stage_note": "Feeds the day job search"
   },
   "perseverance": {
-   "updated": "2026-12-25T23:55:45Z",
+   "updated": "2026-12-26T01:00:42Z",
    "age_days": 0.0,
    "start": 100.0,
    "goal": 1000.0,
@@ -790,9 +790,9 @@
     "matchup_under": 0.3
    },
    "strategist_on": false,
-   "credits": 19954,
+   "credits": 18882,
    "credits_monthly": 20000,
-   "per_scan": 400,
+   "per_scan": 0,
    "open_bets": [
     {
      "what": "Over 53.5",
@@ -943,21 +943,6 @@
    ],
    "journal": [
     {
-     "ts": "2026-12-25T20:42:40Z",
-     "kind": "props",
-     "text": "NBA matchups: 1 games, strongest spots: Tyrese Maxey ast +9% vs LAL; Kentavious Caldwell-Pope ra -7% vs LAL; Austin Reaves ast +6% vs PHI. Bought prop odds for PHI@LAL (ast, ra, tpm, pra, team totals) (5 credits). Nothing cleared the bar."
-    },
-    {
-     "ts": "2026-12-25T21:24:23Z",
-     "kind": "props",
-     "text": "NBA matchups: 1 games, strongest spots: Tyrese Maxey ast +9% vs LAL; Kentavious Caldwell-Pope ra -7% vs LAL; Austin Reaves ast +6% vs PHI. Bought prop odds for PHI@LAL (ast, ra, tpm, pra, team totals) (5 credits). Nothing cleared the bar."
-    },
-    {
-     "ts": "2026-12-25T21:39:23Z",
-     "kind": "props",
-     "text": "NBA matchups: 1 games, strongest spots: Tyrese Maxey ast +9% vs LAL; Kentavious Caldwell-Pope ra -7% vs LAL; Austin Reaves ast +6% vs PHI. Bought prop odds for PHI@LAL (ast, ra, tpm, pra, team totals) (5 credits). Nothing cleared the bar."
-    },
-    {
      "ts": "2026-12-25T23:23:44Z",
      "kind": "research",
      "text": "Research refresh for Fri Dec 25: 5 games, 123 players projected, lineups for 5 games."
@@ -971,19 +956,24 @@
      "ts": "2026-12-25T23:55:45Z",
      "kind": "scan",
      "text": "Scanned icehockey_nhl (11), soccer_epl (7), americanfootball_nfl (3), basketball_nba (2), soccer_efl_champ (12), americanfootball_ncaaf (5), soccer_australia_aleague (3), soccer_italy_serie_b (2) for 20 credits. Nothing cleared the bar. Equity $98.82."
+    },
+    {
+     "ts": "2026-12-26T00:24:05Z",
+     "kind": "props",
+     "text": "NBA matchups: 1 games, strongest spots: Trey Lyles tpm +7% vs OKC; Alex Caruso ast -7% vs MIN; Alex Caruso pra -6% vs MIN. Bought prop odds for OKC@MIN (tpm, ast, pra, ra, team totals) (5 credits). Nothing cleared the bar."
+    },
+    {
+     "ts": "2026-12-26T00:39:12Z",
+     "kind": "props",
+     "text": "NBA matchups: 1 games, strongest spots: Trey Lyles tpm +7% vs OKC; Alex Caruso ast -7% vs MIN; Alex Caruso pra -6% vs MIN. Bought prop odds for OKC@MIN (tpm, ast, pra, ra, team totals) (5 credits). Nothing cleared the bar."
+    },
+    {
+     "ts": "2026-12-26T00:42:04Z",
+     "kind": "research",
+     "text": "Research refresh for Fri Dec 25: 5 games, 123 players projected, lineups for 5 games."
     }
    ],
    "curve": [
-    {
-     "ts": "2026-12-23T22:31:43Z",
-     "agent": 102.32,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-12-23T23:03:48Z",
-     "agent": 102.32,
-     "you": 125.1
-    },
     {
      "ts": "2026-12-23T23:18:32Z",
      "agent": 102.32,
@@ -1173,6 +1163,16 @@
      "ts": "2026-12-25T23:55:45Z",
      "agent": 98.82,
      "you": 125.1
+    },
+    {
+     "ts": "2026-12-26T00:24:05Z",
+     "agent": 98.82,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-12-26T00:39:12Z",
+     "agent": 98.82,
+     "you": 125.1
     }
    ],
    "runs": [
@@ -1238,7 +1238,7 @@
     "Premium package contents",
     "Burn Heart Cake price"
    ],
-   "age_days": 126.8,
+   "age_days": 126.9,
    "efficiency": 32,
    "profitability": 35,
    "automation": "Netlify forms take orders; site handed off for self-editing",
@@ -1248,7 +1248,7 @@
    "as_of": "2026-07-18",
    "stage": "Parked",
    "blocker": "Polygon.io key needs MacBook",
-   "age_days": 160.8,
+   "age_days": 160.9,
    "efficiency": 15,
    "profitability": 20,
    "automation": "None: never deployed",
@@ -1261,13 +1261,13 @@
   "low": 2
  },
  "health": {
-  "checked": "2026-12-25T18:59-05:00",
+  "checked": "2026-12-25T20:06-05:00",
   "mode": "action",
   "shipping": {
-   "last": "2026-12-25T09:06-05:00",
-   "age_hours": 9.9,
+   "last": "2026-12-25T20:06-05:00",
+   "age_hours": 0.0,
    "ok": true,
-   "summary": "Shipping run: nothing approved (backlog holds only fix-empty-jobs, blocked on the CRON_TOKEN secret). Upkeep check passed by the runbook rule (newest upkeep run"
+   "summary": "Shipping run: nothing approved (backlog holds only fix-empty-jobs, blocked on the CRON_TOKEN secret). Upkeep check passed (newest upkeep run 7:35 PM Dec 25 was "
   },
   "feeds": [
    {
@@ -1356,20 +1356,20 @@
    {
     "repo": "Creation",
     "business": "jobs",
-    "name": "HQ data",
+    "name": "Job snapshot",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-25T22:13:45Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/51855749090"
+    "at": "2026-12-26T00:33:52Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/51871438711"
    },
    {
     "repo": "Creation",
     "business": "jobs",
-    "name": "Job snapshot",
+    "name": "HQ data",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-25T20:06:07Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/51840917706"
+    "at": "2026-12-26T00:00:24Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/51867696103"
    },
    {
     "repo": "Perseverance",
