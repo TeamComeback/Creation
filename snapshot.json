@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-26T12:48-05:00",
+ "updated": "2026-12-26T13:52-05:00",
  "businesses": {
   "curiosity": {
    "start": 1000.0,
    "goal": 10000.0,
    "updated": "2026-12-24T12:38-05:00",
-   "age_days": 2.0,
+   "age_days": 2.1,
    "pool_now": 1980.73,
    "pool_start": 2000.0,
    "pool_ret": -0.96,
@@ -344,7 +344,7 @@
     "denied": 0,
     "last_denied": null
    },
-   "efficiency": 75,
+   "efficiency": 74,
    "profitability": 67,
    "automation": "Full: GitHub Actions trade, plan and recap on schedule",
    "stage": "Testing",
@@ -353,7 +353,7 @@
   "nfl": {
    "updated": "2026-12-22",
    "through_week": 15,
-   "age_days": 4.5,
+   "age_days": 4.6,
    "stake": 50.01,
    "payout": 1437.88,
    "slips": [
@@ -681,7 +681,7 @@
   "ingenuity": {
    "generated": "2026-10-25T14:57:58Z",
    "data_through": "2026-09-27",
-   "age_days": 62.1,
+   "age_days": 62.2,
    "datasets": [
     {
      "label": "Batters \u00b7 season",
@@ -731,7 +731,7 @@
    "stage_note": "Feeds the day job search"
   },
   "perseverance": {
-   "updated": "2026-12-26T17:45:37Z",
+   "updated": "2026-12-26T18:39:59Z",
    "age_days": 0.0,
    "start": 100.0,
    "goal": 1000.0,
@@ -743,7 +743,7 @@
     "lost": 183,
     "push": 21,
     "roi": -0.0772,
-    "clv": 0.0128,
+    "clv": 0.0125,
     "open": 11,
     "profit": -125.49,
     "staked": 1625.79
@@ -790,9 +790,9 @@
     "matchup_under": 0.3
    },
    "strategist_on": false,
-   "credits": 17529,
+   "credits": 17452,
    "credits_monthly": 20000,
-   "per_scan": 0,
+   "per_scan": 144,
    "open_bets": [
     {
      "what": "Arizona Cardinals",
@@ -967,21 +967,6 @@
    ],
    "journal": [
     {
-     "ts": "2026-12-26T17:04:46Z",
-     "kind": "research",
-     "text": "Research refresh for Sat Dec 26: 8 games, 189 players projected, lineups for 8 games."
-    },
-    {
-     "ts": "2026-12-26T17:06:22Z",
-     "kind": "scan",
-     "text": "Scout: icehockey_nhl (18), basketball_nba (8), americanfootball_nfl (11), soccer_epl (5), soccer_italy_serie_b (9), americanfootball_ncaaf (5), cricket_big_bash (1) for 19 credits. Placed 2: Pittsburgh Panthers @ +315 (FanDuel); Newcastle United @ +280 (FanDue"
-    },
-    {
-     "ts": "2026-12-26T17:15:39Z",
-     "kind": "scan",
-     "text": "Scout: soccer_epl (5), icehockey_pwhl (5), soccer_spl (2), cricket_test_match (2) for 10 credits; closing lines for soccer_epl. Placed 1: Hamilton Havoc -1.5 @ +220 (FanDuel). Equity $130.50."
-    },
-    {
      "ts": "2026-12-26T17:16:34Z",
      "kind": "props",
      "text": "NBA matchups: 1 games, strongest spots: Donovan Clingan ra +16% vs WSH; Donovan Clingan pra +15% vs WSH; Jrue Holiday ast +15% vs WSH. No credits to price props this run (allowance 400). "
@@ -995,14 +980,24 @@
      "ts": "2026-12-26T17:32:32Z",
      "kind": "props",
      "text": "NBA matchups: 1 games, strongest spots: Donovan Clingan ra +16% vs WSH; Donovan Clingan pra +15% vs WSH; Jrue Holiday ast +15% vs WSH. No credits to price props this run (allowance 400). "
+    },
+    {
+     "ts": "2026-12-26T18:01:09Z",
+     "kind": "props",
+     "text": "NBA matchups: 7 games, strongest spots: Onyeka Okongwu ra -13% vs CHA; Onyeka Okongwu ast -13% vs CHA; Tristan da Silva ra -12% vs TOR. Bought prop odds for CHA@ATL (ra, ast, pra, tpm, team totals), NO@BKN (ra, ast, pra, tpm, team totals), TOR@ORL (ra, pra, as"
+    },
+    {
+     "ts": "2026-12-26T18:26:19Z",
+     "kind": "research",
+     "text": "Research refresh for Sat Dec 26: 8 games, 191 players projected, lineups for 8 games."
+    },
+    {
+     "ts": "2026-12-26T18:30:52Z",
+     "kind": "research",
+     "text": "Research refresh for Sat Dec 26: 8 games, 191 players projected, lineups for 8 games."
     }
    ],
    "curve": [
-    {
-     "ts": "2026-12-24T09:45:31Z",
-     "agent": 110.57,
-     "you": 125.1
-    },
     {
      "ts": "2026-12-24T10:15:34Z",
      "agent": 110.57,
@@ -1197,6 +1192,11 @@
      "ts": "2026-12-26T17:32:32Z",
      "agent": 130.5,
      "you": 125.1
+    },
+    {
+     "ts": "2026-12-26T18:01:09Z",
+     "agent": 130.5,
+     "you": 125.1
     }
    ],
    "runs": [
@@ -1285,11 +1285,11 @@
   "low": 2
  },
  "health": {
-  "checked": "2026-12-26T12:48-05:00",
+  "checked": "2026-12-26T13:52-05:00",
   "mode": "action",
   "shipping": {
    "last": "2026-12-26T09:06-05:00",
-   "age_hours": 3.7,
+   "age_hours": 4.8,
    "ok": true,
    "summary": "Shipping run: nothing approved (backlog holds only fix-empty-jobs, blocked on the CRON_TOKEN secret). Upkeep check passed (newest upkeep run 8:33 AM Dec 26 was "
   },
@@ -1383,8 +1383,8 @@
     "name": "HQ data",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-26T17:37:35Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/51983642493"
+    "at": "2026-12-26T17:48:47Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/51985037068"
    },
    {
     "repo": "Creation",
