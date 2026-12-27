@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T18:40-05:00",
+ "updated": "2026-12-26T20:02-05:00",
  "businesses": {
   "curiosity": {
    "start": 1000.0,
@@ -731,22 +731,22 @@
    "stage_note": "Feeds the day job search"
   },
   "perseverance": {
-   "updated": "2026-12-26T23:24:49Z",
+   "updated": "2026-12-27T00:53:39Z",
    "age_days": 0.0,
    "start": 100.0,
    "goal": 1000.0,
    "run": 3,
    "agent": {
-    "equity": 130.5,
-    "bets": 295,
+    "equity": 125.5,
+    "bets": 296,
     "won": 89,
-    "lost": 185,
+    "lost": 186,
     "push": 21,
-    "roi": -0.0765,
-    "clv": 0.011,
+    "roi": -0.0793,
+    "clv": 0.0098,
     "open": 11,
-    "profit": -125.49,
-    "staked": 1640.79
+    "profit": -130.49,
+    "staked": 1645.79
    },
    "you": {
     "equity": 125.1,
@@ -782,7 +782,7 @@
    ],
    "weights": {
     "value_fav": 1.075,
-    "value_dog": 1.186,
+    "value_dog": 1.162,
     "longshot": 0.866,
     "arb": 1.088,
     "parlay_ev": 1.0,
@@ -790,9 +790,9 @@
     "matchup_under": 0.3
    },
    "strategist_on": false,
-   "credits": 16815,
+   "credits": 16559,
    "credits_monthly": 20000,
-   "per_scan": 400,
+   "per_scan": 273,
    "open_bets": [
     {
      "what": "Manchester United",
@@ -829,18 +829,6 @@
      "playbook": "longshot",
      "ev": 0.0094,
      "start": "2026-12-27T19:00:00Z"
-    },
-    {
-     "what": "Newcastle United",
-     "odds": 280,
-     "book": "fanduel",
-     "game": "Manchester City @ Newcastle United",
-     "stake": 5.0,
-     "profit": null,
-     "status": "open",
-     "playbook": "value_dog",
-     "ev": 0.0153,
-     "start": "2026-12-26T20:00:00Z"
     },
     {
      "what": "Hamilton Havoc -1.5",
@@ -889,9 +877,33 @@
      "playbook": "value_dog",
      "ev": 0.0282,
      "start": "2026-12-27T20:40:00Z"
+    },
+    {
+     "what": "Under 110.5",
+     "odds": 101,
+     "book": "polymarket_us",
+     "game": "Detroit Pistons @ Chicago Bulls",
+     "stake": 5.0,
+     "profit": null,
+     "status": "open",
+     "playbook": "value_fav",
+     "ev": 0.014,
+     "start": "2026-12-27T01:10:00Z"
     }
    ],
    "recent": [
+    {
+     "what": "Newcastle United",
+     "odds": 280,
+     "book": "fanduel",
+     "game": "Manchester City @ Newcastle United",
+     "stake": 5.0,
+     "profit": -5.0,
+     "status": "lost",
+     "playbook": "value_dog",
+     "ev": 0.0153,
+     "start": "2026-12-26T20:00:00Z"
+    },
     {
      "what": "Pittsburgh Panthers",
      "odds": 315,
@@ -951,36 +963,9 @@
      "playbook": "value_fav",
      "ev": 0.005,
      "start": "2026-12-26T01:00:00Z"
-    },
-    {
-     "what": "Golden State Warriors",
-     "odds": 140,
-     "book": "williamhill_us",
-     "game": "Denver Nuggets @ Golden State Warriors",
-     "stake": 9.95,
-     "profit": -9.95,
-     "status": "lost",
-     "playbook": "arb",
-     "ev": 0.0053,
-     "start": "2026-12-26T03:30:00Z"
     }
    ],
    "journal": [
-    {
-     "ts": "2026-12-26T21:53:29Z",
-     "kind": "scan",
-     "text": "Scout: basketball_nba (6), soccer_epl (3) for 5 credits. Placed 1: Coventry City @ +400 (BetRivers). Equity $135.50."
-    },
-    {
-     "ts": "2026-12-26T22:08:33Z",
-     "kind": "scan",
-     "text": "Scout: basketball_nba (7), icehockey_sweden_allsvenskan (7) for 6 credits. Placed 1: Oklahoma City Thunder @ +249 (DraftKings). Equity $135.50."
-    },
-    {
-     "ts": "2026-12-26T22:39:45Z",
-     "kind": "props",
-     "text": "NBA matchups: 1 games, strongest spots: Tristan da Silva ra -12% vs TOR; Jamison Battle ra -12% vs ORL; Jamison Battle pra -8% vs ORL. Bought prop odds for TOR@ORL (ra, pra, ast, tpm, team totals) (7 credits). Nothing cleared the bar."
-    },
     {
      "ts": "2026-12-26T23:00:56Z",
      "kind": "research",
@@ -995,14 +980,24 @@
      "ts": "2026-12-26T23:24:21Z",
      "kind": "props",
      "text": "NBA matchups: 1 games, strongest spots: Tristan da Silva ra -12% vs TOR; Collin Murray-Boyles ast -7% vs ORL; Ja'Kobe Walter pra -7% vs ORL. Bought prop odds for TOR@ORL (ra, ast, pra, tpm, team totals) (7 credits). Nothing cleared the bar."
+    },
+    {
+     "ts": "2026-12-26T23:39:32Z",
+     "kind": "result",
+     "text": "LOST -$5.00: Newcastle United @ +280 (FanDuel) \u2014 LOST: Newcastle United lost by 1 [lost-closing-line, near-miss, underdog-lost]"
+    },
+    {
+     "ts": "2026-12-26T23:39:47Z",
+     "kind": "props",
+     "text": "NBA matchups: 3 games, strongest spots: Tristan da Silva ra -12% vs TOR; Daniss Jenkins ast +14% vs CHI; Norman Powell ra -8% vs DET. Bought prop odds for DET@CHI (ast, ra, pra, tpm, team totals), TOR@ORL (ra, ast, pra, tpm, team totals), PHX@DAL (ast, ra, pra"
+    },
+    {
+     "ts": "2026-12-27T00:10:31Z",
+     "kind": "research",
+     "text": "Research refresh for Sat Dec 26: 8 games, 197 players projected, lineups for 8 games."
     }
    ],
    "curve": [
-    {
-     "ts": "2026-12-25T16:31:17Z",
-     "agent": 103.82,
-     "you": 125.1
-    },
     {
      "ts": "2026-12-25T16:47:26Z",
      "agent": 103.82,
@@ -1197,6 +1192,11 @@
      "ts": "2026-12-26T23:24:21Z",
      "agent": 130.5,
      "you": 125.1
+    },
+    {
+     "ts": "2026-12-26T23:39:47Z",
+     "agent": 125.5,
+     "you": 125.1
     }
    ],
    "runs": [
@@ -1231,7 +1231,7 @@
     }
    ],
    "efficiency": 95,
-   "profitability": 35,
+   "profitability": 34,
    "automation": "Full: GitHub Actions scan 3x daily, grade overnight and self-tune; your bets log through GitHub issues",
    "stage": "Testing",
    "stage_note": "Paper money: racing $100 to $1,000"
@@ -1262,7 +1262,7 @@
     "Premium package contents",
     "Burn Heart Cake price"
    ],
-   "age_days": 127.8,
+   "age_days": 127.9,
    "efficiency": 32,
    "profitability": 35,
    "automation": "Netlify forms take orders; site handed off for self-editing",
@@ -1272,7 +1272,7 @@
    "as_of": "2026-07-18",
    "stage": "Parked",
    "blocker": "Polygon.io key needs MacBook",
-   "age_days": 161.8,
+   "age_days": 161.9,
    "efficiency": 15,
    "profitability": 20,
    "automation": "None: never deployed",
@@ -1285,11 +1285,11 @@
   "low": 2
  },
  "health": {
-  "checked": "2026-12-26T18:40-05:00",
+  "checked": "2026-12-26T20:02-05:00",
   "mode": "action",
   "shipping": {
    "last": "2026-12-26T09:06-05:00",
-   "age_hours": 9.6,
+   "age_hours": 10.9,
    "ok": true,
    "summary": "Shipping run: nothing approved (backlog holds only fix-empty-jobs, blocked on the CRON_TOKEN secret). Upkeep check passed (newest upkeep run 8:33 AM Dec 26 was "
   },
@@ -1380,20 +1380,20 @@
    {
     "repo": "Creation",
     "business": "jobs",
-    "name": "HQ data",
+    "name": "Job snapshot",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-26T21:06:34Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/52008602798"
+    "at": "2026-12-27T00:00:54Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/52028472214"
    },
    {
     "repo": "Creation",
     "business": "jobs",
-    "name": "Job snapshot",
+    "name": "HQ data",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-26T19:05:45Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/51994380719"
+    "at": "2026-12-26T23:41:22Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/52026322891"
    },
    {
     "repo": "Perseverance",
