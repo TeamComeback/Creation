@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-26T21:46-05:00",
+ "updated": "2026-12-27T00:46-05:00",
  "businesses": {
   "curiosity": {
    "start": 1000.0,
-   "goal": 10000.0,
+   "goal": 0,
    "updated": "2026-12-24T12:38-05:00",
-   "age_days": 2.4,
+   "age_days": 2.5,
    "pool_now": 1980.73,
    "pool_start": 2000.0,
    "pool_ret": -0.96,
@@ -15,7 +15,7 @@
     "name": "Rapid Fire Trading",
     "equity": 999.45,
     "ret_pct": -0.05,
-    "progress_pct": 9.99,
+    "progress_pct": null,
     "days_to_goal": null
    },
    "agents": [
@@ -24,7 +24,7 @@
      "name": "Trend Co.",
      "equity": 523.81,
      "status": "active",
-     "progress_pct": 5.24,
+     "progress_pct": null,
      "open": 3,
      "closed": 34,
      "win_rate": 14.7,
@@ -40,7 +40,7 @@
      "name": "Snapback Partners",
      "equity": 981.28,
      "status": "active",
-     "progress_pct": 9.81,
+     "progress_pct": null,
      "open": 0,
      "closed": 43,
      "win_rate": 53.5,
@@ -56,7 +56,7 @@
      "name": "Premium House",
      "equity": 866.0,
      "status": "active",
-     "progress_pct": 8.66,
+     "progress_pct": null,
      "open": 0,
      "closed": 8,
      "win_rate": 12.5,
@@ -72,7 +72,7 @@
      "name": "Index Booth (SPY)",
      "equity": 957.02,
      "status": "active",
-     "progress_pct": 9.57,
+     "progress_pct": null,
      "open": 3,
      "closed": 0,
      "win_rate": null,
@@ -88,7 +88,7 @@
      "name": "Monkey Business",
      "equity": 847.83,
      "status": "active",
-     "progress_pct": 8.48,
+     "progress_pct": null,
      "open": 2,
      "closed": 20,
      "win_rate": 55.0,
@@ -104,7 +104,7 @@
      "name": "Black Swan & Co.",
      "equity": -315.26,
      "status": "eliminated",
-     "progress_pct": -3.15,
+     "progress_pct": null,
      "open": 1,
      "closed": 6,
      "win_rate": 16.7,
@@ -120,7 +120,7 @@
      "name": "Rapid Fire Trading",
      "equity": 999.45,
      "status": "active",
-     "progress_pct": 9.99,
+     "progress_pct": null,
      "open": 0,
      "closed": 128,
      "win_rate": 46.1,
@@ -136,7 +136,7 @@
      "name": "Full Throttle Trading",
      "equity": 999.71,
      "status": "active",
-     "progress_pct": 10.0,
+     "progress_pct": null,
      "open": 0,
      "closed": 90,
      "win_rate": 43.3,
@@ -344,7 +344,7 @@
     "denied": 0,
     "last_denied": null
    },
-   "efficiency": 72,
+   "efficiency": 71,
    "profitability": 67,
    "automation": "Full: GitHub Actions trade, plan and recap on schedule",
    "stage": "Testing",
@@ -353,7 +353,7 @@
   "nfl": {
    "updated": "2026-12-22",
    "through_week": 15,
-   "age_days": 4.9,
+   "age_days": 5.0,
    "stake": 50.01,
    "payout": 1437.88,
    "slips": [
@@ -672,7 +672,7 @@
      "health": 58
     }
    ],
-   "efficiency": 53,
+   "efficiency": 52,
    "profitability": 50,
    "automation": "Partial: weekly stats entered by hand, site publishes from data.json",
    "stage": "Live bets",
@@ -681,7 +681,7 @@
   "ingenuity": {
    "generated": "2026-10-25T14:57:58Z",
    "data_through": "2026-09-27",
-   "age_days": 62.5,
+   "age_days": 62.6,
    "datasets": [
     {
      "label": "Batters \u00b7 season",
@@ -731,7 +731,7 @@
    "stage_note": "Feeds the day job search"
   },
   "perseverance": {
-   "updated": "2026-12-27T02:41:29Z",
+   "updated": "2026-12-27T05:38:22Z",
    "age_days": 0.0,
    "start": 100.0,
    "goal": 1000.0,
@@ -743,7 +743,7 @@
     "lost": 187,
     "push": 21,
     "roi": -0.0746,
-    "clv": 0.0095,
+    "clv": 0.0092,
     "open": 11,
     "profit": -123.49,
     "staked": 1655.79
@@ -790,7 +790,7 @@
     "matchup_under": 0.3
    },
    "strategist_on": false,
-   "credits": 16361,
+   "credits": 16040,
    "credits_monthly": 20000,
    "per_scan": 400,
    "open_bets": [
@@ -967,52 +967,37 @@
    ],
    "journal": [
     {
-     "ts": "2026-12-27T01:54:05Z",
-     "kind": "research",
-     "text": "Research refresh for Sat Dec 26: 8 games, 199 players projected, lineups for 8 games."
-    },
-    {
-     "ts": "2026-12-27T02:07:55Z",
-     "kind": "result",
-     "text": "WON +$12.00: Illinois Fighting Illini @ +240 (Polymarket) \u2014 WON: Illinois Fighting Illini won by 21 [blowout, lost-closing-line, upset-hit]"
-    },
-    {
-     "ts": "2026-12-27T02:07:55Z",
-     "kind": "result",
-     "text": "LOST -$5.00: Indianapolis Colts @ +400 (FanDuel) \u2014 LOST: Indianapolis Colts lost by 18 [beat-closing-line, underdog-lost]"
-    },
-    {
-     "ts": "2026-12-27T02:08:07Z",
-     "kind": "props",
-     "text": "NBA matchups: 1 games, strongest spots: Cameron Boozer ra +6% vs LAC; Cedric Coward tpm -5% vs LAC; Cameron Boozer ast +5% vs LAC. Bought prop odds for MEM@LAC (ra, tpm, ast, pra, team totals) (9 credits). Nothing cleared the bar."
-    },
-    {
-     "ts": "2026-12-27T02:38:39Z",
-     "kind": "scan",
-     "text": "Scout: basketball_nba (13), icehockey_nhl (10), americanfootball_nfl (9) for 9 credits. Placed 2: Brooklyn Nets @ +410 (FanDuel); Golden State Warriors @ +118 (BetRivers). Equity $132.50."
-    },
-    {
      "ts": "2026-12-27T02:40:51Z",
      "kind": "research",
      "text": "Research refresh for Sat Dec 26: 8 games, 199 players projected, lineups for 8 games."
+    },
+    {
+     "ts": "2026-12-27T02:46:01Z",
+     "kind": "scan",
+     "text": "Scanned basketball_nba (13), icehockey_nhl (10), americanfootball_nfl (9), icehockey_sweden_allsvenskan (7), soccer_epl (3), basketball_nbl (2), soccer_portugal_primeira_liga (1) for 19 credits. Nothing cleared the bar. Equity $132.50."
+    },
+    {
+     "ts": "2026-12-27T02:48:37Z",
+     "kind": "research",
+     "text": "Research refresh for Sat Dec 26: 8 games, 199 players projected, lineups for 8 games."
+    },
+    {
+     "ts": "2026-12-27T02:58:44Z",
+     "kind": "props",
+     "text": "NBA matchups: 1 games, strongest spots: Cameron Boozer ra +6% vs LAC; Cedric Coward tpm -5% vs LAC; Kris Murray tpm -5% vs LAC. Bought prop odds for MEM@LAC (ra, tpm, ast, pra, team totals) (5 credits). Nothing cleared the bar."
+    },
+    {
+     "ts": "2026-12-27T03:10:10Z",
+     "kind": "props",
+     "text": "NBA matchups: 1 games, strongest spots: Cameron Boozer ra +6% vs LAC; Cedric Coward tpm -5% vs LAC; Kris Murray tpm -5% vs LAC. Bought prop odds for MEM@LAC (ra, tpm, ast, pra, team totals) (5 credits). Nothing cleared the bar."
+    },
+    {
+     "ts": "2026-12-27T05:11:04Z",
+     "kind": "research",
+     "text": "Research refresh for Sun Dec 27: 12 games, 294 players projected, lineups for 8 games."
     }
    ],
    "curve": [
-    {
-     "ts": "2026-12-25T18:24:14Z",
-     "agent": 103.82,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-12-25T18:54:18Z",
-     "agent": 103.82,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-12-25T19:09:01Z",
-     "agent": 103.82,
-     "you": 125.1
-    },
     {
      "ts": "2026-12-25T20:30:30Z",
      "agent": 98.82,
@@ -1197,6 +1182,21 @@
      "ts": "2026-12-27T02:38:39Z",
      "agent": 132.5,
      "you": 125.1
+    },
+    {
+     "ts": "2026-12-27T02:46:01Z",
+     "agent": 132.5,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-12-27T02:58:44Z",
+     "agent": 132.5,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-12-27T03:10:10Z",
+     "agent": 132.5,
+     "you": 125.1
     }
    ],
    "runs": [
@@ -1262,7 +1262,7 @@
     "Premium package contents",
     "Burn Heart Cake price"
    ],
-   "age_days": 127.9,
+   "age_days": 128.1,
    "efficiency": 32,
    "profitability": 35,
    "automation": "Netlify forms take orders; site handed off for self-editing",
@@ -1272,7 +1272,7 @@
    "as_of": "2026-07-18",
    "stage": "Parked",
    "blocker": "Polygon.io key needs MacBook",
-   "age_days": 161.9,
+   "age_days": 162.1,
    "efficiency": 15,
    "profitability": 20,
    "automation": "None: never deployed",
@@ -1282,14 +1282,14 @@
  "counts": {
   "high": 2,
   "med": 2,
-  "low": 2
+  "low": 3
  },
  "health": {
-  "checked": "2026-12-26T21:46-05:00",
+  "checked": "2026-12-27T00:46-05:00",
   "mode": "action",
   "shipping": {
    "last": "2026-12-26T20:06-05:00",
-   "age_hours": 1.7,
+   "age_hours": 4.7,
    "ok": true,
    "summary": "Shipping run: nothing approved (backlog holds only fix-empty-jobs, blocked on the CRON_TOKEN secret). Upkeep check passed (newest upkeep run 7:33 PM Dec 26 was "
   },
@@ -1338,8 +1338,8 @@
     "name": "Trading agent race",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-26T03:08:21Z",
-    "url": "https://github.com/TeamComeback/Curiosity/actions/runs/51888215784"
+    "at": "2026-12-27T05:23:09Z",
+    "url": "https://github.com/TeamComeback/Curiosity/actions/runs/52062284191"
    },
    {
     "repo": "Fantasy-Tracker",
@@ -1383,8 +1383,8 @@
     "name": "HQ data",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-27T01:06:31Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/52035689681"
+    "at": "2026-12-27T02:47:05Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/52046348375"
    },
    {
     "repo": "Creation",
