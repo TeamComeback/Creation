@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-27T13:52-05:00",
+ "updated": "2026-12-27T16:36-05:00",
  "businesses": {
   "curiosity": {
    "start": 1000.0,
    "goal": 0,
    "updated": "2026-12-24T12:38-05:00",
-   "age_days": 3.1,
+   "age_days": 3.2,
    "pool_now": 1980.73,
    "pool_start": 2000.0,
    "pool_ret": -0.96,
@@ -344,7 +344,7 @@
     "denied": 0,
     "last_denied": null
    },
-   "efficiency": 67,
+   "efficiency": 66,
    "profitability": 67,
    "automation": "Full: GitHub Actions trade, plan and recap on schedule",
    "stage": "Testing",
@@ -353,7 +353,7 @@
   "nfl": {
    "updated": "2026-12-22",
    "through_week": 15,
-   "age_days": 5.6,
+   "age_days": 5.7,
    "stake": 50.01,
    "payout": 1437.88,
    "slips": [
@@ -681,7 +681,7 @@
   "ingenuity": {
    "generated": "2026-10-25T14:57:58Z",
    "data_through": "2026-09-27",
-   "age_days": 63.2,
+   "age_days": 63.3,
    "datasets": [
     {
      "label": "Batters \u00b7 season",
@@ -731,22 +731,22 @@
    "stage_note": "Feeds the day job search"
   },
   "perseverance": {
-   "updated": "2026-12-27T18:45:39Z",
+   "updated": "2026-12-27T21:26:11Z",
    "age_days": 0.0,
    "start": 100.0,
    "goal": 1000.0,
    "run": 3,
    "agent": {
-    "equity": 127.54,
-    "bets": 301,
-    "won": 91,
+    "equity": 133.54,
+    "bets": 302,
+    "won": 92,
     "lost": 189,
     "push": 21,
-    "roi": -0.0769,
-    "clv": 0.01,
-    "open": 11,
-    "profit": -128.45,
-    "staked": 1670.79
+    "roi": -0.0731,
+    "clv": 0.0105,
+    "open": 12,
+    "profit": -122.45,
+    "staked": 1675.79
    },
    "you": {
     "equity": 125.1,
@@ -782,7 +782,7 @@
    ],
    "weights": {
     "value_fav": 1.123,
-    "value_dog": 1.136,
+    "value_dog": 1.159,
     "longshot": 0.866,
     "arb": 1.088,
     "parlay_ev": 1.0,
@@ -790,34 +790,10 @@
     "matchup_under": 0.3
    },
    "strategist_on": false,
-   "credits": 13271,
+   "credits": 13053,
    "credits_monthly": 20000,
-   "per_scan": 0,
+   "per_scan": 30,
    "open_bets": [
-    {
-     "what": "Draw",
-     "odds": 425,
-     "book": "betmgm",
-     "game": "Arsenal @ Crystal Palace",
-     "stake": 5.0,
-     "profit": null,
-     "status": "open",
-     "playbook": "longshot",
-     "ev": 0.0094,
-     "start": "2026-12-27T19:00:00Z"
-    },
-    {
-     "what": "Hamilton Havoc -1.5",
-     "odds": 220,
-     "book": "fanduel",
-     "game": "Toronto Sceptres @ Hamilton Havoc",
-     "stake": 5.0,
-     "profit": null,
-     "status": "open",
-     "playbook": "value_dog",
-     "ev": 0.0667,
-     "start": "2026-12-27T00:00:52Z"
-    },
     {
      "what": "Oklahoma City Thunder",
      "odds": 249,
@@ -889,6 +865,30 @@
      "playbook": "value_fav",
      "ev": 0.0132,
      "start": "2026-12-28T02:10:00Z"
+    },
+    {
+     "what": "Indiana Pacers",
+     "odds": 460,
+     "book": "betrivers",
+     "game": "Indiana Pacers @ Denver Nuggets",
+     "stake": 5.0,
+     "profit": null,
+     "status": "open",
+     "playbook": "longshot",
+     "ev": 0.0629,
+     "start": "2026-12-28T01:10:00Z"
+    },
+    {
+     "what": "Charlotte Hornets",
+     "odds": 360,
+     "book": "betrivers",
+     "game": "Charlotte Hornets @ Miami Heat",
+     "stake": 5.0,
+     "profit": null,
+     "status": "open",
+     "playbook": "value_dog",
+     "ev": 0.0273,
+     "start": "2026-12-27T23:10:00Z"
     }
    ],
    "recent": [
@@ -953,76 +953,51 @@
      "start": "2026-12-26T19:00:00Z"
     },
     {
-     "what": "Hull City",
-     "odds": 525,
-     "book": "espnbet",
-     "game": "Liverpool @ Hull City",
+     "what": "Manchester United",
+     "odds": 120,
+     "book": "hardrockbet",
+     "game": "Nottingham Forest @ Manchester United",
      "stake": 5.0,
-     "profit": -5.0,
-     "status": "lost",
-     "playbook": "longshot",
-     "ev": 0.0362,
-     "start": "2026-12-26T17:30:00Z"
+     "profit": 6.0,
+     "status": "won",
+     "playbook": "value_dog",
+     "ev": 0.0152,
+     "start": "2026-12-27T16:30:00Z"
     }
    ],
    "journal": [
     {
-     "ts": "2026-12-27T17:31:35Z",
-     "kind": "research",
-     "text": "Research refresh for Sun Dec 27: 12 games, 290 players projected, lineups for 12 games."
-    },
-    {
-     "ts": "2026-12-27T18:02:00Z",
-     "kind": "research",
-     "text": "Research refresh for Sun Dec 27: 12 games, 291 players projected, lineups for 12 games."
-    },
-    {
-     "ts": "2026-12-27T18:03:50Z",
+     "ts": "2026-12-27T20:03:00Z",
      "kind": "result",
-     "text": "LOST -$5.00: Coventry City @ +400 (BetRivers) \u2014 LOST: Coventry City lost by 2 [lost-closing-line, underdog-lost]"
+     "text": "WON +$6.00: Manchester United @ +120 (Hard Rock Bet) \u2014 WON: Manchester United won by 2 [beat-closing-line, upset-hit]"
     },
     {
-     "ts": "2026-12-27T18:04:03Z",
+     "ts": "2026-12-27T20:03:19Z",
      "kind": "props",
-     "text": "NBA matchups: 12 games, strongest spots: Evan Mobley ra +19% vs WSH; Jarrett Allen ra +18% vs WSH; Evan Mobley pra +17% vs WSH. Bought prop odds for WSH@CLE (ra, pra, ast, tpm, team totals), OKC@HOU (ra, ast, tpm, pra, team totals), CHA@MIA (ra, ast, pra, tpm,"
+     "text": "NBA matchups: 1 games, strongest spots: Nique Clifford ra -13% vs HOU; Josh Dix ra -11% vs HOU; Aday Mara ast -10% vs HOU. Bought prop odds for OKC@HOU (ra, ast, tpm, pra, team totals) (9 credits). Nothing cleared the bar."
     },
     {
-     "ts": "2026-12-27T18:16:02Z",
-     "kind": "research",
-     "text": "Research refresh for Sun Dec 27: 12 games, 293 players projected, lineups for 12 games."
+     "ts": "2026-12-27T20:15:36Z",
+     "kind": "scan",
+     "text": "Scout: basketball_nba (12) for 3 credits. Placed 2: Indiana Pacers @ +460 (BetRivers); Charlotte Hornets @ +360 (BetRivers). Equity $133.54."
     },
     {
-     "ts": "2026-12-27T18:35:55Z",
+     "ts": "2026-12-27T20:54:00Z",
      "kind": "research",
-     "text": "Research refresh for Sun Dec 27: 12 games, 292 players projected, lineups for 12 games."
+     "text": "Research refresh for Sun Dec 27: 12 games, 296 players projected, lineups for 12 games."
+    },
+    {
+     "ts": "2026-12-27T21:01:00Z",
+     "kind": "research",
+     "text": "Research refresh for Sun Dec 27: 12 games, 297 players projected, lineups for 12 games."
+    },
+    {
+     "ts": "2026-12-27T21:16:04Z",
+     "kind": "research",
+     "text": "Research refresh for Sun Dec 27: 12 games, 294 players projected, lineups for 12 games."
     }
    ],
    "curve": [
-    {
-     "ts": "2026-12-25T23:55:45Z",
-     "agent": 98.82,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-12-26T00:24:05Z",
-     "agent": 98.82,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-12-26T00:39:12Z",
-     "agent": 98.82,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-12-26T02:09:16Z",
-     "agent": 100.82,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-12-26T02:23:22Z",
-     "agent": 100.82,
-     "you": 125.1
-    },
     {
      "ts": "2026-12-26T02:53:25Z",
      "agent": 100.82,
@@ -1197,6 +1172,31 @@
      "ts": "2026-12-27T18:04:03Z",
      "agent": 127.54,
      "you": 125.1
+    },
+    {
+     "ts": "2026-12-27T19:04:42Z",
+     "agent": 127.54,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-12-27T19:38:19Z",
+     "agent": 127.54,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-12-27T19:46:32Z",
+     "agent": 127.54,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-12-27T20:03:19Z",
+     "agent": 133.54,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-12-27T20:15:36Z",
+     "agent": 133.54,
+     "you": 125.1
     }
    ],
    "runs": [
@@ -1262,7 +1262,7 @@
     "Premium package contents",
     "Burn Heart Cake price"
    ],
-   "age_days": 128.6,
+   "age_days": 128.7,
    "efficiency": 32,
    "profitability": 35,
    "automation": "Netlify forms take orders; site handed off for self-editing",
@@ -1272,7 +1272,7 @@
    "as_of": "2026-07-18",
    "stage": "Parked",
    "blocker": "Polygon.io key needs MacBook",
-   "age_days": 162.6,
+   "age_days": 162.7,
    "efficiency": 15,
    "profitability": 20,
    "automation": "None: never deployed",
@@ -1285,11 +1285,11 @@
   "low": 3
  },
  "health": {
-  "checked": "2026-12-27T13:52-05:00",
+  "checked": "2026-12-27T16:36-05:00",
   "mode": "action",
   "shipping": {
    "last": "2026-12-27T09:06-05:00",
-   "age_hours": 4.8,
+   "age_hours": 7.5,
    "ok": true,
    "summary": "Shipping run: nothing approved (backlog holds only fix-empty-jobs, blocked on the CRON_TOKEN secret). Upkeep check passed (newest upkeep run 8:33 AM Dec 27 was "
   },
@@ -1362,6 +1362,15 @@
    {
     "repo": "Ingenuity",
     "business": "ingenuity",
+    "name": "Overseer check",
+    "ok": true,
+    "conclusion": "success",
+    "at": "2026-12-27T21:32:05Z",
+    "url": "https://github.com/TeamComeback/Ingenuity/actions/runs/52174558653"
+   },
+   {
+    "repo": "Ingenuity",
+    "business": "ingenuity",
     "name": "Refresh stats",
     "ok": true,
     "conclusion": "success",
@@ -1369,13 +1378,13 @@
     "url": "https://github.com/TeamComeback/Ingenuity/actions/runs/52144429677"
    },
    {
-    "repo": "Ingenuity",
-    "business": "ingenuity",
-    "name": "Overseer check",
+    "repo": "Creation",
+    "business": "jobs",
+    "name": "Job snapshot",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-20T21:42:55Z",
-    "url": "https://github.com/TeamComeback/Ingenuity/actions/runs/50683798609"
+    "at": "2026-12-27T19:08:50Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/52157346289"
    },
    {
     "repo": "Creation",
@@ -1383,17 +1392,8 @@
     "name": "HQ data",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-27T18:12:38Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/52150499522"
-   },
-   {
-    "repo": "Creation",
-    "business": "jobs",
-    "name": "Job snapshot",
-    "ok": true,
-    "conclusion": "success",
-    "at": "2026-12-27T09:25:53Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/52087823073"
+    "at": "2026-12-27T18:53:19Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/52155424456"
    },
    {
     "repo": "Perseverance",
