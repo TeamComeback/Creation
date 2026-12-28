@@ -1671,6 +1671,15 @@
       "by_company": {
         "hq": 8000
       }
+    },
+    {
+      "id": "r20261228T1405ship",
+      "time": "2026-12-28T09:06-05:00",
+      "summary": "Shipping run: nothing approved (backlog holds only fix-empty-jobs, blocked on the CRON_TOKEN secret). Upkeep check passed (newest upkeep run 8:33 AM Dec 28 is under 14h old; last three not all ok false), though it reported stale data (3:53 AM snapshot) and was ok false. Chain restored: 01:05Z Dec 29 (already queued) and 14:05Z Dec 29 queued.",
+      "tokens": 8000,
+      "by_company": {
+        "hq": 8000
+      }
     }
   ]
 }
