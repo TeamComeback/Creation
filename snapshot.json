@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T20:06-05:00",
+ "updated": "2026-12-27T20:43-05:00",
  "businesses": {
   "curiosity": {
    "start": 1000.0,
@@ -353,7 +353,7 @@
   "nfl": {
    "updated": "2026-12-22",
    "through_week": 15,
-   "age_days": 5.8,
+   "age_days": 5.9,
    "stake": 50.01,
    "payout": 1437.88,
    "slips": [
@@ -731,7 +731,7 @@
    "stage_note": "Feeds the day job search"
   },
   "perseverance": {
-   "updated": "2026-12-28T00:56:14Z",
+   "updated": "2026-12-28T01:40:37Z",
    "age_days": 0.0,
    "start": 100.0,
    "goal": 1000.0,
@@ -743,7 +743,7 @@
     "lost": 191,
     "push": 21,
     "roi": -0.0582,
-    "clv": 0.0104,
+    "clv": 0.0105,
     "open": 9,
     "profit": -98.75,
     "staked": 1695.79
@@ -791,7 +791,7 @@
     "matchup_under": 0.3
    },
    "strategist_on": false,
-   "credits": 12208,
+   "credits": 11985,
    "credits_monthly": 20000,
    "per_scan": 400,
    "open_bets": [
@@ -968,26 +968,6 @@
    ],
    "journal": [
     {
-     "ts": "2026-12-28T00:16:59Z",
-     "kind": "props",
-     "text": "NBA matchups: 1 games, strongest spots: Jonathan Kuminga ast +10% vs GS; Jaden McDaniels ast +8% vs GS; LaMelo Ball ast +7% vs GS. Bought prop odds for MIN@GS (ast, ra, tpm, pra, team totals) (9 credits). Nothing cleared the bar."
-    },
-    {
-     "ts": "2026-12-28T00:28:24Z",
-     "kind": "props",
-     "text": "NBA matchups: 1 games, strongest spots: Jamal Murray ast +10% vs IND; Jamal Murray ra +10% vs IND; Nikola Jokic ra +10% vs IND. Bought prop odds for IND@DEN (ast, ra, pra, tpm, team totals) (7 credits). Nothing cleared the bar."
-    },
-    {
-     "ts": "2026-12-28T00:29:54Z",
-     "kind": "research",
-     "text": "Research refresh for Sun Dec 27: 12 games, 293 players projected, lineups for 12 games."
-    },
-    {
-     "ts": "2026-12-28T00:32:04Z",
-     "kind": "research",
-     "text": "Research refresh for Sun Dec 27: 12 games, 292 players projected, lineups for 12 games."
-    },
-    {
      "ts": "2026-12-28T00:44:05Z",
      "kind": "props",
      "text": "NBA matchups: 3 games, strongest spots: Jamal Murray ast +10% vs IND; Jamal Murray ra +10% vs IND; Nikola Jokic ra +10% vs IND. Bought prop odds for IND@DEN (ast, ra, pra, tpm, team totals), MEM@LAL (ast, ra, tpm, pra, team totals), PHI@LAC (ast, ra, pra, tpm,"
@@ -996,24 +976,29 @@
      "ts": "2026-12-28T00:55:31Z",
      "kind": "props",
      "text": "NBA matchups: 1 games, strongest spots: Jonathan Kuminga ast +10% vs GS; Jaden McDaniels ast +8% vs GS; LaMelo Ball ast +7% vs GS. Bought prop odds for MIN@GS (ast, ra, tpm, pra, team totals) (7 credits). Nothing cleared the bar."
+    },
+    {
+     "ts": "2026-12-28T01:10:47Z",
+     "kind": "props",
+     "text": "NBA matchups: 1 games, strongest spots: Jonathan Kuminga ast +10% vs GS; Jaden McDaniels ast +8% vs GS; LaMelo Ball ast +7% vs GS. Bought prop odds for MIN@GS (ast, ra, tpm, pra, team totals) (7 credits). Nothing cleared the bar."
+    },
+    {
+     "ts": "2026-12-28T01:16:08Z",
+     "kind": "research",
+     "text": "Research refresh for Sun Dec 27: 12 games, 292 players projected, lineups for 12 games."
+    },
+    {
+     "ts": "2026-12-28T01:26:25Z",
+     "kind": "props",
+     "text": "NBA matchups: 2 games, strongest spots: Cam Spencer ast +8% vs LAL; Jake LaRavia ra +6% vs MEM; Cedric Coward tpm -5% vs LAL. Bought prop odds for MEM@LAL (ast, ra, tpm, pra, team totals), PHI@LAC (ast, ra, pra, tpm, team totals) (12 credits). Nothing cleared "
+    },
+    {
+     "ts": "2026-12-28T01:40:07Z",
+     "kind": "props",
+     "text": "NBA matchups: 2 games, strongest spots: Cam Spencer ast +8% vs LAL; Jake LaRavia ra +6% vs MEM; Cedric Coward tpm -5% vs LAL. Bought prop odds for MEM@LAL (ast, ra, tpm, pra, team totals), PHI@LAC (ast, ra, pra, tpm, team totals) (12 credits). Nothing cleared "
     }
    ],
    "curve": [
-    {
-     "ts": "2026-12-26T18:01:09Z",
-     "agent": 130.5,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-12-26T19:10:38Z",
-     "agent": 130.5,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-12-26T19:25:56Z",
-     "agent": 130.5,
-     "you": 125.1
-    },
     {
      "ts": "2026-12-26T19:54:16Z",
      "agent": 130.5,
@@ -1198,6 +1183,21 @@
      "ts": "2026-12-28T00:55:31Z",
      "agent": 157.24,
      "you": 125.1
+    },
+    {
+     "ts": "2026-12-28T01:10:47Z",
+     "agent": 157.24,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-12-28T01:26:25Z",
+     "agent": 157.24,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-12-28T01:40:07Z",
+     "agent": 157.24,
+     "you": 125.1
     }
    ],
    "runs": [
@@ -1286,11 +1286,11 @@
   "low": 3
  },
  "health": {
-  "checked": "2026-12-27T20:06-05:00",
+  "checked": "2026-12-27T20:43-05:00",
   "mode": "action",
   "shipping": {
    "last": "2026-12-27T20:06-05:00",
-   "age_hours": 0.0,
+   "age_hours": 0.6,
    "ok": true,
    "summary": "Shipping run: nothing approved (backlog holds only fix-empty-jobs, blocked on the CRON_TOKEN secret). Upkeep check passed (newest upkeep run 7:33 PM Dec 27 was "
   },
@@ -1381,20 +1381,20 @@
    {
     "repo": "Creation",
     "business": "jobs",
+    "name": "HQ data",
+    "ok": true,
+    "conclusion": "success",
+    "at": "2026-12-28T01:06:53Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/52199687750"
+   },
+   {
+    "repo": "Creation",
+    "business": "jobs",
     "name": "Job snapshot",
     "ok": true,
     "conclusion": "success",
     "at": "2026-12-28T00:15:22Z",
     "url": "https://github.com/TeamComeback/Creation/actions/runs/52193462694"
-   },
-   {
-    "repo": "Creation",
-    "business": "jobs",
-    "name": "HQ data",
-    "ok": true,
-    "conclusion": "success",
-    "at": "2026-12-27T23:56:01Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/52191173825"
    },
    {
     "repo": "Perseverance",
