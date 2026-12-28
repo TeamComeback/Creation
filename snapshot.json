@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T18:55-05:00",
+ "updated": "2026-12-27T20:06-05:00",
  "businesses": {
   "curiosity": {
    "start": 1000.0,
@@ -731,22 +731,22 @@
    "stage_note": "Feeds the day job search"
   },
   "perseverance": {
-   "updated": "2026-12-27T23:41:54Z",
+   "updated": "2026-12-28T00:56:14Z",
    "age_days": 0.0,
    "start": 100.0,
    "goal": 1000.0,
    "run": 3,
    "agent": {
-    "equity": 144.79,
-    "bets": 305,
-    "won": 93,
+    "equity": 157.24,
+    "bets": 306,
+    "won": 94,
     "lost": 191,
     "push": 21,
-    "roi": -0.0658,
+    "roi": -0.0582,
     "clv": 0.0104,
-    "open": 10,
-    "profit": -111.2,
-    "staked": 1690.79
+    "open": 9,
+    "profit": -98.75,
+    "staked": 1695.79
    },
    "you": {
     "equity": 125.1,
@@ -778,11 +778,12 @@
     "matchup_strength": 1.0
    },
    "paused": [
+    "value_dog",
     "matchup_under"
    ],
    "weights": {
     "value_fav": 1.123,
-    "value_dog": 1.112,
+    "value_dog": 1.137,
     "longshot": 0.971,
     "arb": 1.088,
     "parlay_ev": 1.0,
@@ -790,9 +791,9 @@
     "matchup_under": 0.3
    },
    "strategist_on": false,
-   "credits": 12668,
+   "credits": 12208,
    "credits_monthly": 20000,
-   "per_scan": 0,
+   "per_scan": 400,
    "open_bets": [
     {
      "what": "Brooklyn Nets",
@@ -905,6 +906,18 @@
      "start": "2026-12-27T01:10:00Z"
     },
     {
+     "what": "Oklahoma City Thunder",
+     "odds": 249,
+     "book": "draftkings",
+     "game": "Oklahoma City Thunder @ Houston Rockets",
+     "stake": 5.0,
+     "profit": 12.45,
+     "status": "won",
+     "playbook": "value_dog",
+     "ev": 0.0282,
+     "start": "2026-12-27T20:40:00Z"
+    },
+    {
      "what": "Coventry City",
      "odds": 400,
      "book": "betrivers",
@@ -951,73 +964,41 @@
      "playbook": "value_dog",
      "ev": 0.0419,
      "start": "2026-12-26T19:00:00Z"
-    },
-    {
-     "what": "Draw",
-     "odds": 425,
-     "book": "betmgm",
-     "game": "Arsenal @ Crystal Palace",
-     "stake": 5.0,
-     "profit": 21.25,
-     "status": "won",
-     "playbook": "longshot",
-     "ev": 0.0094,
-     "start": "2026-12-27T19:00:00Z"
     }
    ],
    "journal": [
     {
-     "ts": "2026-12-27T22:27:18Z",
+     "ts": "2026-12-28T00:16:59Z",
      "kind": "props",
-     "text": "NBA matchups: 5 games, strongest spots: Evan Mobley ra +19% vs WSH; Jarrett Allen ra +18% vs WSH; Evan Mobley pra +17% vs WSH. Bought prop odds for WSH@CLE (ra, pra, ast, tpm, team totals), CHA@MIA (ra, ast, pra, tpm, team totals), MIL@ORL (ast, ra, pra, tpm, "
+     "text": "NBA matchups: 1 games, strongest spots: Jonathan Kuminga ast +10% vs GS; Jaden McDaniels ast +8% vs GS; LaMelo Ball ast +7% vs GS. Bought prop odds for MIN@GS (ast, ra, tpm, pra, team totals) (9 credits). Nothing cleared the bar."
     },
     {
-     "ts": "2026-12-27T22:38:52Z",
-     "kind": "result",
-     "text": "WON +$21.25: Draw @ +425 (BetMGM) \u2014 WON: Draw [beat-closing-line]"
-    },
-    {
-     "ts": "2026-12-27T22:39:05Z",
+     "ts": "2026-12-28T00:28:24Z",
      "kind": "props",
-     "text": "NBA matchups: 7 games, strongest spots: Evan Mobley ra +19% vs WSH; Jarrett Allen ra +18% vs WSH; Evan Mobley pra +17% vs WSH. Bought prop odds for WSH@CLE (ra, pra, ast, tpm, team totals), CHA@MIA (ra, ast, pra, tpm, team totals), POR@DET (ra, ast, pra, tpm, "
+     "text": "NBA matchups: 1 games, strongest spots: Jamal Murray ast +10% vs IND; Jamal Murray ra +10% vs IND; Nikola Jokic ra +10% vs IND. Bought prop odds for IND@DEN (ast, ra, pra, tpm, team totals) (7 credits). Nothing cleared the bar."
     },
     {
-     "ts": "2026-12-27T23:25:23Z",
+     "ts": "2026-12-28T00:29:54Z",
+     "kind": "research",
+     "text": "Research refresh for Sun Dec 27: 12 games, 293 players projected, lineups for 12 games."
+    },
+    {
+     "ts": "2026-12-28T00:32:04Z",
+     "kind": "research",
+     "text": "Research refresh for Sun Dec 27: 12 games, 292 players projected, lineups for 12 games."
+    },
+    {
+     "ts": "2026-12-28T00:44:05Z",
      "kind": "props",
-     "text": "NBA matchups: 2 games, strongest spots: Isaiah Joe ra -11% vs POR; Scoot Henderson ra -10% vs DET; Sidy Cissoko ra -9% vs DET. Bought prop odds for POR@DET (ra, ast, pra, tpm, team totals), ATL@SA (ast, tpm, pra, ra, team totals) (12 credits). Nothing cleared "
+     "text": "NBA matchups: 3 games, strongest spots: Jamal Murray ast +10% vs IND; Jamal Murray ra +10% vs IND; Nikola Jokic ra +10% vs IND. Bought prop odds for IND@DEN (ast, ra, pra, tpm, team totals), MEM@LAL (ast, ra, tpm, pra, team totals), PHI@LAC (ast, ra, pra, tpm,"
     },
     {
-     "ts": "2026-12-27T23:40:07Z",
+     "ts": "2026-12-28T00:55:31Z",
      "kind": "props",
-     "text": "NBA matchups: 3 games, strongest spots: Isaiah Joe ra -11% vs POR; Scoot Henderson ra -10% vs DET; Jamal Murray ast +10% vs IND. Bought prop odds for POR@DET (ra, ast, pra, tpm, team totals), IND@DEN (ast, ra, pra, tpm, team totals), ATL@SA (ast, tpm, pra, ra,"
-    },
-    {
-     "ts": "2026-12-27T23:41:54Z",
-     "kind": "scan",
-     "text": "No scan this run (allowance 0 credits, 12668 left this cycle)."
+     "text": "NBA matchups: 1 games, strongest spots: Jonathan Kuminga ast +10% vs GS; Jaden McDaniels ast +8% vs GS; LaMelo Ball ast +7% vs GS. Bought prop odds for MIN@GS (ast, ra, tpm, pra, team totals) (7 credits). Nothing cleared the bar."
     }
    ],
    "curve": [
-    {
-     "ts": "2026-12-26T17:06:22Z",
-     "agent": 130.5,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-12-26T17:15:39Z",
-     "agent": 130.5,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-12-26T17:16:34Z",
-     "agent": 130.5,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-12-26T17:32:32Z",
-     "agent": 130.5,
-     "you": 125.1
-    },
     {
      "ts": "2026-12-26T18:01:09Z",
      "agent": 130.5,
@@ -1197,6 +1178,26 @@
      "ts": "2026-12-27T23:41:54Z",
      "agent": 144.79,
      "you": 125.1
+    },
+    {
+     "ts": "2026-12-28T00:16:59Z",
+     "agent": 157.24,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-12-28T00:28:24Z",
+     "agent": 157.24,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-12-28T00:44:05Z",
+     "agent": 157.24,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-12-28T00:55:31Z",
+     "agent": 157.24,
+     "you": 125.1
     }
    ],
    "runs": [
@@ -1231,7 +1232,7 @@
     }
    ],
    "efficiency": 95,
-   "profitability": 37,
+   "profitability": 38,
    "automation": "Full: GitHub Actions scan 3x daily, grade overnight and self-tune; your bets log through GitHub issues",
    "stage": "Testing",
    "stage_note": "Paper money: racing $100 to $1,000"
@@ -1262,7 +1263,7 @@
     "Premium package contents",
     "Burn Heart Cake price"
    ],
-   "age_days": 128.8,
+   "age_days": 128.9,
    "efficiency": 32,
    "profitability": 35,
    "automation": "Netlify forms take orders; site handed off for self-editing",
@@ -1272,7 +1273,7 @@
    "as_of": "2026-07-18",
    "stage": "Parked",
    "blocker": "Polygon.io key needs MacBook",
-   "age_days": 162.8,
+   "age_days": 162.9,
    "efficiency": 15,
    "profitability": 20,
    "automation": "None: never deployed",
@@ -1285,13 +1286,13 @@
   "low": 3
  },
  "health": {
-  "checked": "2026-12-27T18:55-05:00",
+  "checked": "2026-12-27T20:06-05:00",
   "mode": "action",
   "shipping": {
-   "last": "2026-12-27T09:06-05:00",
-   "age_hours": 9.8,
+   "last": "2026-12-27T20:06-05:00",
+   "age_hours": 0.0,
    "ok": true,
-   "summary": "Shipping run: nothing approved (backlog holds only fix-empty-jobs, blocked on the CRON_TOKEN secret). Upkeep check passed (newest upkeep run 8:33 AM Dec 27 was "
+   "summary": "Shipping run: nothing approved (backlog holds only fix-empty-jobs, blocked on the CRON_TOKEN secret). Upkeep check passed (newest upkeep run 7:33 PM Dec 27 was "
   },
   "feeds": [
    {
@@ -1380,20 +1381,20 @@
    {
     "repo": "Creation",
     "business": "jobs",
-    "name": "HQ data",
+    "name": "Job snapshot",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-27T21:36:36Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/52175065229"
+    "at": "2026-12-28T00:15:22Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/52193462694"
    },
    {
     "repo": "Creation",
     "business": "jobs",
-    "name": "Job snapshot",
+    "name": "HQ data",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-27T19:08:50Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/52157346289"
+    "at": "2026-12-27T23:56:01Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/52191173825"
    },
    {
     "repo": "Perseverance",
