@@ -4,7 +4,7 @@
   "agent": "staleness",
   "business": "curiosity",
   "severity": "high",
-  "title": "Trading race hasn't updated in 3 days",
+  "title": "Trading race hasn't updated in 4 days",
   "detail": "Last dashboard write was 2026-12-24T12:38-05:00.",
   "action": "Check the Curiosity Actions tab for a failed workflow."
  },
