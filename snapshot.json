@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-28T20:06-05:00",
+ "updated": "2026-12-28T21:58-05:00",
  "businesses": {
   "curiosity": {
    "start": 1000.0,
    "goal": 0,
    "updated": "2026-12-28T15:35-05:00",
-   "age_days": 0.2,
+   "age_days": 0.3,
    "pool_now": 1983.62,
    "pool_start": 2000.0,
    "pool_ret": -0.82,
@@ -344,7 +344,7 @@
     "denied": 0,
     "last_denied": null
    },
-   "efficiency": 96,
+   "efficiency": 95,
    "profitability": 68,
    "automation": "Full: GitHub Actions trade, plan and recap on schedule",
    "stage": "Testing",
@@ -353,7 +353,7 @@
   "nfl": {
    "updated": "2026-12-22",
    "through_week": 15,
-   "age_days": 6.8,
+   "age_days": 6.9,
    "stake": 50.01,
    "payout": 1437.88,
    "slips": [
@@ -672,7 +672,7 @@
      "health": 58
     }
    ],
-   "efficiency": 47,
+   "efficiency": 46,
    "profitability": 50,
    "automation": "Partial: weekly stats entered by hand, site publishes from data.json",
    "stage": "Live bets",
@@ -681,7 +681,7 @@
   "ingenuity": {
    "generated": "2026-10-25T14:57:58Z",
    "data_through": "2026-09-27",
-   "age_days": 64.4,
+   "age_days": 64.5,
    "datasets": [
     {
      "label": "Batters \u00b7 season",
@@ -731,22 +731,22 @@
    "stage_note": "Feeds the day job search"
   },
   "perseverance": {
-   "updated": "2026-12-29T00:31:39Z",
+   "updated": "2026-12-29T02:56:22Z",
    "age_days": 0.0,
    "start": 100.0,
    "goal": 1000.0,
    "run": 3,
    "agent": {
-    "equity": 175.64,
-    "bets": 316,
+    "equity": 170.64,
+    "bets": 317,
     "won": 99,
-    "lost": 196,
+    "lost": 197,
     "push": 21,
-    "roi": -0.046,
-    "clv": 0.0119,
+    "roi": -0.0487,
+    "clv": 0.0117,
     "open": 15,
-    "profit": -80.35,
-    "staked": 1745.79
+    "profit": -85.35,
+    "staked": 1750.79
    },
    "you": {
     "equity": 125.1,
@@ -786,27 +786,15 @@
     "value_dog": 1.226,
     "longshot": 0.937,
     "arb": 1.088,
-    "parlay_ev": 1.0,
+    "parlay_ev": 0.846,
     "matchup_over": 0.857,
     "matchup_under": 0.3
    },
    "strategist_on": false,
-   "credits": 10330,
+   "credits": 9861,
    "credits_monthly": 20000,
-   "per_scan": 0,
+   "per_scan": 187,
    "open_bets": [
-    {
-     "what": "Clemson Tigers",
-     "odds": 530,
-     "book": "polymarket_us",
-     "game": "Virginia Cavaliers @ Clemson Tigers",
-     "stake": 5.0,
-     "profit": null,
-     "status": "open",
-     "playbook": "longshot",
-     "ev": 0.0208,
-     "start": "2026-12-29T17:00:00Z"
-    },
     {
      "what": "Cleveland Cavaliers",
      "odds": 360,
@@ -890,6 +878,18 @@
      "playbook": "parlay_ev",
      "ev": 0.0183,
      "start": "2026-12-29T17:45:00Z"
+    },
+    {
+     "what": "Milwaukee Bucks",
+     "odds": 475,
+     "book": "betmgm",
+     "game": "Milwaukee Bucks @ Oklahoma City Thunder",
+     "stake": 5.0,
+     "profit": null,
+     "status": "open",
+     "playbook": "longshot",
+     "ev": 0.0263,
+     "start": "2026-12-30T01:10:00Z"
     }
    ],
    "recent": [
@@ -930,6 +930,18 @@
      "start": "2026-12-28T18:00:00Z"
     },
     {
+     "what": "2-leg parlay",
+     "odds": 330,
+     "book": "kalshi",
+     "game": "Charleston Southern Buccaneers @ Old Dominion Monarchs",
+     "stake": 5.0,
+     "profit": -5.0,
+     "status": "lost",
+     "playbook": "parlay_ev",
+     "ev": 0.0277,
+     "start": "2026-12-28T22:00:00Z"
+    },
+    {
      "what": "Charlotte Hornets",
      "odds": 360,
      "book": "betrivers",
@@ -952,83 +964,41 @@
      "playbook": "longshot",
      "ev": 0.0629,
      "start": "2026-12-28T01:10:00Z"
-    },
-    {
-     "what": "Under 105.5",
-     "odds": 101,
-     "book": "polymarket_us",
-     "game": "Philadelphia 76ers @ Los Angeles Clippers",
-     "stake": 5.0,
-     "profit": -5.0,
-     "status": "lost",
-     "playbook": "value_fav",
-     "ev": 0.0132,
-     "start": "2026-12-28T02:10:00Z"
     }
    ],
    "journal": [
     {
-     "ts": "2026-12-28T23:33:08Z",
-     "kind": "props",
-     "text": "NBA matchups: 1 games, strongest spots: Jarrett Allen pra -7% vs BOS; Evan Mobley ast -7% vs BOS; Donovan Mitchell pra -7% vs BOS. Bought prop odds for CLE@BOS (pra, ast, ra, tpm, team totals) (7 credits). Nothing cleared the bar."
+     "ts": "2026-12-29T01:40:03Z",
+     "kind": "result",
+     "text": "LOST -$5.00: 2-leg parlay @ +330 \u2014 LOST: LOSS Old Dominion Monarchs -13.5: missed by 12.5; WIN Total 52 vs Over 44.5"
     },
     {
-     "ts": "2026-12-28T23:46:39Z",
+     "ts": "2026-12-29T01:40:14Z",
      "kind": "props",
-     "text": "NBA matchups: 1 games, strongest spots: Jamal Shead ast +13% vs NO; Immanuel Quickley ast +12% vs NO; RJ Barrett ra +10% vs NO. Bought prop odds for NO@TOR (ast, ra, pra, tpm, team totals) (7 credits). Nothing cleared the bar."
+     "text": "NBA matchups: 1 games, strongest spots: Miles Bridges ast +8% vs GS; Devin Booker ast +8% vs GS; Will Richard ra -6% vs PHX. Bought prop odds for GS@PHX (ast, ra, pra, tpm, team totals) (9 credits). Nothing cleared the bar."
     },
     {
-     "ts": "2026-12-29T00:01:43Z",
-     "kind": "props",
-     "text": "NBA matchups: 1 games, strongest spots: Jamal Shead ast +13% vs NO; Immanuel Quickley ast +12% vs NO; RJ Barrett ra +10% vs NO. Bought prop odds for NO@TOR (ast, ra, pra, tpm, team totals) (7 credits). Nothing cleared the bar."
-    },
-    {
-     "ts": "2026-12-29T00:09:44Z",
+     "ts": "2026-12-29T01:53:51Z",
      "kind": "scan",
-     "text": "Scanned basketball_nba (9), icehockey_nhl (17), basketball_ncaab (44), mma_mixed_martial_arts (9), soccer_epl (3), americanfootball_ncaaf (3), americanfootball_nfl (1), basketball_wncaab (2) for 23 credits. Nothing cleared the bar. Equity $175.64."
+     "text": "Scout: basketball_nba (9) for 3 credits. Placed 1: Milwaukee Bucks @ +475 (BetMGM). Equity $170.64."
     },
     {
-     "ts": "2026-12-29T00:16:25Z",
+     "ts": "2026-12-29T02:17:03Z",
      "kind": "props",
-     "text": "NBA matchups: 1 games, strongest spots: Jarrett Allen pra -7% vs BOS; Evan Mobley ast -7% vs BOS; Donovan Mitchell pra -7% vs BOS. Bought prop odds for CLE@BOS (pra, ast, ra, tpm, team totals) (7 credits). Nothing cleared the bar."
+     "text": "NBA matchups: 1 games, strongest spots: Christian Braun tpm -8% vs MIN; Cameron Johnson ra -7% vs MIN; LaMelo Ball ast +7% vs DEN. Bought prop odds for MIN@DEN (tpm, ra, ast, pra, team totals) (7 credits). Nothing cleared the bar."
     },
     {
-     "ts": "2026-12-29T00:31:11Z",
+     "ts": "2026-12-29T02:54:41Z",
      "kind": "props",
-     "text": "NBA matchups: 2 games, strongest spots: Miles Bridges ast +8% vs GS; Jarrett Allen pra -7% vs BOS; Devin Booker ast +8% vs GS. Bought prop odds for CLE@BOS (pra, ast, ra, tpm, team totals), GS@PHX (ast, ra, pra, tpm, team totals) (12 credits). Nothing cleared "
+     "text": "NBA matchups: 1 games, strongest spots: Christian Braun tpm -8% vs MIN; Cameron Johnson ra -7% vs MIN; LaMelo Ball ast +7% vs DEN. Bought prop odds for MIN@DEN (tpm, ra, ast, pra, team totals) (7 credits). Nothing cleared the bar."
+    },
+    {
+     "ts": "2026-12-29T02:56:22Z",
+     "kind": "scan",
+     "text": "Scanned basketball_nba (9), icehockey_nhl (11), basketball_ncaab (56), mma_mixed_martial_arts (11), soccer_epl (3), icehockey_sweden_allsvenskan (7), americanfootball_ncaaf (3) for 20 credits. Nothing cleared the bar. Equity $170.64."
     }
    ],
    "curve": [
-    {
-     "ts": "2026-12-27T15:02:01Z",
-     "agent": 132.54,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-12-27T16:20:49Z",
-     "agent": 132.54,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-12-27T18:04:03Z",
-     "agent": 127.54,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-12-27T19:04:42Z",
-     "agent": 127.54,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-12-27T19:38:19Z",
-     "agent": 127.54,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-12-27T19:46:32Z",
-     "agent": 127.54,
-     "you": 125.1
-    },
     {
      "ts": "2026-12-27T20:03:19Z",
      "agent": 133.54,
@@ -1198,6 +1168,36 @@
      "ts": "2026-12-29T00:31:11Z",
      "agent": 175.64,
      "you": 125.1
+    },
+    {
+     "ts": "2026-12-29T01:25:12Z",
+     "agent": 175.64,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-12-29T01:40:14Z",
+     "agent": 170.64,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-12-29T01:53:51Z",
+     "agent": 170.64,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-12-29T02:17:03Z",
+     "agent": 170.64,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-12-29T02:54:41Z",
+     "agent": 170.64,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-12-29T02:56:22Z",
+     "agent": 170.64,
+     "you": 125.1
     }
    ],
    "runs": [
@@ -1232,7 +1232,7 @@
     }
    ],
    "efficiency": 95,
-   "profitability": 41,
+   "profitability": 40,
    "automation": "Full: GitHub Actions scan 3x daily, grade overnight and self-tune; your bets log through GitHub issues",
    "stage": "Testing",
    "stage_note": "Paper money: racing $100 to $1,000"
@@ -1263,7 +1263,7 @@
     "Premium package contents",
     "Burn Heart Cake price"
    ],
-   "age_days": 129.9,
+   "age_days": 130.0,
    "efficiency": 32,
    "profitability": 35,
    "automation": "Netlify forms take orders; site handed off for self-editing",
@@ -1273,7 +1273,7 @@
    "as_of": "2026-07-18",
    "stage": "Parked",
    "blocker": "Polygon.io key needs MacBook",
-   "age_days": 163.9,
+   "age_days": 164.0,
    "efficiency": 15,
    "profitability": 20,
    "automation": "None: never deployed",
@@ -1282,15 +1282,15 @@
  },
  "counts": {
   "high": 2,
-  "med": 2,
+  "med": 3,
   "low": 3
  },
  "health": {
-  "checked": "2026-12-28T20:06-05:00",
+  "checked": "2026-12-28T21:58-05:00",
   "mode": "action",
   "shipping": {
    "last": "2026-12-28T20:06-05:00",
-   "age_hours": 0.0,
+   "age_hours": 1.9,
    "ok": true,
    "summary": "Shipping run: nothing approved (backlog holds only fix-empty-jobs, blocked on the CRON_TOKEN secret). Upkeep check passed (newest upkeep run 7:33 PM Dec 28 was "
   },
@@ -1338,9 +1338,9 @@
     "business": "curiosity",
     "name": "Trading agent race",
     "ok": true,
-    "conclusion": "cancelled",
-    "at": "2026-12-28T21:40:45Z",
-    "url": "https://github.com/TeamComeback/Curiosity/actions/runs/52390375687"
+    "conclusion": "success",
+    "at": "2026-12-29T01:10:18Z",
+    "url": "https://github.com/TeamComeback/Curiosity/actions/runs/52391400857"
    },
    {
     "repo": "Fantasy-Tracker",
@@ -1381,20 +1381,20 @@
    {
     "repo": "Creation",
     "business": "jobs",
+    "name": "HQ data",
+    "ok": true,
+    "conclusion": "success",
+    "at": "2026-12-29T01:07:06Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/52422298842"
+   },
+   {
+    "repo": "Creation",
+    "business": "jobs",
     "name": "Job snapshot",
     "ok": true,
     "conclusion": "success",
     "at": "2026-12-28T23:57:28Z",
     "url": "https://github.com/TeamComeback/Creation/actions/runs/52412609710"
-   },
-   {
-    "repo": "Creation",
-    "business": "jobs",
-    "name": "HQ data",
-    "ok": true,
-    "conclusion": "success",
-    "at": "2026-12-28T22:54:44Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/52403220532"
    },
    {
     "repo": "Perseverance",
