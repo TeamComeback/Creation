@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T07:34-05:00",
+ "updated": "2026-12-29T09:00-05:00",
  "businesses": {
   "curiosity": {
    "start": 1000.0,
@@ -353,7 +353,7 @@
   "nfl": {
    "updated": "2026-12-22",
    "through_week": 15,
-   "age_days": 7.3,
+   "age_days": 7.4,
    "stake": 50.01,
    "payout": 1437.88,
    "slips": [
@@ -681,7 +681,7 @@
   "ingenuity": {
    "generated": "2026-10-25T14:57:58Z",
    "data_through": "2026-09-27",
-   "age_days": 64.9,
+   "age_days": 65.0,
    "datasets": [
     {
      "label": "Batters \u00b7 season",
@@ -731,7 +731,7 @@
    "stage_note": "Feeds the day job search"
   },
   "perseverance": {
-   "updated": "2026-12-29T12:02:41Z",
+   "updated": "2026-12-29T13:00:46Z",
    "age_days": 0.0,
    "start": 100.0,
    "goal": 1000.0,
@@ -1285,11 +1285,11 @@
   "low": 3
  },
  "health": {
-  "checked": "2026-12-29T07:34-05:00",
+  "checked": "2026-12-29T09:00-05:00",
   "mode": "action",
   "shipping": {
    "last": "2026-12-28T20:06-05:00",
-   "age_hours": 11.5,
+   "age_hours": 12.9,
    "ok": true,
    "summary": "Shipping run: nothing approved (backlog holds only fix-empty-jobs, blocked on the CRON_TOKEN secret). Upkeep check passed (newest upkeep run 7:33 PM Dec 28 was "
   },
@@ -1380,20 +1380,20 @@
    {
     "repo": "Creation",
     "business": "jobs",
+    "name": "HQ data",
+    "ok": true,
+    "conclusion": "success",
+    "at": "2026-12-29T12:34:42Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/52521549843"
+   },
+   {
+    "repo": "Creation",
+    "business": "jobs",
     "name": "Job snapshot",
     "ok": true,
     "conclusion": "success",
     "at": "2026-12-29T09:59:55Z",
     "url": "https://github.com/TeamComeback/Creation/actions/runs/52496286719"
-   },
-   {
-    "repo": "Creation",
-    "business": "jobs",
-    "name": "HQ data",
-    "ok": true,
-    "conclusion": "success",
-    "at": "2026-12-29T04:52:09Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/52451889854"
    },
    {
     "repo": "Perseverance",
