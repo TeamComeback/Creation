@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-28T23:51-05:00",
+ "updated": "2026-12-29T07:34-05:00",
  "businesses": {
   "curiosity": {
    "start": 1000.0,
    "goal": 0,
    "updated": "2026-12-28T15:35-05:00",
-   "age_days": 0.3,
+   "age_days": 0.7,
    "pool_now": 1983.62,
    "pool_start": 2000.0,
    "pool_ret": -0.82,
@@ -344,7 +344,7 @@
     "denied": 0,
     "last_denied": null
    },
-   "efficiency": 95,
+   "efficiency": 89,
    "profitability": 68,
    "automation": "Full: GitHub Actions trade, plan and recap on schedule",
    "stage": "Testing",
@@ -353,7 +353,7 @@
   "nfl": {
    "updated": "2026-12-22",
    "through_week": 15,
-   "age_days": 7.0,
+   "age_days": 7.3,
    "stake": 50.01,
    "payout": 1437.88,
    "slips": [
@@ -681,7 +681,7 @@
   "ingenuity": {
    "generated": "2026-10-25T14:57:58Z",
    "data_through": "2026-09-27",
-   "age_days": 64.6,
+   "age_days": 64.9,
    "datasets": [
     {
      "label": "Batters \u00b7 season",
@@ -731,22 +731,22 @@
    "stage_note": "Feeds the day job search"
   },
   "perseverance": {
-   "updated": "2026-12-29T04:46:33Z",
+   "updated": "2026-12-29T12:02:41Z",
    "age_days": 0.0,
    "start": 100.0,
    "goal": 1000.0,
    "run": 3,
    "agent": {
-    "equity": 170.64,
-    "bets": 317,
+    "equity": 145.64,
+    "bets": 322,
     "won": 99,
-    "lost": 197,
+    "lost": 202,
     "push": 21,
-    "roi": -0.0487,
-    "clv": 0.0115,
-    "open": 15,
-    "profit": -85.35,
-    "staked": 1750.79
+    "roi": -0.0621,
+    "clv": 0.0111,
+    "open": 12,
+    "profit": -110.35,
+    "staked": 1775.79
    },
    "you": {
     "equity": 125.1,
@@ -778,12 +778,11 @@
     "matchup_strength": 1.0
    },
    "paused": [
-    "value_dog",
     "matchup_under"
    ],
    "weights": {
-    "value_fav": 1.18,
-    "value_dog": 1.226,
+    "value_fav": 1.082,
+    "value_dog": 1.169,
     "longshot": 0.937,
     "arb": 1.088,
     "parlay_ev": 0.846,
@@ -791,22 +790,10 @@
     "matchup_under": 0.3
    },
    "strategist_on": false,
-   "credits": 9629,
+   "credits": 9410,
    "credits_monthly": 20000,
-   "per_scan": 176,
+   "per_scan": 0,
    "open_bets": [
-    {
-     "what": "Cleveland Cavaliers",
-     "odds": 360,
-     "book": "betrivers",
-     "game": "Cleveland Cavaliers @ Boston Celtics",
-     "stake": 5.0,
-     "profit": null,
-     "status": "open",
-     "playbook": "value_dog",
-     "ev": 0.0604,
-     "start": "2026-12-29T01:10:00Z"
-    },
     {
      "what": "Draw",
      "odds": 350,
@@ -856,18 +843,6 @@
      "start": "2026-12-30T02:50:00Z"
     },
     {
-     "what": "Buffalo Sabres",
-     "odds": -112,
-     "book": "betrivers",
-     "game": "Detroit Red Wings @ Buffalo Sabres",
-     "stake": 5.0,
-     "profit": null,
-     "status": "open",
-     "playbook": "value_fav",
-     "ev": 0.0069,
-     "start": "2026-12-29T00:10:00Z"
-    },
-    {
      "what": "2-leg parlay",
      "odds": 470,
      "book": "betrivers",
@@ -890,9 +865,69 @@
      "playbook": "longshot",
      "ev": 0.0263,
      "start": "2026-12-30T01:10:00Z"
+    },
+    {
+     "what": "Memphis Grizzlies",
+     "odds": 175,
+     "book": "betrivers",
+     "game": "San Antonio Spurs @ Memphis Grizzlies",
+     "stake": 5.72,
+     "profit": null,
+     "status": "open",
+     "playbook": "arb",
+     "ev": 0.0114,
+     "start": "2026-12-30T01:10:00Z"
+    },
+    {
+     "what": "San Antonio Spurs",
+     "odds": -167,
+     "book": "fanduel",
+     "game": "San Antonio Spurs @ Memphis Grizzlies",
+     "stake": 9.82,
+     "profit": null,
+     "status": "open",
+     "playbook": "arb",
+     "ev": 0.0114,
+     "start": "2026-12-30T01:10:00Z"
     }
    ],
    "recent": [
+    {
+     "what": "Buffalo Sabres",
+     "odds": -112,
+     "book": "betrivers",
+     "game": "Detroit Red Wings @ Buffalo Sabres",
+     "stake": 5.0,
+     "profit": -5.0,
+     "status": "lost",
+     "playbook": "value_fav",
+     "ev": 0.0069,
+     "start": "2026-12-29T00:10:00Z"
+    },
+    {
+     "what": "Cleveland Cavaliers",
+     "odds": 360,
+     "book": "betrivers",
+     "game": "Cleveland Cavaliers @ Boston Celtics",
+     "stake": 5.0,
+     "profit": -5.0,
+     "status": "lost",
+     "playbook": "value_dog",
+     "ev": 0.0604,
+     "start": "2026-12-29T01:10:00Z"
+    },
+    {
+     "what": "New York Giants",
+     "odds": 270,
+     "book": "fanduel",
+     "game": "New York Giants @ Detroit Lions",
+     "stake": 5.0,
+     "profit": -5.0,
+     "status": "lost",
+     "playbook": "value_dog",
+     "ev": 0.011,
+     "start": "2026-12-29T01:15:00Z"
+    },
     {
      "what": "Lule\u00e5 HF",
      "odds": 100,
@@ -928,82 +963,41 @@
      "playbook": "value_dog",
      "ev": 0.061,
      "start": "2026-12-28T18:00:00Z"
-    },
-    {
-     "what": "2-leg parlay",
-     "odds": 330,
-     "book": "kalshi",
-     "game": "Charleston Southern Buccaneers @ Old Dominion Monarchs",
-     "stake": 5.0,
-     "profit": -5.0,
-     "status": "lost",
-     "playbook": "parlay_ev",
-     "ev": 0.0277,
-     "start": "2026-12-28T22:00:00Z"
-    },
-    {
-     "what": "Charlotte Hornets",
-     "odds": 360,
-     "book": "betrivers",
-     "game": "Charlotte Hornets @ Miami Heat",
-     "stake": 5.0,
-     "profit": 18.0,
-     "status": "won",
-     "playbook": "value_dog",
-     "ev": 0.0273,
-     "start": "2026-12-27T23:10:00Z"
-    },
-    {
-     "what": "Indiana Pacers",
-     "odds": 460,
-     "book": "betrivers",
-     "game": "Indiana Pacers @ Denver Nuggets",
-     "stake": 5.0,
-     "profit": -5.0,
-     "status": "lost",
-     "playbook": "longshot",
-     "ev": 0.0629,
-     "start": "2026-12-28T01:10:00Z"
     }
    ],
    "journal": [
     {
-     "ts": "2026-12-29T02:17:03Z",
-     "kind": "props",
-     "text": "NBA matchups: 1 games, strongest spots: Christian Braun tpm -8% vs MIN; Cameron Johnson ra -7% vs MIN; LaMelo Ball ast +7% vs DEN. Bought prop odds for MIN@DEN (tpm, ra, ast, pra, team totals) (7 credits). Nothing cleared the bar."
+     "ts": "2026-12-29T04:56:05Z",
+     "kind": "adapt",
+     "text": "Bringing back the value_dog playbook."
     },
     {
-     "ts": "2026-12-29T02:54:41Z",
-     "kind": "props",
-     "text": "NBA matchups: 1 games, strongest spots: Christian Braun tpm -8% vs MIN; Cameron Johnson ra -7% vs MIN; LaMelo Ball ast +7% vs DEN. Bought prop odds for MIN@DEN (tpm, ra, ast, pra, team totals) (7 credits). Nothing cleared the bar."
-    },
-    {
-     "ts": "2026-12-29T02:56:22Z",
+     "ts": "2026-12-29T04:56:09Z",
      "kind": "scan",
-     "text": "Scanned basketball_nba (9), icehockey_nhl (11), basketball_ncaab (56), mma_mixed_martial_arts (11), soccer_epl (3), icehockey_sweden_allsvenskan (7), americanfootball_ncaaf (3) for 20 credits. Nothing cleared the bar. Equity $170.64."
+     "text": "Scanned basketball_nba (9), icehockey_nhl (11), basketball_ncaab (55), soccer_epl (3), mma_mixed_martial_arts (11), soccer_england_league2 (12), soccer_england_league1 (12), americanfootball_ncaaf (4) for 29 credits. Placed 2: Memphis Grizzlies @ +175 (BetRive"
     },
     {
-     "ts": "2026-12-29T03:08:43Z",
-     "kind": "props",
-     "text": "NBA matchups: 1 games, strongest spots: Christian Braun tpm -8% vs MIN; Cameron Johnson ra -7% vs MIN; LaMelo Ball ast +7% vs DEN. Bought prop odds for MIN@DEN (tpm, ra, ast, pra, team totals) (7 credits). Nothing cleared the bar."
-    },
-    {
-     "ts": "2026-12-29T03:24:29Z",
+     "ts": "2026-12-29T05:03:33Z",
      "kind": "research",
-     "text": "Research refresh for Mon Dec 28: 4 games, 96 players projected, lineups for 4 games."
+     "text": "Research refresh for Tue Dec 29: 9 games, 223 players projected, lineups for 4 games."
     },
     {
-     "ts": "2026-12-29T04:45:53Z",
+     "ts": "2026-12-29T08:49:36Z",
      "kind": "research",
-     "text": "Research refresh for Mon Dec 28: 4 games, 98 players projected, lineups for 4 games."
+     "text": "Research refresh for Tue Dec 29: 9 games, 214 players projected, lineups for 9 games."
+    },
+    {
+     "ts": "2026-12-29T09:00:43Z",
+     "kind": "research",
+     "text": "Backtester (0 credits): Agent's bets: 306 of 323 settled legs have a closing price; average CLV +1.1% (beating the close). Prop model side, 7721 lines: CLV -3.9% on average, positive on 7%; the market moved toward the model 57% of the time it moved (3560 lines"
+    },
+    {
+     "ts": "2026-12-29T12:01:03Z",
+     "kind": "research",
+     "text": "Research refresh for Tue Dec 29: 9 games, 214 players projected, lineups for 9 games."
     }
    ],
    "curve": [
-    {
-     "ts": "2026-12-27T20:15:36Z",
-     "agent": 133.54,
-     "you": 125.1
-    },
     {
      "ts": "2026-12-27T21:41:06Z",
      "agent": 123.54,
@@ -1198,6 +1192,11 @@
      "ts": "2026-12-29T03:08:43Z",
      "agent": 170.64,
      "you": 125.1
+    },
+    {
+     "ts": "2026-12-29T04:56:09Z",
+     "agent": 145.64,
+     "you": 125.1
     }
    ],
    "runs": [
@@ -1232,7 +1231,7 @@
     }
    ],
    "efficiency": 95,
-   "profitability": 40,
+   "profitability": 38,
    "automation": "Full: GitHub Actions scan 3x daily, grade overnight and self-tune; your bets log through GitHub issues",
    "stage": "Testing",
    "stage_note": "Paper money: racing $100 to $1,000"
@@ -1263,7 +1262,7 @@
     "Premium package contents",
     "Burn Heart Cake price"
    ],
-   "age_days": 130.0,
+   "age_days": 130.4,
    "efficiency": 32,
    "profitability": 35,
    "automation": "Netlify forms take orders; site handed off for self-editing",
@@ -1273,7 +1272,7 @@
    "as_of": "2026-07-18",
    "stage": "Parked",
    "blocker": "Polygon.io key needs MacBook",
-   "age_days": 164.0,
+   "age_days": 164.4,
    "efficiency": 15,
    "profitability": 20,
    "automation": "None: never deployed",
@@ -1286,11 +1285,11 @@
   "low": 3
  },
  "health": {
-  "checked": "2026-12-28T23:51-05:00",
+  "checked": "2026-12-29T07:34-05:00",
   "mode": "action",
   "shipping": {
    "last": "2026-12-28T20:06-05:00",
-   "age_hours": 3.8,
+   "age_hours": 11.5,
    "ok": true,
    "summary": "Shipping run: nothing approved (backlog holds only fix-empty-jobs, blocked on the CRON_TOKEN secret). Upkeep check passed (newest upkeep run 7:33 PM Dec 28 was "
   },
@@ -1339,8 +1338,8 @@
     "name": "Trading agent race",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-29T04:15:04Z",
-    "url": "https://github.com/TeamComeback/Curiosity/actions/runs/52447179989"
+    "at": "2026-12-29T07:13:33Z",
+    "url": "https://github.com/TeamComeback/Curiosity/actions/runs/52470849443"
    },
    {
     "repo": "Fantasy-Tracker",
@@ -1381,20 +1380,20 @@
    {
     "repo": "Creation",
     "business": "jobs",
-    "name": "HQ data",
+    "name": "Job snapshot",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-29T04:02:24Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/52445513533"
+    "at": "2026-12-29T09:59:55Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/52496286719"
    },
    {
     "repo": "Creation",
     "business": "jobs",
-    "name": "Job snapshot",
+    "name": "HQ data",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-28T23:57:28Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/52412609710"
+    "at": "2026-12-29T04:52:09Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/52451889854"
    },
    {
     "repo": "Perseverance",
