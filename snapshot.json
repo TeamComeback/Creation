@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T21:41-05:00",
+ "updated": "2026-12-29T22:41-05:00",
  "businesses": {
   "curiosity": {
    "start": 1000.0,
@@ -731,7 +731,7 @@
    "stage_note": "Feeds the day job search"
   },
   "perseverance": {
-   "updated": "2026-12-30T02:28:55Z",
+   "updated": "2026-12-30T03:39:03Z",
    "age_days": 0.0,
    "start": 100.0,
    "goal": 1000.0,
@@ -743,7 +743,7 @@
     "lost": 206,
     "push": 21,
     "roi": -0.0539,
-    "clv": 0.0119,
+    "clv": 0.0115,
     "open": 13,
     "profit": -97.35,
     "staked": 1805.79
@@ -790,9 +790,9 @@
     "matchup_under": 0.3
    },
    "strategist_on": false,
-   "credits": 6225,
+   "credits": 5944,
    "credits_monthly": 20000,
-   "per_scan": 400,
+   "per_scan": 90,
    "open_bets": [
     {
      "what": "San Antonio Spurs",
@@ -967,52 +967,37 @@
    ],
    "journal": [
     {
-     "ts": "2026-12-30T01:22:55Z",
-     "kind": "research",
-     "text": "Research refresh for Tue Dec 29: 9 games, 218 players projected, lineups for 9 games."
-    },
-    {
-     "ts": "2026-12-30T01:24:56Z",
-     "kind": "scan",
-     "text": "Scanned soccer_epl (7), icehockey_nhl (9), basketball_nba (4), basketball_ncaab (57), icehockey_sweden_hockey_league (6), mma_mixed_martial_arts (2), americanfootball_ncaaf (4) for 20 credits. Nothing cleared the bar. Equity $158.64."
-    },
-    {
-     "ts": "2026-12-30T01:40:49Z",
+     "ts": "2026-12-30T02:28:33Z",
      "kind": "props",
      "text": "NBA matchups: 2 games, strongest spots: Tyrese Maxey ast +10% vs SAC; Sidy Cissoko tpm -8% vs BKN; Day'Ron Sharpe pra +8% vs POR. Bought prop odds for PHI@SAC (ast, pra, ra, tpm, team totals), BKN@POR (tpm, pra, ra, ast, team totals) (12 credits). Nothing clea"
     },
     {
-     "ts": "2026-12-30T01:42:09Z",
+     "ts": "2026-12-30T02:30:53Z",
+     "kind": "research",
+     "text": "Research refresh for Tue Dec 29: 9 games, 219 players projected, lineups for 9 games."
+    },
+    {
+     "ts": "2026-12-30T02:41:13Z",
+     "kind": "props",
+     "text": "NBA matchups: 2 games, strongest spots: Tyrese Maxey ast +10% vs SAC; Sidy Cissoko tpm -8% vs BKN; Day'Ron Sharpe pra +8% vs POR. Bought prop odds for PHI@SAC (ast, pra, ra, tpm, team totals), BKN@POR (tpm, pra, ra, ast, team totals) (12 credits). Nothing clea"
+    },
+    {
+     "ts": "2026-12-30T02:45:57Z",
      "kind": "research",
      "text": "Research refresh for Tue Dec 29: 9 games, 218 players projected, lineups for 9 games."
     },
     {
-     "ts": "2026-12-30T02:19:45Z",
+     "ts": "2026-12-30T02:55:26Z",
      "kind": "props",
      "text": "NBA matchups: 1 games, strongest spots: Austin Reaves ra -12% vs HOU; Luka Doncic ra -11% vs HOU; Walker Kessler ra -9% vs HOU. Bought prop odds for HOU@LAL (ra, pra, ast, tpm, team totals) (7 credits). Nothing cleared the bar."
     },
     {
-     "ts": "2026-12-30T02:28:33Z",
+     "ts": "2026-12-30T03:09:48Z",
      "kind": "props",
-     "text": "NBA matchups: 2 games, strongest spots: Tyrese Maxey ast +10% vs SAC; Sidy Cissoko tpm -8% vs BKN; Day'Ron Sharpe pra +8% vs POR. Bought prop odds for PHI@SAC (ast, pra, ra, tpm, team totals), BKN@POR (tpm, pra, ra, ast, team totals) (12 credits). Nothing clea"
+     "text": "NBA matchups: 1 games, strongest spots: Austin Reaves ra -12% vs HOU; Luka Doncic ra -11% vs HOU; Walker Kessler ra -9% vs HOU. Bought prop odds for HOU@LAL (ra, pra, ast, tpm, team totals) (7 credits). Nothing cleared the bar."
     }
    ],
    "curve": [
-    {
-     "ts": "2026-12-28T04:08:47Z",
-     "agent": 160.24,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-12-28T08:00:44Z",
-     "agent": 160.24,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-12-28T11:00:52Z",
-     "agent": 160.24,
-     "you": 125.1
-    },
     {
      "ts": "2026-12-28T15:00:46Z",
      "agent": 160.24,
@@ -1197,6 +1182,21 @@
      "ts": "2026-12-30T02:28:33Z",
      "agent": 158.64,
      "you": 125.1
+    },
+    {
+     "ts": "2026-12-30T02:41:13Z",
+     "agent": 158.64,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-12-30T02:55:26Z",
+     "agent": 158.64,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-12-30T03:09:48Z",
+     "agent": 158.64,
+     "you": 125.1
     }
    ],
    "runs": [
@@ -1262,7 +1262,7 @@
     "Premium package contents",
     "Burn Heart Cake price"
    ],
-   "age_days": 130.9,
+   "age_days": 131.0,
    "efficiency": 32,
    "profitability": 35,
    "automation": "Netlify forms take orders; site handed off for self-editing",
@@ -1272,7 +1272,7 @@
    "as_of": "2026-07-18",
    "stage": "Parked",
    "blocker": "Polygon.io key needs MacBook",
-   "age_days": 164.9,
+   "age_days": 165.0,
    "efficiency": 15,
    "profitability": 20,
    "automation": "None: never deployed",
@@ -1285,11 +1285,11 @@
   "low": 3
  },
  "health": {
-  "checked": "2026-12-29T21:41-05:00",
+  "checked": "2026-12-29T22:41-05:00",
   "mode": "action",
   "shipping": {
    "last": "2026-12-29T20:06-05:00",
-   "age_hours": 1.6,
+   "age_hours": 2.6,
    "ok": true,
    "summary": "Shipping run: nothing approved (backlog holds only fix-empty-jobs, blocked on the CRON_TOKEN secret). Upkeep check passed (newest upkeep run 7:33 PM Dec 29 was "
   },
@@ -1383,8 +1383,8 @@
     "name": "HQ data",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-30T01:06:36Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/52651554491"
+    "at": "2026-12-30T02:42:29Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/52664899633"
    },
    {
     "repo": "Creation",
