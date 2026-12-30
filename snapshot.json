@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-29T22:47-05:00",
+ "updated": "2026-12-30T06:53-05:00",
  "businesses": {
   "curiosity": {
    "start": 1000.0,
    "goal": 0,
    "updated": "2026-12-29T15:35-05:00",
-   "age_days": 0.3,
+   "age_days": 0.6,
    "pool_now": 1978.72,
    "pool_start": 2000.0,
    "pool_ret": -1.06,
@@ -344,7 +344,7 @@
     "denied": 0,
     "last_denied": null
    },
-   "efficiency": 95,
+   "efficiency": 90,
    "profitability": 68,
    "automation": "Full: GitHub Actions trade, plan and recap on schedule",
    "stage": "Testing",
@@ -353,7 +353,7 @@
   "nfl": {
    "updated": "2026-12-29",
    "through_week": 16,
-   "age_days": 0.9,
+   "age_days": 1.3,
    "stake": 50.01,
    "payout": 1437.88,
    "slips": [
@@ -672,7 +672,7 @@
      "health": 58
     }
    ],
-   "efficiency": 72,
+   "efficiency": 70,
    "profitability": 50,
    "automation": "Partial: weekly stats entered by hand, site publishes from data.json",
    "stage": "Live bets",
@@ -681,7 +681,7 @@
   "ingenuity": {
    "generated": "2026-10-25T14:57:58Z",
    "data_through": "2026-09-27",
-   "age_days": 65.5,
+   "age_days": 65.9,
    "datasets": [
     {
      "label": "Batters \u00b7 season",
@@ -731,7 +731,7 @@
    "stage_note": "Feeds the day job search"
   },
   "perseverance": {
-   "updated": "2026-12-30T03:42:16Z",
+   "updated": "2026-12-30T11:00:47Z",
    "age_days": 0.0,
    "start": 100.0,
    "goal": 1000.0,
@@ -743,7 +743,7 @@
     "lost": 207,
     "push": 21,
     "roi": -0.0565,
-    "clv": 0.0116,
+    "clv": 0.0115,
     "open": 12,
     "profit": -102.35,
     "staked": 1810.79
@@ -790,9 +790,9 @@
     "matchup_under": 0.3
    },
    "strategist_on": false,
-   "credits": 5925,
+   "credits": 5396,
    "credits_monthly": 20000,
-   "per_scan": 81,
+   "per_scan": 0,
    "open_bets": [
     {
      "what": "Memphis Grizzlies",
@@ -967,34 +967,34 @@
    ],
    "journal": [
     {
-     "ts": "2026-12-30T02:45:57Z",
+     "ts": "2026-12-30T05:11:16Z",
      "kind": "research",
-     "text": "Research refresh for Tue Dec 29: 9 games, 218 players projected, lineups for 9 games."
+     "text": "Research refresh for Wed Dec 30: 6 games, 144 players projected, lineups for 9 games."
     },
     {
-     "ts": "2026-12-30T02:55:26Z",
-     "kind": "props",
-     "text": "NBA matchups: 1 games, strongest spots: Austin Reaves ra -12% vs HOU; Luka Doncic ra -11% vs HOU; Walker Kessler ra -9% vs HOU. Bought prop odds for HOU@LAL (ra, pra, ast, tpm, team totals) (7 credits). Nothing cleared the bar."
-    },
-    {
-     "ts": "2026-12-30T03:09:48Z",
-     "kind": "props",
-     "text": "NBA matchups: 1 games, strongest spots: Austin Reaves ra -12% vs HOU; Luka Doncic ra -11% vs HOU; Walker Kessler ra -9% vs HOU. Bought prop odds for HOU@LAL (ra, pra, ast, tpm, team totals) (7 credits). Nothing cleared the bar."
-    },
-    {
-     "ts": "2026-12-30T03:39:47Z",
+     "ts": "2026-12-30T05:12:29Z",
      "kind": "research",
-     "text": "Research refresh for Tue Dec 29: 9 games, 218 players projected, lineups for 9 games."
+     "text": "Self-checks pass again: DraftKings lines, Sims for every game, Slate date recovered."
     },
     {
-     "ts": "2026-12-30T03:42:12Z",
-     "kind": "result",
-     "text": "LOST -$5.00: Rutgers Scarlet Knights @ +360 (BetRivers) \u2014 LOST: Rutgers Scarlet Knights lost by 16 [beat-closing-line, underdog-lost]"
+     "ts": "2026-12-30T06:00:55Z",
+     "kind": "research",
+     "text": "Research refresh for Wed Dec 30: 6 games, 142 players projected, lineups for 9 games."
     },
     {
-     "ts": "2026-12-30T03:42:16Z",
-     "kind": "scan",
-     "text": "Scanned soccer_epl (7), basketball_nba (5), icehockey_nhl (5), basketball_ncaab (43), mma_mixed_martial_arts (2), americanfootball_ncaaf (3) for 19 credits. Nothing cleared the bar. Equity $153.64."
+     "ts": "2026-12-30T06:11:00Z",
+     "kind": "research",
+     "text": "Research refresh for Wed Dec 30: 6 games, 144 players projected, lineups for 9 games."
+    },
+    {
+     "ts": "2026-12-30T08:37:19Z",
+     "kind": "research",
+     "text": "Research refresh for Wed Dec 30: 6 games, 138 players projected, lineups for 6 games."
+    },
+    {
+     "ts": "2026-12-30T09:00:39Z",
+     "kind": "research",
+     "text": "Backtester (0 credits): Agent's bets: 313 of 331 settled legs have a closing price; average CLV +1.1% (beating the close). Prop model side, 7721 lines: CLV -3.9% on average, positive on 7%; the market moved toward the model 57% of the time it moved (3560 lines"
     }
    ],
    "curve": [
@@ -1262,7 +1262,7 @@
     "Premium package contents",
     "Burn Heart Cake price"
    ],
-   "age_days": 131.0,
+   "age_days": 131.3,
    "efficiency": 32,
    "profitability": 35,
    "automation": "Netlify forms take orders; site handed off for self-editing",
@@ -1272,7 +1272,7 @@
    "as_of": "2026-07-18",
    "stage": "Parked",
    "blocker": "Polygon.io key needs MacBook",
-   "age_days": 165.0,
+   "age_days": 165.3,
    "efficiency": 15,
    "profitability": 20,
    "automation": "None: never deployed",
@@ -1285,11 +1285,11 @@
   "low": 3
  },
  "health": {
-  "checked": "2026-12-29T22:47-05:00",
+  "checked": "2026-12-30T06:53-05:00",
   "mode": "action",
   "shipping": {
    "last": "2026-12-29T20:06-05:00",
-   "age_hours": 2.7,
+   "age_hours": 10.8,
    "ok": true,
    "summary": "Shipping run: nothing approved (backlog holds only fix-empty-jobs, blocked on the CRON_TOKEN secret). Upkeep check passed (newest upkeep run 7:33 PM Dec 29 was "
   },
@@ -1338,8 +1338,8 @@
     "name": "Trading agent race",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-30T01:10:54Z",
-    "url": "https://github.com/TeamComeback/Curiosity/actions/runs/52649050885"
+    "at": "2026-12-30T06:34:59Z",
+    "url": "https://github.com/TeamComeback/Curiosity/actions/runs/52695728003"
    },
    {
     "repo": "Fantasy-Tracker",
@@ -1380,20 +1380,20 @@
    {
     "repo": "Creation",
     "business": "jobs",
+    "name": "HQ data",
+    "ok": true,
+    "conclusion": "success",
+    "at": "2026-12-30T03:47:24Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/52673731617"
+   },
+   {
+    "repo": "Creation",
+    "business": "jobs",
     "name": "Job snapshot",
     "ok": true,
     "conclusion": "success",
     "at": "2026-12-30T03:43:32Z",
     "url": "https://github.com/TeamComeback/Creation/actions/runs/52673226194"
-   },
-   {
-    "repo": "Creation",
-    "business": "jobs",
-    "name": "HQ data",
-    "ok": true,
-    "conclusion": "success",
-    "at": "2026-12-30T03:41:59Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/52672959607"
    },
    {
     "repo": "Perseverance",
