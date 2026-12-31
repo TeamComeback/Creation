@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-30T15:27-05:00",
+ "updated": "2026-12-30T20:03-05:00",
  "businesses": {
   "curiosity": {
    "start": 1000.0,
    "goal": 0,
-   "updated": "2026-12-30T15:05-05:00",
-   "age_days": 0.0,
-   "pool_now": 1963.88,
+   "updated": "2026-12-30T15:35-05:00",
+   "age_days": 0.2,
+   "pool_now": 1966.76,
    "pool_start": 2000.0,
-   "pool_ret": -1.81,
-   "spy_ret": -5.84,
-   "edge": 4.03,
+   "pool_ret": -1.66,
+   "spy_ret": -5.63,
+   "edge": 3.97,
    "leader": {
     "name": "Rapid Fire Trading",
-    "equity": 992.5,
-    "ret_pct": -0.75,
+    "equity": 993.62,
+    "ret_pct": -0.64,
     "progress_pct": null,
     "days_to_goal": null
    },
@@ -22,7 +22,7 @@
     {
      "id": "trend",
      "name": "Trend Co.",
-     "equity": 525.26,
+     "equity": 526.88,
      "status": "active",
      "progress_pct": null,
      "open": 3,
@@ -31,14 +31,14 @@
      "max_dd_pct": 61.1,
      "competing": false,
      "exhibition": true,
-     "risk_adj": -0.78,
-     "ret_pct": -47.47,
+     "risk_adj": -0.77,
+     "ret_pct": -47.31,
      "note": "No candidates today and no 40-day breakouts on 1.2x+ volume. Holding FTNT, FFIV, and RBLX to their default stops and keeping settled cash for the next valid setup."
     },
     {
      "id": "meanrev",
      "name": "Snapback Partners",
-     "equity": 971.38,
+     "equity": 973.14,
      "status": "active",
      "progress_pct": null,
      "open": 0,
@@ -47,8 +47,8 @@
      "max_dd_pct": 6.3,
      "competing": true,
      "exhibition": false,
-     "risk_adj": -0.45,
-     "ret_pct": -2.86,
+     "risk_adj": -0.42,
+     "ret_pct": -2.69,
      "note": "INDA fails the 0.8:1 reward-to-risk floor (about 0.52:1) and sits in an avoided sector. ICE and CME have no live candidate or fresh RSI(2) trigger, so stay flat on $197.86 settled cash and let SPY core carry the book."
     },
     {
@@ -70,7 +70,7 @@
     {
      "id": "baseline",
      "name": "Index Booth (SPY)",
-     "equity": 941.59,
+     "equity": 943.71,
      "status": "active",
      "progress_pct": null,
      "open": 3,
@@ -79,14 +79,14 @@
      "max_dd_pct": 11.0,
      "competing": false,
      "exhibition": false,
-     "risk_adj": -0.53,
-     "ret_pct": -5.84,
+     "risk_adj": -0.51,
+     "ret_pct": -5.63,
      "note": ""
     },
     {
      "id": "monkey",
      "name": "Monkey Business",
-     "equity": 844.97,
+     "equity": 845.41,
      "status": "active",
      "progress_pct": null,
      "open": 1,
@@ -96,7 +96,7 @@
      "competing": false,
      "exhibition": false,
      "risk_adj": -0.8,
-     "ret_pct": -15.5,
+     "ret_pct": -15.46,
      "note": ""
     },
     {
@@ -118,7 +118,7 @@
     {
      "id": "scalper",
      "name": "Rapid Fire Trading",
-     "equity": 992.5,
+     "equity": 993.62,
      "status": "active",
      "progress_pct": null,
      "open": 0,
@@ -127,8 +127,8 @@
      "max_dd_pct": 1.5,
      "competing": true,
      "exhibition": false,
-     "risk_adj": -0.15,
-     "ret_pct": -0.75,
+     "risk_adj": -0.13,
+     "ret_pct": -0.64,
      "note": "[weekly] [weekly] No retune at 26 closed trades (win rate 50%, avg win 0.46 vs avg loss -0.42, week -$1.98). Most exits are time limits near 0%, and stops slip about 0.05% past the 0.3% setting. Losses come mostly from a few stop-outs (MU -"
     },
     {
@@ -325,16 +325,16 @@
     },
     {
      "date": "2026-12-30",
-     "racing": 1963.88,
-     "leader": 992.5,
-     "spy": 941.59
+     "racing": 1966.76,
+     "leader": 993.62,
+     "spy": 943.71
     }
    ],
    "health_ok": true,
    "health_bad": [],
    "regime": {
     "trend": "down",
-    "vs200": -1.3,
+    "vs200": -1.1,
     "radar": 38,
     "tier": "calm"
    },
@@ -344,7 +344,7 @@
     "denied": 0,
     "last_denied": null
    },
-   "efficiency": 100,
+   "efficiency": 96,
    "profitability": 70,
    "automation": "Full: GitHub Actions trade, plan and recap on schedule",
    "stage": "Testing",
@@ -353,7 +353,7 @@
   "nfl": {
    "updated": "2026-12-29",
    "through_week": 16,
-   "age_days": 1.6,
+   "age_days": 1.8,
    "stake": 50.01,
    "payout": 1437.88,
    "slips": [
@@ -672,7 +672,7 @@
      "health": 58
     }
    ],
-   "efficiency": 68,
+   "efficiency": 66,
    "profitability": 50,
    "automation": "Partial: weekly stats entered by hand, site publishes from data.json",
    "stage": "Live bets",
@@ -681,7 +681,7 @@
   "ingenuity": {
    "generated": "2026-10-25T14:57:58Z",
    "data_through": "2026-09-27",
-   "age_days": 66.2,
+   "age_days": 66.4,
    "datasets": [
     {
      "label": "Batters \u00b7 season",
@@ -731,22 +731,22 @@
    "stage_note": "Feeds the day job search"
   },
   "perseverance": {
-   "updated": "2026-12-30T20:15:34Z",
+   "updated": "2026-12-31T00:59:07Z",
    "age_days": 0.0,
    "start": 100.0,
    "goal": 1000.0,
    "run": 3,
    "agent": {
-    "equity": 143.81,
-    "bets": 335,
+    "equity": 128.81,
+    "bets": 339,
     "won": 103,
-    "lost": 211,
-    "push": 21,
-    "roi": -0.0608,
-    "clv": 0.0112,
-    "open": 9,
-    "profit": -112.18,
-    "staked": 1846.33
+    "lost": 214,
+    "push": 22,
+    "roi": -0.0681,
+    "clv": 0.0113,
+    "open": 7,
+    "profit": -127.18,
+    "staked": 1866.33
    },
    "you": {
     "equity": 125.1,
@@ -782,17 +782,17 @@
    ],
    "weights": {
     "value_fav": 1.043,
-    "value_dog": 1.245,
-    "longshot": 0.872,
+    "value_dog": 1.205,
+    "longshot": 0.854,
     "arb": 1.083,
     "parlay_ev": 0.697,
     "matchup_over": 0.857,
     "matchup_under": 0.3
    },
    "strategist_on": false,
-   "credits": 5148,
+   "credits": 3555,
    "credits_monthly": 20000,
-   "per_scan": 0,
+   "per_scan": 174,
    "open_bets": [
     {
      "what": "Morehead St Eagles",
@@ -817,42 +817,6 @@
      "playbook": "value_dog",
      "ev": 0.1109,
      "start": "2026-12-31T01:00:00Z"
-    },
-    {
-     "what": "California Golden Bears",
-     "odds": 220,
-     "book": "hardrockbet",
-     "game": "California Golden Bears @ North Carolina Tar Heels",
-     "stake": 5.0,
-     "profit": null,
-     "status": "open",
-     "playbook": "value_dog",
-     "ev": 0.0692,
-     "start": "2026-12-30T21:00:00Z"
-    },
-    {
-     "what": "Fulham",
-     "odds": 650,
-     "book": "betrivers",
-     "game": "Arsenal @ Fulham",
-     "stake": 5.0,
-     "profit": null,
-     "status": "open",
-     "playbook": "longshot",
-     "ev": 0.0942,
-     "start": "2026-12-30T19:30:00Z"
-    },
-    {
-     "what": "Louisville Cardinals",
-     "odds": 420,
-     "book": "fanduel",
-     "game": "Louisville Cardinals @ Auburn Tigers",
-     "stake": 5.0,
-     "profit": null,
-     "status": "open",
-     "playbook": "value_dog",
-     "ev": 0.0536,
-     "start": "2026-12-30T16:30:00Z"
     },
     {
      "what": "Under 114.5",
@@ -889,9 +853,69 @@
      "playbook": "arb",
      "ev": 0.0082,
      "start": "2026-12-30T23:00:00Z"
+    },
+    {
+     "what": "Baltimore Ravens",
+     "odds": 530,
+     "book": "fanduel",
+     "game": "Baltimore Ravens @ Cincinnati Bengals",
+     "stake": 5.0,
+     "profit": null,
+     "status": "open",
+     "playbook": "longshot",
+     "ev": 0.1042,
+     "start": "2027-01-01T01:16:00Z"
+    },
+    {
+     "what": "Charlotte Hornets",
+     "odds": 337,
+     "book": "polymarket_us",
+     "game": "San Antonio Spurs @ Charlotte Hornets",
+     "stake": 5.0,
+     "profit": null,
+     "status": "open",
+     "playbook": "value_dog",
+     "ev": 0.082,
+     "start": "2026-12-31T18:10:00Z"
     }
    ],
    "recent": [
+    {
+     "what": "Louisville Cardinals",
+     "odds": 420,
+     "book": "fanduel",
+     "game": "Louisville Cardinals @ Auburn Tigers",
+     "stake": 5.0,
+     "profit": -5.0,
+     "status": "lost",
+     "playbook": "value_dog",
+     "ev": 0.0536,
+     "start": "2026-12-30T16:30:00Z"
+    },
+    {
+     "what": "Fulham",
+     "odds": 650,
+     "book": "betrivers",
+     "game": "Arsenal @ Fulham",
+     "stake": 5.0,
+     "profit": -5.0,
+     "status": "lost",
+     "playbook": "longshot",
+     "ev": 0.0942,
+     "start": "2026-12-30T19:30:00Z"
+    },
+    {
+     "what": "California Golden Bears",
+     "odds": 220,
+     "book": "hardrockbet",
+     "game": "California Golden Bears @ North Carolina Tar Heels",
+     "stake": 5.0,
+     "profit": -5.0,
+     "status": "lost",
+     "playbook": "value_dog",
+     "ev": 0.0692,
+     "start": "2026-12-30T21:00:00Z"
+    },
     {
      "what": "Rutgers Scarlet Knights",
      "odds": 360,
@@ -927,137 +951,41 @@
      "playbook": "arb",
      "ev": 0.0114,
      "start": "2026-12-30T01:10:00Z"
-    },
-    {
-     "what": "Memphis Grizzlies",
-     "odds": 175,
-     "book": "betrivers",
-     "game": "San Antonio Spurs @ Memphis Grizzlies",
-     "stake": 5.72,
-     "profit": -5.72,
-     "status": "lost",
-     "playbook": "arb",
-     "ev": 0.0114,
-     "start": "2026-12-30T01:10:00Z"
-    },
-    {
-     "what": "Milwaukee Bucks",
-     "odds": 475,
-     "book": "betmgm",
-     "game": "Milwaukee Bucks @ Oklahoma City Thunder",
-     "stake": 5.0,
-     "profit": -5.0,
-     "status": "lost",
-     "playbook": "longshot",
-     "ev": 0.0263,
-     "start": "2026-12-30T01:10:00Z"
-    },
-    {
-     "what": "2-leg parlay",
-     "odds": 470,
-     "book": "betrivers",
-     "game": "Panathinaikos @ Fenerbahce SK",
-     "stake": 5.0,
-     "profit": -5.0,
-     "status": "lost",
-     "playbook": "parlay_ev",
-     "ev": 0.0183,
-     "start": "2026-12-29T17:45:00Z"
     }
    ],
    "journal": [
     {
-     "ts": "2026-12-30T17:15:16Z",
-     "kind": "focus",
-     "text": "Prop prices start from the market; the model moves them in no stat yet (walk-forward test, 21,292 graded props)."
-    },
-    {
-     "ts": "2026-12-30T17:15:22Z",
-     "kind": "adapt",
-     "text": "Learning loop: AST raw projections ran +6.0% vs actual over 3995 player-games: level x0.951 (was x0.945); TPM raw projections ran +0.1% vs actual over 3995 player-games: level x0.999 (was x0.990); RA raw projections ran +4.6% vs actual over 3995 player-games: "
-    },
-    {
-     "ts": "2026-12-30T17:15:23Z",
-     "kind": "daily",
-     "text": "Day close \u2014 equity $143.81 (run #3), 103-211-21, ROI -6.1%, CLV +1.1%."
-    },
-    {
-     "ts": "2026-12-30T18:01:12Z",
-     "kind": "research",
-     "text": "Research refresh for Wed Dec 30: 6 games, 141 players projected, lineups for 6 games."
-    },
-    {
-     "ts": "2026-12-30T18:03:42Z",
+     "ts": "2026-12-31T00:01:18Z",
      "kind": "props",
-     "text": "NBA matchups: 6 games, strongest spots: Jakob Poeltl ra +18% vs WSH; Jakob Poeltl pra +15% vs WSH; Derrick White ast +15% vs CHI. Bought prop odds for WSH@TOR (ra, pra, ast, tpm, team totals), HOU@GS (ast, ra, pra, tpm, team totals), BOS@CHI (ast, ra, pra, tpm"
+     "text": "NBA matchups: 1 games, strongest spots: Jakob Poeltl ra +18% vs WSH; Jakob Poeltl pra +15% vs WSH; Jamal Shead ast +14% vs WSH. Bought prop odds for WSH@TOR (ra, pra, ast, tpm, team totals) (7 credits). Nothing cleared the bar."
     },
     {
-     "ts": "2026-12-30T20:00:59Z",
-     "kind": "research",
-     "text": "Research refresh for Wed Dec 30: 6 games, 147 players projected, lineups for 6 games."
+     "ts": "2026-12-31T00:23:46Z",
+     "kind": "scan",
+     "text": "Scout: icehockey_nhl (11), basketball_nba (10), basketball_wncaab (7), americanfootball_ncaaf (5), americanfootball_nfl (1) for 15 credits; closing lines for basketball_nba. Placed 1: Charlotte Hornets @ +337 (Polymarket). Equity $133.81."
+    },
+    {
+     "ts": "2026-12-31T00:24:45Z",
+     "kind": "props",
+     "text": "NBA matchups: 1 games, strongest spots: Derrick White ast +15% vs CHI; Payton Pritchard ast +11% vs CHI; Derrick White ra +9% vs CHI. Bought prop odds for BOS@CHI (ast, ra, pra, tpm, team totals) (5 credits). Nothing cleared the bar."
+    },
+    {
+     "ts": "2026-12-31T00:39:11Z",
+     "kind": "result",
+     "text": "LOST -$5.00: California Golden Bears @ +220 (Hard Rock Bet) \u2014 LOST: California Golden Bears lost by 17 [beat-closing-line, underdog-lost]"
+    },
+    {
+     "ts": "2026-12-31T00:39:21Z",
+     "kind": "props",
+     "text": "NBA matchups: 3 games, strongest spots: Derrick White ast +15% vs CHI; Svi Mykhailiuk ra -10% vs NY; Payton Pritchard ast +11% vs CHI. Bought prop odds for BOS@CHI (ast, ra, pra, tpm, team totals), NY@UTAH (ra, pra, ast, tpm, team totals), PHI@PHX (ra, ast, pr"
+    },
+    {
+     "ts": "2026-12-31T00:59:07Z",
+     "kind": "scan",
+     "text": "Scanned basketball_nba (11), icehockey_nhl (10), basketball_ncaab (44), icehockey_pwhl (3), americanfootball_ncaaf (4), cricket_big_bash (3), americanfootball_nfl (1) for 21 credits. Nothing cleared the bar. Equity $128.81."
     }
    ],
    "curve": [
-    {
-     "ts": "2026-12-28T23:01:41Z",
-     "agent": 175.64,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-12-28T23:15:40Z",
-     "agent": 175.64,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-12-28T23:33:08Z",
-     "agent": 175.64,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-12-28T23:46:39Z",
-     "agent": 175.64,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-12-29T00:01:43Z",
-     "agent": 175.64,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-12-29T00:09:44Z",
-     "agent": 175.64,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-12-29T00:16:25Z",
-     "agent": 175.64,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-12-29T00:31:11Z",
-     "agent": 175.64,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-12-29T01:25:12Z",
-     "agent": 175.64,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-12-29T01:40:14Z",
-     "agent": 170.64,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-12-29T01:53:51Z",
-     "agent": 170.64,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-12-29T02:17:03Z",
-     "agent": 170.64,
-     "you": 125.1
-    },
     {
      "ts": "2026-12-29T02:54:41Z",
      "agent": 170.64,
@@ -1197,6 +1125,66 @@
      "ts": "2026-12-30T18:03:42Z",
      "agent": 143.81,
      "you": 125.1
+    },
+    {
+     "ts": "2026-12-30T21:15:25Z",
+     "agent": 138.81,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-12-30T22:31:46Z",
+     "agent": 138.81,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-12-30T23:03:39Z",
+     "agent": 133.81,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-12-30T23:15:31Z",
+     "agent": 133.81,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-12-30T23:16:02Z",
+     "agent": 133.81,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-12-30T23:31:26Z",
+     "agent": 133.81,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-12-30T23:47:29Z",
+     "agent": 133.81,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-12-31T00:01:18Z",
+     "agent": 133.81,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-12-31T00:23:46Z",
+     "agent": 133.81,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-12-31T00:24:45Z",
+     "agent": 133.81,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-12-31T00:39:21Z",
+     "agent": 128.81,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-12-31T00:59:07Z",
+     "agent": 128.81,
+     "you": 125.1
     }
    ],
    "runs": [
@@ -1231,7 +1219,7 @@
     }
    ],
    "efficiency": 95,
-   "profitability": 38,
+   "profitability": 36,
    "automation": "Full: GitHub Actions scan 3x daily, grade overnight and self-tune; your bets log through GitHub issues",
    "stage": "Testing",
    "stage_note": "Paper money: racing $100 to $1,000"
@@ -1262,7 +1250,7 @@
     "Premium package contents",
     "Burn Heart Cake price"
    ],
-   "age_days": 131.7,
+   "age_days": 131.9,
    "efficiency": 32,
    "profitability": 35,
    "automation": "Netlify forms take orders; site handed off for self-editing",
@@ -1272,7 +1260,7 @@
    "as_of": "2026-07-18",
    "stage": "Parked",
    "blocker": "Polygon.io key needs MacBook",
-   "age_days": 165.7,
+   "age_days": 165.9,
    "efficiency": 15,
    "profitability": 20,
    "automation": "None: never deployed",
@@ -1281,15 +1269,15 @@
  },
  "counts": {
   "high": 2,
-  "med": 3,
+  "med": 2,
   "low": 3
  },
  "health": {
-  "checked": "2026-12-30T15:27-05:00",
+  "checked": "2026-12-30T20:03-05:00",
   "mode": "action",
   "shipping": {
    "last": "2026-12-30T09:06-05:00",
-   "age_hours": 6.4,
+   "age_hours": 11.0,
    "ok": true,
    "summary": "Shipping run: nothing approved (backlog holds only fix-empty-jobs, blocked on the CRON_TOKEN secret). Upkeep check passed (newest upkeep run 8:33 AM Dec 30 was "
   },
@@ -1337,9 +1325,9 @@
     "business": "curiosity",
     "name": "Trading agent race",
     "ok": true,
-    "conclusion": "success",
-    "at": "2026-12-30T17:35:13Z",
-    "url": "https://github.com/TeamComeback/Curiosity/actions/runs/52747981336"
+    "conclusion": "cancelled",
+    "at": "2026-12-30T21:40:13Z",
+    "url": "https://github.com/TeamComeback/Curiosity/actions/runs/52813926375"
    },
    {
     "repo": "Fantasy-Tracker",
@@ -1380,20 +1368,20 @@
    {
     "repo": "Creation",
     "business": "jobs",
-    "name": "HQ data",
+    "name": "Job snapshot",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-30T19:51:48Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/52827437862"
+    "at": "2026-12-30T20:53:16Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/52837741650"
    },
    {
     "repo": "Creation",
     "business": "jobs",
-    "name": "Job snapshot",
+    "name": "HQ data",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-30T03:43:32Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/52673226194"
+    "at": "2026-12-30T20:27:58Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/52833567730"
    },
    {
     "repo": "Perseverance",
