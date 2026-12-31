@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T20:03-05:00",
+ "updated": "2026-12-30T20:06-05:00",
  "businesses": {
   "curiosity": {
    "start": 1000.0,
@@ -1273,13 +1273,13 @@
   "low": 3
  },
  "health": {
-  "checked": "2026-12-30T20:03-05:00",
+  "checked": "2026-12-30T20:06-05:00",
   "mode": "action",
   "shipping": {
-   "last": "2026-12-30T09:06-05:00",
-   "age_hours": 11.0,
+   "last": "2026-12-30T20:06-05:00",
+   "age_hours": 0.0,
    "ok": true,
-   "summary": "Shipping run: nothing approved (backlog holds only fix-empty-jobs, blocked on the CRON_TOKEN secret). Upkeep check passed (newest upkeep run 8:33 AM Dec 30 was "
+   "summary": "Shipping run: nothing approved (backlog holds only fix-empty-jobs, blocked on the CRON_TOKEN secret). Upkeep check passed (newest upkeep run 7:33 PM Dec 30 is u"
   },
   "feeds": [
    {
@@ -1368,20 +1368,20 @@
    {
     "repo": "Creation",
     "business": "jobs",
+    "name": "HQ data",
+    "ok": true,
+    "conclusion": "success",
+    "at": "2026-12-31T01:03:42Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/52875417910"
+   },
+   {
+    "repo": "Creation",
+    "business": "jobs",
     "name": "Job snapshot",
     "ok": true,
     "conclusion": "success",
     "at": "2026-12-30T20:53:16Z",
     "url": "https://github.com/TeamComeback/Creation/actions/runs/52837741650"
-   },
-   {
-    "repo": "Creation",
-    "business": "jobs",
-    "name": "HQ data",
-    "ok": true,
-    "conclusion": "success",
-    "at": "2026-12-30T20:27:58Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/52833567730"
    },
    {
     "repo": "Perseverance",
