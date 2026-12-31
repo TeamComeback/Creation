@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-31T14:44-05:00",
+ "updated": "2026-12-31T15:08-05:00",
  "businesses": {
   "curiosity": {
    "start": 1000.0,
    "goal": 0,
-   "updated": "2026-12-31T14:35-05:00",
+   "updated": "2026-12-31T15:05-05:00",
    "age_days": 0.0,
-   "pool_now": 1951.09,
+   "pool_now": 1953.14,
    "pool_start": 2000.0,
-   "pool_ret": -2.45,
-   "spy_ret": -6.73,
-   "edge": 4.28,
+   "pool_ret": -2.34,
+   "spy_ret": -6.57,
+   "edge": 4.23,
    "leader": {
     "name": "Rapid Fire Trading",
-    "equity": 987.01,
-    "ret_pct": -1.3,
+    "equity": 987.81,
+    "ret_pct": -1.22,
     "progress_pct": null,
     "days_to_goal": null
    },
@@ -22,7 +22,7 @@
     {
      "id": "trend",
      "name": "Trend Co.",
-     "equity": 522.22,
+     "equity": 523.59,
      "status": "active",
      "progress_pct": null,
      "open": 3,
@@ -32,13 +32,13 @@
      "competing": false,
      "exhibition": true,
      "risk_adj": -0.78,
-     "ret_pct": -47.78,
+     "ret_pct": -47.64,
      "note": "No candidates today and no 40-day breakouts on 1.2x+ volume. Holding FTNT, FFIV, and RBLX to their default stops and keeping settled cash for the next valid setup."
     },
     {
      "id": "meanrev",
      "name": "Snapback Partners",
-     "equity": 964.08,
+     "equity": 965.33,
      "status": "active",
      "progress_pct": null,
      "open": 0,
@@ -47,8 +47,8 @@
      "max_dd_pct": 6.4,
      "competing": true,
      "exhibition": false,
-     "risk_adj": -0.56,
-     "ret_pct": -3.59,
+     "risk_adj": -0.54,
+     "ret_pct": -3.47,
      "note": "INDA fails the 0.8:1 reward-to-risk floor (about 0.52:1) and sits in an avoided sector. ICE and CME have no live candidate or fresh RSI(2) trigger, so stay flat on $197.86 settled cash and let SPY core carry the book."
     },
     {
@@ -70,7 +70,7 @@
     {
      "id": "baseline",
      "name": "Index Booth (SPY)",
-     "equity": 932.74,
+     "equity": 934.26,
      "status": "active",
      "progress_pct": null,
      "open": 3,
@@ -79,14 +79,14 @@
      "max_dd_pct": 11.0,
      "competing": false,
      "exhibition": false,
-     "risk_adj": -0.61,
-     "ret_pct": -6.73,
+     "risk_adj": -0.6,
+     "ret_pct": -6.57,
      "note": ""
     },
     {
      "id": "monkey",
      "name": "Monkey Business",
-     "equity": 843.21,
+     "equity": 843.62,
      "status": "active",
      "progress_pct": null,
      "open": 2,
@@ -96,7 +96,7 @@
      "competing": false,
      "exhibition": false,
      "risk_adj": -0.81,
-     "ret_pct": -15.68,
+     "ret_pct": -15.64,
      "note": ""
     },
     {
@@ -118,7 +118,7 @@
     {
      "id": "scalper",
      "name": "Rapid Fire Trading",
-     "equity": 987.01,
+     "equity": 987.81,
      "status": "active",
      "progress_pct": null,
      "open": 0,
@@ -127,8 +127,8 @@
      "max_dd_pct": 2.1,
      "competing": true,
      "exhibition": false,
-     "risk_adj": -0.26,
-     "ret_pct": -1.3,
+     "risk_adj": -0.24,
+     "ret_pct": -1.22,
      "note": "[weekly] [weekly] No retune at 26 closed trades (win rate 50%, avg win 0.46 vs avg loss -0.42, week -$1.98). Most exits are time limits near 0%, and stops slip about 0.05% past the 0.3% setting. Losses come mostly from a few stop-outs (MU -"
     },
     {
@@ -325,16 +325,16 @@
     },
     {
      "date": "2026-12-31",
-     "racing": 1951.09,
-     "leader": 987.01,
-     "spy": 932.74
+     "racing": 1953.14,
+     "leader": 987.81,
+     "spy": 934.26
     }
    ],
    "health_ok": true,
    "health_bad": [],
    "regime": {
     "trend": "down",
-    "vs200": -2.3,
+    "vs200": -2.1,
     "radar": 44,
     "tier": "warning"
    },
@@ -731,7 +731,7 @@
    "stage_note": "Feeds the day job search"
   },
   "perseverance": {
-   "updated": "2026-12-31T19:40:31Z",
+   "updated": "2026-12-31T19:53:15Z",
    "age_days": 0.0,
    "start": 100.0,
    "goal": 1000.0,
@@ -791,9 +791,9 @@
     "matchup_under": 0.3
    },
    "strategist_on": false,
-   "credits": 2057,
+   "credits": 2044,
    "credits_monthly": 20000,
-   "per_scan": 400,
+   "per_scan": 0,
    "open_bets": [
     {
      "what": "Cal Baptist Lancers",
@@ -1286,11 +1286,11 @@
   "low": 3
  },
  "health": {
-  "checked": "2026-12-31T14:44-05:00",
+  "checked": "2026-12-31T15:08-05:00",
   "mode": "action",
   "shipping": {
    "last": "2026-12-31T09:06-05:00",
-   "age_hours": 5.6,
+   "age_hours": 6.0,
    "ok": true,
    "summary": "Shipping run: nothing approved (backlog holds only fix-empty-jobs, blocked on the CRON_TOKEN secret). Upkeep check passed (newest upkeep run 8:33 AM Dec 31 is u"
   },
@@ -1384,8 +1384,8 @@
     "name": "HQ data",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-31T19:04:57Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/53022113759"
+    "at": "2026-12-31T19:45:27Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/53027616564"
    },
    {
     "repo": "Creation",
