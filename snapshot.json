@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-30T20:59-05:00",
+ "updated": "2026-12-30T22:49-05:00",
  "businesses": {
   "curiosity": {
    "start": 1000.0,
    "goal": 0,
    "updated": "2026-12-30T15:35-05:00",
-   "age_days": 0.2,
+   "age_days": 0.3,
    "pool_now": 1966.76,
    "pool_start": 2000.0,
    "pool_ret": -1.66,
@@ -344,7 +344,7 @@
     "denied": 0,
     "last_denied": null
    },
-   "efficiency": 96,
+   "efficiency": 95,
    "profitability": 70,
    "automation": "Full: GitHub Actions trade, plan and recap on schedule",
    "stage": "Testing",
@@ -353,7 +353,7 @@
   "nfl": {
    "updated": "2026-12-29",
    "through_week": 16,
-   "age_days": 1.9,
+   "age_days": 2.0,
    "stake": 50.01,
    "payout": 1437.88,
    "slips": [
@@ -731,22 +731,22 @@
    "stage_note": "Feeds the day job search"
   },
   "perseverance": {
-   "updated": "2026-12-31T01:54:45Z",
+   "updated": "2026-12-31T03:42:47Z",
    "age_days": 0.0,
    "start": 100.0,
    "goal": 1000.0,
    "run": 3,
    "agent": {
-    "equity": 128.81,
-    "bets": 339,
-    "won": 103,
-    "lost": 214,
+    "equity": 129.07,
+    "bets": 341,
+    "won": 104,
+    "lost": 215,
     "push": 22,
-    "roi": -0.0681,
-    "clv": 0.0113,
-    "open": 7,
-    "profit": -127.18,
-    "staked": 1866.33
+    "roi": -0.0669,
+    "clv": 0.0114,
+    "open": 11,
+    "profit": -126.92,
+    "staked": 1896.04
    },
    "you": {
     "equity": 125.1,
@@ -784,76 +784,16 @@
     "value_fav": 1.043,
     "value_dog": 1.205,
     "longshot": 0.854,
-    "arb": 1.083,
+    "arb": 1.082,
     "parlay_ev": 0.697,
     "matchup_over": 0.857,
     "matchup_under": 0.3
    },
    "strategist_on": false,
-   "credits": 3282,
+   "credits": 2867,
    "credits_monthly": 20000,
-   "per_scan": 158,
+   "per_scan": 225,
    "open_bets": [
-    {
-     "what": "Morehead St Eagles",
-     "odds": 525,
-     "book": "fanatics",
-     "game": "Morehead St Eagles @ Tenn-Martin Skyhawks",
-     "stake": 5.0,
-     "profit": null,
-     "status": "open",
-     "playbook": "longshot",
-     "ev": 0.1541,
-     "start": "2026-12-31T02:00:00Z"
-    },
-    {
-     "what": "Colorado St Rams",
-     "odds": 426,
-     "book": "polymarket_us",
-     "game": "Colorado St Rams @ Wisconsin Badgers",
-     "stake": 5.0,
-     "profit": null,
-     "status": "open",
-     "playbook": "value_dog",
-     "ev": 0.1109,
-     "start": "2026-12-31T01:00:00Z"
-    },
-    {
-     "what": "Under 114.5",
-     "odds": -108,
-     "book": "fanduel",
-     "game": "Washington Wizards @ Toronto Raptors",
-     "stake": 5.0,
-     "profit": null,
-     "status": "open",
-     "playbook": "value_fav",
-     "ev": 0.0101,
-     "start": "2026-12-31T00:40:00Z"
-    },
-    {
-     "what": "Furman Paladins",
-     "odds": -249,
-     "book": "kalshi",
-     "game": "Furman Paladins @ VMI Keydets",
-     "stake": 21.39,
-     "profit": null,
-     "status": "open",
-     "playbook": "arb",
-     "ev": 0.0082,
-     "start": "2026-12-30T23:00:00Z"
-    },
-    {
-     "what": "VMI Keydets",
-     "odds": 260,
-     "book": "hardrockbet",
-     "game": "Furman Paladins @ VMI Keydets",
-     "stake": 8.32,
-     "profit": null,
-     "status": "open",
-     "playbook": "arb",
-     "ev": 0.0082,
-     "start": "2026-12-30T23:00:00Z"
-    },
     {
      "what": "Baltimore Ravens",
      "odds": 530,
@@ -877,9 +817,105 @@
      "playbook": "value_dog",
      "ev": 0.082,
      "start": "2026-12-31T18:10:00Z"
+    },
+    {
+     "what": "Southern Indiana Screaming Eagles",
+     "odds": 330,
+     "book": "betrivers",
+     "game": "Tennessee St Tigers @ Southern Indiana Screaming Eagles",
+     "stake": 5.0,
+     "profit": null,
+     "status": "open",
+     "playbook": "value_dog",
+     "ev": 0.0774,
+     "start": "2027-01-01T01:30:00Z"
+    },
+    {
+     "what": "Cal Baptist Lancers",
+     "odds": 380,
+     "book": "betrivers",
+     "game": "UC Santa Barbara Gauchos @ Cal Baptist Lancers",
+     "stake": 5.0,
+     "profit": null,
+     "status": "open",
+     "playbook": "value_dog",
+     "ev": 0.0729,
+     "start": "2027-01-01T02:00:00Z"
+    },
+    {
+     "what": "North Carolina A&T Aggies",
+     "odds": 300,
+     "book": "hardrockbet",
+     "game": "North Carolina A&T Aggies @ Elon Phoenix",
+     "stake": 5.0,
+     "profit": null,
+     "status": "open",
+     "playbook": "value_dog",
+     "ev": 0.0493,
+     "start": "2026-12-31T19:00:00Z"
+    },
+    {
+     "what": "Austin Peay Governors",
+     "odds": 245,
+     "book": "fanduel",
+     "game": "Austin Peay Governors @ Queens University Royals",
+     "stake": 5.0,
+     "profit": null,
+     "status": "open",
+     "playbook": "value_dog",
+     "ev": 0.0471,
+     "start": "2026-12-31T19:00:00Z"
+    },
+    {
+     "what": "Northeastern Huskies",
+     "odds": 300,
+     "book": "hardrockbet",
+     "game": "Northeastern Huskies @ Charleston Cougars",
+     "stake": 5.0,
+     "profit": null,
+     "status": "open",
+     "playbook": "value_dog",
+     "ev": 0.0467,
+     "start": "2026-12-31T21:00:00Z"
+    },
+    {
+     "what": "Milwaukee Bucks",
+     "odds": 351,
+     "book": "kalshi",
+     "game": "Milwaukee Bucks @ Atlanta Hawks",
+     "stake": 5.0,
+     "profit": null,
+     "status": "open",
+     "playbook": "value_dog",
+     "ev": 0.0443,
+     "start": "2026-12-31T20:10:00Z"
     }
    ],
    "recent": [
+    {
+     "what": "VMI Keydets",
+     "odds": 260,
+     "book": "hardrockbet",
+     "game": "Furman Paladins @ VMI Keydets",
+     "stake": 8.32,
+     "profit": -8.32,
+     "status": "lost",
+     "playbook": "arb",
+     "ev": 0.0082,
+     "start": "2026-12-30T23:00:00Z"
+    },
+    {
+     "what": "Furman Paladins",
+     "odds": -249,
+     "book": "kalshi",
+     "game": "Furman Paladins @ VMI Keydets",
+     "stake": 21.39,
+     "profit": 8.58,
+     "status": "won",
+     "playbook": "arb",
+     "ev": 0.0082,
+     "start": "2026-12-30T23:00:00Z"
+    },
     {
      "what": "Louisville Cardinals",
      "odds": 420,
@@ -927,80 +963,41 @@
      "playbook": "value_dog",
      "ev": 0.1433,
      "start": "2026-12-30T00:05:00Z"
-    },
-    {
-     "what": "Brooklyn Nets",
-     "odds": 320,
-     "book": "betrivers",
-     "game": "Brooklyn Nets @ Portland Trail Blazers",
-     "stake": 5.0,
-     "profit": -5.0,
-     "status": "lost",
-     "playbook": "value_dog",
-     "ev": 0.0249,
-     "start": "2026-12-30T03:10:00Z"
-    },
-    {
-     "what": "San Antonio Spurs",
-     "odds": -167,
-     "book": "fanduel",
-     "game": "San Antonio Spurs @ Memphis Grizzlies",
-     "stake": 9.82,
-     "profit": 5.89,
-     "status": "won",
-     "playbook": "arb",
-     "ev": 0.0114,
-     "start": "2026-12-30T01:10:00Z"
     }
    ],
    "journal": [
     {
-     "ts": "2026-12-31T00:59:07Z",
+     "ts": "2026-12-31T02:25:18Z",
+     "kind": "props",
+     "text": "NBA matchups: 1 games, strongest spots: Yaxel Lendeborg ast -10% vs HOU; Gui Santos ra -10% vs HOU; Brandin Podziemski ra -9% vs HOU. Bought prop odds for HOU@GS (ast, ra, pra, tpm, team totals) (5 credits). Nothing cleared the bar."
+    },
+    {
+     "ts": "2026-12-31T02:38:18Z",
+     "kind": "result",
+     "text": "WON +$8.58: Furman Paladins @ -249 (Kalshi) \u2014 WON: Furman Paladins won by 5 [lost-closing-line]"
+    },
+    {
+     "ts": "2026-12-31T02:38:18Z",
+     "kind": "result",
+     "text": "LOST -$8.32: VMI Keydets @ +260 (Hard Rock Bet) \u2014 LOST: VMI Keydets lost by 5 [beat-closing-line, underdog-lost]"
+    },
+    {
+     "ts": "2026-12-31T02:38:28Z",
+     "kind": "props",
+     "text": "NBA matchups: 1 games, strongest spots: Yaxel Lendeborg ast -10% vs HOU; Gui Santos ra -10% vs HOU; Brandin Podziemski ra -9% vs HOU. Bought prop odds for HOU@GS (ast, ra, pra, tpm, team totals) (7 credits). Nothing cleared the bar."
+    },
+    {
+     "ts": "2026-12-31T02:53:55Z",
      "kind": "scan",
-     "text": "Scanned basketball_nba (11), icehockey_nhl (10), basketball_ncaab (44), icehockey_pwhl (3), americanfootball_ncaaf (4), cricket_big_bash (3), americanfootball_nfl (1) for 21 credits. Nothing cleared the bar. Equity $128.81."
+     "text": "Scout: icehockey_nhl (9), basketball_nba (9), basketball_ncaab (41), americanfootball_ncaaf (4), americanfootball_nfl (1) for 15 credits. Placed 6: Southern Indiana Screaming Eagles @ +330 (BetRivers); Cal Baptist Lancers @ +380 (BetRivers); North Carolina A&T"
     },
     {
-     "ts": "2026-12-31T01:02:04Z",
+     "ts": "2026-12-31T03:42:12Z",
      "kind": "research",
-     "text": "Research refresh for Wed Dec 30: 6 games, 150 players projected, lineups for 6 games."
-    },
-    {
-     "ts": "2026-12-31T01:25:48Z",
-     "kind": "props",
-     "text": "NBA matchups: 2 games, strongest spots: Svi Mykhailiuk ra -10% vs NY; Jalen Brunson ast +10% vs UTAH; Mikal Bridges pra +9% vs UTAH. Bought prop odds for NY@UTAH (ra, ast, pra, tpm, team totals), PHI@PHX (ra, ast, pra, tpm, team totals) (10 credits). Nothing c"
-    },
-    {
-     "ts": "2026-12-31T01:26:58Z",
-     "kind": "research",
-     "text": "Research refresh for Wed Dec 30: 6 games, 150 players projected, lineups for 6 games."
-    },
-    {
-     "ts": "2026-12-31T01:39:55Z",
-     "kind": "props",
-     "text": "NBA matchups: 3 games, strongest spots: Yaxel Lendeborg ast -10% vs HOU; Svi Mykhailiuk ra -10% vs NY; Gui Santos ra -10% vs HOU. Bought prop odds for HOU@GS (ast, ra, pra, tpm, team totals), NY@UTAH (ra, ast, pra, tpm, team totals), PHI@PHX (ra, ast, pra, tpm"
-    },
-    {
-     "ts": "2026-12-31T01:45:45Z",
-     "kind": "research",
-     "text": "Research refresh for Wed Dec 30: 6 games, 151 players projected, lineups for 6 games."
+     "text": "Research refresh for Wed Dec 30: 6 games, 147 players projected, lineups for 6 games."
     }
    ],
    "curve": [
-    {
-     "ts": "2026-12-29T03:08:43Z",
-     "agent": 170.64,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-12-29T04:56:09Z",
-     "agent": 145.64,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-12-29T15:01:43Z",
-     "agent": 140.64,
-     "you": 125.1
-    },
     {
      "ts": "2026-12-29T17:30:18Z",
      "agent": 140.64,
@@ -1185,6 +1182,21 @@
      "ts": "2026-12-31T01:39:55Z",
      "agent": 128.81,
      "you": 125.1
+    },
+    {
+     "ts": "2026-12-31T02:25:18Z",
+     "agent": 128.81,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-12-31T02:38:28Z",
+     "agent": 129.07,
+     "you": 125.1
+    },
+    {
+     "ts": "2026-12-31T02:53:55Z",
+     "agent": 129.07,
+     "you": 125.1
     }
    ],
    "runs": [
@@ -1219,7 +1231,7 @@
     }
    ],
    "efficiency": 95,
-   "profitability": 36,
+   "profitability": 37,
    "automation": "Full: GitHub Actions scan 3x daily, grade overnight and self-tune; your bets log through GitHub issues",
    "stage": "Testing",
    "stage_note": "Paper money: racing $100 to $1,000"
@@ -1250,7 +1262,7 @@
     "Premium package contents",
     "Burn Heart Cake price"
    ],
-   "age_days": 131.9,
+   "age_days": 132.0,
    "efficiency": 32,
    "profitability": 35,
    "automation": "Netlify forms take orders; site handed off for self-editing",
@@ -1260,7 +1272,7 @@
    "as_of": "2026-07-18",
    "stage": "Parked",
    "blocker": "Polygon.io key needs MacBook",
-   "age_days": 165.9,
+   "age_days": 166.0,
    "efficiency": 15,
    "profitability": 20,
    "automation": "None: never deployed",
@@ -1273,11 +1285,11 @@
   "low": 3
  },
  "health": {
-  "checked": "2026-12-30T20:59-05:00",
+  "checked": "2026-12-30T22:49-05:00",
   "mode": "action",
   "shipping": {
    "last": "2026-12-30T20:06-05:00",
-   "age_hours": 0.9,
+   "age_hours": 2.7,
    "ok": true,
    "summary": "Shipping run: nothing approved (backlog holds only fix-empty-jobs, blocked on the CRON_TOKEN secret). Upkeep check passed (newest upkeep run 7:33 PM Dec 30 is u"
   },
@@ -1371,8 +1383,8 @@
     "name": "HQ data",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-31T01:06:29Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/52875850780"
+    "at": "2026-12-31T01:59:43Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/52882730999"
    },
    {
     "repo": "Creation",
