@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-31T22:57-05:00",
+ "updated": "2027-01-01T01:56-05:00",
  "businesses": {
   "curiosity": {
    "start": 1000.0,
    "goal": 0,
    "updated": "2026-12-31T15:35-05:00",
-   "age_days": 0.3,
+   "age_days": 0.4,
    "pool_now": 1954.83,
    "pool_start": 2000.0,
    "pool_ret": -2.26,
@@ -344,7 +344,7 @@
     "denied": 0,
     "last_denied": null
    },
-   "efficiency": 95,
+   "efficiency": 94,
    "profitability": 71,
    "automation": "Full: GitHub Actions trade, plan and recap on schedule",
    "stage": "Testing",
@@ -353,7 +353,7 @@
   "nfl": {
    "updated": "2026-12-29",
    "through_week": 16,
-   "age_days": 3.0,
+   "age_days": 3.1,
    "stake": 50.01,
    "payout": 1437.88,
    "slips": [
@@ -681,7 +681,7 @@
   "ingenuity": {
    "generated": "2026-10-25T14:57:58Z",
    "data_through": "2026-09-27",
-   "age_days": 67.5,
+   "age_days": 67.7,
    "datasets": [
     {
      "label": "Batters \u00b7 season",
@@ -731,22 +731,22 @@
    "stage_note": "Feeds the day job search"
   },
   "perseverance": {
-   "updated": "2027-01-01T03:43:43Z",
+   "updated": "2027-01-01T06:00:38Z",
    "age_days": 0.0,
    "start": 100.0,
    "goal": 1000.0,
    "run": 3,
    "agent": {
-    "equity": 113.72,
-    "bets": 350,
+    "equity": 93.72,
+    "bets": 354,
     "won": 106,
-    "lost": 222,
+    "lost": 226,
     "push": 22,
-    "roi": -0.0733,
-    "clv": 0.0112,
-    "open": 10,
-    "profit": -142.27,
-    "staked": 1941.04
+    "roi": -0.0827,
+    "clv": 0.0111,
+    "open": 8,
+    "profit": -162.27,
+    "staked": 1961.04
    },
    "you": {
     "equity": 125.1,
@@ -782,41 +782,29 @@
    ],
    "weights": {
     "value_fav": 1.08,
-    "value_dog": 1.165,
-    "longshot": 0.818,
+    "value_dog": 1.111,
+    "longshot": 0.799,
     "arb": 1.082,
     "parlay_ev": 0.697,
     "matchup_over": 0.857,
     "matchup_under": 0.3
    },
    "strategist_on": false,
-   "credits": 99320,
+   "credits": 84770,
    "credits_monthly": 20000,
    "per_scan": 400,
    "open_bets": [
     {
-     "what": "Cal Baptist Lancers",
-     "odds": 380,
-     "book": "betrivers",
-     "game": "UC Santa Barbara Gauchos @ Cal Baptist Lancers",
-     "stake": 5.0,
-     "profit": null,
-     "status": "open",
-     "playbook": "value_dog",
-     "ev": 0.0729,
-     "start": "2027-01-01T02:00:00Z"
-    },
-    {
-     "what": "North Texas Mean Green",
-     "odds": 426,
-     "book": "kalshi",
-     "game": "North Texas Mean Green @ Wichita St Shockers",
+     "what": "Baltimore Ravens",
+     "odds": 530,
+     "book": "fanduel",
+     "game": "Baltimore Ravens @ Cincinnati Bengals",
      "stake": 5.0,
      "profit": null,
      "status": "open",
      "playbook": "longshot",
-     "ev": 0.0371,
-     "start": "2027-01-01T01:00:00Z"
+     "ev": 0.1042,
+     "start": "2027-01-01T01:16:00Z"
     },
     {
      "what": "New Orleans Pelicans",
@@ -841,18 +829,6 @@
      "playbook": "value_dog",
      "ev": 0.0599,
      "start": "2027-01-01T20:00:00Z"
-    },
-    {
-     "what": "Butler Bulldogs",
-     "odds": 410,
-     "book": "betrivers",
-     "game": "UConn Huskies @ Butler Bulldogs",
-     "stake": 5.0,
-     "profit": null,
-     "status": "open",
-     "playbook": "value_dog",
-     "ev": 0.0391,
-     "start": "2027-01-01T00:00:00Z"
     },
     {
      "what": "Niagara Purple Eagles",
@@ -889,9 +865,57 @@
      "playbook": "longshot",
      "ev": 0.0448,
      "start": "2027-01-01T19:00:00Z"
+    },
+    {
+     "what": "Draw",
+     "odds": 650,
+     "book": "betmgm",
+     "game": "Coventry City @ Liverpool",
+     "stake": 5.0,
+     "profit": null,
+     "status": "open",
+     "playbook": "longshot",
+     "ev": 0.0724,
+     "start": "2027-01-02T15:00:00Z"
+    },
+    {
+     "what": "Charleston Southern Buccaneers",
+     "odds": 208,
+     "book": "kalshi",
+     "game": "Charleston Southern Buccaneers @ Longwood Lancers",
+     "stake": 5.0,
+     "profit": null,
+     "status": "open",
+     "playbook": "value_dog",
+     "ev": 0.0387,
+     "start": "2027-01-01T22:00:00Z"
     }
    ],
    "recent": [
+    {
+     "what": "Butler Bulldogs",
+     "odds": 410,
+     "book": "betrivers",
+     "game": "UConn Huskies @ Butler Bulldogs",
+     "stake": 5.0,
+     "profit": -5.0,
+     "status": "lost",
+     "playbook": "value_dog",
+     "ev": 0.0391,
+     "start": "2027-01-01T00:00:00Z"
+    },
+    {
+     "what": "North Texas Mean Green",
+     "odds": 426,
+     "book": "kalshi",
+     "game": "North Texas Mean Green @ Wichita St Shockers",
+     "stake": 5.0,
+     "profit": -5.0,
+     "status": "lost",
+     "playbook": "longshot",
+     "ev": 0.0371,
+     "start": "2027-01-01T01:00:00Z"
+    },
     {
      "what": "Drexel Dragons",
      "odds": 426,
@@ -939,70 +963,41 @@
      "playbook": "value_dog",
      "ev": 0.0471,
      "start": "2026-12-31T19:00:00Z"
-    },
-    {
-     "what": "North Carolina A&T Aggies",
-     "odds": 300,
-     "book": "hardrockbet",
-     "game": "North Carolina A&T Aggies @ Elon Phoenix",
-     "stake": 5.0,
-     "profit": 15.0,
-     "status": "won",
-     "playbook": "value_dog",
-     "ev": 0.0493,
-     "start": "2026-12-31T19:00:00Z"
-    },
-    {
-     "what": "Charlotte Hornets",
-     "odds": 337,
-     "book": "polymarket_us",
-     "game": "San Antonio Spurs @ Charlotte Hornets",
-     "stake": 5.0,
-     "profit": -5.0,
-     "status": "lost",
-     "playbook": "value_dog",
-     "ev": 0.082,
-     "start": "2026-12-31T18:10:00Z"
     }
    ],
    "journal": [
     {
-     "ts": "2027-01-01T01:16:36Z",
-     "kind": "research",
-     "text": "Research refresh for Thu Dec 31: 9 games, 223 players projected, lineups for 9 games."
+     "ts": "2027-01-01T04:00:53Z",
+     "kind": "result",
+     "text": "LOST -$5.00: Cal Baptist Lancers @ +380 (BetRivers) \u2014 LOST: Cal Baptist Lancers lost by 7 [lost-closing-line, underdog-lost]"
     },
     {
-     "ts": "2027-01-01T01:29:07Z",
-     "kind": "props",
-     "text": "NBA matchups: 1 games, strongest spots: Oso Ighodaro pra -11% vs NY; Collin Gillespie ra -9% vs NY; Khaman Maluach pra -9% vs NY. Bought prop odds for NY@PHX (pra, ra, ast, tpm, team totals) (5 credits). Nothing cleared the bar."
+     "ts": "2027-01-01T04:00:53Z",
+     "kind": "result",
+     "text": "LOST -$5.00: North Texas Mean Green @ +426 (Kalshi) \u2014 LOST: North Texas Mean Green lost by 2 [beat-closing-line, near-miss, underdog-lost]"
     },
     {
-     "ts": "2027-01-01T01:30:12Z",
-     "kind": "adapt",
-     "text": "Bringing back the value_dog playbook."
+     "ts": "2027-01-01T04:00:53Z",
+     "kind": "result",
+     "text": "LOST -$5.00: Butler Bulldogs @ +410 (BetRivers) \u2014 LOST: Butler Bulldogs lost by 12 [beat-closing-line, underdog-lost]"
     },
     {
-     "ts": "2027-01-01T01:30:15Z",
+     "ts": "2027-01-01T04:00:58Z",
      "kind": "scan",
-     "text": "Scanned icehockey_nhl (6), basketball_nba (3), basketball_ncaab (10), soccer_epl (2), soccer_italy_serie_a (1), soccer_spain_la_liga (1), soccer_saudi_arabia_pro_league (4), americanfootball_ncaaf (3) for 20 credits. Nothing cleared the bar. Equity $113.72."
+     "text": "Scanned soccer_epl (7), basketball_nba (6), icehockey_nhl (5), soccer_italy_serie_a (3), basketball_ncaab (12), soccer_spain_la_liga (2), americanfootball_ncaaf (3) for 20 credits. Placed 2: Draw @ +650 (BetMGM); Charleston Southern Buccaneers @ +208 (Kalshi) "
     },
     {
-     "ts": "2027-01-01T01:40:24Z",
-     "kind": "props",
-     "text": "NBA matchups: 1 games, strongest spots: Oso Ighodaro pra -11% vs NY; Collin Gillespie ra -9% vs NY; Khaman Maluach pra -9% vs NY. Bought prop odds for NY@PHX (pra, ra, ast, tpm, team totals) (5 credits). Nothing cleared the bar."
-    },
-    {
-     "ts": "2027-01-01T01:42:31Z",
+     "ts": "2027-01-01T05:04:37Z",
      "kind": "research",
-     "text": "Research refresh for Thu Dec 31: 9 games, 226 players projected, lineups for 9 games."
+     "text": "Research refresh for Fri Jan 1: 6 games, 142 players projected, lineups for 9 games."
+    },
+    {
+     "ts": "2027-01-01T05:07:18Z",
+     "kind": "research",
+     "text": "Research refresh for Fri Jan 1: 6 games, 142 players projected, lineups for 9 games."
     }
    ],
    "curve": [
-    {
-     "ts": "2026-12-30T22:31:46Z",
-     "agent": 138.81,
-     "you": 125.1
-    },
     {
      "ts": "2026-12-30T23:03:39Z",
      "agent": 133.81,
@@ -1197,6 +1192,11 @@
      "ts": "2027-01-01T01:40:24Z",
      "agent": 113.72,
      "you": 125.1
+    },
+    {
+     "ts": "2027-01-01T04:00:58Z",
+     "agent": 93.72,
+     "you": 125.1
     }
    ],
    "runs": [
@@ -1231,7 +1231,7 @@
     }
    ],
    "efficiency": 95,
-   "profitability": 35,
+   "profitability": 33,
    "automation": "Full: GitHub Actions scan 3x daily, grade overnight and self-tune; your bets log through GitHub issues",
    "stage": "Testing",
    "stage_note": "Paper money: racing $100 to $1,000"
@@ -1262,7 +1262,7 @@
     "Premium package contents",
     "Burn Heart Cake price"
    ],
-   "age_days": 133.0,
+   "age_days": 133.1,
    "efficiency": 32,
    "profitability": 35,
    "automation": "Netlify forms take orders; site handed off for self-editing",
@@ -1272,7 +1272,7 @@
    "as_of": "2026-07-18",
    "stage": "Parked",
    "blocker": "Polygon.io key needs MacBook",
-   "age_days": 167.0,
+   "age_days": 167.1,
    "efficiency": 15,
    "profitability": 20,
    "automation": "None: never deployed",
@@ -1285,11 +1285,11 @@
   "low": 3
  },
  "health": {
-  "checked": "2026-12-31T22:57-05:00",
+  "checked": "2027-01-01T01:56-05:00",
   "mode": "action",
   "shipping": {
    "last": "2026-12-31T20:06-05:00",
-   "age_hours": 2.9,
+   "age_hours": 5.8,
    "ok": true,
    "summary": "Shipping run: nothing approved (backlog holds only fix-empty-jobs, blocked on the CRON_TOKEN secret). Upkeep check passed (newest upkeep run 7:33 PM ET Dec 31 i"
   },
@@ -1380,20 +1380,20 @@
    {
     "repo": "Creation",
     "business": "jobs",
-    "name": "HQ data",
+    "name": "Job snapshot",
     "ok": true,
     "conclusion": "success",
-    "at": "2027-01-01T01:06:13Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/53066674835"
+    "at": "2027-01-01T04:01:11Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/53085650468"
    },
    {
     "repo": "Creation",
     "business": "jobs",
-    "name": "Job snapshot",
+    "name": "HQ data",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-31T21:03:22Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/53037830601"
+    "at": "2027-01-01T03:58:27Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/53085327912"
    },
    {
     "repo": "Perseverance",
