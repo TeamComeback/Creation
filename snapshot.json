@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-31T18:37-05:00",
+ "updated": "2026-12-31T19:57-05:00",
  "businesses": {
   "curiosity": {
    "start": 1000.0,
    "goal": 0,
    "updated": "2026-12-31T15:35-05:00",
-   "age_days": 0.1,
+   "age_days": 0.2,
    "pool_now": 1954.83,
    "pool_start": 2000.0,
    "pool_ret": -2.26,
@@ -344,7 +344,7 @@
     "denied": 0,
     "last_denied": null
    },
-   "efficiency": 98,
+   "efficiency": 96,
    "profitability": 71,
    "automation": "Full: GitHub Actions trade, plan and recap on schedule",
    "stage": "Testing",
@@ -731,22 +731,22 @@
    "stage_note": "Feeds the day job search"
   },
   "perseverance": {
-   "updated": "2026-12-31T23:25:53Z",
+   "updated": "2027-01-01T00:54:40Z",
    "age_days": 0.0,
    "start": 100.0,
    "goal": 1000.0,
    "run": 3,
    "agent": {
-    "equity": 118.72,
-    "bets": 349,
+    "equity": 113.72,
+    "bets": 350,
     "won": 106,
-    "lost": 221,
+    "lost": 222,
     "push": 22,
-    "roi": -0.0709,
-    "clv": 0.0116,
+    "roi": -0.0733,
+    "clv": 0.0111,
     "open": 10,
-    "profit": -137.27,
-    "staked": 1936.04
+    "profit": -142.27,
+    "staked": 1941.04
    },
    "you": {
     "equity": 125.1,
@@ -782,7 +782,7 @@
    ],
    "weights": {
     "value_fav": 1.08,
-    "value_dog": 1.18,
+    "value_dog": 1.165,
     "longshot": 0.818,
     "arb": 1.082,
     "parlay_ev": 0.697,
@@ -790,9 +790,9 @@
     "matchup_under": 0.3
    },
    "strategist_on": false,
-   "credits": 1476,
+   "credits": 99820,
    "credits_monthly": 20000,
-   "per_scan": 20,
+   "per_scan": 400,
    "open_bets": [
     {
      "what": "Cal Baptist Lancers",
@@ -805,18 +805,6 @@
      "playbook": "value_dog",
      "ev": 0.0729,
      "start": "2027-01-01T02:00:00Z"
-    },
-    {
-     "what": "Northeastern Huskies",
-     "odds": 300,
-     "book": "hardrockbet",
-     "game": "Northeastern Huskies @ Charleston Cougars",
-     "stake": 5.0,
-     "profit": null,
-     "status": "open",
-     "playbook": "value_dog",
-     "ev": 0.0467,
-     "start": "2026-12-31T21:00:00Z"
     },
     {
      "what": "North Texas Mean Green",
@@ -889,6 +877,18 @@
      "playbook": "value_dog",
      "ev": 0.0301,
      "start": "2027-01-02T00:00:00Z"
+    },
+    {
+     "what": "Canisius Golden Griffins",
+     "odds": 574,
+     "book": "polymarket_us",
+     "game": "Canisius Golden Griffins @ Marist Red Foxes",
+     "stake": 5.0,
+     "profit": null,
+     "status": "open",
+     "playbook": "longshot",
+     "ev": 0.0448,
+     "start": "2027-01-01T19:00:00Z"
     }
    ],
    "recent": [
@@ -915,6 +915,18 @@
      "playbook": "value_dog",
      "ev": 0.0443,
      "start": "2026-12-31T20:10:00Z"
+    },
+    {
+     "what": "Northeastern Huskies",
+     "odds": 300,
+     "book": "hardrockbet",
+     "game": "Northeastern Huskies @ Charleston Cougars",
+     "stake": 5.0,
+     "profit": -5.0,
+     "status": "lost",
+     "playbook": "value_dog",
+     "ev": 0.0467,
+     "start": "2026-12-31T21:00:00Z"
     },
     {
      "what": "Austin Peay Governors",
@@ -951,73 +963,41 @@
      "playbook": "value_dog",
      "ev": 0.082,
      "start": "2026-12-31T18:10:00Z"
-    },
-    {
-     "what": "VMI Keydets",
-     "odds": 260,
-     "book": "hardrockbet",
-     "game": "Furman Paladins @ VMI Keydets",
-     "stake": 8.32,
-     "profit": -8.32,
-     "status": "lost",
-     "playbook": "arb",
-     "ev": 0.0082,
-     "start": "2026-12-30T23:00:00Z"
     }
    ],
    "journal": [
     {
-     "ts": "2026-12-31T22:39:05Z",
-     "kind": "result",
-     "text": "WON +$15.00: North Carolina A&T Aggies @ +300 (Hard Rock Bet) \u2014 WON: North Carolina A&T Aggies won by 9 [beat-closing-line, upset-hit]"
-    },
-    {
-     "ts": "2026-12-31T22:39:05Z",
-     "kind": "result",
-     "text": "LOST -$5.00: Austin Peay Governors @ +245 (FanDuel) \u2014 LOST: Austin Peay Governors lost by 16 [lost-closing-line, underdog-lost]"
-    },
-    {
-     "ts": "2026-12-31T22:39:05Z",
-     "kind": "result",
-     "text": "LOST -$5.00: Drexel Dragons @ +426 (Polymarket) \u2014 LOST: Drexel Dragons lost by 14 [lost-closing-line, underdog-lost]"
-    },
-    {
-     "ts": "2026-12-31T22:39:19Z",
+     "ts": "2026-12-31T23:40:00Z",
      "kind": "props",
-     "text": "NBA matchups: 1 games, strongest spots: Trey Murphy III ast +8% vs SAC; Mikel Brown Jr. ast +7% vs SAC; Domantas Sabonis ast -6% vs BKN. Bought prop odds for BKN@SAC (ast, pra, tpm, ra, team totals) (7 credits). Nothing cleared the bar."
+     "text": "NBA matchups: 2 games, strongest spots: Luka Doncic ast +14% vs NO; Shai Gilgeous-Alexander ast +12% vs MIA; Austin Reaves ast +12% vs NO. Bought prop odds for LAL@NO (ast, ra, pra, tpm, team totals), MIA@OKC (ast, ra, pra, tpm, team totals) (10 credits). Noth"
     },
     {
-     "ts": "2026-12-31T23:08:27Z",
-     "kind": "scan",
-     "text": "Scout: icehockey_nhl (8), basketball_nba (4), basketball_ncaab (14), soccer_epl (1), americanfootball_ncaaf (4) for 14 credits. Placed 4: Iona Gaels @ +313 (Polymarket); Butler Bulldogs @ +410 (BetRivers); Niagara Purple Eagles @ +185 (BetRivers); Rider Broncs"
-    },
-    {
-     "ts": "2026-12-31T23:15:49Z",
+     "ts": "2027-01-01T00:15:43Z",
      "kind": "research",
-     "text": "Research refresh for Thu Dec 31: 9 games, 220 players projected, lineups for 9 games."
+     "text": "Research refresh for Thu Dec 31: 9 games, 221 players projected, lineups for 9 games."
+    },
+    {
+     "ts": "2027-01-01T00:25:01Z",
+     "kind": "props",
+     "text": "NBA matchups: 2 games, strongest spots: Luka Doncic ast +14% vs NO; Shai Gilgeous-Alexander ast +12% vs MIA; Austin Reaves ast +12% vs NO. Bought prop odds for LAL@NO (ast, ra, pra, tpm, team totals), MIA@OKC (ast, ra, pra, tpm, team totals) (10 credits). Noth"
+    },
+    {
+     "ts": "2027-01-01T00:40:34Z",
+     "kind": "result",
+     "text": "LOST -$5.00: Northeastern Huskies @ +300 (Hard Rock Bet) \u2014 LOST: Northeastern Huskies lost by 23 [beat-closing-line, blowout, underdog-lost]"
+    },
+    {
+     "ts": "2027-01-01T00:40:47Z",
+     "kind": "props",
+     "text": "NBA matchups: 3 games, strongest spots: Luka Doncic ast +14% vs NO; Oso Ighodaro pra -11% vs NY; Shai Gilgeous-Alexander ast +12% vs MIA. Bought prop odds for NY@PHX (pra, ra, ast, tpm, team totals), LAL@NO (tpm, ast, ra, pra, team totals), MIA@OKC (ast, ra, p"
+    },
+    {
+     "ts": "2027-01-01T00:54:40Z",
+     "kind": "scan",
+     "text": "Scout: basketball_nba (5), basketball_ncaab (13), soccer_england_league1 (9), soccer_saudi_arabia_pro_league (3) for 10 credits; closing lines for basketball_nba, basketball_ncaab. Placed 1: Canisius Golden Griffins @ +574 (Polymarket). Equity $113.72."
     }
    ],
    "curve": [
-    {
-     "ts": "2026-12-30T03:09:48Z",
-     "agent": 158.64,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-12-30T03:42:16Z",
-     "agent": 153.64,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-12-30T15:02:03Z",
-     "agent": 143.81,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-12-30T16:00:51Z",
-     "agent": 143.81,
-     "you": 125.1
-    },
     {
      "ts": "2026-12-30T17:15:23Z",
      "agent": 143.81,
@@ -1197,6 +1177,26 @@
      "ts": "2026-12-31T23:08:27Z",
      "agent": 118.72,
      "you": 125.1
+    },
+    {
+     "ts": "2026-12-31T23:40:00Z",
+     "agent": 118.72,
+     "you": 125.1
+    },
+    {
+     "ts": "2027-01-01T00:25:01Z",
+     "agent": 118.72,
+     "you": 125.1
+    },
+    {
+     "ts": "2027-01-01T00:40:47Z",
+     "agent": 113.72,
+     "you": 125.1
+    },
+    {
+     "ts": "2027-01-01T00:54:40Z",
+     "agent": 113.72,
+     "you": 125.1
     }
    ],
    "runs": [
@@ -1231,7 +1231,7 @@
     }
    ],
    "efficiency": 95,
-   "profitability": 36,
+   "profitability": 35,
    "automation": "Full: GitHub Actions scan 3x daily, grade overnight and self-tune; your bets log through GitHub issues",
    "stage": "Testing",
    "stage_note": "Paper money: racing $100 to $1,000"
@@ -1262,7 +1262,7 @@
     "Premium package contents",
     "Burn Heart Cake price"
    ],
-   "age_days": 132.8,
+   "age_days": 132.9,
    "efficiency": 32,
    "profitability": 35,
    "automation": "Netlify forms take orders; site handed off for self-editing",
@@ -1272,7 +1272,7 @@
    "as_of": "2026-07-18",
    "stage": "Parked",
    "blocker": "Polygon.io key needs MacBook",
-   "age_days": 166.8,
+   "age_days": 166.9,
    "efficiency": 15,
    "profitability": 20,
    "automation": "None: never deployed",
@@ -1285,11 +1285,11 @@
   "low": 3
  },
  "health": {
-  "checked": "2026-12-31T18:37-05:00",
+  "checked": "2026-12-31T19:57-05:00",
   "mode": "action",
   "shipping": {
    "last": "2026-12-31T09:06-05:00",
-   "age_hours": 9.5,
+   "age_hours": 10.9,
    "ok": true,
    "summary": "Shipping run: nothing approved (backlog holds only fix-empty-jobs, blocked on the CRON_TOKEN secret). Upkeep check passed (newest upkeep run 8:33 AM Dec 31 is u"
   },
@@ -1380,20 +1380,20 @@
    {
     "repo": "Creation",
     "business": "jobs",
+    "name": "HQ data",
+    "ok": true,
+    "conclusion": "success",
+    "at": "2026-12-31T23:38:24Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/53056509546"
+   },
+   {
+    "repo": "Creation",
+    "business": "jobs",
     "name": "Job snapshot",
     "ok": true,
     "conclusion": "success",
     "at": "2026-12-31T21:03:22Z",
     "url": "https://github.com/TeamComeback/Creation/actions/runs/53037830601"
-   },
-   {
-    "repo": "Creation",
-    "business": "jobs",
-    "name": "HQ data",
-    "ok": true,
-    "conclusion": "success",
-    "at": "2026-12-31T20:09:11Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/53030759244"
    },
    {
     "repo": "Perseverance",
