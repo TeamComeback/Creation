@@ -1,11 +1,11 @@
 {
- "updated": "2027-01-01T15:22-05:00",
+ "updated": "2027-01-01T17:56-05:00",
  "businesses": {
   "curiosity": {
    "start": 1000.0,
    "goal": 0,
    "updated": "2026-12-31T15:35-05:00",
-   "age_days": 1.0,
+   "age_days": 1.1,
    "pool_now": 1954.83,
    "pool_start": 2000.0,
    "pool_ret": -2.26,
@@ -344,7 +344,7 @@
     "denied": 0,
     "last_denied": null
    },
-   "efficiency": 86,
+   "efficiency": 84,
    "profitability": 71,
    "automation": "Full: GitHub Actions trade, plan and recap on schedule",
    "stage": "Testing",
@@ -353,7 +353,7 @@
   "nfl": {
    "updated": "2027-01-01",
    "through_week": 17,
-   "age_days": 0.6,
+   "age_days": 0.7,
    "stake": 50.01,
    "payout": 1437.88,
    "slips": [
@@ -671,7 +671,7 @@
      "health": 75
     }
    ],
-   "efficiency": 74,
+   "efficiency": 73,
    "profitability": 47,
    "automation": "Partial: weekly stats entered by hand, site publishes from data.json",
    "stage": "Live bets",
@@ -680,7 +680,7 @@
   "ingenuity": {
    "generated": "2026-10-25T14:57:58Z",
    "data_through": "2026-09-27",
-   "age_days": 68.2,
+   "age_days": 68.3,
    "datasets": [
     {
      "label": "Batters \u00b7 season",
@@ -730,7 +730,7 @@
    "stage_note": "Feeds the day job search"
   },
   "perseverance": {
-   "updated": "2027-01-01T20:15:26Z",
+   "updated": "2027-01-01T22:43:08Z",
    "age_days": 0.0,
    "start": 100.0,
    "goal": 1000.0,
@@ -742,7 +742,7 @@
     "lost": 228,
     "push": 22,
     "roi": -0.0874,
-    "clv": 0.011,
+    "clv": 0.0109,
     "open": 7,
     "profit": -172.27,
     "staked": 1971.04
@@ -789,9 +789,9 @@
     "matchup_under": 0.3
    },
    "strategist_on": false,
-   "credits": 81241,
+   "credits": 81015,
    "credits_monthly": 20000,
-   "per_scan": 0,
+   "per_scan": 311,
    "open_bets": [
     {
      "what": "Iona Gaels",
@@ -954,57 +954,37 @@
    ],
    "journal": [
     {
-     "ts": "2027-01-01T17:46:29Z",
-     "kind": "research",
-     "text": "Research refresh for Fri Jan 1: 6 games, 138 players projected, lineups for 6 games."
-    },
-    {
-     "ts": "2027-01-01T18:02:24Z",
-     "kind": "research",
-     "text": "Research refresh for Fri Jan 1: 6 games, 139 players projected, lineups for 6 games."
-    },
-    {
-     "ts": "2027-01-01T18:04:31Z",
+     "ts": "2027-01-01T20:31:34Z",
      "kind": "props",
-     "text": "NBA matchups: 6 games, strongest spots: Luke Kornet ra +15% vs WSH; Luke Kornet pra +13% vs WSH; Morez Johnson Jr. ra -11% vs HOU. Bought prop odds for SA@WSH (ra, pra, ast, tpm, team totals), DAL@HOU (tpm, ra, pra, ast, team totals), PHI@MIL (ra, ast, pra, tp"
+     "text": "NBA matchups: 1 games, strongest spots: Luke Kornet ra +15% vs WSH; Luke Kornet pra +13% vs WSH; Dylan Harper ast +12% vs WSH. Bought prop odds for SA@WSH (ra, pra, ast, tpm, team totals) (5 credits). Nothing cleared the bar."
     },
     {
-     "ts": "2027-01-01T18:45:46Z",
-     "kind": "research",
-     "text": "Research refresh for Fri Jan 1: 6 games, 139 players projected, lineups for 6 games."
-    },
-    {
-     "ts": "2027-01-01T19:15:51Z",
+     "ts": "2027-01-01T21:00:16Z",
      "kind": "research",
      "text": "Research refresh for Fri Jan 1: 6 games, 142 players projected, lineups for 6 games."
     },
     {
-     "ts": "2027-01-01T20:00:57Z",
+     "ts": "2027-01-01T21:03:34Z",
      "kind": "research",
-     "text": "Research refresh for Fri Jan 1: 6 games, 142 players projected, lineups for 6 games."
+     "text": "Research refresh for Fri Jan 1: 6 games, 143 players projected, lineups for 6 games."
+    },
+    {
+     "ts": "2027-01-01T21:16:59Z",
+     "kind": "props",
+     "text": "NBA matchups: 1 games, strongest spots: Luke Kornet ra +15% vs WSH; Luke Kornet pra +13% vs WSH; Dylan Harper ast +12% vs WSH. Bought prop odds for SA@WSH (ra, pra, ast, tpm, team totals) (5 credits). Nothing cleared the bar."
+    },
+    {
+     "ts": "2027-01-01T21:31:23Z",
+     "kind": "props",
+     "text": "NBA matchups: 1 games, strongest spots: Luke Kornet ra +15% vs WSH; Luke Kornet pra +13% vs WSH; Dylan Harper ast +12% vs WSH. Bought prop odds for SA@WSH (ra, pra, ast, tpm, team totals) (5 credits). Nothing cleared the bar."
+    },
+    {
+     "ts": "2027-01-01T21:40:27Z",
+     "kind": "scan",
+     "text": "Scanned icehockey_nhl (15), soccer_epl (7), basketball_nba (6), soccer_italy_serie_a (5), soccer_spain_la_liga (4), basketball_ncaab (57), americanfootball_ncaaf (5), americanfootball_nfl (2), cricket_big_bash (2), icehockey_sweden_allsvenskan (1) for 27 credi"
     }
    ],
    "curve": [
-    {
-     "ts": "2026-12-30T23:47:29Z",
-     "agent": 133.81,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-12-31T00:01:18Z",
-     "agent": 133.81,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-12-31T00:23:46Z",
-     "agent": 133.81,
-     "you": 125.1
-    },
-    {
-     "ts": "2026-12-31T00:24:45Z",
-     "agent": 133.81,
-     "you": 125.1
-    },
     {
      "ts": "2026-12-31T00:39:21Z",
      "agent": 128.81,
@@ -1184,6 +1164,26 @@
      "ts": "2027-01-01T18:04:31Z",
      "agent": 83.72,
      "you": 125.1
+    },
+    {
+     "ts": "2027-01-01T20:31:34Z",
+     "agent": 83.72,
+     "you": 125.1
+    },
+    {
+     "ts": "2027-01-01T21:16:59Z",
+     "agent": 83.72,
+     "you": 125.1
+    },
+    {
+     "ts": "2027-01-01T21:31:23Z",
+     "agent": 83.72,
+     "you": 125.1
+    },
+    {
+     "ts": "2027-01-01T21:40:27Z",
+     "agent": 83.72,
+     "you": 125.1
     }
    ],
    "runs": [
@@ -1249,7 +1249,7 @@
     "Premium package contents",
     "Burn Heart Cake price"
    ],
-   "age_days": 133.7,
+   "age_days": 133.8,
    "efficiency": 32,
    "profitability": 35,
    "automation": "Netlify forms take orders; site handed off for self-editing",
@@ -1259,7 +1259,7 @@
    "as_of": "2026-07-18",
    "stage": "Parked",
    "blocker": "Polygon.io key needs MacBook",
-   "age_days": 167.7,
+   "age_days": 167.8,
    "efficiency": 15,
    "profitability": 20,
    "automation": "None: never deployed",
@@ -1272,11 +1272,11 @@
   "low": 3
  },
  "health": {
-  "checked": "2027-01-01T15:22-05:00",
+  "checked": "2027-01-01T17:56-05:00",
   "mode": "action",
   "shipping": {
    "last": "2027-01-01T09:06-05:00",
-   "age_hours": 6.3,
+   "age_hours": 8.8,
    "ok": true,
    "summary": "Shipping run: nothing approved (backlog holds only fix-empty-jobs, blocked on the CRON_TOKEN secret). Upkeep check passed (newest upkeep run 8:33 AM Jan 1 is un"
   },
@@ -1325,8 +1325,8 @@
     "name": "Trading agent race",
     "ok": true,
     "conclusion": "success",
-    "at": "2027-01-01T12:40:10Z",
-    "url": "https://github.com/TeamComeback/Curiosity/actions/runs/53137082512"
+    "at": "2027-01-01T22:30:05Z",
+    "url": "https://github.com/TeamComeback/Curiosity/actions/runs/53183816599"
    },
    {
     "repo": "Fantasy-Tracker",
@@ -1367,20 +1367,20 @@
    {
     "repo": "Creation",
     "business": "jobs",
-    "name": "HQ data",
+    "name": "Job snapshot",
     "ok": true,
     "conclusion": "success",
-    "at": "2027-01-01T19:44:34Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/53189768524"
+    "at": "2027-01-01T21:28:12Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/53202261336"
    },
    {
     "repo": "Creation",
     "business": "jobs",
-    "name": "Job snapshot",
+    "name": "HQ data",
     "ok": true,
     "conclusion": "success",
-    "at": "2027-01-01T04:01:11Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/53085650468"
+    "at": "2027-01-01T20:22:36Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/53194372880"
    },
    {
     "repo": "Perseverance",
