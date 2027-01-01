@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T12:46-05:00",
+ "updated": "2027-01-01T13:59-05:00",
  "businesses": {
   "curiosity": {
    "start": 1000.0,
@@ -351,9 +351,9 @@
    "stage_note": "Paper money: proving a strategy before real capital"
   },
   "nfl": {
-   "updated": "2026-12-29",
-   "through_week": 16,
-   "age_days": 3.5,
+   "updated": "2027-01-01",
+   "through_week": 17,
+   "age_days": 0.6,
    "stake": 50.01,
    "payout": 1437.88,
    "slips": [
@@ -423,20 +423,21 @@
        "line": 5.5,
        "dir": "over",
        "cur": 5,
-       "played": 14,
-       "rem": 2,
-       "rate": 0.36,
-       "need": 0.25,
+       "played": 15,
+       "rem": 1,
+       "rate": 0.33,
+       "need": 0.5,
        "inj": "",
-       "state": "ahead",
+       "state": "behind",
        "settled": null
       }
      ],
      "alive": true,
      "weak": [
-      "Justin Herbert"
+      "Justin Herbert",
+      "Zay Flowers"
      ],
-     "health": 75
+     "health": 50
     },
     {
      "key": "new",
@@ -605,10 +606,10 @@
        "line": 11.5,
        "dir": "over",
        "cur": 0,
-       "played": 14,
-       "rem": 2,
+       "played": 15,
+       "rem": 1,
        "rate": 0.0,
-       "need": 5.75,
+       "need": 11.5,
        "inj": "",
        "state": "needs a play",
        "settled": null
@@ -621,14 +622,14 @@
        "stat": "rushing yards",
        "line": 54.5,
        "dir": "over",
-       "cur": 42,
-       "played": 14,
-       "rem": 2,
-       "rate": 3.0,
-       "need": 6.25,
+       "cur": 81,
+       "played": 15,
+       "rem": 1,
+       "rate": 5.4,
+       "need": -26.5,
        "inj": "",
-       "state": "far behind",
-       "settled": null
+       "state": "won",
+       "settled": "win*"
       },
       {
        "id": "mclaurin",
@@ -666,14 +667,12 @@
       }
      ],
      "alive": false,
-     "weak": [
-      "Zay Flowers"
-     ],
-     "health": 58
+     "weak": [],
+     "health": 75
     }
    ],
-   "efficiency": 58,
-   "profitability": 50,
+   "efficiency": 74,
+   "profitability": 47,
    "automation": "Partial: weekly stats entered by hand, site publishes from data.json",
    "stage": "Live bets",
    "stage_note": "Real money on three PrizePicks slips"
@@ -681,7 +680,7 @@
   "ingenuity": {
    "generated": "2026-10-25T14:57:58Z",
    "data_through": "2026-09-27",
-   "age_days": 68.1,
+   "age_days": 68.2,
    "datasets": [
     {
      "label": "Batters \u00b7 season",
@@ -731,7 +730,7 @@
    "stage_note": "Feeds the day job search"
   },
   "perseverance": {
-   "updated": "2027-01-01T17:32:11Z",
+   "updated": "2027-01-01T18:46:55Z",
    "age_days": 0.0,
    "start": 100.0,
    "goal": 1000.0,
@@ -743,7 +742,7 @@
     "lost": 228,
     "push": 22,
     "roi": -0.0874,
-    "clv": 0.0111,
+    "clv": 0.011,
     "open": 7,
     "profit": -172.27,
     "staked": 1971.04
@@ -790,7 +789,7 @@
     "matchup_under": 0.3
    },
    "strategist_on": false,
-   "credits": 81433,
+   "credits": 81340,
    "credits_monthly": 20000,
    "per_scan": 0,
    "open_bets": [
@@ -955,26 +954,6 @@
    ],
    "journal": [
     {
-     "ts": "2027-01-01T15:03:25Z",
-     "kind": "result",
-     "text": "LOST -$5.00: New Orleans Pelicans @ +460 (Polymarket) \u2014 LOST: New Orleans Pelicans lost by 5 [lost-closing-line, underdog-lost]"
-    },
-    {
-     "ts": "2027-01-01T15:03:43Z",
-     "kind": "props",
-     "text": "NBA matchups: 6 games, strongest spots: Stephon Castle ast +16% vs WSH; Morez Johnson Jr. ra -11% vs HOU; Dylan Harper ast +12% vs WSH. Bought prop odds for SA@WSH (ast, ra, pra, tpm, team totals), DAL@HOU (tpm, ra, pra, ast, team totals), PHI@MIL (ra, ast, pr"
-    },
-    {
-     "ts": "2027-01-01T16:00:35Z",
-     "kind": "scan",
-     "text": "Scout: soccer_epl (8), soccer_italy_serie_a (5), icehockey_nhl (5), basketball_nba (6), soccer_spain_la_liga (4), basketball_ncaab (28), americanfootball_ncaaf (7), americanfootball_nfl (2) for 21 credits. Placed 1: Dallas Mavericks @ +650 (BetRivers). Equity "
-    },
-    {
-     "ts": "2027-01-01T17:32:05Z",
-     "kind": "focus",
-     "text": "Prop prices start from the market; the model moves them in tpm (walk-forward test, 21,183 graded props)."
-    },
-    {
      "ts": "2027-01-01T17:32:11Z",
      "kind": "adapt",
      "text": "Learning loop: PTS raw projections ran +5.9% vs actual over 4006 player-games: level x0.952 (was x0.944); PRA raw projections ran +5.1% vs actual over 4006 player-games: level x0.958 (was x0.951); bench minutes (raw) were off by +2.3 on average over 1919 playe"
@@ -983,14 +962,29 @@
      "ts": "2027-01-01T17:32:11Z",
      "kind": "daily",
      "text": "Day close \u2014 equity $83.72 (run #3), 106-228-22, ROI -8.7%, CLV +1.1%."
+    },
+    {
+     "ts": "2027-01-01T17:46:29Z",
+     "kind": "research",
+     "text": "Research refresh for Fri Jan 1: 6 games, 138 players projected, lineups for 6 games."
+    },
+    {
+     "ts": "2027-01-01T18:02:24Z",
+     "kind": "research",
+     "text": "Research refresh for Fri Jan 1: 6 games, 139 players projected, lineups for 6 games."
+    },
+    {
+     "ts": "2027-01-01T18:04:31Z",
+     "kind": "props",
+     "text": "NBA matchups: 6 games, strongest spots: Luke Kornet ra +15% vs WSH; Luke Kornet pra +13% vs WSH; Morez Johnson Jr. ra -11% vs HOU. Bought prop odds for SA@WSH (ra, pra, ast, tpm, team totals), DAL@HOU (tpm, ra, pra, ast, team totals), PHI@MIL (ra, ast, pra, tp"
+    },
+    {
+     "ts": "2027-01-01T18:45:46Z",
+     "kind": "research",
+     "text": "Research refresh for Fri Jan 1: 6 games, 139 players projected, lineups for 6 games."
     }
    ],
    "curve": [
-    {
-     "ts": "2026-12-30T23:31:26Z",
-     "agent": 133.81,
-     "you": 125.1
-    },
     {
      "ts": "2026-12-30T23:47:29Z",
      "agent": 133.81,
@@ -1185,6 +1179,11 @@
      "ts": "2027-01-01T17:32:11Z",
      "agent": 83.72,
      "you": 125.1
+    },
+    {
+     "ts": "2027-01-01T18:04:31Z",
+     "agent": 83.72,
+     "you": 125.1
     }
    ],
    "runs": [
@@ -1273,11 +1272,11 @@
   "low": 3
  },
  "health": {
-  "checked": "2027-01-01T12:46-05:00",
+  "checked": "2027-01-01T13:59-05:00",
   "mode": "action",
   "shipping": {
    "last": "2027-01-01T09:06-05:00",
-   "age_hours": 3.7,
+   "age_hours": 4.9,
    "ok": true,
    "summary": "Shipping run: nothing approved (backlog holds only fix-empty-jobs, blocked on the CRON_TOKEN secret). Upkeep check passed (newest upkeep run 8:33 AM Jan 1 is un"
   },
@@ -1332,6 +1331,15 @@
    {
     "repo": "Fantasy-Tracker",
     "business": "nfl",
+    "name": "Auto-fill weekly stats",
+    "ok": true,
+    "conclusion": "success",
+    "at": "2027-01-01T18:51:16Z",
+    "url": "https://github.com/TeamComeback/Fantasy-Tracker/actions/runs/53183383756"
+   },
+   {
+    "repo": "Fantasy-Tracker",
+    "business": "nfl",
     "name": "Refresh injury tags",
     "ok": true,
     "conclusion": "success",
@@ -1339,22 +1347,13 @@
     "url": "https://github.com/TeamComeback/Fantasy-Tracker/actions/runs/53073658016"
    },
    {
-    "repo": "Fantasy-Tracker",
-    "business": "nfl",
-    "name": "Auto-fill weekly stats",
-    "ok": true,
-    "conclusion": "success",
-    "at": "2026-12-31T18:40:10Z",
-    "url": "https://github.com/TeamComeback/Fantasy-Tracker/actions/runs/53018711874"
-   },
-   {
     "repo": "Ingenuity",
     "business": "ingenuity",
     "name": "Refresh stats",
     "ok": true,
     "conclusion": "success",
-    "at": "2026-12-31T18:45:15Z",
-    "url": "https://github.com/TeamComeback/Ingenuity/actions/runs/53019426096"
+    "at": "2027-01-01T18:51:45Z",
+    "url": "https://github.com/TeamComeback/Ingenuity/actions/runs/53183475937"
    },
    {
     "repo": "Ingenuity",
@@ -1371,8 +1370,8 @@
     "name": "HQ data",
     "ok": true,
     "conclusion": "success",
-    "at": "2027-01-01T16:42:52Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/53167685571"
+    "at": "2027-01-01T17:47:14Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/53175509750"
    },
    {
     "repo": "Creation",
