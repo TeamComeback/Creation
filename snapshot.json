@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T17:56-05:00",
+ "updated": "2027-01-01T18:38-05:00",
  "businesses": {
   "curiosity": {
    "start": 1000.0,
@@ -353,7 +353,7 @@
   "nfl": {
    "updated": "2027-01-01",
    "through_week": 17,
-   "age_days": 0.7,
+   "age_days": 0.8,
    "stake": 50.01,
    "payout": 1437.88,
    "slips": [
@@ -671,7 +671,7 @@
      "health": 75
     }
    ],
-   "efficiency": 73,
+   "efficiency": 72,
    "profitability": 47,
    "automation": "Partial: weekly stats entered by hand, site publishes from data.json",
    "stage": "Live bets",
@@ -680,7 +680,7 @@
   "ingenuity": {
    "generated": "2026-10-25T14:57:58Z",
    "data_through": "2026-09-27",
-   "age_days": 68.3,
+   "age_days": 68.4,
    "datasets": [
     {
      "label": "Batters \u00b7 season",
@@ -730,22 +730,22 @@
    "stage_note": "Feeds the day job search"
   },
   "perseverance": {
-   "updated": "2027-01-01T22:43:08Z",
+   "updated": "2027-01-01T23:17:49Z",
    "age_days": 0.0,
    "start": 100.0,
    "goal": 1000.0,
    "run": 3,
    "agent": {
-    "equity": 83.72,
-    "bets": 356,
+    "equity": 68.72,
+    "bets": 359,
     "won": 106,
-    "lost": 228,
+    "lost": 231,
     "push": 22,
-    "roi": -0.0874,
+    "roi": -0.0943,
     "clv": 0.0109,
-    "open": 7,
-    "profit": -172.27,
-    "staked": 1971.04
+    "open": 4,
+    "profit": -187.27,
+    "staked": 1986.04
    },
    "you": {
     "equity": 125.1,
@@ -781,42 +781,18 @@
    ],
    "weights": {
     "value_fav": 1.08,
-    "value_dog": 1.111,
-    "longshot": 0.763,
+    "value_dog": 1.078,
+    "longshot": 0.737,
     "arb": 1.082,
     "parlay_ev": 0.697,
     "matchup_over": 0.857,
     "matchup_under": 0.3
    },
    "strategist_on": false,
-   "credits": 81015,
+   "credits": 80936,
    "credits_monthly": 20000,
-   "per_scan": 311,
+   "per_scan": 291,
    "open_bets": [
-    {
-     "what": "Iona Gaels",
-     "odds": 313,
-     "book": "polymarket_us",
-     "game": "Iona Gaels @ Siena Saints",
-     "stake": 5.0,
-     "profit": null,
-     "status": "open",
-     "playbook": "value_dog",
-     "ev": 0.0599,
-     "start": "2027-01-01T20:00:00Z"
-    },
-    {
-     "what": "Niagara Purple Eagles",
-     "odds": 185,
-     "book": "betrivers",
-     "game": "Niagara Purple Eagles @ Sacred Heart Pioneers",
-     "stake": 5.0,
-     "profit": null,
-     "status": "open",
-     "playbook": "value_dog",
-     "ev": 0.0387,
-     "start": "2027-01-01T19:00:00Z"
-    },
     {
      "what": "Rider Broncs",
      "odds": 374,
@@ -828,18 +804,6 @@
      "playbook": "value_dog",
      "ev": 0.0301,
      "start": "2027-01-02T00:00:00Z"
-    },
-    {
-     "what": "Canisius Golden Griffins",
-     "odds": 574,
-     "book": "polymarket_us",
-     "game": "Canisius Golden Griffins @ Marist Red Foxes",
-     "stake": 5.0,
-     "profit": null,
-     "status": "open",
-     "playbook": "longshot",
-     "ev": 0.0448,
-     "start": "2027-01-01T19:00:00Z"
     },
     {
      "what": "Draw",
@@ -880,6 +844,30 @@
    ],
    "recent": [
     {
+     "what": "Canisius Golden Griffins",
+     "odds": 574,
+     "book": "polymarket_us",
+     "game": "Canisius Golden Griffins @ Marist Red Foxes",
+     "stake": 5.0,
+     "profit": -5.0,
+     "status": "lost",
+     "playbook": "longshot",
+     "ev": 0.0448,
+     "start": "2027-01-01T19:00:00Z"
+    },
+    {
+     "what": "Niagara Purple Eagles",
+     "odds": 185,
+     "book": "betrivers",
+     "game": "Niagara Purple Eagles @ Sacred Heart Pioneers",
+     "stake": 5.0,
+     "profit": -5.0,
+     "status": "lost",
+     "playbook": "value_dog",
+     "ev": 0.0387,
+     "start": "2027-01-01T19:00:00Z"
+    },
+    {
      "what": "Butler Bulldogs",
      "odds": 410,
      "book": "betrivers",
@@ -890,6 +878,18 @@
      "playbook": "value_dog",
      "ev": 0.0391,
      "start": "2027-01-01T00:00:00Z"
+    },
+    {
+     "what": "Iona Gaels",
+     "odds": 313,
+     "book": "polymarket_us",
+     "game": "Iona Gaels @ Siena Saints",
+     "stake": 5.0,
+     "profit": -5.0,
+     "status": "lost",
+     "playbook": "value_dog",
+     "ev": 0.0599,
+     "start": "2027-01-01T20:00:00Z"
     },
     {
      "what": "New Orleans Pelicans",
@@ -914,82 +914,41 @@
      "playbook": "longshot",
      "ev": 0.0371,
      "start": "2027-01-01T01:00:00Z"
-    },
-    {
-     "what": "Drexel Dragons",
-     "odds": 426,
-     "book": "polymarket_us",
-     "game": "Drexel Dragons @ William & Mary Tribe",
-     "stake": 5.0,
-     "profit": -5.0,
-     "status": "lost",
-     "playbook": "longshot",
-     "ev": 0.0425,
-     "start": "2026-12-31T19:00:00Z"
-    },
-    {
-     "what": "Milwaukee Bucks",
-     "odds": 351,
-     "book": "kalshi",
-     "game": "Milwaukee Bucks @ Atlanta Hawks",
-     "stake": 5.0,
-     "profit": -5.0,
-     "status": "lost",
-     "playbook": "value_dog",
-     "ev": 0.0443,
-     "start": "2026-12-31T20:10:00Z"
-    },
-    {
-     "what": "Northeastern Huskies",
-     "odds": 300,
-     "book": "hardrockbet",
-     "game": "Northeastern Huskies @ Charleston Cougars",
-     "stake": 5.0,
-     "profit": -5.0,
-     "status": "lost",
-     "playbook": "value_dog",
-     "ev": 0.0467,
-     "start": "2026-12-31T21:00:00Z"
     }
    ],
    "journal": [
     {
-     "ts": "2027-01-01T20:31:34Z",
-     "kind": "props",
-     "text": "NBA matchups: 1 games, strongest spots: Luke Kornet ra +15% vs WSH; Luke Kornet pra +13% vs WSH; Dylan Harper ast +12% vs WSH. Bought prop odds for SA@WSH (ra, pra, ast, tpm, team totals) (5 credits). Nothing cleared the bar."
+     "ts": "2027-01-01T21:40:27Z",
+     "kind": "scan",
+     "text": "Scanned icehockey_nhl (15), soccer_epl (7), basketball_nba (6), soccer_italy_serie_a (5), soccer_spain_la_liga (4), basketball_ncaab (57), americanfootball_ncaaf (5), americanfootball_nfl (2), cricket_big_bash (2), icehockey_sweden_allsvenskan (1) for 27 credi"
     },
     {
-     "ts": "2027-01-01T21:00:16Z",
-     "kind": "research",
-     "text": "Research refresh for Fri Jan 1: 6 games, 142 players projected, lineups for 6 games."
-    },
-    {
-     "ts": "2027-01-01T21:03:34Z",
+     "ts": "2027-01-01T23:04:36Z",
      "kind": "research",
      "text": "Research refresh for Fri Jan 1: 6 games, 143 players projected, lineups for 6 games."
     },
     {
-     "ts": "2027-01-01T21:16:59Z",
-     "kind": "props",
-     "text": "NBA matchups: 1 games, strongest spots: Luke Kornet ra +15% vs WSH; Luke Kornet pra +13% vs WSH; Dylan Harper ast +12% vs WSH. Bought prop odds for SA@WSH (ra, pra, ast, tpm, team totals) (5 credits). Nothing cleared the bar."
+     "ts": "2027-01-01T23:15:51Z",
+     "kind": "result",
+     "text": "LOST -$5.00: Iona Gaels @ +313 (Polymarket) \u2014 LOST: Iona Gaels lost by 13 [beat-closing-line, underdog-lost]"
     },
     {
-     "ts": "2027-01-01T21:31:23Z",
-     "kind": "props",
-     "text": "NBA matchups: 1 games, strongest spots: Luke Kornet ra +15% vs WSH; Luke Kornet pra +13% vs WSH; Dylan Harper ast +12% vs WSH. Bought prop odds for SA@WSH (ra, pra, ast, tpm, team totals) (5 credits). Nothing cleared the bar."
+     "ts": "2027-01-01T23:15:51Z",
+     "kind": "result",
+     "text": "LOST -$5.00: Niagara Purple Eagles @ +185 (BetRivers) \u2014 LOST: Niagara Purple Eagles lost by 17 [lost-closing-line, underdog-lost]"
     },
     {
-     "ts": "2027-01-01T21:40:27Z",
-     "kind": "scan",
-     "text": "Scanned icehockey_nhl (15), soccer_epl (7), basketball_nba (6), soccer_italy_serie_a (5), soccer_spain_la_liga (4), basketball_ncaab (57), americanfootball_ncaaf (5), americanfootball_nfl (2), cricket_big_bash (2), icehockey_sweden_allsvenskan (1) for 27 credi"
+     "ts": "2027-01-01T23:15:51Z",
+     "kind": "result",
+     "text": "LOST -$5.00: Canisius Golden Griffins @ +574 (Polymarket) \u2014 LOST: Canisius Golden Griffins lost by 28 [blowout, lost-closing-line, underdog-lost]"
+    },
+    {
+     "ts": "2027-01-01T23:16:08Z",
+     "kind": "props",
+     "text": "NBA matchups: 2 games, strongest spots: Aaron Gordon ast -11% vs TOR; Isaiah Joe ra -10% vs ORL; Aaron Gordon ra -10% vs TOR. Bought prop odds for ORL@DET (tpm, ra, ast, pra, team totals), LAC@TOR (tpm, ast, ra, pra, team totals) (12 credits). Nothing cleared "
     }
    ],
    "curve": [
-    {
-     "ts": "2026-12-31T00:39:21Z",
-     "agent": 128.81,
-     "you": 125.1
-    },
     {
      "ts": "2026-12-31T00:59:07Z",
      "agent": 128.81,
@@ -1184,6 +1143,11 @@
      "ts": "2027-01-01T21:40:27Z",
      "agent": 83.72,
      "you": 125.1
+    },
+    {
+     "ts": "2027-01-01T23:16:08Z",
+     "agent": 68.72,
+     "you": 125.1
     }
    ],
    "runs": [
@@ -1218,7 +1182,7 @@
     }
    ],
    "efficiency": 95,
-   "profitability": 33,
+   "profitability": 31,
    "automation": "Full: GitHub Actions scan 3x daily, grade overnight and self-tune; your bets log through GitHub issues",
    "stage": "Testing",
    "stage_note": "Paper money: racing $100 to $1,000"
@@ -1272,11 +1236,11 @@
   "low": 3
  },
  "health": {
-  "checked": "2027-01-01T17:56-05:00",
+  "checked": "2027-01-01T18:38-05:00",
   "mode": "action",
   "shipping": {
    "last": "2027-01-01T09:06-05:00",
-   "age_hours": 8.8,
+   "age_hours": 9.5,
    "ok": true,
    "summary": "Shipping run: nothing approved (backlog holds only fix-empty-jobs, blocked on the CRON_TOKEN secret). Upkeep check passed (newest upkeep run 8:33 AM Jan 1 is un"
   },
@@ -1367,20 +1331,20 @@
    {
     "repo": "Creation",
     "business": "jobs",
+    "name": "HQ data",
+    "ok": true,
+    "conclusion": "success",
+    "at": "2027-01-01T22:56:37Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/53212610256"
+   },
+   {
+    "repo": "Creation",
+    "business": "jobs",
     "name": "Job snapshot",
     "ok": true,
     "conclusion": "success",
     "at": "2027-01-01T21:28:12Z",
     "url": "https://github.com/TeamComeback/Creation/actions/runs/53202261336"
-   },
-   {
-    "repo": "Creation",
-    "business": "jobs",
-    "name": "HQ data",
-    "ok": true,
-    "conclusion": "success",
-    "at": "2027-01-01T20:22:36Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/53194372880"
    },
    {
     "repo": "Perseverance",
