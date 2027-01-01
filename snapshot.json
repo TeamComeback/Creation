@@ -1,11 +1,11 @@
 {
- "updated": "2027-01-01T11:42-05:00",
+ "updated": "2027-01-01T12:46-05:00",
  "businesses": {
   "curiosity": {
    "start": 1000.0,
    "goal": 0,
    "updated": "2026-12-31T15:35-05:00",
-   "age_days": 0.8,
+   "age_days": 0.9,
    "pool_now": 1954.83,
    "pool_start": 2000.0,
    "pool_ret": -2.26,
@@ -344,7 +344,7 @@
     "denied": 0,
     "last_denied": null
    },
-   "efficiency": 88,
+   "efficiency": 86,
    "profitability": 71,
    "automation": "Full: GitHub Actions trade, plan and recap on schedule",
    "stage": "Testing",
@@ -731,7 +731,7 @@
    "stage_note": "Feeds the day job search"
   },
   "perseverance": {
-   "updated": "2027-01-01T16:00:35Z",
+   "updated": "2027-01-01T17:32:11Z",
    "age_days": 0.0,
    "start": 100.0,
    "goal": 1000.0,
@@ -743,7 +743,7 @@
     "lost": 228,
     "push": 22,
     "roi": -0.0874,
-    "clv": 0.0108,
+    "clv": 0.0111,
     "open": 7,
     "profit": -172.27,
     "staked": 1971.04
@@ -790,7 +790,7 @@
     "matchup_under": 0.3
    },
    "strategist_on": false,
-   "credits": 81459,
+   "credits": 81433,
    "credits_monthly": 20000,
    "per_scan": 0,
    "open_bets": [
@@ -955,21 +955,6 @@
    ],
    "journal": [
     {
-     "ts": "2027-01-01T12:00:54Z",
-     "kind": "research",
-     "text": "Research refresh for Fri Jan 1: 6 games, 138 players projected, lineups for 6 games."
-    },
-    {
-     "ts": "2027-01-01T15:00:57Z",
-     "kind": "research",
-     "text": "Research refresh for Fri Jan 1: 6 games, 137 players projected, lineups for 6 games."
-    },
-    {
-     "ts": "2027-01-01T15:03:25Z",
-     "kind": "result",
-     "text": "LOST -$5.00: Baltimore Ravens @ +530 (FanDuel) \u2014 LOST: Baltimore Ravens lost by 7 [beat-closing-line, underdog-lost]"
-    },
-    {
      "ts": "2027-01-01T15:03:25Z",
      "kind": "result",
      "text": "LOST -$5.00: New Orleans Pelicans @ +460 (Polymarket) \u2014 LOST: New Orleans Pelicans lost by 5 [lost-closing-line, underdog-lost]"
@@ -983,14 +968,24 @@
      "ts": "2027-01-01T16:00:35Z",
      "kind": "scan",
      "text": "Scout: soccer_epl (8), soccer_italy_serie_a (5), icehockey_nhl (5), basketball_nba (6), soccer_spain_la_liga (4), basketball_ncaab (28), americanfootball_ncaaf (7), americanfootball_nfl (2) for 21 credits. Placed 1: Dallas Mavericks @ +650 (BetRivers). Equity "
+    },
+    {
+     "ts": "2027-01-01T17:32:05Z",
+     "kind": "focus",
+     "text": "Prop prices start from the market; the model moves them in tpm (walk-forward test, 21,183 graded props)."
+    },
+    {
+     "ts": "2027-01-01T17:32:11Z",
+     "kind": "adapt",
+     "text": "Learning loop: PTS raw projections ran +5.9% vs actual over 4006 player-games: level x0.952 (was x0.944); PRA raw projections ran +5.1% vs actual over 4006 player-games: level x0.958 (was x0.951); bench minutes (raw) were off by +2.3 on average over 1919 playe"
+    },
+    {
+     "ts": "2027-01-01T17:32:11Z",
+     "kind": "daily",
+     "text": "Day close \u2014 equity $83.72 (run #3), 106-228-22, ROI -8.7%, CLV +1.1%."
     }
    ],
    "curve": [
-    {
-     "ts": "2026-12-30T23:16:02Z",
-     "agent": 133.81,
-     "you": 125.1
-    },
     {
      "ts": "2026-12-30T23:31:26Z",
      "agent": 133.81,
@@ -1185,6 +1180,11 @@
      "ts": "2027-01-01T16:00:35Z",
      "agent": 83.72,
      "you": 125.1
+    },
+    {
+     "ts": "2027-01-01T17:32:11Z",
+     "agent": 83.72,
+     "you": 125.1
     }
    ],
    "runs": [
@@ -1250,7 +1250,7 @@
     "Premium package contents",
     "Burn Heart Cake price"
    ],
-   "age_days": 133.5,
+   "age_days": 133.6,
    "efficiency": 32,
    "profitability": 35,
    "automation": "Netlify forms take orders; site handed off for self-editing",
@@ -1260,7 +1260,7 @@
    "as_of": "2026-07-18",
    "stage": "Parked",
    "blocker": "Polygon.io key needs MacBook",
-   "age_days": 167.5,
+   "age_days": 167.6,
    "efficiency": 15,
    "profitability": 20,
    "automation": "None: never deployed",
@@ -1273,11 +1273,11 @@
   "low": 3
  },
  "health": {
-  "checked": "2027-01-01T11:42-05:00",
+  "checked": "2027-01-01T12:46-05:00",
   "mode": "action",
   "shipping": {
    "last": "2027-01-01T09:06-05:00",
-   "age_hours": 2.6,
+   "age_hours": 3.7,
    "ok": true,
    "summary": "Shipping run: nothing approved (backlog holds only fix-empty-jobs, blocked on the CRON_TOKEN secret). Upkeep check passed (newest upkeep run 8:33 AM Jan 1 is un"
   },
@@ -1371,8 +1371,8 @@
     "name": "HQ data",
     "ok": true,
     "conclusion": "success",
-    "at": "2027-01-01T14:06:38Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/53149271861"
+    "at": "2027-01-01T16:42:52Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/53167685571"
    },
    {
     "repo": "Creation",
