@@ -1,11 +1,11 @@
 {
- "updated": "2027-01-01T22:43-05:00",
+ "updated": "2027-01-02T01:18-05:00",
  "businesses": {
   "curiosity": {
    "start": 1000.0,
    "goal": 0,
    "updated": "2026-12-31T15:35-05:00",
-   "age_days": 1.3,
+   "age_days": 1.4,
    "pool_now": 1954.83,
    "pool_start": 2000.0,
    "pool_ret": -2.26,
@@ -344,7 +344,7 @@
     "denied": 0,
     "last_denied": null
    },
-   "efficiency": 82,
+   "efficiency": 81,
    "profitability": 71,
    "automation": "Full: GitHub Actions trade, plan and recap on schedule",
    "stage": "Testing",
@@ -353,7 +353,7 @@
   "nfl": {
    "updated": "2027-01-01",
    "through_week": 17,
-   "age_days": 0.9,
+   "age_days": 1.1,
    "stake": 50.01,
    "payout": 1437.88,
    "slips": [
@@ -671,7 +671,7 @@
      "health": 75
     }
    ],
-   "efficiency": 72,
+   "efficiency": 70,
    "profitability": 47,
    "automation": "Partial: weekly stats entered by hand, site publishes from data.json",
    "stage": "Live bets",
@@ -680,7 +680,7 @@
   "ingenuity": {
    "generated": "2026-10-25T14:57:58Z",
    "data_through": "2026-09-27",
-   "age_days": 68.5,
+   "age_days": 68.6,
    "datasets": [
     {
      "label": "Batters \u00b7 season",
@@ -730,22 +730,22 @@
    "stage_note": "Feeds the day job search"
   },
   "perseverance": {
-   "updated": "2027-01-02T03:29:48Z",
+   "updated": "2027-01-02T06:15:28Z",
    "age_days": 0.0,
    "start": 100.0,
    "goal": 1000.0,
    "run": 3,
    "agent": {
-    "equity": 79.12,
-    "bets": 360,
+    "equity": 74.12,
+    "bets": 361,
     "won": 107,
-    "lost": 231,
+    "lost": 232,
     "push": 22,
-    "roi": -0.0888,
-    "clv": 0.0105,
-    "open": 7,
-    "profit": -176.87,
-    "staked": 1991.04
+    "roi": -0.0911,
+    "clv": 0.0104,
+    "open": 6,
+    "profit": -181.87,
+    "staked": 1996.04
    },
    "you": {
     "equity": 125.1,
@@ -781,7 +781,7 @@
    ],
    "weights": {
     "value_fav": 1.08,
-    "value_dog": 1.112,
+    "value_dog": 1.096,
     "longshot": 0.737,
     "arb": 1.082,
     "parlay_ev": 0.697,
@@ -789,22 +789,10 @@
     "matchup_under": 0.3
    },
    "strategist_on": false,
-   "credits": 80074,
+   "credits": 69111,
    "credits_monthly": 20000,
-   "per_scan": 400,
+   "per_scan": 0,
    "open_bets": [
-    {
-     "what": "Rider Broncs",
-     "odds": 374,
-     "book": "polymarket_us",
-     "game": "Fairfield Stags @ Rider Broncs",
-     "stake": 5.0,
-     "profit": null,
-     "status": "open",
-     "playbook": "value_dog",
-     "ev": 0.0301,
-     "start": "2027-01-02T00:00:00Z"
-    },
     {
      "what": "Draw",
      "odds": 650,
@@ -904,6 +892,18 @@
      "start": "2027-01-01T19:00:00Z"
     },
     {
+     "what": "Rider Broncs",
+     "odds": 374,
+     "book": "polymarket_us",
+     "game": "Fairfield Stags @ Rider Broncs",
+     "stake": 5.0,
+     "profit": -5.0,
+     "status": "lost",
+     "playbook": "value_dog",
+     "ev": 0.0301,
+     "start": "2027-01-02T00:00:00Z"
+    },
+    {
      "what": "Niagara Purple Eagles",
      "odds": 185,
      "book": "betrivers",
@@ -938,58 +938,41 @@
      "playbook": "value_dog",
      "ev": 0.0599,
      "start": "2027-01-01T20:00:00Z"
-    },
-    {
-     "what": "New Orleans Pelicans",
-     "odds": 460,
-     "book": "polymarket_us",
-     "game": "Los Angeles Lakers @ New Orleans Pelicans",
-     "stake": 5.0,
-     "profit": -5.0,
-     "status": "lost",
-     "playbook": "longshot",
-     "ev": 0.0363,
-     "start": "2027-01-01T01:10:00Z"
     }
    ],
    "journal": [
     {
-     "ts": "2027-01-02T01:46:04Z",
-     "kind": "research",
-     "text": "Research refresh for Fri Jan 1: 6 games, 147 players projected, lineups for 6 games."
-    },
-    {
-     "ts": "2027-01-02T01:58:49Z",
-     "kind": "result",
-     "text": "WON +$10.40: Charleston Southern Buccaneers @ +208 (Kalshi) \u2014 WON: Charleston Southern Buccaneers won by 4 [beat-closing-line, upset-hit]"
-    },
-    {
-     "ts": "2027-01-02T01:58:59Z",
-     "kind": "props",
-     "text": "NBA matchups: 1 games, strongest spots: Mo Bamba pra -10% vs BOS; Derrick White ast +10% vs UTAH; Mo Bamba ra -9% vs BOS. Bought prop odds for BOS@UTAH (tpm, pra, ast, ra, team totals) (7 credits). Nothing cleared the bar."
-    },
-    {
-     "ts": "2027-01-02T02:09:33Z",
-     "kind": "scan",
-     "text": "Scout: soccer_epl (8), soccer_italy_serie_a (8), icehockey_nhl (14), basketball_nba (8), soccer_spain_la_liga (5), basketball_ncaab (126), americanfootball_ncaaf (5), americanfootball_nfl (2), soccer_australia_aleague (3), icehockey_pwhl (2) for 26 credits. Pl"
-    },
-    {
-     "ts": "2027-01-02T02:10:30Z",
-     "kind": "props",
-     "text": "NBA matchups: 1 games, strongest spots: Mo Bamba pra -10% vs BOS; Derrick White ast +10% vs UTAH; Mo Bamba ra -9% vs BOS. Bought prop odds for BOS@UTAH (tpm, pra, ast, ra, team totals) (5 credits). Nothing cleared the bar."
-    },
-    {
      "ts": "2027-01-02T03:29:19Z",
      "kind": "research",
      "text": "Research refresh for Fri Jan 1: 6 games, 148 players projected, lineups for 6 games."
+    },
+    {
+     "ts": "2027-01-02T03:45:08Z",
+     "kind": "result",
+     "text": "LOST -$5.00: Rider Broncs @ +374 (Polymarket) \u2014 LOST: Rider Broncs lost by 20 [blowout, lost-closing-line, underdog-lost]"
+    },
+    {
+     "ts": "2027-01-02T03:45:12Z",
+     "kind": "scan",
+     "text": "Scanned soccer_italy_serie_a (8), icehockey_nhl (14), soccer_epl (8), basketball_nba (7), soccer_spain_la_liga (6), basketball_ncaab (136), soccer_spain_segunda_division (6), americanfootball_ncaaf (5), soccer_france_ligue_two (6), americanfootball_nfl (2), so"
+    },
+    {
+     "ts": "2027-01-02T05:12:38Z",
+     "kind": "research",
+     "text": "Research refresh for Sat Jan 2: 10 games, 253 players projected, lineups for 6 games."
+    },
+    {
+     "ts": "2027-01-02T05:17:57Z",
+     "kind": "research",
+     "text": "Research refresh for Sat Jan 2: 10 games, 253 players projected, lineups for 6 games."
+    },
+    {
+     "ts": "2027-01-02T05:55:17Z",
+     "kind": "research",
+     "text": "Research refresh for Sat Jan 2: 10 games, 250 players projected, lineups for 6 games."
     }
    ],
    "curve": [
-    {
-     "ts": "2026-12-31T18:01:46Z",
-     "agent": 123.72,
-     "you": 125.1
-    },
     {
      "ts": "2026-12-31T18:39:17Z",
      "agent": 123.72,
@@ -1184,6 +1167,11 @@
      "ts": "2027-01-02T02:10:30Z",
      "agent": 79.12,
      "you": 125.1
+    },
+    {
+     "ts": "2027-01-02T03:45:12Z",
+     "agent": 74.12,
+     "you": 125.1
     }
    ],
    "runs": [
@@ -1249,7 +1237,7 @@
     "Premium package contents",
     "Burn Heart Cake price"
    ],
-   "age_days": 134.0,
+   "age_days": 134.1,
    "efficiency": 32,
    "profitability": 35,
    "automation": "Netlify forms take orders; site handed off for self-editing",
@@ -1259,7 +1247,7 @@
    "as_of": "2026-07-18",
    "stage": "Parked",
    "blocker": "Polygon.io key needs MacBook",
-   "age_days": 168.0,
+   "age_days": 168.1,
    "efficiency": 15,
    "profitability": 20,
    "automation": "None: never deployed",
@@ -1272,11 +1260,11 @@
   "low": 3
  },
  "health": {
-  "checked": "2027-01-01T22:43-05:00",
+  "checked": "2027-01-02T01:18-05:00",
   "mode": "action",
   "shipping": {
    "last": "2027-01-01T20:06-05:00",
-   "age_hours": 2.6,
+   "age_hours": 5.2,
    "ok": true,
    "summary": "Shipping run: nothing approved (backlog holds only fix-empty-jobs, blocked on the CRON_TOKEN secret). Upkeep check passed (newest upkeep run 7:33 PM ET Jan 1 is"
   },
@@ -1367,20 +1355,20 @@
    {
     "repo": "Creation",
     "business": "jobs",
+    "name": "HQ data",
+    "ok": true,
+    "conclusion": "success",
+    "at": "2027-01-02T03:43:53Z",
+    "url": "https://github.com/TeamComeback/Creation/actions/runs/53243699416"
+   },
+   {
+    "repo": "Creation",
+    "business": "jobs",
     "name": "Job snapshot",
     "ok": true,
     "conclusion": "success",
     "at": "2027-01-02T03:41:31Z",
     "url": "https://github.com/TeamComeback/Creation/actions/runs/53243465441"
-   },
-   {
-    "repo": "Creation",
-    "business": "jobs",
-    "name": "HQ data",
-    "ok": true,
-    "conclusion": "success",
-    "at": "2027-01-02T03:39:44Z",
-    "url": "https://github.com/TeamComeback/Creation/actions/runs/53243232037"
    },
    {
     "repo": "Perseverance",
