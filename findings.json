@@ -27,6 +27,15 @@
   "action": "Watch usage and injury news. One more miss likely sinks this slip."
  },
  {
+  "id": "inj-moore",
+  "agent": "overseer",
+  "business": "nfl",
+  "severity": "med",
+  "title": "DJ Moore injury designation: O",
+  "detail": "Leg on Goat Whale (receiving yards).",
+  "action": "Check practice reports before the weekend."
+ },
+ {
   "id": "bdl-issue1",
   "agent": "deadline",
   "business": "balldontlie",
